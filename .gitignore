@@ -2,10 +2,12 @@
 /Gowin/
 /GWU2X/
 
-# Archived workspaces remain on the local machine
-/_archive/*.zip
-
 # Temporary files and generated FPGA output
 /tmp/
 /gowin_candidate/topic_1/output/*
 !/gowin_candidate/topic_1/output/.gitkeep
+
+# The material snapshot contains Markdown indexes and notes only
+/docs/materials/snapshot/**/*
+!/docs/materials/snapshot/**/
+!/docs/materials/snapshot/**/*.md
