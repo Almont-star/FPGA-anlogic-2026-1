@@ -1,6 +1,2 @@
 嵌入式/** binary
 嵌入式/**/*.md text diff merge
-嵌入式/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
-嵌入式/**/*.zip filter=lfs diff=lfs merge=lfs -text
-嵌入式/**/*.exe filter=lfs diff=lfs merge=lfs -text
-嵌入式/**/*.pptx filter=lfs diff=lfs merge=lfs -text

@@ -2,6 +2,16 @@
 /Gowin/
 /GWU2X/
 
+# Machine-specific licenses and private keys stay local
+*.lic
+*.key
+
+# Local material packages: keep inventory hints instead of uploading payloads
+/嵌入式/**/*.mp4
+/嵌入式/**/*.zip
+/嵌入式/**/*.exe
+/嵌入式/**/*.pptx
+
 # Temporary files and generated FPGA output
 /tmp/
 /gowin_candidate/topic_1/output/*
