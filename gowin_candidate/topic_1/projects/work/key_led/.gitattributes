@@ -1,0 +1,4 @@
+# Preserve the imported reference bytes and their source-manifest hashes.
+src/key_filter.v -text
+src/led_ctrl.v -text
+src/key_led.cst -text

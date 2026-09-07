@@ -1,0 +1,18 @@
+{
+  "archive": "嵌入式/03_高云赛道_赛题1（候选）/07_QQ群新发资料/2026-09-03_高云J280资料包/05_例程测试工具与下载文件/key_led.zip",
+  "sha256": "8E452176B01597B875E10B9EFC68F49F4592752AE441B76C890558865AED3CDA",
+  "copied_files": [
+    {
+      "path": "src/key_filter.v",
+      "sha256": "404277577F2AF08AB7EE8BC301A0C33641B638EDEE12F19A9930EB013974ED43"
+    },
+    {
+      "path": "src/led_ctrl.v",
+      "sha256": "3952B263D8A612753BDC91E9F39BB85D9A833601CA6776764562339CD5BEAFC5"
+    },
+    {
+      "path": "src/key_led.cst",
+      "sha256": "DFC15B8FFE666A1D3590EE3601DDEF8297535A79993AE1DA226AB6BAA7407E05"
+    }
+  ]
+}

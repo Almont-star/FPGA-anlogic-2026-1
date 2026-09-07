@@ -2,6 +2,8 @@
 
 当前选择高云赛题一：基于 FPGA 的实时姿态控制系统，使用 J280 / GW2A-55 平台，处于参赛准备阶段。
 
+2026-09-07 进度：许可证已获取，Gowin 按键/LED 例程已完成离线综合、布局布线和下载文件生成；板卡尚未到货，未烧录。见 [离线编译记录](notes/2026-09-07_key_led离线编译.md)。
+
 日常从以下位置进入：
 
 - [高云总入口](gowin_candidate/README.md)
@@ -9,6 +11,7 @@
 - [资料索引与同步方式](docs/materials/README.md)
 - [阅读与实验笔记](notes/README.md)
 - [完整原始资料](嵌入式/00_资料总览.md)
+- [保存、恢复与重新编译指南](docs/save-and-restore.md)
 - 本地原始资料：`../嵌入式/03_高云赛道_赛题1（候选）/`
 
 ## 两个目录的分工
@@ -38,6 +41,8 @@ git push
 ## 换电脑恢复
 
 安装 Git 和 Git LFS 后，克隆本仓库，在仓库中执行 `git lfs install` 和 `git lfs pull`，取得视频和安装包等完整文件。仅下载网页上的指针文件不能恢复原始大文件。若继续使用两个桌面目录，把仓库内的 `嵌入式/` 复制到仓库旁边即可。
+
+安装并授权 Gowin 后，使用 `scripts/build-key-led.ps1` 从源码重新生成按键/LED 工程及下载文件。逐步命令、历史版本恢复方法及保存范围见 [恢复指南](docs/save-and-restore.md)。
 
 本仓库的 `.gitattributes` 记录 LFS 规则。Gowin EDA 已安装目录、USB 驱动已安装目录和编译临时输出仍由 `.gitignore` 排除，资料库内原始安装包会保存。
 
