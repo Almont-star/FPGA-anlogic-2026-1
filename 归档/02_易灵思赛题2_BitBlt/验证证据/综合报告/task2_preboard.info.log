@@ -1,0 +1,117 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 17:45:47
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Users/35087/Desktop/FPGA-local-tools/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'task2_preboard_top' (VERI-1018) (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\task2_preboard_top.v:3)
+[EFX-0012 VERI-INFO] compiling module 'bitblt_full' (VERI-1018) (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\bitblt_full.v:5)
+[EFX-0012 VERI-INFO] compiling module 'video_timing_640x480' (VERI-1018) (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\video_timing_640x480.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "task2_preboard_top"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "bitblt_full" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "bitblt_full" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "video_timing_640x480" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "video_timing_640x480" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "task2_preboard_top" begin
+[EFX-0000 INFO] ... Clock Enable Synthesis Performed on 212 flops.
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "task2_preboard_top" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Clock Network 'clk' with 669 loads will be considered for sequential optimization.
+[EFX-0000 INFO] ... Sequential Optimization deduced 37 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 1s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 963, ed: 3221, lv: 8, pw: 1876.10
+[EFX-0000 INFO] ... LUT mapping end (Real time : 8s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Clock Network 'clk~clk' with 668 loads will be considered for retiming optimization.
+[EFX-0000 INFO] ... Performed 8 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] EFX_ADD                 : 	176
+[EFX-0000 INFO] EFX_LUT4                : 	967
+[EFX-0000 INFO] EFX_DSP48               : 	6
+[EFX-0000 INFO] EFX_DSP24               : 	6
+[EFX-0000 INFO] EFX_FF                  : 	716
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 1s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 18:02:35
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Users/35087/Desktop/FPGA-local-tools/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'task2_preboard_top' (VERI-1018) (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\task2_preboard_top.v:3)
+[EFX-0012 VERI-INFO] compiling module 'bitblt_full' (VERI-1018) (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\bitblt_full.v:5)
+[EFX-0012 VERI-INFO] compiling module 'video_timing_640x480' (VERI-1018) (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\video_timing_640x480.v:1)
+[EFX-0012 VERI-INFO] compiling module 'framebuffer_reader' (VERI-1018) (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\framebuffer_reader.v:3)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "task2_preboard_top"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "bitblt_full" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "bitblt_full" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "video_timing_640x480" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "video_timing_640x480" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "framebuffer_reader" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "framebuffer_reader" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "task2_preboard_top" begin
+[EFX-0000 INFO] ... Clock Enable Synthesis Performed on 229 flops.
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "task2_preboard_top" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Clock Network 'clk' with 718 loads will be considered for sequential optimization.
+[EFX-0000 INFO] ... Sequential Optimization deduced 42 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 1s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 933, ed: 3133, lv: 8, pw: 1974.39
+[EFX-0000 INFO] ... LUT mapping end (Real time : 8s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Clock Network 'clk~clk' with 716 loads will be considered for retiming optimization.
+[EFX-0000 INFO] ... Performed 4 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] EFX_ADD                 : 	229
+[EFX-0000 INFO] EFX_LUT4                : 	940
+[EFX-0000 INFO] EFX_DSP48               : 	6
+[EFX-0000 INFO] EFX_DSP24               : 	6
+[EFX-0000 INFO] EFX_FF                  : 	747
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)

@@ -1,10 +1,17 @@
-# Local EDA installation, drivers, licenses, and generated output
+# Local tools, licenses, and transcription caches
 /Gowin/
 /GWU2X/
 *.lic
 *.key
-*.par.temp
+/.modelcache/
+/.venv-transcribe/
+/tmp/
 
 # Gowin generated output
-/qianrushi/01_gowin/topic_1/output/*
-!/qianrushi/01_gowin/topic_1/output/.gitkeep
+/工程/01_高云赛题一/topic_1/output/*
+!/工程/01_高云赛题一/topic_1/output/.gitkeep
+
+# Archived Efinity-generated output
+/归档/02_易灵思赛题2_BitBlt/工程/build/
+/归档/02_易灵思赛题2_BitBlt/工程/sim/work/
+*.par.temp

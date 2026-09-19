@@ -1,0 +1,11 @@
+sep=\t
+Module Resource Usage Distribution Estimates
+Generated at: Sep 19, 2026 18:02:35
+
+Note: some resources maybe grouped under different hierarchy due to optimization and LUT mapping
+
+Module	       FFs	      SRLs	      ADDs	      LUTs	    COMB4s	      RAMs	 DSP/MULTs
+task2_preboard_top:task2_preboard_top  	   747(0)	     0(0)	   229(0)	   940(0)	     0(0)	     0(0)	    12(0)	
+ +u_core:bitblt_full                   	 655(655)	     0(0)	 158(158)	 879(879)	     0(0)	     0(0)	   12(12)	
+ +u_timing:video_timing_640x480        	   43(43)	     0(0)	   18(18)	   42(42)	     0(0)	     0(0)	     0(0)	
+ +u_reader:framebuffer_reader          	   49(49)	     0(0)	   53(53)	   19(19)	     0(0)	     0(0)	     0(0)	

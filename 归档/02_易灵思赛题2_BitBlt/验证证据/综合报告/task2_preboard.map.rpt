@@ -1,0 +1,150 @@
+Efinity Synthesis report for project task2_preboard
+Version: 2026.1.132
+Generated at: Sep 19, 2026 18:02:35
+Copyright (C) 2013 - 2026  All rights reserved.
+
+Top-level Entity Name : task2_preboard_top
+
+family : Titanium
+device : Ti60F225
+project : task2_preboard
+root : task2_preboard_top
+insert-ios : 0
+insert-gclk : 0
+max-carry-cascade : 320
+max-dsp-cascade : 16
+max_mult : -1
+max_ram : -1
+mode : speed
+num_srl : -1
+output-dir : C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\build\efinity_map
+project : task2_preboard
+root : task2_preboard_top
+write-efx-verilog : C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\build\efinity_map\task2_preboard.map.v
+
+File List:
+
+C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\bitblt_full.v
+C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\line_fifo_128.v
+C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\axi_burst_master.v
+C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\video_timing_640x480.v
+C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\framebuffer_reader.v
+C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\task2_preboard_top.v
+
+### ### Report Section Start ### ###
+
+
+### ### EFX_FF CE enables (begin) ### ### ###
+
+Total number of enable signals: 23
+Total number of FFs with enable signals: 565
++--------------------+------------------+
+|CE Signal           |Number of FF loads|
++--------------------+------------------+
+|u_core/n10745       |              139 |
+|ceg_net94           |               33 |
+|u_core/n7899        |               32 |
+|u_core/n7901        |               32 |
+|u_reader/n297       |               32 |
+|u_core/n487         |               32 |
+|u_core/n7903        |               32 |
+|u_core/n7902        |               32 |
+|u_core/n7904        |               32 |
+|u_core/n7898        |               32 |
+|ceg_net48           |               32 |
+|ceg_net66           |               16 |
+|ceg_net206          |               16 |
+|ceg_net159          |               16 |
+|u_core/n7906        |               16 |
+|u_core/n7907        |               16 |
+|u_timing/equal_6/n19|               10 |
+|u_core/n7896        |                8 |
+|u_core/n7897        |                3 |
+|ceg_net2            |                1 |
+|u_core/apb_write    |                1 |
+|ceg_net70           |                1 |
+|ceg_net17           |                1 |
++--------------------+------------------+
+
+### ### EFX_FF CE enables (end) ### ### ###
+
+### ### EFX_FF SR set/reset (begin) ### ### ###
+
+Total number of set/reset signals: 1
+Total number of FFs with set/reset signals: 747
++---------+------------------+
+|SR Signal|Number of FF loads|
++---------+------------------+
+|resetn   |              747 |
++---------+------------------+
+
+### ### EFX_FF SR set/reset (end) ### ### ###
+
+### ### Module Resource Usage Distribution Estimates (begin) ### ###
+
+**Note: some resources maybe grouped under different hierarchy due to optimization and LUT mapping
+
+Module                                        FFs      SRLs      ADDs      LUTs    COMB4s      RAMs DSP/MULTs
+---------------------------------------       ---      ----      ----      ----      ----      ---- ---------
+task2_preboard_top:task2_preboard_top      747(0)      0(0)    229(0)    940(0)      0(0)      0(0)     12(0)
+ +u_core:bitblt_full                     655(655)      0(0)  158(158)  879(879)      0(0)      0(0)    12(12)
+ +u_timing:video_timing_640x480            43(43)      0(0)    18(18)    42(42)      0(0)      0(0)      0(0)
+ +u_reader:framebuffer_reader              49(49)      0(0)    53(53)    19(19)      0(0)      0(0)      0(0)
+
+### ### Module Resource Usage Distribution Estimates (end) ### ###
+
+
+### ### Wide Multiplier Decomposition Report (begin) ### ### ### 
+
+'mult_5' (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\bitblt_full.v:36) 16x32 decomposed into 2 partial products.
+'mult_8' (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\bitblt_full.v:37) 16x32 decomposed into 2 partial products.
+'mult_61' (C:\Users\35087\Desktop\FPGA-local-tools\workspaces\efinix-ti60-soc\projects\task2-bitblt\poc\full_system\rtl\bitblt_full.v:95) 16x32 decomposed into 2 partial products.
+
+### ### Wide Multiplier Decomposition Report (end) ### ### ### 
+
+### ### DSP Usage Report (begin) ### ### ### 
+
++---------------------+-----+------+-------+------+-------+---------+----+
+|DSP                  |TYPE |SIGNED|SHIFTER|BFLOAT|CAS_OUT|    O    |REGS|
++---------------------+-----+------+-------+------+-------+---------+----+
+|u_core/mult_8_pp_0x0 |DSP48|      |       |      | (A*B) |  (A*B)  | B  |
+|u_core/mult_61_pp_0x0|DSP48|      |       |      | (A*B) |  (A*B)  | A  |
+|u_core/mult_11       |DSP24|      |       |      |       |(A*B)+CIN| A  |
+|u_core/mult_21       |DSP24|      |       |      | (A*B) |         | A  |
+|u_core/mult_15       |DSP24|      |       |      |       |(A*B)+CIN| A  |
+|u_core/mult_13       |DSP24|      |       |      | (A*B) |         | A  |
+|u_core/mult_19       |DSP24|      |       |      |       |(A*B)+CIN| A  |
+|u_core/mult_61_pp_0x1|DSP48|      |       |      |       |(A*B)+CIN| A  |
+|u_core/mult_5_pp_0x0 |DSP48|      |       |      | (A*B) |  (A*B)  | B  |
+|u_core/mult_8_pp_0x1 |DSP48|      |       |      |       |(A*B)+CIN| B  |
+|u_core/mult_17       |DSP24|      |       |      | (A*B) |         | A  |
+|u_core/mult_5_pp_0x1 |DSP48|      |       |      |       |(A*B)+CIN| B  |
++---------------------+-----+------+-------+------+-------+---------+----+
+
+### ### Clock Load Distribution Report (begin) ### ###
+
++-----+----------+----------+------------+----------------+
+|Clock|Flip-Flops|Shift-Regs|Memory Ports|Multipliers/DSPs|
++-----+----------+----------+------------+----------------+
+|clk  |      747 |        0 |          0 |             12 |
++-----+----------+----------+------------+----------------+
+
+### ### Clock Load Distribution Report (end) ### ###
+
+### ### Resource Summary (begin) ### ### ### 
+
+INPUT  PORTS    : 	87
+OUTPUT PORTS    : 	188
+
+EFX_ADD                 : 	229
+EFX_LUT4                : 	940
+   1-2  Inputs          : 	163
+   3    Inputs          : 	286
+   4    Inputs          : 	491
+EFX_DSP48               : 	6
+EFX_DSP24               : 	6
+EFX_FF                  : 	747
+### ### Resource Summary (end) ### ### ###
+
+Plain synthesis (without verilog dump and post-map checks) time : 9s
+Elapsed synthesis time : 9s
