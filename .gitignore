@@ -1,0 +1,12 @@
+# TangDynasty generated implementation outputs; regenerate locally.
+fpga/**/td_project/*_Runs/
+fpga/**/td_project/log/
+fpga/**/td_project/*.log
+fpga/**/td_project/*.logw
+fpga/**/td_project/*.timingsummary
+fpga/**/td_project/.recent_user_depot.ini
+
+# Editor and temporary files.
+*.tmp
+*.bak
+*~
