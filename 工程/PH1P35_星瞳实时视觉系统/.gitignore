@@ -1,0 +1,15 @@
+# TangDynasty generated implementation outputs; rebuild locally instead.
+work/**/td_project/*_Runs/
+work/**/td_project/log/
+work/**/td_project/*.log
+work/**/td_project/*.logw
+work/**/td_project/.recent_user_depot.ini
+work/**/td_project/*.timingsummary
+
+# Local utilities are distributable separately; do not version bundled executables.
+工具/
+
+# Temporary/editor artifacts.
+*.tmp
+*.bak
+*~
