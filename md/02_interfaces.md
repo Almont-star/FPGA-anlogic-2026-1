@@ -22,6 +22,8 @@
 | `xt_osd_overlay` | HDMI | HDMI 流、HDMI 域快照 | HDMI 流 | 只读取本域快照 |
 | `vision_app_top` | ISP + HDMI | 两侧流、键、状态 | 处理流、OSD 流、外设状态 | 只例化和连接 |
 
+`vision_app_top.v` 已作为可复用集成边界加入 TD 工程文件列表；当前 `design_top_wrapper.v` 保留既有 ISP 侧处理例化，以避免在未完成 TD 编译前对官方 ISP 数据通路作一次高风险重接。HDMI OSD 已改为消费 `frame_metadata_cdc` 快照。`TODO(阶段3)`：TD 模块编译通过后，再将 ISP 侧例化整体收敛进该边界。
+
 ## 元数据邮箱负载
 
 ISP 帧结束一次发布：`armed`、`detected`、`motion`、`alarm_latched`、`alarm_count[15:0]`、`mode[1:0]`、`preset[1:0]`、目标框 `x0/y0/x1/y1[11:0]` 与 ROI 参数。HDMI 域只用确认后的快照。

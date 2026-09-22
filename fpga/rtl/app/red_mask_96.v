@@ -1,4 +1,12 @@
-module red_mask_96(
+`include "xt_params.vh"
+// Module: red_mask_96; four-lane parameterized red threshold classifier.
+// Clock/reset: none (combinational). O_mask[n] aligns with RGB lane n.
+// Resources: comparators/subtractors. TODO(阶段3): record calibrated threshold choice.
+module red_mask_96 #(
+    parameter [7:0] LOW_R=`XT_RED_LOW_R, LOW_DELTA=`XT_RED_LOW_DELTA,
+    parameter [7:0] MID_R=`XT_RED_MID_R, MID_DELTA=`XT_RED_MID_DELTA,
+    parameter [7:0] HIGH_R=`XT_RED_HIGH_R, HIGH_DELTA=`XT_RED_HIGH_DELTA
+)(
     input  wire [95:0] I_tdata,
     input  wire [1:0]  I_preset,
     output wire [3:0]  O_mask
@@ -6,9 +14,9 @@ module red_mask_96(
     reg [7:0] S_r_min, S_delta;
     always @(*) begin
         case(I_preset)
-            2'd0: begin S_r_min = 8'd120; S_delta = 8'd40; end
-            2'd2: begin S_r_min = 8'd180; S_delta = 8'd80; end
-            default: begin S_r_min = 8'd150; S_delta = 8'd60; end
+            2'd0: begin S_r_min = LOW_R; S_delta = LOW_DELTA; end
+            2'd2: begin S_r_min = HIGH_R; S_delta = HIGH_DELTA; end
+            default: begin S_r_min = MID_R; S_delta = MID_DELTA; end
         endcase
     end
 

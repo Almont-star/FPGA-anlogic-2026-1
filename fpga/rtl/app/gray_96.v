@@ -1,3 +1,6 @@
+// Module: gray_96; combinational RGB-to-gray conversion for four RGB24 pixels.
+// Clock/reset: none (combinational); stream control must bypass this module unchanged.
+// Resources: adders only. TODO(阶段3): evaluate colorimetric accuracy against scoring scenes.
 module gray_96(
     input  wire [95:0] I_tdata,
     output wire [95:0] O_tdata

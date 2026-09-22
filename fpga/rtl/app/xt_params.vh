@@ -15,5 +15,12 @@
 `define XT_MIN_RED_PIXELS 20'd300
 `define XT_MIN_BOX_SIZE   12'd12
 `define XT_MOTION_DELTA   12'd12
+`define XT_EDGE_THRESHOLD 8'd80
+`define XT_RED_LOW_R      8'd120
+`define XT_RED_LOW_DELTA  8'd40
+`define XT_RED_MID_R      8'd150
+`define XT_RED_MID_DELTA  8'd60
+`define XT_RED_HIGH_R     8'd180
+`define XT_RED_HIGH_DELTA 8'd80
 
 `endif
