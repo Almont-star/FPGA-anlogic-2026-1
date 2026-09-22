@@ -95,6 +95,10 @@ module design_top_wrapper (
 	wire        S_armed, S_clear_alarm, S_detected, S_motion, S_intrusion;
 	wire        S_alarm_latched;
 	wire [15:0] S_alarm_count;
+	// Frame-level ISP-to-HDMI metadata mailbox.  HDMI consumes only this stable snapshot.
+	wire        S_meta_valid;
+	wire [71:0] S_meta_hdmi;
+	wire [11:0] S_alarm_bcd;
 	
 
     wire        S_ddr_clk;
@@ -808,14 +812,27 @@ alert_control u_alert_control(
         .O_hdmi_data     ( S_hdmi_out_data    )
     );
 
+    frame_metadata_cdc #(.WIDTH(72)) u_frame_metadata_cdc(
+        .I_src_clk(S_csi_rx_clk), .I_src_rst_n(S_rst_n), .I_publish(S_frame_done),
+        .I_src_payload({S_armed, S_detected, S_motion, S_alarm_latched, S_mode_active,
+                        S_threshold_preset, S_alarm_count, S_target_min_x, S_target_max_x,
+                        S_target_min_y, S_target_max_y}),
+        .I_dst_clk(S_hdmi_pixel_clk), .I_dst_rst_n(S_hdmi_rst_n),
+        .O_dst_valid(S_meta_valid), .O_dst_payload(S_meta_hdmi)
+    );
+
+    xt_status_formatter u_xt_status_formatter(
+        .I_alarm_count(S_meta_hdmi[63:48]), .O_alarm_bcd(S_alarm_bcd)
+    );
+
     xt_osd_overlay u_xt_osd_overlay(
         .I_clk(S_hdmi_pixel_clk), .I_rst_n(S_hdmi_rst_n),
         .I_video_vsync(S_hdmi_out_vsync), .I_video_hsync(S_hdmi_out_hsync),
         .I_video_de(S_hdmi_out_de), .I_video_data(S_hdmi_out_data),
-        .I_mode(S_mode_active), .I_preset(S_threshold_preset), .I_armed(S_armed),
-        .I_detected(S_detected), .I_motion(S_motion), .I_alarm(S_alarm_latched),
-        .I_alarm_count(S_alarm_count), .I_min_x(S_target_min_x), .I_max_x(S_target_max_x),
-        .I_min_y(S_target_min_y), .I_max_y(S_target_max_y),
+        .I_mode(S_meta_hdmi[67:66]), .I_preset(S_meta_hdmi[65:64]), .I_armed(S_meta_hdmi[71]),
+        .I_detected(S_meta_hdmi[70]), .I_motion(S_meta_hdmi[69]), .I_alarm(S_meta_hdmi[68]),
+        .I_alarm_bcd(S_alarm_bcd), .I_min_x(S_meta_hdmi[47:36]), .I_max_x(S_meta_hdmi[35:24]),
+        .I_min_y(S_meta_hdmi[23:12]), .I_max_y(S_meta_hdmi[11:0]),
         .O_video_vsync(S_xt_hdmi_vsync), .O_video_hsync(S_xt_hdmi_hsync),
         .O_video_de(S_xt_hdmi_de), .O_video_data(S_xt_hdmi_data)
     );
