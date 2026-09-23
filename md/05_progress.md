@@ -3,6 +3,7 @@
 ## 已完成
 
 - P0：PH1P35MDG324 + SC500CS + HDMI 已完成一次 JTAG `PROGRAM_SRAM` 真实画面验证；此结论仅表示基础链路短时通过，不代表长期稳定性签核。
+- 2026-09-23：用户报告从 `fpga/p0_baseline/td_project` 打开 TD 后再次成功验证 P0；本任务未操作板卡。实际 BitWriter 所选 bit 路径、下载日志及连续运行记录尚待用户提供，不能据此把 5 分钟/30 分钟稳定性标为通过。
 - 仓库已将 P0、正式 xt_vision 工程、自定义 RTL、仿真和 release 分层。
 - 赛题二资料、板卡与外设约束来源已记录。
 - 自定义 RTL 已完成同步低有效复位、统一默认参数、帧级 CDC 邮箱和 HDMI 域 OSD 快照改造；候选模块已列入 `xt_vision` TD 工程。

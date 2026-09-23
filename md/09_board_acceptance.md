@@ -6,7 +6,7 @@
 
 | 版本 | 用途 | 已知状态 |
 |---|---|---|
-| P0 官方视频基线 | 先确认板卡和摄像头链路健康 | `release/p0_baseline/p0_camera_to_dsi_display.bit`；SHA-256 `F6813EF7C3722D5C9F0E74336E9A27E51E2FDF2EB3F30EB337AA09ADD0AC5604`，与本机另两份历史副本相同；TD 6.2.168116 setup +1.408 ns、hold +20 ps；历史上曾短时实际出图，当前板卡状态待重验 |
+| P0 官方视频基线 | 先确认板卡和摄像头链路健康 | `release/p0_baseline/p0_camera_to_dsi_display.bit`；SHA-256 `F6813EF7C3722D5C9F0E74336E9A27E51E2FDF2EB3F30EB337AA09ADD0AC5604`，与本机另两份历史副本相同；TD 6.2.168116 setup +1.408 ns、hold +20 ps；用户报告 2026-09-23 从 P0 TD 工程再次成功验证，实际所选 bit 与日志待核对 |
 | P1 旧候选 | 对照上板 | `td_project/p1_preboard_20260923/camera_to_dsi_display.bit`；SHA-256 `7462B45763B15C29C9E6B3991E3359E4B35008A170ECC702536D1FBE07D2621A`；Questa 12/12；TD 6.2.178840 setup +13 ps、hold +20 ps；未完成上板 |
 | P1 下一版 | 静止目标报警 | `td_project/p1_v2_20260923/camera_to_dsi_display.bit`；SHA-256 `B07071ABDB1C6764422B0726341977E1992023FA80552AB8F09EA70D5A4C6E47`；Questa 12/12；TD 6.2.178840 setup +5 ps、hold +20 ps、STA coverage 96.13%；未完成上板 |
 
@@ -15,6 +15,7 @@
 1. 用户照片显示实物丝印 `HX1P35A V1.0`，与官方手册第 4 页实物图相符；手册的 KEY、LED、蜂鸣器、摄像头和 HDMI 引脚表与 `camera_to_dsi_display_phy.area` 相符。手册正文一处写 `HX1P35C`，应以图中丝印及实际管脚表为准，不使用文件名为 HX1P35B 的原理图代替 A 板。R10/R11 沿用已实测的 P0，但完整同修订版原理图仍未取得，不能保证零风险。断电时连接或调整 SC500CS 排线；确认触点方向，不接未知排针或飞线，也不把 5V 外设直接接到 3.3V GPIO 扩展口。
 2. 只读检查 AL-Link/FTDI 是否在系统中枚举，确认驱动状态和 TD 能否识别下载器与 PH1P35MDG324 器件。本轮开发机的只读枚举未发现 AL-Link/FTDI。连接失败先记录设备管理器现象、USB 端口、线缆和报错；不要按旧 PDF 自动改写 FTDI EEPROM。
 3. 板卡连接、芯片识别和后续下载均由用户亲自操作；本任务不控制下载器，也不向 FPGA 写入。用户核对器件型号与 bit 所属工程后，只选择 JTAG `PROGRAM_SRAM`，严禁任何 Flash 选项。先验证 P0，再验证 P1 旧候选，最后验证新版；各自记录实际使用的 bit 哈希。
+4. P1 可沿用用户成功验证 P0 的 TD/BitWriter 操作方式，但须关闭 P0 工程，改打开唯一正式工程 `fpga/xt_vision/td_project/camera_to_dsi_display.al`。P1 第一次对照测试在 BitWriter 中手动选择 `p1_preboard_20260923/camera_to_dsi_display.bit`；通过后再选择 `p1_v2_20260923/camera_to_dsi_display.bit`。根目录 `td_project/camera_to_dsi_display.bit` 当前与新版哈希相同，容易误选；切换工程不需要重新综合或 bitgen。
 
 ## P0 当前板卡健康门槛
 
