@@ -28,3 +28,4 @@
 - `vision_app_top` 已建成并被列入工程；为避免在未编译的状态下冒险重接 ISP，正式 wrapper 目前只先接入 CDC/OSD，完整例化收敛为阶段 3 待办。
 - P0 的 `.al` 有用户未提交工作树状态，必须保持原样，不能纳入本轮提交。
 - 新版 HDMI 像素时钟最差路径仍在官方 `hdmi_mixer`，setup 裕量仅 +5 ps；`check_timing` 还报告原工程 I2C 派生时钟及 DDR IP PLL 频率核查项，FIFO 的两条 `set_max_delay` 被现有异步时钟组覆盖。STA coverage 未达 100%，这些是进入 release 前需要结合板级与约束复核的残余风险。
+- 2026-09-23 管脚审计：P1 新旧布线报告的 71 项 IO 名称、方向、位置和标准完全相同；但资料包的“HX1P35A”手册正文写有 HX1P35C，随附开发板原理图文件名为 HX1P35B。实物 HX1P35A V1.0 的对应修订版原理图尚未核实，用户上板前须先消除此差异，见 `03_pinmap.md` 与 `09_board_acceptance.md`。
