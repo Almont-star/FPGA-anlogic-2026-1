@@ -9,6 +9,6 @@ module video_mode_mux_96 #(parameter[11:0]IMG_WIDTH=`XT_IMG_WIDTH,IMG_HEIGHT=`XT
  gray_96 u_gray(.I_tdata(I_tdata),.O_tdata(S_gray));
  edge_detect_96 #(.IMG_WIDTH(IMG_WIDTH),.IMG_HEIGHT(IMG_HEIGHT),.EDGE_TH(EDGE_TH))u_edge(.I_clk(I_clk),.I_rst_n(I_rst_n),.I_tlast(I_tlast),.I_tuser(I_tuser),.I_tdata(I_tdata),.I_tvalid(I_tvalid),.I_tready(1'b1),.O_tlast(S_edge_last),.O_tuser(S_edge_user),.O_tdata(S_edge),.O_tvalid(S_edge_valid),.O_tready());
  always@(posedge I_clk)begin if(!I_rst_n)begin S_raw_d<=0;S_gray_d<=0;S_last_d<=0;S_user_d<=0;S_valid_d<=0;S_mode_active<=`XT_MODE_RAW;O_tdata<=0;O_tlast<=0;O_tuser<=0;O_tvalid<=0;end else begin
-  if(I_tvalid&&I_tuser)S_mode_active<=I_mode;S_raw_d<=I_tdata;S_gray_d<=S_gray;S_last_d<=I_tlast;S_user_d<=I_tuser;S_valid_d<=I_tvalid;
+  if(I_tuser)S_mode_active<=I_mode;S_raw_d<=I_tdata;S_gray_d<=S_gray;S_last_d<=I_tlast;S_user_d<=I_tuser;S_valid_d<=I_tvalid;
   if(S_mode_active==`XT_MODE_EDGE)begin O_tdata<=S_edge;O_tlast<=S_edge_last;O_tuser<=S_edge_user;O_tvalid<=S_edge_valid;end else begin O_tdata<=(S_mode_active==`XT_MODE_GRAY)?S_gray_d:S_raw_d;O_tlast<=S_last_d;O_tuser<=S_user_d;O_tvalid<=S_valid_d;end end end
 endmodule
