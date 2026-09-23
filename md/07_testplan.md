@@ -19,7 +19,7 @@
 2. xt_vision 综合。
 3. 布局布线、时序报告正裕量。
 4. 用户亲自核对板卡连接和器件识别，再选择对应候选 bit 做 JTAG `PROGRAM_SRAM`；禁止 Flash。
-5. 用户按 `md/09_board_acceptance.md` 先验旧候选，再验新版功能和 30 分钟运行，并提供记录。
+5. 用户按 `md/09_board_acceptance.md` 先确认 P0 基线，再验 P1 新版功能和 30 分钟运行；旧候选仅供异常时对照，并提供记录。
 
 未完成签核的产物不得放入 `release/`。
 
