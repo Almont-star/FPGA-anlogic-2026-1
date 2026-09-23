@@ -6,7 +6,7 @@ module tb_mode_control;
     wire armed, clear_alarm;
     always #5 clk = ~clk;
     mode_control dut(.I_clk(clk), .I_rst_n(rst_n), .I_key_press(key), .I_frame_start(frame_start),
-                     .O_mode_active(mode), .O_threshold_preset(preset), .O_armed(armed), .O_clear_alarm(clear_alarm));
+                     .O_mode_active(mode), .O_threshold_preset(preset), .O_armed(armed), .O_clear_count(clear_alarm));
     initial begin
         #20 rst_n = 1;
         @(negedge clk) key = 4'b0001;

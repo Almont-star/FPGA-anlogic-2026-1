@@ -13,6 +13,8 @@
 `define XT_ROI_Y0         12'd180
 `define XT_ROI_Y1         12'd539
 `define XT_MIN_RED_PIXELS 20'd300
+`define XT_MIN_ROI_RED_PIXELS 20'd16
+`define XT_INTRUSION_CONFIRM_FRAMES 3
 `define XT_MIN_BOX_SIZE   12'd12
 `define XT_MOTION_DELTA   12'd12
 `define XT_EDGE_THRESHOLD 8'd80

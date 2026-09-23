@@ -5,25 +5,28 @@
 | 灰度转换 | `tb_gray_96.v` | 四个 RGB 像素独立得到预期灰度 |
 | 模式多路选择 | `tb_video_mode_mux_96.v` | raw/gray/edge 在帧首切换，无半帧 |
 | 红色掩码 | `tb_red_mask.v` | 三档阈值分别命中/不命中 |
-| 目标统计 | `tb_target_stats_96.v` | 小尺寸帧上像素数、边界框、最小面积正确 |
+| 目标统计 | `tb_target_stats_96.v` | 小尺寸帧上全局/ROI 像素数、ROI 边界、框跨入但 ROI 内无像素、最后一行帧完成正确 |
 | 按键/模式 | `tb_key_control.v`、`tb_mode_control.v` | 消抖单脉冲、帧首提交 |
-| 运动/报警 | `tb_motion_intrusion.v`、`tb_alert_control.v` | ROI 外不报警、ROI 内位移报警、clear 清除 |
+| 运动/报警 | `tb_motion_intrusion.v`、`tb_alert_control.v` | 位移独立；ROI 红像素连续 3 帧报警；目标离开/撤防解除；KEY3 只清次数；重复进入只在上升沿计数 |
 | 流集成 | `tb_xt_video_pipeline_96.v` | 检测元数据与处理流时序一致 |
 | CDC | `tb_frame_metadata_cdc.v` | 快照完整，无坐标/计数撕裂 |
 | OSD | `tb_xt_osd_overlay.v` | ROI/目标框/状态颜色与坐标对齐 |
-| 顶层 | `tb_vision_app_top.v` | 控制、处理、CDC、OSD 集成无异常 |
+| 顶层 | `tb_vision_app_top.v` | 按键、三帧报警、CDC 快照、离开/重入、清零和撤防的实际输出符合预期 |
 
 ## TD 与上板顺序
 
 1. 自定义模块编译与仿真。
 2. xt_vision 综合。
 3. 布局布线、时序报告正裕量。
-4. JTAG `PROGRAM_SRAM` 下载。
-5. 观察连续画面、帧级模式切换、OSD、目标框与报警重复触发。
+4. 用户亲自核对板卡连接和器件识别，再选择对应候选 bit 做 JTAG `PROGRAM_SRAM`；禁止 Flash。
+5. 用户按 `md/09_board_acceptance.md` 先验旧候选，再验新版功能和 30 分钟运行，并提供记录。
 
 未完成签核的产物不得放入 `release/`。
 
 ## 本轮执行记录
 
-- 已完成：静态检查同步复位敏感表、OSD 源码中无 `/` 或 `%`、TD 工程文件列表包含新增 RTL。
-- 未完成：TD 仿真、综合、布局布线、时序与上板。当前机器未发现 `iverilog`/`verilator`，不得声称 testbench 已运行通过。
+- 已完成：静态检查同步复位敏感表、OSD 源码中无 `/` 或 `%`、TD 工程文件列表包含新增 RTL；Questa Starter 2024.3 全量编译 0 errors、0 warnings。
+- 行为仿真实际通过（12/12）：`tb_alert_control` 50 ns、`tb_gray_96` 35 ns、`tb_red_mask` 25 ns、`tb_video_mode_mux_96` 36 ns、`tb_target_stats_96` 100 ns、`tb_key_control` 95 ns、`tb_mode_control` 70 ns、`tb_motion_intrusion` 50 ns、`tb_frame_metadata_cdc` 91 ns、`tb_xt_osd_overlay` 65 ns、`tb_xt_video_pipeline_96` 60 ns、`tb_vision_app_top` 105 ns。
+- 测试平台时序复核：对同步 RTL 统一在下降沿施加激励，并在上升沿非阻塞赋值稳定后检查；帧完成信号按单周期脉冲验证。该修复只改变 testbench，未修改应用 RTL。
+- 已完成：TD 综合、布局布线与正裕量时序检查。未完成：JTAG `PROGRAM_SRAM` 板级验收；此前下载器 USB 打开失败，且严禁 Flash 写入。
+- 下一版：2026-09-23 Questa Starter 2024.3 全量 12/12 通过，vlog 0 errors、0 warnings；TD 6.2.178840 重新完成综合、布局、路由和 bitgen，setup +5 ps / hold +20 ps，TNS 0、0 FEP，STA coverage 96.13%。`xt_video_pipeline_96`、`target_stats_96`、`motion_intrusion`、`alert_control`、`frame_metadata_cdc` 和 `xt_osd_overlay` 均在正式工程 elaboration 中出现。`check_timing` 仍有原工程时钟/DDR IP 警告及被异步时钟组覆盖的 FIFO `set_max_delay`，保留风险记录。用户明确要求自己操作板级，本任务不下载 bit。

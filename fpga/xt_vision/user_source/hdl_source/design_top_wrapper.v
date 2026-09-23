@@ -88,17 +88,17 @@ module design_top_wrapper (
 	wire 			S_ISP_O_tvalid; 
 	wire        S_frame_done;
 	wire        S_target_valid;
-	wire [19:0] S_pixel_count;
+	wire [19:0] S_pixel_count, S_roi_pixel_count;
 	wire [11:0] S_target_min_x, S_target_max_x, S_target_min_y, S_target_max_y;
 	wire [3:0]  S_key_press;
 	wire [1:0]  S_mode_active, S_threshold_preset;
-	wire        S_armed, S_clear_alarm, S_detected, S_motion, S_intrusion;
-	wire        S_alarm_latched;
+	wire        S_armed, S_clear_count, S_detected, S_motion, S_intrusion;
+	wire        S_alarm_active;
 	wire [15:0] S_alarm_count;
 	// Frame-level ISP-to-HDMI metadata mailbox.  HDMI consumes only this stable snapshot.
 	wire        S_meta_valid;
 	wire [71:0] S_meta_hdmi;
-	wire [11:0] S_alarm_bcd;
+	reg S_meta_publish_d1, S_meta_publish_d2;
 	
 
     wire        S_ddr_clk;
@@ -605,7 +605,7 @@ key_control u_key_control(
 mode_control u_mode_control(
     .I_clk(S_csi_rx_clk), .I_rst_n(S_rst_n), .I_key_press(S_key_press),
     .I_frame_start(S_axis_tuser && S_axis_tvalid), .O_mode_active(S_mode_active),
-    .O_threshold_preset(S_threshold_preset), .O_armed(S_armed), .O_clear_alarm(S_clear_alarm)
+    .O_threshold_preset(S_threshold_preset), .O_armed(S_armed), .O_clear_count(S_clear_count)
 );
 
 isp_top u_isp_top (
@@ -627,6 +627,7 @@ isp_top u_isp_top (
 .O_frame_done    (S_frame_done),
 .O_target_valid  (S_target_valid),
 .O_pixel_count   (S_pixel_count),
+.O_roi_pixel_count (S_roi_pixel_count),
 .O_min_x         (S_target_min_x),
 .O_max_x         (S_target_max_x),
 .O_min_y         (S_target_min_y),
@@ -635,17 +636,28 @@ isp_top u_isp_top (
 
 motion_intrusion u_motion_intrusion(
     .I_clk(S_csi_rx_clk), .I_rst_n(S_rst_n), .I_frame_done(S_frame_done), .I_armed(S_armed),
-    .I_target_valid(S_target_valid), .I_min_x(S_target_min_x), .I_max_x(S_target_max_x),
+    .I_target_valid(S_target_valid), .I_roi_pixel_count(S_roi_pixel_count),
+    .I_min_x(S_target_min_x), .I_max_x(S_target_max_x),
     .I_min_y(S_target_min_y), .I_max_y(S_target_max_y), .O_detected(S_detected),
     .O_motion(S_motion), .O_intrusion(S_intrusion)
 );
 
 alert_control u_alert_control(
     .I_clk(S_csi_rx_clk), .I_rst_n(S_rst_n), .I_armed(S_armed), .I_intrusion(S_intrusion),
-    .I_clear_alarm(S_clear_alarm), .I_detected(S_detected), .I_motion(S_motion),
-    .O_alarm_latched(S_alarm_latched), .O_alarm_count(S_alarm_count),
+    .I_clear_count(S_clear_count), .I_detected(S_detected), .I_motion(S_motion),
+    .O_alarm_active(S_alarm_active), .O_alarm_count(S_alarm_count),
     .O_buzzer_n(O_buzzer_n), .O_led(O_led)
 );
+
+always @(posedge S_csi_rx_clk) begin
+    if (!S_rst_n) begin
+        S_meta_publish_d1 <= 1'b0;
+        S_meta_publish_d2 <= 1'b0;
+    end else begin
+        S_meta_publish_d1 <= S_frame_done;
+        S_meta_publish_d2 <= S_meta_publish_d1;
+    end
+end
 
 
     video_in u_video_in(
@@ -813,16 +825,12 @@ alert_control u_alert_control(
     );
 
     frame_metadata_cdc #(.WIDTH(72)) u_frame_metadata_cdc(
-        .I_src_clk(S_csi_rx_clk), .I_src_rst_n(S_rst_n), .I_publish(S_frame_done),
-        .I_src_payload({S_armed, S_detected, S_motion, S_alarm_latched, S_mode_active,
+        .I_src_clk(S_csi_rx_clk), .I_src_rst_n(S_rst_n), .I_publish(S_meta_publish_d2),
+        .I_src_payload({S_armed, S_detected, S_motion, S_alarm_active, S_mode_active,
                         S_threshold_preset, S_alarm_count, S_target_min_x, S_target_max_x,
                         S_target_min_y, S_target_max_y}),
         .I_dst_clk(S_hdmi_pixel_clk), .I_dst_rst_n(S_hdmi_rst_n),
         .O_dst_valid(S_meta_valid), .O_dst_payload(S_meta_hdmi)
-    );
-
-    xt_status_formatter u_xt_status_formatter(
-        .I_alarm_count(S_meta_hdmi[63:48]), .O_alarm_bcd(S_alarm_bcd)
     );
 
     xt_osd_overlay u_xt_osd_overlay(
@@ -831,7 +839,7 @@ alert_control u_alert_control(
         .I_video_de(S_hdmi_out_de), .I_video_data(S_hdmi_out_data),
         .I_mode(S_meta_hdmi[67:66]), .I_preset(S_meta_hdmi[65:64]), .I_armed(S_meta_hdmi[71]),
         .I_detected(S_meta_hdmi[70]), .I_motion(S_meta_hdmi[69]), .I_alarm(S_meta_hdmi[68]),
-        .I_alarm_bcd(S_alarm_bcd), .I_min_x(S_meta_hdmi[47:36]), .I_max_x(S_meta_hdmi[35:24]),
+        .I_alarm_count(S_meta_hdmi[63:48]), .I_min_x(S_meta_hdmi[47:36]), .I_max_x(S_meta_hdmi[35:24]),
         .I_min_y(S_meta_hdmi[23:12]), .I_max_y(S_meta_hdmi[11:0]),
         .O_video_vsync(S_xt_hdmi_vsync), .O_video_hsync(S_xt_hdmi_hsync),
         .O_video_de(S_xt_hdmi_de), .O_video_data(S_xt_hdmi_data)
