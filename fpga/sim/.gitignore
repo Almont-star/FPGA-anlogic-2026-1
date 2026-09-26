@@ -1,0 +1,6 @@
+work/
+*.mpf
+*.mti
+*.log
+sim_results.txt
+_backup_tb_before_fix/
