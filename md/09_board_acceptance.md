@@ -10,17 +10,20 @@
 | P1 旧候选 | 仅在新版异常时排障对照 | `td_project/p1_preboard_20260923/camera_to_dsi_display.bit`；SHA-256 `7462B45763B15C29C9E6B3991E3359E4B35008A170ECC702536D1FBE07D2621A`；Questa 12/12；TD 6.2.178840 setup +13 ps、hold +20 ps；未完成上板 |
 | P1 下一版 | 静止目标报警 | `td_project/p1_v2_20260923/camera_to_dsi_display.bit`；SHA-256 `B07071ABDB1C6764422B0726341977E1992023FA80552AB8F09EA70D5A4C6E47`；Questa 12/12；TD 6.2.178840 setup +5 ps、hold +20 ps、STA coverage 96.13%；未完成上板 |
 | P1 模式修复候选 | 基础视频与模式切换检查点 | `board_checkpoints/20260930_basic_video/camera_to_dsi_display.bit`；SHA-256 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`；与 `td_project/p1_modefix_20260923/` 中 bit 相同；Questa 12/12；TD 6.2.178840 setup +3 ps、hold +20 ps、STA coverage 96.12%；用户照片确认原彩、灰度、黑白边缘画面 |
+| P1 K1-only 待测 | 保留 K1 模式，暂停 KEY2/3/4 | `board_checkpoints/20260930_k1_only_controls/xt_k1_only_20260930.bit`；SHA-256 `4650AC4DAE152972BD32A333A42F5AADF00C661F174581C4CE70D7FB1E516D8F`；Questa 12/12；TD 6.2.178840 setup +6 ps、hold +20 ps、STA coverage 96.12%；未上板 |
 
 2026-09-23 板级反馈：用户报告已亲自烧录此前提供的 `camera_to_dsi_display_Runs/best_result/camera_to_dsi_display.bit` 路径（18:55 生成，SHA-256 `DD67EC259AA6A737F68042D3AFBC540AE5C091954A00450D3B6ECFAAECA914B1`）；实际 BitWriter 路径与日志仍待核对。实时摄像头画面、Logo、状态行、ROI 框和 KEY1 数字切换已观察到；红色物体在 M1/M2 仍保持红色，模式画面判未通过。安防和长时测试未完成。该 bit 与上表列出的 P1 版本哈希均不同；下一次板验请明确选择上表的模式修复候选，并记录实际 BitWriter 路径。
 
 2026-09-30 板级反馈：BitWriter 文件表截图中选择了 `p1_modefix_20260923/camera_to_dsi_display.bit`，随后用户提供四张显示器照片。原彩、灰度、黑白边缘画面可见；用户报告 K1 首按无明显变化、再按才出现灰度，长按也未解决。模式顺序和首按原因待单独排查。青蓝框为固定 ROI；绿色框为红色像素统计得到的目标包围框，照片里框范围偏大，需在无红色目标场景核验 `T` 是否仍为 1。KEY2/3/4 未见响应，按用户决定暂停其功能。未收到 BitWriter 下载日志，因此本条只确认基础视频与 K1 画面模式切换的用户观察，安防、按键顺序和完整验收仍未通过。
+
+本次只测试上表的 **P1 K1-only 待测** 文件。BitWriter 核对器件 `PH1P35MDG324`、完整路径和 `PROGRAM_SRAM` 后由用户运行；不选 Flash。请记录上电后的 `M` 值与画面，再逐次按 K1 并记录每次的 `M` 值与画面；另逐个按 KEY2/3/4，观察 `A0`、`P1`、`C0000` 是否保持。K1-only bit 尚未上板，不能用旧检查点的照片代替它的结果。
 
 ## 下载前
 
 1. 用户照片显示实物丝印 `HX1P35A V1.0`，与官方手册第 4 页实物图相符；手册的 KEY、LED、蜂鸣器、摄像头和 HDMI 引脚表与 `camera_to_dsi_display_phy.area` 相符。手册正文一处写 `HX1P35C`，应以图中丝印及实际管脚表为准，不使用文件名为 HX1P35B 的原理图代替 A 板。R10/R11 沿用已实测的 P0，但完整同修订版原理图仍未取得，不能保证零风险。断电时连接或调整 SC500CS 排线；确认触点方向，不接未知排针或飞线，也不把 5V 外设直接接到 3.3V GPIO 扩展口。
 2. 只读检查 AL-Link/FTDI 是否在系统中枚举，确认驱动状态和 TD 能否识别下载器与 PH1P35MDG324 器件。2026-09-30 系统已枚举 `USB-JTAG Cable` 与 FTDI B 通道，状态均为 OK；BitWriter 的下载器和芯片识别仍待用户核对。连接失败先记录设备管理器现象、USB 端口、线缆和报错；不要按旧 PDF 自动改写 FTDI EEPROM。
 3. 板卡连接、芯片识别和后续下载均由用户亲自操作；本任务不控制下载器，也不向 FPGA 写入。用户核对器件型号与 bit 所属工程后，只选择 JTAG `PROGRAM_SRAM`，严禁任何 Flash 选项。P0 基线成功后直接验证 P1 新版；旧候选仅在新版异常时作排障对照，记录实际使用的 bit 哈希。
-4. P1 可沿用用户成功验证 P0 的 TD/BitWriter 操作方式，但须关闭 P0 工程，改打开唯一正式工程 `fpga/xt_vision/td_project/camera_to_dsi_display.al`。本次在 BitWriter 中手动选择 `p1_modefix_20260923/camera_to_dsi_display.bit`，并核对上表 SHA-256。工程根目录和 `camera_to_dsi_display_Runs` 下有同名 bit，避免仅凭文件名选择；切换 bit 不需要重新综合或 bitgen。
+4. P1 可沿用用户成功验证 P0 的 TD/BitWriter 操作方式；TD 工程只认 `fpga/xt_vision/td_project/camera_to_dsi_display.al`。本次在 BitWriter 中手动选择 `fpga/xt_vision/board_checkpoints/20260930_k1_only_controls/xt_k1_only_20260930.bit`，核对上表 SHA-256。其他目录有旧 bit；该候选已经完成编译和 bitgen，切换 bit 不需要再次综合。
 
 ## P0 当前板卡健康门槛
 
