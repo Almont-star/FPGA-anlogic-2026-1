@@ -11,12 +11,12 @@
 | 模块 | 时钟域 | 主要输入 | 主要输出 | 时序契约 |
 |---|---|---|---|---|
 | `key_control` | ISP | 4 路低有效按键 | 4 路单周期按下脉冲 | 消抖完成后发脉冲 |
-| `mode_control` | ISP | 按键脉冲、`frame_start` | `mode[1:0]`、`preset[1:0]`、`armed`、`clear_count` | 模式在下一个帧首提交；预设、布防及清零即时更新 |
+| `mode_control` | ISP | 按键脉冲、`frame_start` | `mode[1:0]`、`preset[1:0]`、`armed`、`clear_count` | 当前 K1 模式在下一帧首提交；KEY2/3/4 暂停，预设固定默认档、保持撤防、不发清零脉冲 |
 | `xt_video_pipeline_96` | ISP | 96-bit 图像流、模式/预设 | 处理流、检测/框/帧结束 | 每拍四像素，帧末发布统计 |
 | `red_mask_96` | ISP | 96-bit RGB、预设 | `mask[3:0]` | 组合结果与输入拍对齐 |
 | `target_stats_96` | ISP | mask + 流标志 | detected/全局与 ROI 像素数/box/frame_done | 最后一行行尾锁存统计结果；ROI 边界含端点 |
 | `motion_intrusion` | ISP | 框、检测、ROI 像素数、帧结束、布防 | motion/intrusion | 框中心位移独立输出；目标有效且 ROI 像素数达标连续三帧后入侵成立 |
-| `alert_control` | ISP | armed/intrusion/clear_count/detected/motion | active_alarm/count/LED/buzzer | 离开 ROI 或撤防解除；入侵上升沿计数，KEY3 只清计数 |
+| `alert_control` | ISP | armed/intrusion/clear_count/detected/motion | active_alarm/count/LED/buzzer | 模块支持入侵上升沿计数、离开 ROI 或撤防解除；当前系统保持撤防，KEY3 不再驱动清零 |
 | `frame_metadata_cdc` | 双域 | ISP 帧级元数据；HDMI 请求 | HDMI 稳定快照 | req/ack，数据持有至确认 |
 | `xt_osd_overlay` | HDMI | HDMI 流、HDMI 域快照 | HDMI 流 | 只读取本域快照；显示 M/P/A/T/V/L 与四位十六进制 C |
 | `vision_app_top` | ISP + HDMI | 两侧流、键、状态 | 处理流、OSD 流、外设状态 | 只例化和连接 |

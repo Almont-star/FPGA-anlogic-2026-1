@@ -10,7 +10,7 @@ module tb_vision_app_top;
  wire ol,ou,ov,ovs,ohs,ode,buzz;
  wire[23:0]ohd;
  wire[3:0]led;
- integer row,col,n;
+ integer row,col;
  always #5 ic=~ic;
  always #7 hc=~hc;
  always @(posedge ic)if(ov)saw_stream<=1;
@@ -45,19 +45,15 @@ module tb_vision_app_top;
  endtask
  initial begin
   repeat(2)@(posedge ic);@(negedge ic);ir=1;hr=1;
-  press_key(1);if(!led[0])$fatal(1,"KEY2 did not arm");
-  frame(1);if(led[3])$fatal(1,"first frame alarmed");
-  frame(1);if(led[3])$fatal(1,"second frame alarmed");
+  press_key(1);press_key(2);press_key(3);
+  if(dut.S_armed||dut.S_preset!=2'd1||dut.S_count!=0||led[0]||!buzz)
+   $fatal(1,"KEY2-KEY4 must have no system action");
+  press_key(0);
   frame(1);
-  if(!led[3]||dut.S_count!=1||!saw_stream)$fatal(1,"third frame integration failed");
-  if(!dut.S_meta_valid||!dut.S_meta[68]||dut.S_meta[63:48]!=1)
-   $fatal(1,"HDMI metadata missed active alarm");
-  frame(0);
-  if(led[3]||dut.S_count!=1)$fatal(1,"empty frame did not end alarm");
-  for(n=0;n<3;n=n+1)frame(1);
-  if(!led[3]||dut.S_count!=2)$fatal(1,"repeat entry not counted");
-  press_key(2);if(!led[3]||dut.S_count!=0)$fatal(1,"KEY3 must only clear count");
-  press_key(1);if(led[3]||!buzz)$fatal(1,"KEY2 did not disarm");
+  if(dut.S_mode!=2'd1||!saw_stream||led[3]||dut.S_count!=0)
+   $fatal(1,"K1 mode or unarmed video integration failed");
+  if(!dut.S_meta_valid||dut.S_meta[71]||dut.S_meta[67:66]!=2'd1)
+   $fatal(1,"HDMI metadata missed K1 mode or fixed disarmed state");
   $display("tb_vision_app_top PASS");$finish;
  end
 endmodule

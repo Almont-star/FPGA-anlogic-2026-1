@@ -6,12 +6,12 @@
 | 模式多路选择 | `tb_video_mode_mux_96.v` | raw/gray/edge 在帧首切换，无半帧 |
 | 红色掩码 | `tb_red_mask.v` | 三档阈值分别命中/不命中 |
 | 目标统计 | `tb_target_stats_96.v` | 小尺寸帧上全局/ROI 像素数、ROI 边界、框跨入但 ROI 内无像素、最后一行帧完成正确 |
-| 按键/模式 | `tb_key_control.v`、`tb_mode_control.v` | 消抖单脉冲、帧首提交 |
-| 运动/报警 | `tb_motion_intrusion.v`、`tb_alert_control.v` | 位移独立；ROI 红像素连续 3 帧报警；目标离开/撤防解除；KEY3 只清次数；重复进入只在上升沿计数 |
+| 按键/模式 | `tb_key_control.v`、`tb_mode_control.v` | 消抖单脉冲、K1 帧首提交、KEY2/3/4 无系统动作 |
+| 运动/报警 | `tb_motion_intrusion.v`、`tb_alert_control.v` | 独立模块仍验证 ROI 红像素连续 3 帧报警、离开/撤防解除与计数；当前顶层不布防 |
 | 流集成 | `tb_xt_video_pipeline_96.v` | 检测元数据与处理流时序一致 |
 | CDC | `tb_frame_metadata_cdc.v` | 快照完整，无坐标/计数撕裂 |
 | OSD | `tb_xt_osd_overlay.v` | ROI/目标框/状态颜色与坐标对齐 |
-| 顶层 | `tb_vision_app_top.v` | 按键、三帧报警、CDC 快照、离开/重入、清零和撤防的实际输出符合预期 |
+| 顶层 | `tb_vision_app_top.v` | K1 模式、视频流、CDC 快照及 KEY2/3/4 暂停后的撤防状态符合预期 |
 
 ## TD 与上板顺序
 
@@ -25,6 +25,7 @@
 
 ## 本轮执行记录
 
+- 2026-09-30 K1-only 源码：`mode_control` 保留 K1 模式状态机和帧首提交，KEY2/3/4 不再改变布防、计数或阈值；`tb_mode_control` 分别施加三个按键并检查无动作，`tb_vision_app_top` 检查撤防、默认阈值、K1 模式与 CDC 元数据。Questa Starter 2024.3 全量编译 0 errors/0 warnings，12/12 通过。尚未为此源码重新运行 TD 或做板级测试。
 - 2026-09-23 用户板级反馈：18:55 的 P1 bit 实时画面和 KEY1 数字切换正常，但红色物体在 M1/M2 仍呈红色，灰度/边缘未通过。针对 AWB 帧首与有效像素错开的情形补定向测试，原 RTL 失败，修复后 Questa 全量 12/12 通过（vlog 0 errors、0 warnings）；TD 正式工程重新路由 setup +3 ps、hold +20 ps，并生成独立候选 bit。下一步由用户上板核实画面模式，当前不计为板级通过。
 - 已完成：静态检查同步复位敏感表、OSD 源码中无 `/` 或 `%`、TD 工程文件列表包含新增 RTL；Questa Starter 2024.3 全量编译 0 errors、0 warnings。
 - 行为仿真实际通过（12/12）：`tb_alert_control` 50 ns、`tb_gray_96` 35 ns、`tb_red_mask` 25 ns、`tb_video_mode_mux_96` 36 ns、`tb_target_stats_96` 100 ns、`tb_key_control` 95 ns、`tb_mode_control` 70 ns、`tb_motion_intrusion` 50 ns、`tb_frame_metadata_cdc` 91 ns、`tb_xt_osd_overlay` 65 ns、`tb_xt_video_pipeline_96` 60 ns、`tb_vision_app_top` 105 ns。

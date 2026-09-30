@@ -43,3 +43,7 @@
 
 - SC500CS MIPI 到 HDMI 经 BitWriter `PROGRAM_SRAM` 成功。
 - 影响：P0 可做回归基线；不作为扩展功能开发或 Flash 固化依据。
+# 2026-09-30 基础视频检查点与按键收敛
+
+- `codex/p1-basic-functions` 保存用户照片确认的 P1 基础视频、K1 模式切换和对应 bit，SHA-256 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`。长按未解决 K1 首按无变化的问题，原因待查。
+- 后续 `codex/k1-only-controls` 保留 K1 模式逻辑，暂停 KEY2/3/4 的布防、清计数和阈值切换；默认阈值 P1，持续撤防。同步更新接口和 testbench，Questa Starter 2024.3 全量 12/12 通过、编译 0 errors/0 warnings。此源码尚无新 bit 或板级结果。
