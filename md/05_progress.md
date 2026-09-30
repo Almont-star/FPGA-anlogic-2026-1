@@ -1,5 +1,12 @@
 # 05 Progress — 当前状态
 
+## 当前里程碑（2026-09-30）
+
+- 赛题二基础功能检查点已形成：正式工程 `fpga/xt_vision/td_project/camera_to_dsi_display.al` 对应 K1-only 配置，板验文件为 `fpga/xt_vision/board_checkpoints/20260930_k1_only_controls/xt_k1_only_20260930.bit`，SHA-256 `4650AC4DAE152972BD32A333A42F5AADF00C661F174581C4CE70D7FB1E516D8F`。
+- 用户短时上板反馈：摄像头实时画面可显示，K1 模式选择正确，KEY2/3/4 按下无可见反应，符合此版约定。M0 原彩、M1 灰度、M2 黑白边缘、M3 原彩外观的安防占位模式；此版持续撤防，不宣称报警功能完成。
+- Questa Starter 2024.3 全量仿真 12/12 通过；TD 6.2.178840 完成综合、布局、布线和 bitgen，setup WNS +6 ps、hold WNS +20 ps，TNS 0、0 违例端点，STA coverage 96.12%。
+- 该结论仅为基础功能的短时验证，不是赛题完整验收或 `release/` 发布。仍缺 BitWriter 成功日志、逐次模式状态记录、5/30 分钟运行与误报测试；原工程时钟/DDR 约束警告及很小的时序余量尚待复核。使用说明见 `docs/P1_BASIC_USER_GUIDE.md`。
+
 ## 已完成
 
 - P0：PH1P35MDG324 + SC500CS + HDMI 已完成一次 JTAG `PROGRAM_SRAM` 真实画面验证；此结论仅表示基础链路短时通过，不代表长期稳定性签核。
@@ -12,7 +19,7 @@
 - 2026-09-23：正式 `xt_vision` 工程已由 Tang Dynasty 6.2.178840 完成综合、布局和路由；最终时序 setup WNS +13 ps / TNS 0 / 0 FEP，hold WNS +20 ps / TNS 0 / 0 FEP。候选 `camera_to_dsi_display.bit` 已生成。
 - 2026-09-23：旧候选已单独保存在 `fpga/xt_vision/td_project/p1_preboard_20260923/`，bit SHA-256 为 `7462B45763B15C29C9E6B3991E3359E4B35008A170ECC702536D1FBE07D2621A`，连同旧时序、资源和 QoR 报告保留。新增 ROI 红色像素三帧确认的下一版 RTL、测试和 OSD 状态行；新版 Questa 全量回归 12/12 通过，vlog 0 errors、0 warnings。
 
-## 进行中（本轮）
+## 阶段记录（历史至今）
 
 - 2026-09-30 K1-only 板级反馈：用户报告已测试 `xt_k1_only_20260930.bit` 候选，K1 模式选择现在正确，KEY2/3/4 按下没有可见反应，符合本分支目标。将此记为用户反馈的短时按键/模式板验通过；未收到这次的 BitWriter 下载日志、逐次 `M/A/P/C` 数值、照片或长时运行记录。旧 bit 的首按异常原因仍未定位，不能直接归因于此次禁用 KEY2/3/4。
 - 2026-09-30 GitHub 检查点：`codex/p1-basic-functions` 的 `c8e5514` 保存当前用户照片确认的基础视频与 K1 原彩/灰度/黑白边缘切换，以及相同 SHA-256 的 bit。仅确认这些基础现象；K1 首按顺序、其他按键、安防及长时运行尚未通过。
@@ -25,15 +32,16 @@
 
 ## 待办
 
-1. 新 K1-only bit 的模式选择和 KEY2/3/4 无动作已由用户反馈符合预期；如继续研究旧版首按异常，需对旧 bit 和本版分别记录状态行 `M` 的逐次变化，避免混淆两份配置。
-2. 安防、LED、蜂鸣器及长时运行尚未验收；KEY2/3/4 的物理键与管脚问题留待恢复这些功能时单独排查。
-3. 在 RTL/上板验收后再评估 `vision_app_top` 的完整 ISP 重接；当前不可将任何候选作为 release 成品。
+1. 固化基础功能证据：保存 BitWriter `PROGRAM_SRAM` 成功日志、文件路径及哈希、M0→M1→M2→M3→M0 的逐次状态行/视频，并至少连续运行 5 分钟。若研究旧版首按异常，必须分别记录旧 bit 和本版，不混用结论。
+2. 用空场、红色目标在 ROI 内/外及不同光照检查青色 ROI 框、绿色目标框、`T` 状态，确认大绿框是否由聚合统计或误检造成；记录重现条件。
+3. 在**新分支**逐个恢复 KEY2/3/4 与布防、阈值、清计数，先核查物理按键/管脚和单键仿真，再做报警、LED、蜂鸣器板验；不破坏本次 K1-only 检查点。
+4. 复核正式顶层连接、时钟/DDR 约束与 +6 ps 的 setup 余量，完成 30 分钟稳定性、误报测试和完整验收后，才能考虑 `release/` 产物与最终交付。
 
 ## 已知问题
 
 - 旧 ModelSim 10.7 仍无许可证环境；Questa Starter 2024.3 使用 `SALT_LICENSE_SERVER` 已完成 12/12 用例回归。本开发环境未发现 `iverilog`/`verilator`。
 - JTAG `PROGRAM_SRAM` 已以 `download -mode jtag` 对下载器 0 发起一次验证，报 `PRG-9505 USB device open error` 并以 `PRG-9525 Chip validation failed` 结束；未写入 SRAM，未触及 Flash。
-- `vision_app_top` 已建成并被列入工程；为避免在未编译的状态下冒险重接 ISP，正式 wrapper 目前只先接入 CDC/OSD，完整例化收敛为阶段 3 待办。
+- `vision_app_top` 已建成并被列入工程，但正式 `design_top_wrapper` 未例化它；正式工程直接接入 `key_control`、`mode_control`、`isp_top`、统计/报警、CDC 和 OSD。后续若要整合顶层，须单独验证，不能以 `tb_vision_app_top` 通过代替正式顶层验证。
 - P0 的 `.al` 有用户未提交工作树状态，必须保持原样，不能纳入本轮提交。
 - 新版 HDMI 像素时钟最差路径仍在官方 `hdmi_mixer`，setup 裕量仅 +5 ps；`check_timing` 还报告原工程 I2C 派生时钟及 DDR IP PLL 频率核查项，FIFO 的两条 `set_max_delay` 被现有异步时钟组覆盖。STA coverage 未达 100%，这些是进入 release 前需要结合板级与约束复核的残余风险。
 - 2026-09-23 管脚审计：P1 新旧布线报告的 71 项 IO 名称、方向、位置和标准完全相同。用户照片显示 HX1P35A V1.0，与手册第 4 页图相符；手册的 KEY、LED、蜂鸣器、摄像头和 HDMI 引脚表与约束相符。正文一处 HX1P35C 是文字差异，另有 HX1P35B 原理图不得套用。完整 A 板同修订版原理图仍待取得；本任务未写板卡，见 `03_pinmap.md` 与 `09_board_acceptance.md`。

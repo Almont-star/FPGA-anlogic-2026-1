@@ -43,7 +43,12 @@
 
 - SC500CS MIPI 到 HDMI 经 BitWriter `PROGRAM_SRAM` 成功。
 - 影响：P0 可做回归基线；不作为扩展功能开发或 Flash 固化依据。
-# 2026-09-30 基础视频检查点与按键收敛
+## 2026-09-30 基础视频检查点与按键收敛
 
 - `codex/p1-basic-functions` 保存用户照片确认的 P1 基础视频、K1 模式切换和对应 bit，SHA-256 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`。长按未解决 K1 首按无变化的问题，原因待查。
 - 后续 `codex/k1-only-controls` 保留 K1 模式逻辑，暂停 KEY2/3/4 的布防、清计数和阈值切换；默认阈值 P1，持续撤防。同步更新接口和 testbench，Questa Starter 2024.3 全量 12/12 通过、编译 0 errors/0 warnings。正式 TD 完成综合、布局、布线和 bitgen，setup +6 ps、hold +20 ps、STA coverage 96.12%；bit SHA-256 `4650AC4DAE152972BD32A333A42F5AADF00C661F174581C4CE70D7FB1E516D8F`。用户反馈 K1 模式选择正确，KEY2/3/4 按下无反应，符合本版目标；完整验收仍未完成。
+
+## 2026-09-30 — 基础功能文档交接
+
+- 新增 `docs/P1_BASIC_USER_GUIDE.md`，明确唯一正式工程、唯一 K1-only 板验 bit、SHA-256、JTAG SRAM 使用步骤、模式预期、证据要求与后续阶段安排。
+- 更新根目录、FPGA 目录与历史快速上手说明，并同步校正架构、进度、测试计划和板级验收卡中的当前状态；保留 P0 只读基线及旧候选的历史记录。

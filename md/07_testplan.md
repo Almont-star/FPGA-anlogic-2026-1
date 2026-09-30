@@ -30,5 +30,5 @@
 - 已完成：静态检查同步复位敏感表、OSD 源码中无 `/` 或 `%`、TD 工程文件列表包含新增 RTL；Questa Starter 2024.3 全量编译 0 errors、0 warnings。
 - 行为仿真实际通过（12/12）：`tb_alert_control` 50 ns、`tb_gray_96` 35 ns、`tb_red_mask` 25 ns、`tb_video_mode_mux_96` 36 ns、`tb_target_stats_96` 100 ns、`tb_key_control` 95 ns、`tb_mode_control` 70 ns、`tb_motion_intrusion` 50 ns、`tb_frame_metadata_cdc` 91 ns、`tb_xt_osd_overlay` 65 ns、`tb_xt_video_pipeline_96` 60 ns、`tb_vision_app_top` 105 ns。
 - 测试平台时序复核：对同步 RTL 统一在下降沿施加激励，并在上升沿非阻塞赋值稳定后检查；帧完成信号按单周期脉冲验证。该修复只改变 testbench，未修改应用 RTL。
-- 已完成：TD 综合、布局布线与正裕量时序检查。未完成：JTAG `PROGRAM_SRAM` 板级验收；此前下载器 USB 打开失败，且严禁 Flash 写入。
+- 2026-09-23 当时已完成 TD 综合、布局布线与正裕量时序检查；当时 JTAG `PROGRAM_SRAM` 因下载器 USB 打开失败而未完成。之后用户已报告 K1-only bit 短时上板符合模式与按键预期，详见本节首条；BitWriter 成功日志和完整板级签核仍未收到，严禁 Flash 写入。
 - 下一版：2026-09-23 Questa Starter 2024.3 全量 12/12 通过，vlog 0 errors、0 warnings；TD 6.2.178840 重新完成综合、布局、路由和 bitgen，setup +5 ps / hold +20 ps，TNS 0、0 FEP，STA coverage 96.13%。`xt_video_pipeline_96`、`target_stats_96`、`motion_intrusion`、`alert_control`、`frame_metadata_cdc` 和 `xt_osd_overlay` 均在正式工程 elaboration 中出现。`check_timing` 仍有原工程时钟/DDR IP 警告及被异步时钟组覆盖的 FIFO `set_max_delay`，保留风险记录。用户明确要求自己操作板级，本任务不下载 bit。
