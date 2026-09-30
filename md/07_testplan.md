@@ -25,7 +25,7 @@
 
 ## 本轮执行记录
 
-- 2026-09-30 K1-only 源码：`mode_control` 保留 K1 模式状态机和帧首提交，KEY2/3/4 不再改变布防、计数或阈值；`tb_mode_control` 分别施加三个按键并检查无动作，`tb_vision_app_top` 检查撤防、默认阈值、K1 模式与 CDC 元数据。Questa Starter 2024.3 全量编译 0 errors/0 warnings，12/12 通过。正式 TD 重跑综合、布局、布线和 bitgen：setup +6 ps、hold +20 ps、TNS 0、0 违例端点，STA coverage 96.12%；板级测试待用户执行。
+- 2026-09-30 K1-only 源码：`mode_control` 保留 K1 模式状态机和帧首提交，KEY2/3/4 不再改变布防、计数或阈值；`tb_mode_control` 分别施加三个按键并检查无动作，`tb_vision_app_top` 检查撤防、默认阈值、K1 模式与 CDC 元数据。Questa Starter 2024.3 全量编译 0 errors/0 warnings，12/12 通过。正式 TD 重跑综合、布局、布线和 bitgen：setup +6 ps、hold +20 ps、TNS 0、0 违例端点，STA coverage 96.12%。用户板级反馈 K1 选择正确，KEY2/3/4 无反应；本次没有下载日志或逐次状态行记录。
 - 2026-09-23 用户板级反馈：18:55 的 P1 bit 实时画面和 KEY1 数字切换正常，但红色物体在 M1/M2 仍呈红色，灰度/边缘未通过。针对 AWB 帧首与有效像素错开的情形补定向测试，原 RTL 失败，修复后 Questa 全量 12/12 通过（vlog 0 errors、0 warnings）；TD 正式工程重新路由 setup +3 ps、hold +20 ps，并生成独立候选 bit。下一步由用户上板核实画面模式，当前不计为板级通过。
 - 已完成：静态检查同步复位敏感表、OSD 源码中无 `/` 或 `%`、TD 工程文件列表包含新增 RTL；Questa Starter 2024.3 全量编译 0 errors、0 warnings。
 - 行为仿真实际通过（12/12）：`tb_alert_control` 50 ns、`tb_gray_96` 35 ns、`tb_red_mask` 25 ns、`tb_video_mode_mux_96` 36 ns、`tb_target_stats_96` 100 ns、`tb_key_control` 95 ns、`tb_mode_control` 70 ns、`tb_motion_intrusion` 50 ns、`tb_frame_metadata_cdc` 91 ns、`tb_xt_osd_overlay` 65 ns、`tb_xt_video_pipeline_96` 60 ns、`tb_vision_app_top` 105 ns。

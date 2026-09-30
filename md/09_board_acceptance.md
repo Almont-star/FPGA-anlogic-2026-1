@@ -10,13 +10,13 @@
 | P1 旧候选 | 仅在新版异常时排障对照 | `td_project/p1_preboard_20260923/camera_to_dsi_display.bit`；SHA-256 `7462B45763B15C29C9E6B3991E3359E4B35008A170ECC702536D1FBE07D2621A`；Questa 12/12；TD 6.2.178840 setup +13 ps、hold +20 ps；未完成上板 |
 | P1 下一版 | 静止目标报警 | `td_project/p1_v2_20260923/camera_to_dsi_display.bit`；SHA-256 `B07071ABDB1C6764422B0726341977E1992023FA80552AB8F09EA70D5A4C6E47`；Questa 12/12；TD 6.2.178840 setup +5 ps、hold +20 ps、STA coverage 96.13%；未完成上板 |
 | P1 模式修复候选 | 基础视频与模式切换检查点 | `board_checkpoints/20260930_basic_video/camera_to_dsi_display.bit`；SHA-256 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`；与 `td_project/p1_modefix_20260923/` 中 bit 相同；Questa 12/12；TD 6.2.178840 setup +3 ps、hold +20 ps、STA coverage 96.12%；用户照片确认原彩、灰度、黑白边缘画面 |
-| P1 K1-only 待测 | 保留 K1 模式，暂停 KEY2/3/4 | `board_checkpoints/20260930_k1_only_controls/xt_k1_only_20260930.bit`；SHA-256 `4650AC4DAE152972BD32A333A42F5AADF00C661F174581C4CE70D7FB1E516D8F`；Questa 12/12；TD 6.2.178840 setup +6 ps、hold +20 ps、STA coverage 96.12%；未上板 |
+| P1 K1-only 板级检查点 | 保留 K1 模式，暂停 KEY2/3/4 | `board_checkpoints/20260930_k1_only_controls/xt_k1_only_20260930.bit`；SHA-256 `4650AC4DAE152972BD32A333A42F5AADF00C661F174581C4CE70D7FB1E516D8F`；Questa 12/12；TD 6.2.178840 setup +6 ps、hold +20 ps、STA coverage 96.12%；用户反馈 K1 模式选择正确、其余三键无反应 |
 
 2026-09-23 板级反馈：用户报告已亲自烧录此前提供的 `camera_to_dsi_display_Runs/best_result/camera_to_dsi_display.bit` 路径（18:55 生成，SHA-256 `DD67EC259AA6A737F68042D3AFBC540AE5C091954A00450D3B6ECFAAECA914B1`）；实际 BitWriter 路径与日志仍待核对。实时摄像头画面、Logo、状态行、ROI 框和 KEY1 数字切换已观察到；红色物体在 M1/M2 仍保持红色，模式画面判未通过。安防和长时测试未完成。该 bit 与上表列出的 P1 版本哈希均不同；下一次板验请明确选择上表的模式修复候选，并记录实际 BitWriter 路径。
 
 2026-09-30 板级反馈：BitWriter 文件表截图中选择了 `p1_modefix_20260923/camera_to_dsi_display.bit`，随后用户提供四张显示器照片。原彩、灰度、黑白边缘画面可见；用户报告 K1 首按无明显变化、再按才出现灰度，长按也未解决。模式顺序和首按原因待单独排查。青蓝框为固定 ROI；绿色框为红色像素统计得到的目标包围框，照片里框范围偏大，需在无红色目标场景核验 `T` 是否仍为 1。KEY2/3/4 未见响应，按用户决定暂停其功能。未收到 BitWriter 下载日志，因此本条只确认基础视频与 K1 画面模式切换的用户观察，安防、按键顺序和完整验收仍未通过。
 
-本次只测试上表的 **P1 K1-only 待测** 文件。BitWriter 核对器件 `PH1P35MDG324`、完整路径和 `PROGRAM_SRAM` 后由用户运行；不选 Flash。请记录上电后的 `M` 值与画面，再逐次按 K1 并记录每次的 `M` 值与画面；另逐个按 KEY2/3/4，观察 `A0`、`P1`、`C0000` 是否保持。K1-only bit 尚未上板，不能用旧检查点的照片代替它的结果。
+2026-09-30 K1-only 板级反馈：用户报告本版模式选择正确，KEY2/3/4 按下没有可见反应，均符合预期。本次没有提供逐次 `M/A/P/C` 数值、BitWriter 下载日志或长时间运行记录，因此仅签记用户反馈的短时模式与按键行为；不签记安防或完整板级验收。旧版首按无变化与本版结果分别保留，原因尚不能确定。复测时仍按上表路径和哈希选择本版文件，仅用 JTAG `PROGRAM_SRAM`。
 
 ## 下载前
 

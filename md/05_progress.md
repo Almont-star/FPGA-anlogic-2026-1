@@ -14,8 +14,9 @@
 
 ## 进行中（本轮）
 
+- 2026-09-30 K1-only 板级反馈：用户报告已测试 `xt_k1_only_20260930.bit` 候选，K1 模式选择现在正确，KEY2/3/4 按下没有可见反应，符合本分支目标。将此记为用户反馈的短时按键/模式板验通过；未收到这次的 BitWriter 下载日志、逐次 `M/A/P/C` 数值、照片或长时运行记录。旧 bit 的首按异常原因仍未定位，不能直接归因于此次禁用 KEY2/3/4。
 - 2026-09-30 GitHub 检查点：`codex/p1-basic-functions` 的 `c8e5514` 保存当前用户照片确认的基础视频与 K1 原彩/灰度/黑白边缘切换，以及相同 SHA-256 的 bit。仅确认这些基础现象；K1 首按顺序、其他按键、安防及长时运行尚未通过。
-- 2026-09-30 `codex/k1-only-controls` 已生成单独待测 bit：保留 K1 请求模式和帧首提交，KEY2/3/4 不再改变布防、计数或阈值；固定默认阈值 P1、撤防 A0。Questa Starter 2024.3 编译 0 errors/0 warnings、全量 12/12 通过。正式 TD 6.2.178840 完成综合、布局、布线和 bitgen，setup +6 ps、hold +20 ps，TNS 0、0 违例端点，STA coverage 96.12%。待测文件在 `fpga/xt_vision/board_checkpoints/20260930_k1_only_controls/`，SHA-256 `4650AC4DAE152972BD32A333A42F5AADF00C661F174581C4CE70D7FB1E516D8F`；尚未上板，已上板的旧检查点保留在 `20260930_basic_video/`。
+- 2026-09-30 `codex/k1-only-controls` 单独生成 bit：保留 K1 请求模式和帧首提交，KEY2/3/4 不再改变布防、计数或阈值；固定默认阈值 P1、撤防 A0。Questa Starter 2024.3 编译 0 errors/0 warnings、全量 12/12 通过。正式 TD 6.2.178840 完成综合、布局、布线和 bitgen，setup +6 ps、hold +20 ps，TNS 0、0 违例端点，STA coverage 96.12%。文件在 `fpga/xt_vision/board_checkpoints/20260930_k1_only_controls/`，SHA-256 `4650AC4DAE152972BD32A333A42F5AADF00C661F174581C4CE70D7FB1E516D8F`；旧检查点保留在 `20260930_basic_video/`。
 - 2026-09-30 接续板验准备：当前系统已枚举 `USB-JTAG Cable`（FTDI VID_0403/PID_6042，状态 OK），但尚未在 BitWriter 只读识别芯片。复核 `p1_modefix_20260923/camera_to_dsi_display.bit` 的 SHA-256 为 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`，与验收卡一致；独立时序报告为 setup +3 ps、hold +20 ps、STA coverage 96.12%。待用户亲自运行 JTAG `PROGRAM_SRAM` 并反馈灰度/边缘模式及安防验收结果。
 - 2026-09-30 板级照片反馈：BitWriter 中选择了归档的模式修复候选，随后输出画面；用户观察原彩、灰度、黑白边缘画面可切换。用户报告 K1 首次按下无明显变化、再次按下才出现灰度，长按也未解决；原因待查，不能归因于短按未达到消抖门限。照片中固定青蓝色 ROI 框与绿色目标框均可见；绿色框覆盖范围较大，待用空场验证。用户反馈 KEY2/3/4 未见反应。没有收到 BitWriter 下载日志，因此只记录照片和用户反馈支持的功能观察，不记完整验收通过。该次基础视频和 K1 模式切换的检查点 bit 见 `fpga/xt_vision/board_checkpoints/20260930_basic_video/`。
 - 2026-09-23 板级反馈：用户报告已亲自烧录此前提供的 18:55 正式 P1 bit 路径（`camera_to_dsi_display_Runs/best_result/camera_to_dsi_display.bit`，SHA-256 `DD67EC259AA6A737F68042D3AFBC540AE5C091954A00450D3B6ECFAAECA914B1`）；实际 BitWriter 路径与日志仍待核对。用户确认摄像头实时画面、官方 Logo、右上状态行、青色 ROI 框和 KEY1 模式数字切换；红色物体在 M1/M2 仍保持红色，故灰度/边缘板级功能未通过。其余安防功能尚未验收。
@@ -24,8 +25,8 @@
 
 ## 待办
 
-1. 基础视频与 K1 画面模式切换已由用户照片和反馈确认；待单独查清首按无变化及 K1 的实际模式顺序，并记录状态行 `M` 的逐次变化。
-2. KEY2/3/4 暂无板级响应，后续单独排查物理键、管脚和状态行；安防、LED、蜂鸣器及长时运行尚未验收。
+1. 新 K1-only bit 的模式选择和 KEY2/3/4 无动作已由用户反馈符合预期；如继续研究旧版首按异常，需对旧 bit 和本版分别记录状态行 `M` 的逐次变化，避免混淆两份配置。
+2. 安防、LED、蜂鸣器及长时运行尚未验收；KEY2/3/4 的物理键与管脚问题留待恢复这些功能时单独排查。
 3. 在 RTL/上板验收后再评估 `vision_app_top` 的完整 ISP 重接；当前不可将任何候选作为 release 成品。
 
 ## 已知问题

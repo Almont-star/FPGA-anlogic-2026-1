@@ -9,9 +9,9 @@
 | 分支 | 内容 | 当前验证 |
 |---|---|---|
 | [codex/p1-basic-functions](https://github.com/Almont-star/FPGA-anlogic-2026-1/tree/codex/p1-basic-functions) | 保留上板时的源码和 [对应 bit](fpga/xt_vision/board_checkpoints/20260930_basic_video/README.md)，SHA-256 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3` | 用户照片确认基础画面；改动前 Questa 12/12、TD 布线与时序完成 |
-| [codex/k1-only-controls](https://github.com/Almont-star/FPGA-anlogic-2026-1/tree/codex/k1-only-controls) | 保留 K1 模式切换，暂停 KEY2/3/4 的布防、清计数和阈值操作；[待测 bit](fpga/xt_vision/board_checkpoints/20260930_k1_only_controls/README.md) | 修改后 Questa 12/12，TD 布线 setup +6 ps、hold +20 ps；待用户上板 |
+| [codex/k1-only-controls](https://github.com/Almont-star/FPGA-anlogic-2026-1/tree/codex/k1-only-controls) | 保留 K1 模式切换，暂停 KEY2/3/4 的布防、清计数和阈值操作；[板级检查点](fpga/xt_vision/board_checkpoints/20260930_k1_only_controls/README.md) | 修改后 Questa 12/12，TD 布线 setup +6 ps、hold +20 ps；用户确认 K1 选择正确、其他三键无反应 |
 
-K1 首次按下画面无明显变化、长按也未解决，模式顺序原因待查。其他按键、安防功能和长时间稳定性未验收。详细记录见 [进度](md/05_progress.md)、[变更日志](md/06_changelog.md)、[板级验收卡](md/09_board_acceptance.md)。GitHub 默认 `main` 的首页不会自动显示分支改动，请通过上面的分支链接查看当前阶段。
+旧 bit 曾出现 K1 首按画面无明显变化；新 K1-only bit 的选择行为已由用户确认正确，旧现象原因尚未查明。安防功能和长时间稳定性未验收。详细记录见 [进度](md/05_progress.md)、[变更日志](md/06_changelog.md)、[板级验收卡](md/09_board_acceptance.md)。GitHub 默认 `main` 的首页不会自动显示分支改动，请通过上面的分支链接查看当前阶段。
 
 ## 从哪里开始
 
