@@ -14,14 +14,16 @@
 
 ## 进行中（本轮）
 
+- 2026-09-30 接续板验准备：当前系统已枚举 `USB-JTAG Cable`（FTDI VID_0403/PID_6042，状态 OK），但尚未在 BitWriter 只读识别芯片。复核 `p1_modefix_20260923/camera_to_dsi_display.bit` 的 SHA-256 为 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`，与验收卡一致；独立时序报告为 setup +3 ps、hold +20 ps、STA coverage 96.12%。待用户亲自运行 JTAG `PROGRAM_SRAM` 并反馈灰度/边缘模式及安防验收结果。
+- 2026-09-30 板级照片反馈：BitWriter 中选择了归档的模式修复候选，随后输出画面；用户观察原彩、灰度、黑白边缘画面可切换。用户报告 K1 首次按下无明显变化、再次按下才出现灰度，长按也未解决；原因待查，不能归因于短按未达到消抖门限。照片中固定青蓝色 ROI 框与绿色目标框均可见；绿色框覆盖范围较大，待用空场验证。用户反馈 KEY2/3/4 未见反应。没有收到 BitWriter 下载日志，因此只记录照片和用户反馈支持的功能观察，不记完整验收通过。该次基础视频和 K1 模式切换的检查点 bit 见 `fpga/xt_vision/board_checkpoints/20260930_basic_video/`。
 - 2026-09-23 板级反馈：用户报告已亲自烧录此前提供的 18:55 正式 P1 bit 路径（`camera_to_dsi_display_Runs/best_result/camera_to_dsi_display.bit`，SHA-256 `DD67EC259AA6A737F68042D3AFBC540AE5C091954A00450D3B6ECFAAECA914B1`）；实际 BitWriter 路径与日志仍待核对。用户确认摄像头实时画面、官方 Logo、右上状态行、青色 ROI 框和 KEY1 模式数字切换；红色物体在 M1/M2 仍保持红色，故灰度/边缘板级功能未通过。其余安防功能尚未验收。
 - 模式故障修复候选：`video_mode_mux_96` 原先要求 `I_tuser && I_tvalid` 才更新模式；AWB 输出的帧首脉冲可能与首个有效像素错开。新增分离帧首/像素的定向测试先复现失败，改为 `I_tuser` 更新后全量 Questa 12/12 通过、vlog 0 errors/0 warnings。正式 TD 6.2.178840 重跑完成：setup +3 ps、hold +20 ps、TNS 0、0 FEP，STA coverage 96.12%，slices 16622/21216（78.35%）。新 bit 在 `fpga/xt_vision/td_project/p1_modefix_20260923/camera_to_dsi_display.bit`，SHA-256 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`；尚未上板。用户亲自操作板级，本任务不写 FPGA 或 Flash。
 - 新版正式工程 TD 6.2.178840 已完成综合、布局、路由和 bitgen：setup WNS +5 ps、TNS 0、0 FEP；hold WNS +20 ps、TNS 0、0 FEP；STA coverage 96.13%。新版 bit SHA-256 为 `B07071ABDB1C6764422B0726341977E1992023FA80552AB8F09EA70D5A4C6E47`，保存在 `fpga/xt_vision/td_project/p1_v2_20260923/`。板级操作由用户亲自执行，本轮不向 FPGA 或 Flash 写入。
 
 ## 待办
 
-1. 用户已报告 P0 再次验证成功；接下来按 `md/09_board_acceptance.md` 亲自验证 P1 模式修复候选。已上板的 18:55 bit 灰度/边缘未通过，可留作对照；本任务不操作下载器。
-2. 用户提供板级结果后更新验收记录，特别核对画面坐标、按键、LED 与蜂鸣器行为。
+1. 基础视频与 K1 画面模式切换已由用户照片和反馈确认；待单独查清首按无变化及 K1 的实际模式顺序，并记录状态行 `M` 的逐次变化。
+2. KEY2/3/4 暂无板级响应，后续单独排查物理键、管脚和状态行；安防、LED、蜂鸣器及长时运行尚未验收。
 3. 在 RTL/上板验收后再评估 `vision_app_top` 的完整 ISP 重接；当前不可将任何候选作为 release 成品。
 
 ## 已知问题
