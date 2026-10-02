@@ -9,6 +9,11 @@ module isp_top (
     input 			O_tready		,
     input [1:0] 	I_mode			,
     input [1:0] 	I_preset		,
+    input [2:0] I_style,
+    input I_enhance,
+    output [1:0] O_mode_displayed,
+    output [2:0] O_style_displayed,
+    output O_enhance_active,
     output [127:0] 	O_tdata			,
     output 			O_tlast			,
     output 			O_tuser			,
@@ -120,9 +125,10 @@ awb #(
     );
 
 xt_video_pipeline_96 u_xt_video_pipeline_96(
-    .I_clk(axi4s_video_aclk), .I_rst_n(I_rst_n), .I_mode(I_mode), .I_preset(I_preset),
+    .I_clk(axi4s_video_aclk), .I_rst_n(I_rst_n), .I_mode(I_mode), .I_preset(I_preset), .I_style(I_style), .I_enhance(I_enhance),
     .I_tdata(awb_O_tdata), .I_tlast(awb_O_tlast), .I_tuser(awb_O_tuser), .I_tvalid(awb_O_tvalid),
     .O_tdata(xt_O_tdata), .O_tlast(xt_O_tlast), .O_tuser(xt_O_tuser), .O_tvalid(xt_O_tvalid),
+    .O_mode_displayed(O_mode_displayed), .O_style_displayed(O_style_displayed), .O_enhance_active(O_enhance_active),
     .O_frame_done(O_frame_done), .O_target_valid(O_target_valid), .O_pixel_count(O_pixel_count), .O_roi_pixel_count(O_roi_pixel_count),
     .O_min_x(O_min_x), .O_max_x(O_max_x), .O_min_y(O_min_y), .O_max_y(O_max_y)
 );

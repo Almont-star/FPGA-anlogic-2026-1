@@ -1,29 +1,52 @@
 # 07 Test Plan — 验证真源
 
+> 当前版本为2026-10-01 `wangyao` 风格化/增强候选。实际执行Icarus18/18；历史Questa12/12仅对应旧源码，本机Questa未执行。正式wrapper理想输入测试不等于厂商PHY/DDR/HDMI链路仿真。原始日志、TD报告及bit身份见 `10_stylization_validation.md`。
+
 | 项目 | 对应 testbench | 预期 |
 |---|---|---|
 | 灰度转换 | `tb_gray_96.v` | 四个 RGB 像素独立得到预期灰度 |
-| 模式多路选择 | `tb_video_mode_mux_96.v` | raw/gray/edge 在帧首切换，无半帧 |
+| 模式多路选择/M3 | `tb_video_mode_mux_96.v` | M0/M1/M2/M3帧首提交，M3灰度＋红色mask绿色填充，固定延迟 |
 | 红色掩码 | `tb_red_mask.v` | 三档阈值分别命中/不命中 |
-| 目标统计 | `tb_target_stats_96.v` | 小尺寸帧上全局/ROI 像素数、ROI 边界、框跨入但 ROI 内无像素、最后一行帧完成正确 |
-| 按键/模式 | `tb_key_control.v`、`tb_mode_control.v` | 消抖单脉冲、K1 帧首提交、KEY2/3/4 无系统动作 |
+| 目标统计 | `tb_target_stats_96.v` | 全局/ROI数与边界、最终行发布；红帧后独立空SOF＋黑帧不保留旧计数/行号 |
+| 按键/模式 | `tb_key_control.v`、`tb_mode_control.v` | 消抖单脉冲、K1四档清S、K2六档回M0、帧首、K1优先，K3/K4不动作/不布防 |
+| 按键组 | `tb_key_bank_router.v` | 四键互斥路由到显示/备用组，复位清脉冲 |
+| 拨码 | `tb_switch_control.v` | 两级同步、稳定过滤，抖动不错误切换，两个开关独立 |
+| 六档风格 | `tb_style_map_96.v` | 8个输入选择码×256组×4lane，灰度/阈值/海报边界/调色板/双色/非法码原彩兜底 |
+| 对比度增强 | `tb_contrast_enhance_96.v` | 全256通道值×12通道，饱和不回绕、SOF空拍、帧中请求保持、旁路及标志同延迟 |
 | 运动/报警 | `tb_motion_intrusion.v`、`tb_alert_control.v` | 独立模块仍验证 ROI 红像素连续 3 帧报警、离开/撤防解除与计数；当前顶层不布防 |
-| 流集成 | `tb_xt_video_pipeline_96.v` | 检测元数据与处理流时序一致 |
+| 流集成 | `tb_xt_video_pipeline_96.v`、`tb_display_stream_96.v` | 三层处理流scoreboard、紧邻SOF/气泡/帧中请求、增强前掩码与增强后底图对齐 |
 | CDC | `tb_frame_metadata_cdc.v` | 快照完整，无坐标/计数撕裂 |
-| OSD | `tb_xt_osd_overlay.v` | ROI/目标框/状态颜色与坐标对齐 |
-| 顶层 | `tb_vision_app_top.v` | K1 模式、视频流、CDC 快照及 KEY2/3/4 暂停后的撤防状态符合预期 |
+| OSD | `tb_xt_osd_overlay.v` | 状态快照包含S/E/B，字符像素存在、完整计数、Logo区域不遮挡 |
+| 可复用集成边界 | `tb_vision_app_top.v` | K1/K2/SW1/SW4、处理流、77位CDC快照，持续撤防 |
+| 正式wrapper调用链 | `tb_design_top_wrapper_controls.v` | 实际wrapper＋isp_top＋app＋96转128；理想时钟/AWB注入，K1四档/K2六档/备用四键/长按换组/SW4、完整1280×720帧及真实CDC；厂商块黑盒 |
+
+## 本轮实际执行（2026-10-01）
+
+| 阶段 | 实际结果 | 日志（相对仓库根） |
+|---|---|---|
+| M3与原测试 | Icarus12/12 PASS | `fpga/sim/work/stage1_regression.log` |
+| K2风格/SW1路由 | Icarus15/15 PASS | `fpga/sim/work/stage2_regression.log` |
+| SW4增强/流scoreboard | Icarus17/17 PASS | `fpga/sim/work/stage3_regression.log` |
+| 真实wrapper新增 | 正式wrapper测试PASS，累计18项 | `fpga/sim/work/formal_wrapper_regression.log` |
+| 空SOF统计缺陷复现 | 修改前定向断言FAIL（预期复现） | `fpga/sim/work/sof_repro.log` |
+| 修复后最终源码 | Icarus18/18 PASS | `fpga/sim/work/final_sof_fixed_regression.log` |
+| TD完成后交付复跑 | Icarus18/18 PASS | `fpga/sim/work/handoff_regression.log` |
+
+便携Icarus14位于本机任务工作目录，不要求系统全局安装。`run_iverilog.ps1` 包含全部18项；正式wrapper使用 `-i` 容许未定义厂商模块，只验证真实自定义逻辑连接。现有 `isp_top.I_tdest` 悬空警告保留，不记为0 warnings。Questa入口准备17个app/ref测试，排除依赖Icarus黑盒行为的正式wrapper测试；本机许可证不可用，没有本次Questa运行证据。
+
+TD6.2.178840正式r3完成，setup +2 ps、hold +20 ps、TNS0、0违例，STA96.17%。时序余量极小且覆盖率非100%，I2C/DDR/异步输入约束核查仍保留，不能据此签核长期稳定性。
 
 ## TD 与上板顺序
 
 1. 自定义模块编译与仿真。
 2. xt_vision 综合。
 3. 布局布线、时序报告正裕量。
-4. 用户亲自核对板卡连接和器件识别，再选择对应候选 bit 做 JTAG `PROGRAM_SRAM`；禁止 Flash。
-5. 用户按 `md/09_board_acceptance.md` 先确认 P0 基线，再验 P1 新版功能和 30 分钟运行；旧候选仅供异常时对照，并提供记录。
+4. 本轮代理不操作板卡；用户亲自核对板卡/器件/bit哈希后，如要板验只用JTAG `PROGRAM_SRAM`；禁止Flash。
+5. 用户按 `md/09_board_acceptance.md` 当前风格化章节验收；如链路异常再用历史P0作对照。旧候选不能验证新功能，全部当前逐档画面与5/30分钟运行待用户证据。
 
 未完成签核的产物不得放入 `release/`。
 
-## 本轮执行记录
+## 历史执行记录（不适用于新bit）
 
 - 2026-09-30 K1-only 源码：`mode_control` 保留 K1 模式状态机和帧首提交，KEY2/3/4 不再改变布防、计数或阈值；`tb_mode_control` 分别施加三个按键并检查无动作，`tb_vision_app_top` 检查撤防、默认阈值、K1 模式与 CDC 元数据。Questa Starter 2024.3 全量编译 0 errors/0 warnings，12/12 通过。正式 TD 重跑综合、布局、布线和 bitgen：setup +6 ps、hold +20 ps、TNS 0、0 违例端点，STA coverage 96.12%。用户板级反馈 K1 选择正确，KEY2/3/4 无反应；本次没有下载日志或逐次状态行记录。
 - 2026-09-23 用户板级反馈：18:55 的 P1 bit 实时画面和 KEY1 数字切换正常，但红色物体在 M1/M2 仍呈红色，灰度/边缘未通过。针对 AWB 帧首与有效像素错开的情形补定向测试，原 RTL 失败，修复后 Questa 全量 12/12 通过（vlog 0 errors、0 warnings）；TD 正式工程重新路由 setup +3 ps、hold +20 ps，并生成独立候选 bit。下一步由用户上板核实画面模式，当前不计为板级通过。

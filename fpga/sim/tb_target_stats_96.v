@@ -32,6 +32,16 @@ module tb_target_stats_96;
    beat(y,x,(y==1&&x==0)?4'h3:(y==2&&x==1)?4'hc:4'h0);
   if(!hit||count!=4||roi_count!=4||minx!=2||maxx!=5||miny!=1||maxy!=2)
    $fatal(1,"ROI boundary statistics mismatch");
+  // Separate SOF must clear the previous frame even without a valid pixel.
+  @(negedge clk);valid=0;user=1;last=0;mask=0;
+  @(posedge clk);#1;if(done)$fatal(1,"empty SOF created frame_done");
+  @(negedge clk);user=0;
+  for(y=0;y<4;y=y+1)for(x=0;x<2;x=x+1)begin
+   @(negedge clk);valid=1;last=(x==1);mask=0;
+   @(posedge clk);#1;
+   if(done!=(y==3&&x==1))$fatal(1,"separate SOF did not reset frame row");
+  end
+  if(hit||count!=0||roi_count!=0)$fatal(1,"separate SOF leaked old red pixels");
   @(negedge clk);valid=0;$display("tb_target_stats_96 PASS");$finish;
  end
 endmodule

@@ -1,5 +1,18 @@
 # 06 Changelog — 变更记录
 
+## 2026-10-01 — wangyao：M3填充、六档风格、SW1复用、SW4增强
+
+- 新增 `red_highlight_96`、`style_map_96`、`switch_control`、`key_bank_router`、`contrast_enhance_96`；实际wrapper、ISP和可复用app边界全部接好新接口；正式.al只追加五项文件，原有用户本地路径/属性字节不变。
+- K1保留M0～M3且清S，K2转M0并循环S0～S5，K1优先。SW1=0向 `S_alternate_key_press[3:0]` 预留四键事件，目前不接功能；K3/K4继续无显示动作、系统持续撤防。
+- SW4=0开启RGB饱和对比度公式 `clip(x+floor(x/4)-32,0,255)`；先增强后风格。掩码和统计取原RGB；处理流固定三层，模式/增强SOF提交（允许valid=0），按拍延迟选择标记。
+- CDC宽度72→77，保留低72位，新加实际已应用S/E和SW1组B；OSD状态行增加S/E/B。真实图像/元数据不以未生效请求冒充已应用状态。
+- 红色预设从过程初始化改为连续函数选择，保持原阈值，修复Icarus常量预设初始化兼容性；另以定向失败用例复现 `target_stats_96` 空SOF未复位统计，再最小修复并完整回归。
+- 正式pin.adc仅追加SW1=A4、SW4=D11、LVCMOS33/PULLUP。来源为当前资料手册PDF第20页（印刷页码21）及 `8_key_sw/key_sw.adc` 第6/9行；布线报告原71项IO映射完全保留、新增2项。
+- 新增六个testbench，补齐原测试的新接口/断言，实际分段12/12→15/15→17/17→18/18。最终含SOF修复的Icarus14全量18/18通过，交付前再次18/18。Questa脚本准备17个app/ref测试，未执行；正式wrapper黑盒测试只由Icarus入口运行。
+- 新增独立TD构建脚本，从唯一正式.al派生.prj调用官方DefaultFlow，不覆盖既有Runs；记录214项源码SHA-256并验证构建期间无修改。r3正式TD6.2.178840完成综合/布局/布线/bitgen，setup +2 ps、hold +20 ps、TNS0、0违例端点、STA96.17%；slices16862/21216（79.48%）、ERAM40、DSP9。
+- 待上板bit SHA-256 `CE676E00B1D003445E3FBE2BD72AF747A54E4BDF12538E2183DF9F3ED76B7B18`，归档于 `board_checkpoints/20261001_stylization/`，不进release。保留最差官方HDMI mixer极小余量与I2C/DDR原约束警告。
+- 新增P2教程与本次验证记录，同步需求/架构/接口/管脚/决策/进度/测试/验收；旧P1和旧bit只作历史对照。P0与既有删除/本地修改保留，不操作板卡，不写SRAM/Flash，不推送。
+
 ## 2026-09-23 — P1 模式切换板级反馈与修复候选
 
 - 用户用 18:55 的正式 P1 bit 观察到摄像头实时视频、Logo、状态行和 ROI 框正常；KEY1 使 M0/M1/M2 数字切换，但红色物体在 M1/M2 仍保持红色，灰度/边缘板级测试未通过。

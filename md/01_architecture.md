@@ -13,26 +13,34 @@ md/                 项目记忆真源
 ## 数据与控制流
 
 ```text
-SC500CS -> 官方 MIPI -> isp_top / xt_video_pipeline_96 -> video_in -> DDR 写入
-                          ^              |
-key_control -> mode_control --+       target_stats_96
-                                         |
-                              motion_intrusion -> alert_control
-                                         | frame-end metadata (CSI/ISP clock)
-                                         v
-                              frame_metadata_cdc (request/ack mailbox)
-                                         | stable HDMI-domain snapshot
-                                         v
-DDR 读取 -> video_out -> hdmi_mixer -> xt_osd_overlay -> 官方 hdmi_tx -> HDMI
+SC500CS -> 官方 MIPI -> isp_top / AWB -> xt_video_pipeline_96
+                                        | 原始 RGB -> red_mask_96 -> target_stats_96
+                                        |      |          -> motion/alert（固定撤防）
+                                        |      +-> mask 延迟对齐
+                                        +-> contrast_enhance_96（固定1层，SW4控制）
+                                             -> video_mode_mux_96（固定2层）
+                                                gray / edge / M3高亮 / style_map
+                                             -> 96转128 -> video_in -> DDR 写入
+
+K1..K4 -> key_control -> key_bank_router <- switch_control(SW1/SW4)
+                          | SW1=1 -> mode_control -> M/S 请求 -> ISP帧首提交
+                          + SW1=0 -> S_alternate_key_press[3:0]（预留未连接）
+
+实际已应用 M/S/E + SW1组 + 检测/框/计数 -> frame_metadata_cdc（77位req/ack）
+DDR 读取 -> video_out -> hdmi_mixer -> xt_osd_overlay（HDMI域快照） -> hdmi_tx -> HDMI
 ```
 
-正式工程的 `design_top_wrapper.v` 目前直接例化控制、统计、报警、CDC 和 OSD 模块，视频模式处理接在 `isp_top` 内。`vision_app_top.v` 是已列入工程文件的可复用集成模块和仿真边界，但目前**没有**被正式 wrapper 例化；不能把它的仿真通过等同于正式顶层连接验证。当前 K1-only 版本保持撤防，KEY2/3/4 的系统动作暂停。
+正式工程的 `design_top_wrapper.v` 直接例化控制、统计下游、CDC 和 OSD，视频模式处理接在 `isp_top` 内。`vision_app_top.v` 是已列入工程的可复用模块和仿真边界，但目前**没有**被正式 wrapper 例化；不能把它的仿真通过等同正式顶层连接验证。2026-10-01 已修改真实 wrapper/ISP 调用链，保持撤防，K2 改为风格切换，K3/K4 不恢复报警相关动作。
 
 ## 图像流契约
 
 - 数据 `[95:0]`：每拍四个 `[23:0]` RGB 像素。
 - `tvalid=1` 为有效拍；`tuser=1` 为帧首指示，可能与首个有效像素拍错开；`tlast=1` 为行尾有效拍。模式多路选择在 `tuser` 到达时提交模式，不要求它同时满足 `tvalid`。
 - 默认几何参数 1280×720；模块均允许小尺寸参数用于仿真。
+- 处理通路固定三层寄存器（增强1层＋选择2层）：输入在上升沿 n 采样，处理输出在 n+2 沿后可见；旁路与所有模式保持相同延迟。帧间和无效拍仍传播 SOF/EOL/valid。
+- 增强控制在原流 SOF 锁存；M/S 请求随增强层延迟后在 mux SOF 锁存，不直接使用 `mode_control` 刚更新的 active 值，避免同沿非阻塞赋值造成首帧滞后。每拍的选择标记也寄存，避免紧邻帧跨拍混用模式。
+- 红色统计和 M3 掩码取增强前 RGB；M3 灰度背景取增强后的 RGB。原来独立空 SOF 不复位统计的缺陷已用失败用例复现并修复。
+- Logo、ROI和目标框在 DDR 后叠加，不受底图风格映射；双色/灰度底图仍允许彩色 OSD。端到端延迟与 DDR 帧/OSD 精确对应尚未实测。
 
 ## 时钟域和复位
 

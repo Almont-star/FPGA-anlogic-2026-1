@@ -1,6 +1,15 @@
 # 05 Progress — 当前状态
 
-## 当前里程碑（2026-09-30）
+## 当前里程碑（2026-10-01）：风格化/增强待上板候选
+
+- 用户指定沿用独立分支 `wangyao`，起点 `fb3279864e116e03bdab284d085b3e152f7aaff2`；工作树未提交/未推送，P0 `.al` 原哈希和既有修改保持，旧文档的既有删除未撤销。
+- 真实 `design_top_wrapper → isp_top → xt_video_pipeline_96` 已接入 M3 灰度＋红色像素绿色填充；K2 六档风格循环；SW1 四键统一显示/备用事件路由；SW4逐RGB通道饱和对比度增强。不新增外设/AI，不恢复报警。
+- 分段Icarus实跑12/12、15/15、17/17；新增正式wrapper理想输入测试后18/18；修复独立空SOF不复位目标统计的基线缺陷，最终交付前再次18/18通过。不是本次Questa结果，也不是PHY/DDR电气仿真。
+- 正式TD 6.2.178840独立 `style_20261001_r3` 综合/布局/布线/bitgen完成；setup WNS **+2 ps**、hold **+20 ps**、TNS均0、违例端点0，STA coverage **96.17%**，slices **16862/21216（79.48%）**、ERAM40、DSP9。原时钟和SDC未放宽。最差仍在HDMI mixer，正余量极小，不记长期稳定性通过。
+- 候选bit：`fpga/xt_vision/board_checkpoints/20261001_stylization/xt_styles_20261001.bit`，SHA-256 `CE676E00B1D003445E3FBE2BD72AF747A54E4BDF12538E2183DF9F3ED76B7B18`。本次原71项IO映射保持，仅新增SW1 A4、SW4 D11；214项构建源码哈希在结束时复核一致。
+- 当前操作以 `docs/P2_STYLIZATION_USER_GUIDE.md` 为准，完整证据见 `10_stylization_validation.md`。**未操作板卡，未写SRAM/Flash，未进入release**；SW1/SW4方向、电平识别、六档风格、M3填充、增强观感和5/30分钟运行全部待真实板验。
+
+## 上一已短时板验里程碑（2026-09-30，历史对照）
 
 - 赛题二基础功能检查点已形成：正式工程 `fpga/xt_vision/td_project/camera_to_dsi_display.al` 对应 K1-only 配置，板验文件为 `fpga/xt_vision/board_checkpoints/20260930_k1_only_controls/xt_k1_only_20260930.bit`，SHA-256 `4650AC4DAE152972BD32A333A42F5AADF00C661F174581C4CE70D7FB1E516D8F`。
 - 用户短时上板反馈：摄像头实时画面可显示，K1 模式选择正确，KEY2/3/4 按下无可见反应，符合此版约定。M0 原彩、M1 灰度、M2 黑白边缘、M3 原彩外观的安防占位模式；此版持续撤防，不宣称报警功能完成。
@@ -30,14 +39,28 @@
 - 模式故障修复候选：`video_mode_mux_96` 原先要求 `I_tuser && I_tvalid` 才更新模式；AWB 输出的帧首脉冲可能与首个有效像素错开。新增分离帧首/像素的定向测试先复现失败，改为 `I_tuser` 更新后全量 Questa 12/12 通过、vlog 0 errors/0 warnings。正式 TD 6.2.178840 重跑完成：setup +3 ps、hold +20 ps、TNS 0、0 FEP，STA coverage 96.12%，slices 16622/21216（78.35%）。新 bit 在 `fpga/xt_vision/td_project/p1_modefix_20260923/camera_to_dsi_display.bit`，SHA-256 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`；尚未上板。用户亲自操作板级，本任务不写 FPGA 或 Flash。
 - 新版正式工程 TD 6.2.178840 已完成综合、布局、路由和 bitgen：setup WNS +5 ps、TNS 0、0 FEP；hold WNS +20 ps、TNS 0、0 FEP；STA coverage 96.13%。新版 bit SHA-256 为 `B07071ABDB1C6764422B0726341977E1992023FA80552AB8F09EA70D5A4C6E47`，保存在 `fpga/xt_vision/td_project/p1_v2_20260923/`。板级操作由用户亲自执行，本轮不向 FPGA 或 Flash 写入。
 
-## 待办
+## 本轮待办（2026-10-01）
+
+1. 用户按当前候选路径与SHA-256自行核对下载文件/器件；保存下载日志，不选择Flash。本轮代理不操作板卡。
+2. 按 `09_board_acceptance.md` 当前章节核实SW1/SW4机械方向、K1四档、K2六档、SW1=0四键无显示动作及长按换组不重复触发；记录状态行M/S/E/B和逐档图像。
+3. 空场、红物体、亮暗区检查M3绿色填充的像素对应关系、增强前后目标判定一致性和目标框；分别5分钟、30分钟运行并记录异常恢复。
+4. 在独立任务中复核I2C/DDR约束、被clock_groups覆盖的max_delay、新异步拨码输入和+2 ps余量。未完成真实板验及约束复核前不进入release；不自动开展报警恢复。
+
+## 上轮待办（2026-09-30历史，非本轮授权）
 
 1. 固化基础功能证据：保存 BitWriter `PROGRAM_SRAM` 成功日志、文件路径及哈希、M0→M1→M2→M3→M0 的逐次状态行/视频，并至少连续运行 5 分钟。若研究旧版首按异常，必须分别记录旧 bit 和本版，不混用结论。
 2. 用空场、红色目标在 ROI 内/外及不同光照检查青色 ROI 框、绿色目标框、`T` 状态，确认大绿框是否由聚合统计或误检造成；记录重现条件。
 3. 在**新分支**逐个恢复 KEY2/3/4 与布防、阈值、清计数，先核查物理按键/管脚和单键仿真，再做报警、LED、蜂鸣器板验；不破坏本次 K1-only 检查点。
 4. 复核正式顶层连接、时钟/DDR 约束与 +6 ps 的 setup 余量，完成 30 分钟稳定性、误报测试和完整验收后，才能考虑 `release/` 产物与最终交付。
 
-## 已知问题
+## 当前已知问题与验证边界
+
+- 本机没有历史Questa有效环境；旧ModelSim许可证失败。本次用便携Icarus14实际回归18/18，未全局安装或修改PATH。Questa入口仅准备17个app/ref测试，未宣称执行通过。
+- 正式wrapper测试用理想时钟/注入AWB流并将缺失厂商块黑盒化，已包含完整1280×720帧和真实CDC连接；未证明相机PHY、DDR带宽、HDMI信号或端到端延迟。
+- TD成功不表示0 warnings：原工程I2C无时钟、DDR PLL频率核查、悬空节点/厂商未驱动脚和RAM_STYLE警告仍在；SW1/SW4为两级同步机械输入，未加入虚假input_delay/false_path以换取结果。详见验证记录。
+- 对比度映射可能使暗部/亮部饱和；伪彩色只表示亮度，不是温度/类别/AI输出。M3像素高亮不依赖全局目标300像素门限，绿色框仍依赖原统计门限。
+
+## 历史已知问题（原始记录保留）
 
 - 旧 ModelSim 10.7 仍无许可证环境；Questa Starter 2024.3 使用 `SALT_LICENSE_SERVER` 已完成 12/12 用例回归。本开发环境未发现 `iverilog`/`verilator`。
 - JTAG `PROGRAM_SRAM` 已以 `download -mode jtag` 对下载器 0 发起一次验证，报 `PRG-9505 USB device open error` 并以 `PRG-9525 Chip validation failed` 结束；未写入 SRAM，未触及 Flash。

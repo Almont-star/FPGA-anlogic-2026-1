@@ -20,7 +20,9 @@ module target_stats_96 #(parameter [11:0] IMG_WIDTH=`XT_IMG_WIDTH,IMG_HEIGHT=`XT
  end
  always@(posedge I_clk)begin
   if(!I_rst_n)begin S_x<=0;S_y<=0;S_count<=0;S_roi_count<=0;S_min_x<=IMG_WIDTH-1'b1;S_max_x<=0;S_min_y<=IMG_HEIGHT-1'b1;S_max_y<=0;O_frame_done<=0;O_target_valid<=0;O_pixel_count<=0;O_roi_pixel_count<=0;O_min_x<=0;O_max_x<=0;O_min_y<=0;O_max_y<=0;end
-  else begin O_frame_done<=0;if(I_tvalid)begin S_x<=N_x;S_y<=N_y;S_count<=N_count;S_roi_count<=N_roi_count;S_min_x<=N_min_x;S_max_x<=N_max_x;S_min_y<=N_min_y;S_max_y<=N_max_y;
-   if(I_tlast&&((I_tuser?12'd0:S_y)==IMG_HEIGHT-1'b1))begin O_frame_done<=1;O_target_valid<=N_valid;O_pixel_count<=N_count;O_roi_pixel_count<=N_roi_count;O_min_x<=N_min_x;O_max_x<=N_max_x;O_min_y<=N_min_y;O_max_y<=N_max_y;end end end
+  // SOF is meaningful even on a bubble; don't retain the previous frame's
+  // coordinates/counts. Only a valid final-row EOL publishes frame metadata.
+  else begin O_frame_done<=0;if(I_tvalid||I_tuser)begin S_x<=N_x;S_y<=N_y;S_count<=N_count;S_roi_count<=N_roi_count;S_min_x<=N_min_x;S_max_x<=N_max_x;S_min_y<=N_min_y;S_max_y<=N_max_y;
+   if(I_tvalid&&I_tlast&&((I_tuser?12'd0:S_y)==IMG_HEIGHT-1'b1))begin O_frame_done<=1;O_target_valid<=N_valid;O_pixel_count<=N_count;O_roi_pixel_count<=N_roi_count;O_min_x<=N_min_x;O_max_x<=N_max_x;O_min_y<=N_min_y;O_max_y<=N_max_y;end end end
  end
 endmodule

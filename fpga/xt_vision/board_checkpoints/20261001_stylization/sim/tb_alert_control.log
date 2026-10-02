@@ -1,0 +1,2 @@
+tb_alert_control PASS
+C:\Users\Administrator\Desktop\FPGA-anlogic-2026-1\fpga\sim\tb_alert_control.v:20: $finish called at 96000 (1ps)

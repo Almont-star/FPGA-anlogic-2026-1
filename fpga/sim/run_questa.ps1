@@ -24,15 +24,20 @@ try {
     $sources = @(
         Get-ChildItem -LiteralPath '..\rtl\reference' -Filter '*.v' -File | ForEach-Object FullName
         Get-ChildItem -LiteralPath '..\rtl\app' -Filter '*.v' -File | ForEach-Object FullName
-        Get-ChildItem -LiteralPath '.' -Filter 'tb_*.v' -File | ForEach-Object FullName
+        # The formal-wrapper harness uses Icarus -i to black-box vendor IP.
+        # Keep it out of this 17-test Questa app/ref-only compilation.
+        Get-ChildItem -LiteralPath '.' -Filter 'tb_*.v' -File |
+            Where-Object { $_.BaseName -ne 'tb_design_top_wrapper_controls' } | ForEach-Object FullName
     )
-    & $vlog -work work '+incdir+..\rtl\app' $sources
+    # Testbench sized casts use SystemVerilog, matching Icarus -g2012.
+    & $vlog -sv -work work '+incdir+..\rtl\app' $sources
     if ($LASTEXITCODE -ne 0) { throw 'vlog failed' }
     $tests = @(
         'tb_alert_control', 'tb_gray_96', 'tb_red_mask', 'tb_video_mode_mux_96',
         'tb_target_stats_96', 'tb_key_control', 'tb_mode_control', 'tb_motion_intrusion',
         'tb_frame_metadata_cdc', 'tb_xt_osd_overlay', 'tb_xt_video_pipeline_96',
-        'tb_vision_app_top'
+        'tb_vision_app_top', 'tb_style_map_96', 'tb_key_bank_router',
+        'tb_switch_control', 'tb_contrast_enhance_96', 'tb_display_stream_96'
     )
     foreach ($test in $tests) {
         $output = & $vsim -c -do 'run -all; quit -f' "work.$test" 2>&1

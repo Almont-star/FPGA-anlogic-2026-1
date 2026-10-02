@@ -1,0 +1,29 @@
+{
+  "base_commit": "fb3279864e116e03bdab284d085b3e152f7aaff2",
+  "branch": "wangyao",
+  "p0_project_SHA256": "533E63AF6ACB25B3AE3DA249740469837D6FF35233074FF6A08EC49C988D0497",
+  "preexisting_formal_project_bytes_preserved": true,
+  "formal_project_SHA256": "5962DF5B3AD1AEFE176FAF5923E8F97EE3D8795EF3DE9D27EE905B1CFF3E2D39",
+  "verified_source_files": 214,
+  "sources_changed_since_build": [],
+  "existing_ADC_prefix_preserved": true,
+  "old_IO_report": "camera_to_dsi_display_Runs/phy_1/camera_to_dsi_display_phy.area (local historical comparison, not Sept30 bit identity)",
+  "old_IO_rows": 71,
+  "new_IO_rows": 73,
+  "existing_IO_mapping_changes": [],
+  "added_IO": {
+    "I_sw1": [
+      "INPUT",
+      "A4",
+      "LVCMOS33"
+    ],
+    "I_sw4": [
+      "INPUT",
+      "D11",
+      "LVCMOS33"
+    ]
+  },
+  "existing_document_deletion_preserved": true,
+  "bit_SHA256": "CE676E00B1D003445E3FBE2BD72AF747A54E4BDF12538E2183DF9F3ED76B7B18",
+  "bit_size_bytes": 1789539
+}

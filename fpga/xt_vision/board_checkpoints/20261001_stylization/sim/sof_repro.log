@@ -1,0 +1,2 @@
+FATAL: C:\Users\Administrator\Desktop\FPGA-anlogic-2026-1\fpga\sim\tb_target_stats_96.v:42: separate SOF did not reset frame row
+       Time: 226000  Scope: tb_target_stats_96

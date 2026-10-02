@@ -1,0 +1,2 @@
+tb_switch_control PASS
+C:\Users\Administrator\Desktop\FPGA-anlogic-2026-1\fpga\sim\tb_switch_control.v:15: $finish called at 360000 (1ps)

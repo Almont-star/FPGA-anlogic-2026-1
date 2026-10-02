@@ -1,5 +1,7 @@
 # FPGA 工程入口
 
+> 2026-10-01 当前源码为 `wangyao` 风格化/增强候选。新用法见 [`P2教程`](../docs/P2_STYLIZATION_USER_GUIDE.md)，本次Icarus18/18、正式TD结果、候选bit与SHA-256见 [`验证记录`](../md/10_stylization_validation.md)。下表的K1-only为历史短时板验对照，不含K2/SW1/SW4新功能。当前候选尚未上板。
+
 | 目录 | 作用 | 是否可以直接下载 |
 | --- | --- | --- |
 | `p0_baseline/` | 官方 SC500CS MIPI → HDMI 720P 基线；已在板上验证 | 可以，使用 `release/p0_baseline/` 中的 bit |

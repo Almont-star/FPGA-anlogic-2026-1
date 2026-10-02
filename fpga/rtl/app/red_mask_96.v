@@ -11,14 +11,19 @@ module red_mask_96 #(
     input  wire [1:0]  I_preset,
     output wire [3:0]  O_mask
 );
-    reg [7:0] S_r_min, S_delta;
-    always @(*) begin
-        case(I_preset)
-            2'd0: begin S_r_min = LOW_R; S_delta = LOW_DELTA; end
-            2'd2: begin S_r_min = HIGH_R; S_delta = HIGH_DELTA; end
-            default: begin S_r_min = MID_R; S_delta = MID_DELTA; end
-        endcase
-    end
+    // Continuous function call also initializes correctly for a constant preset.
+    function [15:0] F_threshold;
+        input [1:0] preset;
+        begin
+            case(preset)
+                2'd0: F_threshold = {LOW_R, LOW_DELTA};
+                2'd2: F_threshold = {HIGH_R, HIGH_DELTA};
+                default: F_threshold = {MID_R, MID_DELTA};
+            endcase
+        end
+    endfunction
+    wire [15:0] S_threshold = F_threshold(I_preset);
+    wire [7:0] S_r_min = S_threshold[15:8], S_delta = S_threshold[7:0];
 
     function F_is_red;
         input [23:0] I_pixel;
