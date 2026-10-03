@@ -1,8 +1,19 @@
 # 正式工程板级验收卡
 
-本卡适用于 `fpga/xt_vision/td_project/camera_to_dsi_display.al`。队友 2026-09-21 的 PDF 与 RAR 是另一套工程，不能用其中的 `xingtong_native.al`、17/17 测试数量或画面预期来签核本工程。
+本卡当前适用于 `fpga/p2_lower_resource/td_project/camera_to_dsi_display.al`，旧xt_vision为历史对照。队友2026-09-21的PDF/RAR是另一套工程，不能用xingtong_native.al、17/17数量或画面预期签核本工程。
 
-## 当前本轮验收：2026-10-01 风格化/增强候选（全部待真实上板）
+## 当前本轮验收：2026-10-02 风格修复＋资源优化候选（全部待真实上板）
+
+本轮代理未操作下载器/板卡，未写SRAM/Flash；下面是后续用户明确授权后的验收要求，不代表执行。release/p2_lower_resource是用户指定候选归档，不是签核标志。
+
+- 唯一当前bit：`release/p2_lower_resource/p2_lower_resource_20261002_stylefix.bit`。
+- SHA-256：`6B1261DE80D2ABD0BA7859435B9EDF553882F6BE4757531C81DE05F7D02626D5`。
+- 离线：24/24、实际TD最终setup+195ps/hold+20ps/TNS0/0违例、布线Slice66.70%/ERAM33/DSP8；STA95.57%和原I2C/DDR告警保留，RAM行为替身/wrapper黑盒，不能替代板验。
+- 重点重验S2：普通室内场景应同时有明显黑/白区域；S3应呈可辨认色块；S4应出现多个亮度色档；S5应同时看到深蓝和浅金区域。阈值72仍是固定值，不同环境下观感须记录。
+- 除下方全部原功能表外，新增核对旧/新bit白平衡色彩、暗场/大面积红物体、行首行尾/字体/Logo对齐、复位恢复、5/30分钟连续运行，全部**待验**。操作保持P2教程，详细证据见11号记录。
+- 不混用旧bit通过的结论；未来如获用户授权只选PROGRAM_SRAM、禁止Flash，本轮没有任何下载。
+
+## 原风格版功能验收表（2026-10-01；同样适用于新bit，全部待验）
 
 本版基于用户指定 `wangyao`，正式顶层仍为 `design_top_wrapper`。用户仅授权代码与离线工具，本轮没有识别/控制下载器，没有写SRAM/Flash。下面是用户自行测试的检查表，不代表已执行。先读 `docs/P2_STYLIZATION_USER_GUIDE.md` 和 `10_stylization_validation.md`，不要按历史安防表操作本版。
 
@@ -27,7 +38,9 @@ Logo/ROI/目标框在风格之后叠加，灰度/剪影/双色底图仍可有彩
 
 | 版本 | 用途 | 已知状态 |
 |---|---|---|
-| P2 当前风格化/增强候选 | 本轮唯一新功能测试文件 | `board_checkpoints/20261001_stylization/xt_styles_20261001.bit`；SHA-256 `CE676E00B1D003445E3FBE2BD72AF747A54E4BDF12538E2183DF9F3ED76B7B18`；Icarus18/18，TD6.2.178840 setup+2 ps、hold+20 ps、STA96.17%；未上板，原约束警告与极小余量保留 |
+| P2 当前风格修复候选（2026-10-02） | 本轮唯一当前bit | `release/p2_lower_resource/p2_lower_resource_20261002_stylefix.bit`；完整SHA见上；24/24、Slice66.70%、setup+195ps、hold+20ps、STA95.57%；未上板 |
+| P2 上一资源优化候选（2026-10-02） | 仅作问题/资源对照 | `release/p2_lower_resource/p2_lower_resource_20261002.bit`；SHA-256 `3CE02A82A1A4841854B1B02DBAFDEE0AED8619878A9086C13944C8F959367DFD`；用户已反馈S2～S5显示异常，不再作为当前验收对象 |
+| P2 上一风格化/增强候选（2026-10-01） | 资源/功能对照 | `board_checkpoints/20261001_stylization/xt_styles_20261001.bit`；SHA-256 `CE676E00B1D003445E3FBE2BD72AF747A54E4BDF12538E2183DF9F3ED76B7B18`；Icarus18/18，TD6.2.178840 setup+2 ps、hold+20 ps、STA96.17%；未上板，原约束警告与极小余量保留 |
 | P0 官方视频基线 | 先确认板卡和摄像头链路健康 | `release/p0_baseline/p0_camera_to_dsi_display.bit`；SHA-256 `F6813EF7C3722D5C9F0E74336E9A27E51E2FDF2EB3F30EB337AA09ADD0AC5604`，与本机另两份历史副本相同；TD 6.2.168116 setup +1.408 ns、hold +20 ps；用户报告 2026-09-23 从 P0 TD 工程再次成功验证，实际所选 bit 与日志待核对 |
 | P1 旧候选 | 仅在新版异常时排障对照 | `td_project/p1_preboard_20260923/camera_to_dsi_display.bit`；SHA-256 `7462B45763B15C29C9E6B3991E3359E4B35008A170ECC702536D1FBE07D2621A`；Questa 12/12；TD 6.2.178840 setup +13 ps、hold +20 ps；未完成上板 |
 | P1 下一版 | 静止目标报警 | `td_project/p1_v2_20260923/camera_to_dsi_display.bit`；SHA-256 `B07071ABDB1C6764422B0726341977E1992023FA80552AB8F09EA70D5A4C6E47`；Questa 12/12；TD 6.2.178840 setup +5 ps、hold +20 ps、STA coverage 96.13%；未完成上板 |

@@ -1,0 +1,2 @@
+FATAL: C:\Users\Administrator\Desktop\FPGA-anlogic-2026-1\fpga\p2_lower_resource\sim\tb_awb_gain_equivalence.v:35: AWB valid/latency mismatch cycle=2527 old=1 new=0 model=0
+       Time: 25266000  Scope: tb_awb_gain_equivalence

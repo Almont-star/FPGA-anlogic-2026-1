@@ -36,8 +36,16 @@
 
 ## 交付边界与禁止事项
 
+### 2026-10-02 本轮资源优化的显式补充
+
+- 起点是用户已提交的 `b247fcf`，开始时 `wangyao` 干净；本轮使用独立分支 `opt/p2_lower_resource_20261002`，不自动提交/推送。
+- 首要目标是保留已有实时视频/风格/M3填充/增强/复用接口，减少资源，为后续功能留空间；不新增外设/AI，不恢复报警。
+- 用户明确指定代码严格放 `fpga/p2_lower_resource`，bit放 `release/p2_lower_resource`；本轮优化版唯一正式入口为其中 `td_project/camera_to_dsi_display.al`，顶层仍为 `design_top_wrapper`。旧xt_vision/P0及原有文件保持对照，不再引用旧可变自定义源进行本轮构建。
+- 本轮允许按指定release路径归档**待上板候选**，这是对下列旧路径禁令的明确例外，不是板验签核。未经另行明确授权不操作板卡/下载器、不写SRAM/Flash、不推送任何分支。
+- 每项实际仿真，最终真实TD综合/布局/布线/时序/bitgen；报告布线后资源、源哈希、bit SHA-256及所有待板验结论。首版资源优化证据见11号记录，当前风格修复版见 `12_stylefix_lower_resource_validation.md`。
+
 - `fpga/p0_baseline` 为只读稳定基线：不改源、不作后续开发位置、不做 Flash 固化。
-- 未签核 bit 不得放入 `release/`；本轮仅允许 JTAG `PROGRAM_SRAM` 验证。
+- 默认未签核bit不进入release；仅2026-10-02用户指定的 `release/p2_lower_resource` 允许候选归档且必须标注待验。本轮代理不进行JTAG操作，未来板验须用户明确授权，禁止Flash。
 - 不得编造引脚、寄存器、IP、摄像头/外设型号或时序；不确定项写 `TODO(阶段X)`。
 - 官方 MIPI D-PHY、DDR、PLL、HDMI TX 和 P0 视频约束不得随自定义功能改动。
 

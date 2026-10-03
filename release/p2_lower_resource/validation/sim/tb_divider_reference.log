@@ -1,0 +1,2 @@
+tb_divider_reference PASS requests=870 latency_registers=50 cycle_offset=49
+C:\Users\Administrator\Desktop\FPGA-anlogic-2026-1\fpga\p2_lower_resource\sim\tb_divider_reference.v:48: $finish called at 10750000 (1ps)

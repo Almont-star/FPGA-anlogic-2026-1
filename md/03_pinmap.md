@@ -2,6 +2,8 @@
 
 本文件记录约束来源和 FPGA 管脚编号。用户提供的正反面照片显示实物丝印 `HX1P35A V1.0`，外观与官方开发板手册第 4 页图 2-1 相符。手册中对应的按键、LED、蜂鸣器、摄像头和 HDMI 引脚表与工程约束相符；照片本身不能显示内部走线，不能保证零电气风险。
 
+2026-10-02：优化版使用 `fpga/p2_lower_resource/user_source/constraints_source/pin.adc` 独立副本，与已提交风格版字节相同；当前r2与基线的73项IO（含SW1/SW4）名称/方向/位置/标准等全部一致，SDC亦不变，未增改引脚。审计/当前bit见 `12_stylefix_lower_resource_validation.md`。以下“本轮新增SW1/SW4”仅指2026-10-01历史阶段，机械方向/真实电气签核仍待实物。
+
 | 类别 | 已确认来源 | 使用原则 |
 |---|---|---|
 | P0 视频、系统时钟、复位 | `fpga/p0_baseline/user_source/constraints_source/pin.adc` | 沿用 P0；`I_rst_n` 为 **R10** |

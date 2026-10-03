@@ -1,6 +1,26 @@
 # 05 Progress — 当前状态
 
-## 当前里程碑（2026-10-01）：风格化/增强待上板候选
+## 当前里程碑（2026-10-02）：S2～S5风格修复＋资源再优化待上板候选
+
+- 用户反馈旧候选S2几乎全黑、S3/S4不可辨认、S5仅少量亮区。定位为固定128阈值和按0～255均匀分档不适合实机室内低动态范围；当前S2/S5阈值72，S3展开通道0～127，S4展开亮度0～127并在高端饱和。
+- 目标统计每拍四次串行计数/边界更新改为一次popcount和最左/最右比较；冻结旧实现随机80帧、2,825次逐拍对照完全一致。
+- 最终Icarus **24/24 PASS**；实际TD `lower_20261002_r2_stylefix` 完成综合、布局、布线和bitgen。最终Slice **14151（66.70%）**、LUT6 **12664**、FF11563、ERAM33、DSP8；相对上一优化版再少58 Slice和144 LUT6。
+- 最终setup **+195ps**、hold **+20ps**、TNS0、0违例，STA95.57%，73项IO相同、约束未放宽、原警告保留。
+- 当前待验bit：`release/p2_lower_resource/p2_lower_resource_20261002_stylefix.bit`；SHA-256 `6B1261DE80D2ABD0BA7859435B9EDF553882F6BE4757531C81DE05F7D02626D5`。没有操作板卡/Flash，四种修复后的画面仍待真实上板。
+
+## 上一里程碑（2026-10-02）：首版资源优化候选
+
+- 用户已提交完整功能到 `b247fcf2b0827b21f378d76c95d258281d9c1aa9`，起点wangyao干净；本轮独立分支 `opt/p2_lower_resource_20261002`，未自动提交/推送。
+- 全部优化代码/依赖在 `fpga/p2_lower_resource`，唯一TD入口为其中 `td_project/camera_to_dsi_display.al`，顶层design_top_wrapper；旧P0/xt_vision/RTL/仿真/脚本/约束/检查点473项保护文件未变。
+- 原视频、K1/M3、K2六风格、SW1四键复用、SW4增强、统计/CDC/OSD保持，报警继续撤防；只优化HDMI精确映射、AWB精确饱和除法和512×96行缓冲。
+- 分项对照通过后最终Icarus **23/23 PASS**；divider为原厂门级/公开原语，RAM为明确行为替身，wrapper理想输入/厂商黑盒，不是板级视频链路证明。
+- 实际TD `lower_20261002_r1` 综合/布局/布线/bitgen成功。布线后 **Slice14209/21216（66.97%，省2653）**、LUT6 12808、FF11560、ERAM33（省7）、DSP8（省1）。名义剩余Slice7007、ERAM75、DSP32。
+- 最终setup **+110ps**、hold **+20ps**、TNS0、0违例、STA **95.60%**。约束没放宽，73项IO相同，215项构建源哈希一致；原I2C/DDR/混用clock-data告警仍在，非完整时序签核。
+- 待验bit：`release/p2_lower_resource/p2_lower_resource_20261002.bit`；SHA-256 `3CE02A82A1A4841854B1B02DBAFDEE0AED8619878A9086C13944C8F959367DFD`。release路径是用户指定的候选归档，不是板验通过。
+- 未操作板卡/下载器、未写SRAM/Flash。新bit画面、AWB、字体/行首行尾、开关方向和5/30分钟稳定性全部待实物验收。证据见 `11_lower_resource_validation.md`，操作沿用P2教程。
+- 下一步由用户先提交本轮工作区，再在本轮代码入口添加功能并逐项仿真/TD评估；本轮不恢复安防，不自动执行板验。既有像素吞吐/流水延迟不变，不宣称实测FPS提升。
+
+## 上一里程碑（2026-10-01）：风格化/增强待上板候选（历史记录）
 
 - 用户指定沿用独立分支 `wangyao`，起点 `fb3279864e116e03bdab284d085b3e152f7aaff2`；工作树未提交/未推送，P0 `.al` 原哈希和既有修改保持，旧文档的既有删除未撤销。
 - 真实 `design_top_wrapper → isp_top → xt_video_pipeline_96` 已接入 M3 灰度＋红色像素绿色填充；K2 六档风格循环；SW1 四键统一显示/备用事件路由；SW4逐RGB通道饱和对比度增强。不新增外设/AI，不恢复报警。
@@ -39,7 +59,7 @@
 - 模式故障修复候选：`video_mode_mux_96` 原先要求 `I_tuser && I_tvalid` 才更新模式；AWB 输出的帧首脉冲可能与首个有效像素错开。新增分离帧首/像素的定向测试先复现失败，改为 `I_tuser` 更新后全量 Questa 12/12 通过、vlog 0 errors/0 warnings。正式 TD 6.2.178840 重跑完成：setup +3 ps、hold +20 ps、TNS 0、0 FEP，STA coverage 96.12%，slices 16622/21216（78.35%）。新 bit 在 `fpga/xt_vision/td_project/p1_modefix_20260923/camera_to_dsi_display.bit`，SHA-256 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`；尚未上板。用户亲自操作板级，本任务不写 FPGA 或 Flash。
 - 新版正式工程 TD 6.2.178840 已完成综合、布局、路由和 bitgen：setup WNS +5 ps、TNS 0、0 FEP；hold WNS +20 ps、TNS 0、0 FEP；STA coverage 96.13%。新版 bit SHA-256 为 `B07071ABDB1C6764422B0726341977E1992023FA80552AB8F09EA70D5A4C6E47`，保存在 `fpga/xt_vision/td_project/p1_v2_20260923/`。板级操作由用户亲自执行，本轮不向 FPGA 或 Flash 写入。
 
-## 本轮待办（2026-10-01）
+## 上一风格版待办（2026-10-01历史；当前新bit按11/09记录验收）
 
 1. 用户按当前候选路径与SHA-256自行核对下载文件/器件；保存下载日志，不选择Flash。本轮代理不操作板卡。
 2. 按 `09_board_acceptance.md` 当前章节核实SW1/SW4机械方向、K1四档、K2六档、SW1=0四键无显示动作及长按换组不重复触发；记录状态行M/S/E/B和逐档图像。
@@ -53,7 +73,7 @@
 3. 在**新分支**逐个恢复 KEY2/3/4 与布防、阈值、清计数，先核查物理按键/管脚和单键仿真，再做报警、LED、蜂鸣器板验；不破坏本次 K1-only 检查点。
 4. 复核正式顶层连接、时钟/DDR 约束与 +6 ps 的 setup 余量，完成 30 分钟稳定性、误报测试和完整验收后，才能考虑 `release/` 产物与最终交付。
 
-## 当前已知问题与验证边界
+## 上一风格版验证边界（2026-10-01历史；当前结果见11记录）
 
 - 本机没有历史Questa有效环境；旧ModelSim许可证失败。本次用便携Icarus14实际回归18/18，未全局安装或修改PATH。Questa入口仅准备17个app/ref测试，未宣称执行通过。
 - 正式wrapper测试用理想时钟/注入AWB流并将缺失厂商块黑盒化，已包含完整1280×720帧和真实CDC连接；未证明相机PHY、DDR带宽、HDMI信号或端到端延迟。

@@ -1,17 +1,33 @@
 # 07 Test Plan — 验证真源
 
-> 当前版本为2026-10-01 `wangyao` 风格化/增强候选。实际执行Icarus18/18；历史Questa12/12仅对应旧源码，本机Questa未执行。正式wrapper理想输入测试不等于厂商PHY/DDR/HDMI链路仿真。原始日志、TD报告及bit身份见 `10_stylization_validation.md`。
+> 当前是2026-10-02 `opt/p2_lower_resource_20261002`，测试入口 `fpga/p2_lower_resource/sim/run_iverilog.ps1`，实际Icarus **24/24 PASS**。资源/哈希/完整证据见 `12_stylefix_lower_resource_validation.md`。当前未执行Questa；RAM为行为替身、wrapper为理想输入/厂商黑盒，不等于物理视频链路验证。
+
+## 当前实际执行（2026-10-02）
+
+| 新增测试/阶段 | 实际结果 |
+|---|---|
+| HDMI精确缩放 | 两帧720p、四DEBUG_MODE、十个数字/计数回绕/32项查表逐拍新旧一致 |
+| 原divider特征 | 原门级870请求与数学商一致，50级/49周期偏移 |
+| AWB gain | 2346有效结果与原门级/数学模型一致，饱和/连续/空拍/在途复位 |
+| AWB整链 | 新旧AWB四帧1280×6、四lane、7728有效拍/增益更新一致；RAM行为替身 |
+| 行缓冲缩深 | 两帧1280×720共460800拍、1920宽三小帧17280拍，与2048深参考一致；RAM行为替身 |
+| 低动态风格 | 0～255穷举＋32/64/80/96定向场景，验证S2/S5可分区、S3不中间调全黑、S4跨多个色档 |
+| 目标统计等价 | 冻结旧实现，80帧、2,825次检查，随机mask/SOF空拍/valid气泡/ROI边界逐拍一致 |
+| 最终冻结源回归 | 全部 **24/24**；日志/编译警告在 `release/p2_lower_resource/validation/sim/` |
+| 实际TD | 综合/布局/布线/bitgen完成，最终setup+195ps、hold+20ps、TNS0、0违例、STA95.57%，原告警未关闭 |
+
+开发中复位语义失败已按厂商门级追踪修正；ERAM加密/空模型的全X被严格断言拒绝后改用明确行为替身，没有放宽已知像素断言。新bit的实物画面/稳定性全部待验。
 
 | 项目 | 对应 testbench | 预期 |
 |---|---|---|
 | 灰度转换 | `tb_gray_96.v` | 四个 RGB 像素独立得到预期灰度 |
 | 模式多路选择/M3 | `tb_video_mode_mux_96.v` | M0/M1/M2/M3帧首提交，M3灰度＋红色mask绿色填充，固定延迟 |
 | 红色掩码 | `tb_red_mask.v` | 三档阈值分别命中/不命中 |
-| 目标统计 | `tb_target_stats_96.v` | 全局/ROI数与边界、最终行发布；红帧后独立空SOF＋黑帧不保留旧计数/行号 |
+| 目标统计 | `tb_target_stats_96.v`、`tb_target_stats_equivalence.v` | 全局/ROI数与边界、最终行发布；空SOF复位；新旧随机逐拍等价 |
 | 按键/模式 | `tb_key_control.v`、`tb_mode_control.v` | 消抖单脉冲、K1四档清S、K2六档回M0、帧首、K1优先，K3/K4不动作/不布防 |
 | 按键组 | `tb_key_bank_router.v` | 四键互斥路由到显示/备用组，复位清脉冲 |
 | 拨码 | `tb_switch_control.v` | 两级同步、稳定过滤，抖动不错误切换，两个开关独立 |
-| 六档风格 | `tb_style_map_96.v` | 8个输入选择码×256组×4lane，灰度/阈值/海报边界/调色板/双色/非法码原彩兜底 |
+| 六档风格 | `tb_style_map_96.v` | 8个输入选择码×256组×4lane；另覆盖实机低动态输入，防止剪影/双色全暗、海报压黑、伪彩挤档 |
 | 对比度增强 | `tb_contrast_enhance_96.v` | 全256通道值×12通道，饱和不回绕、SOF空拍、帧中请求保持、旁路及标志同延迟 |
 | 运动/报警 | `tb_motion_intrusion.v`、`tb_alert_control.v` | 独立模块仍验证 ROI 红像素连续 3 帧报警、离开/撤防解除与计数；当前顶层不布防 |
 | 流集成 | `tb_xt_video_pipeline_96.v`、`tb_display_stream_96.v` | 三层处理流scoreboard、紧邻SOF/气泡/帧中请求、增强前掩码与增强后底图对齐 |
@@ -20,7 +36,7 @@
 | 可复用集成边界 | `tb_vision_app_top.v` | K1/K2/SW1/SW4、处理流、77位CDC快照，持续撤防 |
 | 正式wrapper调用链 | `tb_design_top_wrapper_controls.v` | 实际wrapper＋isp_top＋app＋96转128；理想时钟/AWB注入，K1四档/K2六档/备用四键/长按换组/SW4、完整1280×720帧及真实CDC；厂商块黑盒 |
 
-## 本轮实际执行（2026-10-01）
+## 上一风格版实际执行（2026-10-01历史）
 
 | 阶段 | 实际结果 | 日志（相对仓库根） |
 |---|---|---|
@@ -39,12 +55,12 @@ TD6.2.178840正式r3完成，setup +2 ps、hold +20 ps、TNS0、0违例，STA96.
 ## TD 与上板顺序
 
 1. 自定义模块编译与仿真。
-2. xt_vision 综合。
+2. 当前本轮p2_lower_resource唯一工程综合；旧xt_vision只读对照。
 3. 布局布线、时序报告正裕量。
 4. 本轮代理不操作板卡；用户亲自核对板卡/器件/bit哈希后，如要板验只用JTAG `PROGRAM_SRAM`；禁止Flash。
 5. 用户按 `md/09_board_acceptance.md` 当前风格化章节验收；如链路异常再用历史P0作对照。旧候选不能验证新功能，全部当前逐档画面与5/30分钟运行待用户证据。
 
-未完成签核的产物不得放入 `release/`。
+默认未签核产物不放release；2026-10-02用户明确指定 `release/p2_lower_resource` 归档待验候选是路径例外，不代表板验签核。本轮代理不操作板卡。
 
 ## 历史执行记录（不适用于新bit）
 

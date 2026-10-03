@@ -13,6 +13,11 @@ fpga/sim/transcript
 transcript
 td_*.log
 
+# Resource-optimized candidate: keep reproducible project and archived reports,
+# not temporary TD implementations or simulator executables.
+fpga/p2_lower_resource/td_project/*/
+fpga/p2_lower_resource/sim/work/
+
 # Editor and temporary files.
 *.tmp
 *.bak

@@ -1,0 +1,4 @@
+RAM case PASS width=1920 height=12 frames=3 valid_beats=17280 wraps=36 overlap=15516
+RAM case PASS width=1280 height=720 frames=2 valid_beats=460800 wraps=1440 overlap=390240
+tb_signal_delay_equivalence PASS behavioral_ERAM_model 2048_to_512 two_geometries
+C:\Users\Administrator\Desktop\FPGA-anlogic-2026-1\fpga\p2_lower_resource\sim\tb_signal_delay_equivalence.v:78: $finish called at 6058570000 (1ps)

@@ -1,0 +1,2 @@
+tb_awb_gain_equivalence PASS compared=2346 saturated=1120 unsaturated=1226 continuous/bubbles/reset latency=50
+C:\Users\Administrator\Desktop\FPGA-anlogic-2026-1\fpga\p2_lower_resource\sim\tb_awb_gain_equivalence.v:81: $finish called at 28010000 (1ps)

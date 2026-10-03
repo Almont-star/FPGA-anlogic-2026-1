@@ -1,5 +1,22 @@
 # 06 Changelog — 变更记录
 
+## 2026-10-02 — S2～S5低动态范围修复与目标统计等价优化
+
+- 根据实机反馈把S2/S5亮度阈值128改为72；S3将通道0～127展开到四档、128以上饱和；S4将亮度0～127展开到完整八色色带、128以上封顶。K2顺序、帧首提交、SW1/SW4和其余功能不变。
+- `target_stats_96` 的四像素串行累加/边界比较改为popcount与拍内最左/最右命中；新增冻结参考，80帧2,825次逐拍对照一致。
+- 新增低动态范围断言并同步正式wrapper/流scoreboard期望；最终Icarus **24/24 PASS**。
+- TD `lower_20261002_r2_stylefix` 完成到bitgen：Slice14151（66.70%）、LUT6 12664、FF11563、ERAM33、DSP8；setup+195ps、hold+20ps、TNS0、0违例、STA95.57%。相对r1少58 Slice/144 LUT6。
+- 新候选bit SHA-256 `6B1261DE80D2ABD0BA7859435B9EDF553882F6BE4757531C81DE05F7D02626D5`；旧候选和报告复制到release历史目录。未操作板卡/Flash/推送，画面效果待上板。
+
+## 2026-10-02 — p2_lower_resource：精确等价资源优化
+
+- 从干净b247fcf建独立分支 `opt/p2_lower_resource_20261002`，全部代码/依赖在 `fpga/p2_lower_resource`，唯一TD入口在其td_project，顶层不变。旧源/工程/检查点473项未变。
+- HDMI通用字体缩放除法改精确小查表/位运算，Logo乘160改移位加法；实际AWB新增20步饱和Q16 gain流水，每拍请求/50级对齐/厂商输出级复位语义保持；缓冲2048×96改512×96、计数窄化，同一官方ERAM模式。
+- 原18项＋新增5项最终Icarus23/23；新旧mixer、gain、AWB、缓冲对照通过。原厂divider公开原语实际执行，ERAM加密不可执行，严格已知像素检查后改用明确行为替身，不能当真实硬件验证。
+- 实际TD综合/布局/布线/bitgen：最终Slice14209（66.97%，省2653）、LUT6 12808（省2152）、FF11560（省2718）、ERAM33（省7）、DSP8（省1）；setup+110ps/hold+20ps/TNS0/0违例、STA95.60%，约束和73项IO不变，原警告保留。
+- 用户指定的 `release/p2_lower_resource` 归档待验bit，SHA-256 `3CE02A82A1A4841854B1B02DBAFDEE0AED8619878A9086C13944C8F959367DFD`；215项构建源哈希、23项日志、资源/完整时序和告警留档。
+- 新增工程README、归档脚本和11号记录，同步需求/架构/接口/管脚/决策/进度/测试/验收/风险。功能与流水延迟保持，无外设/AI/报警恢复，无板卡操作/写SRAM或Flash/自动提交/推送；全部新bit画面与长期运行待验。
+
 ## 2026-10-01 — wangyao：M3填充、六档风格、SW1复用、SW4增强
 
 - 新增 `red_highlight_96`、`style_map_96`、`switch_control`、`key_bank_router`、`contrast_enhance_96`；实际wrapper、ISP和可复用app边界全部接好新接口；正式.al只追加五项文件，原有用户本地路径/属性字节不变。

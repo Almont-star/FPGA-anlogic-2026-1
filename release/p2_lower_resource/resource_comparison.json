@@ -1,0 +1,113 @@
+{
+  "date": "2026-10-02T23:09:42.279637+08:00",
+  "branch": "opt/p2_lower_resource_20261002",
+  "base_commit": "b247fcf2b0827b21f378d76c95d258281d9c1aa9",
+  "td_version": "6.2.178840",
+  "top": "design_top_wrapper",
+  "device": "PH1P35MDG324",
+  "speed": -3,
+  "build_tag": "lower_20261002_r2_stylefix",
+  "bit": "release/p2_lower_resource/p2_lower_resource_20261002_stylefix.bit",
+  "bit_bytes": 1789539,
+  "bit_sha256": "6B1261DE80D2ABD0BA7859435B9EDF553882F6BE4757531C81DE05F7D02626D5",
+  "board_validated": false,
+  "sim_passed": 24,
+  "source_manifest_files": 215,
+  "before": {
+    "Slice": {
+      "used": 16862,
+      "capacity": 21216,
+      "percent": 79.48
+    },
+    "LUT6": {
+      "used": 14960,
+      "capacity": 21216,
+      "percent": 70.51
+    },
+    "FF": {
+      "used": 14278,
+      "capacity": 42432,
+      "percent": 33.65
+    },
+    "ERAM": {
+      "used": 40,
+      "capacity": 108,
+      "percent": 37.04
+    },
+    "DSP": {
+      "used": 9,
+      "capacity": 40,
+      "percent": 22.5
+    }
+  },
+  "after": {
+    "Slice": {
+      "used": 14151,
+      "capacity": 21216,
+      "percent": 66.7
+    },
+    "LUT6": {
+      "used": 12664,
+      "capacity": 21216,
+      "percent": 59.69
+    },
+    "FF": {
+      "used": 11563,
+      "capacity": 42432,
+      "percent": 27.25
+    },
+    "ERAM": {
+      "used": 33,
+      "capacity": 108,
+      "percent": 30.56
+    },
+    "DSP": {
+      "used": 8,
+      "capacity": 40,
+      "percent": 20.0
+    }
+  },
+  "savings": {
+    "Slice": {
+      "count": 2711,
+      "relative_percent": 16.08,
+      "remaining": 7065
+    },
+    "LUT6": {
+      "count": 2296,
+      "relative_percent": 15.35,
+      "remaining": 8552
+    },
+    "FF": {
+      "count": 2715,
+      "relative_percent": 19.02,
+      "remaining": 30869
+    },
+    "ERAM": {
+      "count": 7,
+      "relative_percent": 17.5,
+      "remaining": 75
+    },
+    "DSP": {
+      "count": 1,
+      "relative_percent": 11.11,
+      "remaining": 32
+    }
+  },
+  "timing": {
+    "setup_wns_ns": 0.195,
+    "hold_wns_ns": 0.02,
+    "setup_tns_ns": 0.0,
+    "hold_tns_ns": 0.0,
+    "violating_endpoints": [
+      0,
+      0
+    ],
+    "sta_coverage_percent": 95.57
+  },
+  "io_assignment_rows": 73,
+  "io_identical": true,
+  "clock_constraints_relaxed": false,
+  "ram_simulation": "restricted synchronous-read behavioral stand-in; NOT vendor encrypted ERAM model",
+  "wrapper_simulation": "ideal clocks, ISP injection, vendor black boxes; NOT board/video-link validation"
+}

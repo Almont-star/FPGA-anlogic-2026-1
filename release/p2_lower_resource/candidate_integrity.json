@@ -1,0 +1,16 @@
+{
+  "protected_baseline_files": 473,
+  "protected_files_changed": [],
+  "compiled_source_hashes_verified": 215,
+  "simulation_source_hashes_verified": 31,
+  "formal_sources_inside_candidate": 72,
+  "pin_adc_identical": true,
+  "sdc_identical": true,
+  "base_commit": "b247fcf2b0827b21f378d76c95d258281d9c1aa9",
+  "branch": "opt/p2_lower_resource_20261002",
+  "bit_and_td_output_identical": true,
+  "git_commit_created": false,
+  "git_push_performed": false,
+  "hardware_programming_performed": false,
+  "ram_model_is_vendor_silicon_model": false
+}

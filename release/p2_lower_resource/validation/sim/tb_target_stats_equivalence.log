@@ -1,0 +1,2 @@
+tb_target_stats_equivalence PASS checks=2825 frames=80
+C:\Users\Administrator\Desktop\FPGA-anlogic-2026-1\fpga\p2_lower_resource\sim\tb_target_stats_equivalence.v:34: $finish called at 28256000 (1ps)

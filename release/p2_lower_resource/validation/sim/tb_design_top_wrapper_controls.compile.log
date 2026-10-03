@@ -1,0 +1,1 @@
+C:\Users\Administrator\Desktop\FPGA-anlogic-2026-1\fpga\p2_lower_resource\sim\..\user_source\hdl_source\design_top_wrapper.v:623: warning: Instantiating module isp_top with dangling input port 7 (I_tdest) floating.
