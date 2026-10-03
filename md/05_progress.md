@@ -7,6 +7,12 @@
 - Questa Starter 2024.3 全量仿真 12/12 通过；TD 6.2.178840 完成综合、布局、布线和 bitgen，setup WNS +6 ps、hold WNS +20 ps，TNS 0、0 违例端点，STA coverage 96.12%。
 - 该结论仅为基础功能的短时验证，不是赛题完整验收或 `release/` 发布。仍缺 BitWriter 成功日志、逐次模式状态记录、5/30 分钟运行与误报测试；原工程时钟/DDR 约束警告及很小的时序余量尚待复核。使用说明见 `docs/P1_BASIC_USER_GUIDE.md`。
 
+## 2026-10-03 亮度诊断（独立候选，未上板）
+
+- 用户在相同照明条件下比较 P0 与 K1-only，报告两者都相似地偏暗，并明确现场人眼观感已很亮。这降低了新增 K1 模式处理作为唯一原因的可能性；不能把环境照度不足作为已证实原因。
+- 代码审查显示两版共用 720p60 摄像头初始化和 AWB 主链路，RAW10 取高 8 位，未发现显式伽马/暗部显示曲线。P1 `ae_set` 默认曝光 3000 与 P0 的 1990 不一致，但两版初始化寄存器相同，当前不能把此差异直接判为上电偏暗的原因。
+- 在 `codex/brightness-diagnostic` 独立分支增加仅作用于 HDMI 的左右对照：左半原样，右半近似 sRGB 曲线，中央白线；目标统计输入不变。Questa Starter 2024.3 全量 13/13 通过，编译 0 errors/0 warnings；TD 6.2.178840 完成综合、布局、布线与 bitgen。最终 setup WNS +40 ps、hold WNS +20 ps，TNS 0、0 违例端点，STA coverage 96.13%。候选 `fpga/xt_vision/board_checkpoints/20261003_brightness_compare/xt_brightness_compare_20261003.bit` SHA-256 `3B5B5430AA69966B1732F8D99F6C5981B40A042B13EEC0AB5F4050E3ABC39294`；**尚未上板，不替代 2026-09-30 成功检查点**。下一步由用户仅用 JTAG `PROGRAM_SRAM` 在 M0 同帧观察两半的细节、噪声和偏色，见该检查点 README。
+
 ## 已完成
 
 - P0：PH1P35MDG324 + SC500CS + HDMI 已完成一次 JTAG `PROGRAM_SRAM` 真实画面验证；此结论仅表示基础链路短时通过，不代表长期稳定性签核。

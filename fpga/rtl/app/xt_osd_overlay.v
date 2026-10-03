@@ -2,11 +2,29 @@
 // Module: xt_osd_overlay; HDMI-domain ROI/target/status overlay.
 // Clock/reset: HDMI pixel I_clk, synchronous active-low I_rst_n. Input metadata is a stable HDMI snapshot.
 // Timing: one-pixel registered video path; status lives clear of the mixer logo.
-module xt_osd_overlay #(parameter[11:0]ROI_X0=`XT_ROI_X0,ROI_X1=`XT_ROI_X1,ROI_Y0=`XT_ROI_Y0,ROI_Y1=`XT_ROI_Y1)(
+module xt_osd_overlay #(parameter[11:0]ROI_X0=`XT_ROI_X0,ROI_X1=`XT_ROI_X1,ROI_Y0=`XT_ROI_Y0,ROI_Y1=`XT_ROI_Y1,
+ parameter BRIGHTNESS_COMPARE=1'b0,parameter[11:0]BRIGHT_SPLIT_X=12'd640)(
  input wire I_clk,I_rst_n,I_video_vsync,I_video_hsync,I_video_de,input wire[23:0]I_video_data,
  input wire[1:0]I_mode,I_preset,input wire I_armed,I_detected,I_motion,I_alarm,input wire[15:0]I_alarm_count,
  input wire[11:0]I_min_x,I_max_x,I_min_y,I_max_y,output wire O_video_vsync,O_video_hsync,O_video_de,output wire[23:0]O_video_data);
- reg S_vs,S_hs,S_de,S_vs_d,S_de_d;reg[23:0]S_data;reg[11:0]S_x,S_y,S_min_x,S_max_x,S_min_y,S_max_y;reg[1:0]S_mode,S_preset;reg S_armed,S_detected,S_motion,S_alarm;reg[15:0]S_count;reg[4:0]S_char;
+ reg S_vs,S_hs,S_de,S_vs_d,S_de_d;reg[23:0]S_data,S_bright;reg[11:0]S_x,S_y,S_min_x,S_max_x,S_min_y,S_max_y;reg[1:0]S_mode,S_preset;reg S_armed,S_detected,S_motion,S_alarm;reg[15:0]S_count;reg[4:0]S_char;
+ // Diagnostic display curve only. Target detection remains on the unmodified ISP stream.
+ function[7:0]F_srgb8;input[7:0]x;reg[7:0]base,step;reg[11:0]fraction;begin
+  case(x[7:4])
+   4'd0:begin base=0;step=71;end 4'd1:begin base=71;step=28;end
+   4'd2:begin base=99;step=21;end 4'd3:begin base=120;step=17;end
+   4'd4:begin base=137;step=15;end 4'd5:begin base=152;step=13;end
+   4'd6:begin base=165;step=12;end 4'd7:begin base=177;step=11;end
+   4'd8:begin base=188;step=10;end 4'd9:begin base=198;step=10;end
+   4'd10:begin base=208;step=8;end 4'd11:begin base=216;step=9;end
+   4'd12:begin base=225;step=8;end 4'd13:begin base=233;step=8;end
+   4'd14:begin base=241;step=7;end default:begin base=248;step=7;end
+  endcase
+  fraction=step*x[3:0]+12'd8;
+  F_srgb8=base+fraction[11:4];
+ end endfunction
+ wire[23:0]S_camera_data=(BRIGHTNESS_COMPARE&&(S_x>=BRIGHT_SPLIT_X))?S_bright:S_data;
+ wire S_compare_split=BRIGHTNESS_COMPARE&&(S_x==BRIGHT_SPLIT_X);
  wire S_roi=((S_x>=ROI_X0)&&(S_x<=ROI_X1)&&((S_y==ROI_Y0)||(S_y==ROI_Y1)))||((S_y>=ROI_Y0)&&(S_y<=ROI_Y1)&&((S_x==ROI_X0)||(S_x==ROI_X1)));
  wire S_box=S_detected&&(((S_x>=S_min_x)&&(S_x<=S_max_x)&&((S_y==S_min_y)||(S_y==S_max_y)))||((S_y>=S_min_y)&&(S_y<=S_max_y)&&((S_x==S_min_x)||(S_x==S_max_x))));
  wire S_status=(S_x>=12'd800)&&(S_x<12'd984)&&(S_y>=12'd16)&&(S_y<12'd24);
@@ -46,8 +64,9 @@ module xt_osd_overlay #(parameter[11:0]ROI_X0=`XT_ROI_X0,ROI_X1=`XT_ROI_X1,ROI_Y
  default:F_glyph=0;endcase end endfunction
  wire[7:0]S_glyph=F_glyph(S_char,S_y[2:0]);
  wire S_text=S_status&&S_glyph[7-S_status_x[2:0]];
- always@(posedge I_clk)begin if(!I_rst_n)begin S_vs<=0;S_hs<=0;S_de<=0;S_vs_d<=0;S_data<=0;S_x<=0;S_y<=0;S_mode<=0;S_preset<=0;S_armed<=0;S_detected<=0;S_motion<=0;S_alarm<=0;S_count<=0;S_min_x<=0;S_max_x<=0;S_min_y<=0;S_max_y<=0;end else begin
+ always@(posedge I_clk)begin if(!I_rst_n)begin S_vs<=0;S_hs<=0;S_de<=0;S_vs_d<=0;S_data<=0;S_bright<=0;S_x<=0;S_y<=0;S_mode<=0;S_preset<=0;S_armed<=0;S_detected<=0;S_motion<=0;S_alarm<=0;S_count<=0;S_min_x<=0;S_max_x<=0;S_min_y<=0;S_max_y<=0;end else begin
   S_vs<=I_video_vsync;S_hs<=I_video_hsync;S_de<=I_video_de;S_data<=I_video_data;S_vs_d<=S_vs;S_de_d<=S_de;
+  if(BRIGHTNESS_COMPARE)S_bright<={F_srgb8(I_video_data[23:16]),F_srgb8(I_video_data[15:8]),F_srgb8(I_video_data[7:0])};
   if(S_vs&&!S_vs_d)begin S_x<=0;S_y<=0;S_mode<=I_mode;S_preset<=I_preset;S_armed<=I_armed;S_detected<=I_detected;S_motion<=I_motion;S_alarm<=I_alarm;S_count<=I_alarm_count;S_min_x<=I_min_x;S_max_x<=I_max_x;S_min_y<=I_min_y;S_max_y<=I_max_y;end else if(S_de&&!S_de_d)begin S_x<=1;S_y<=S_y+1'b1;end else if(S_de)S_x<=S_x+1'b1;end end
- assign O_video_vsync=S_vs;assign O_video_hsync=S_hs;assign O_video_de=S_de;assign O_video_data=!S_de?0:S_text?24'hfff200:S_box?(S_alarm?24'hff2020:24'h20ff20):S_roi?24'h00ffff:S_data;
+ assign O_video_vsync=S_vs;assign O_video_hsync=S_hs;assign O_video_de=S_de;assign O_video_data=!S_de?0:S_text?24'hfff200:S_box?(S_alarm?24'hff2020:24'h20ff20):S_roi?24'h00ffff:S_compare_split?24'hffffff:S_camera_data;
 endmodule

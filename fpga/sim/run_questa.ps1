@@ -31,7 +31,7 @@ try {
     $tests = @(
         'tb_alert_control', 'tb_gray_96', 'tb_red_mask', 'tb_video_mode_mux_96',
         'tb_target_stats_96', 'tb_key_control', 'tb_mode_control', 'tb_motion_intrusion',
-        'tb_frame_metadata_cdc', 'tb_xt_osd_overlay', 'tb_xt_video_pipeline_96',
+        'tb_frame_metadata_cdc', 'tb_xt_osd_overlay', 'tb_brightness_compare', 'tb_xt_video_pipeline_96',
         'tb_vision_app_top'
     )
     foreach ($test in $tests) {

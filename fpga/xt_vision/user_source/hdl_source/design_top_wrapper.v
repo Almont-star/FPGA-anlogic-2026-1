@@ -833,7 +833,7 @@ end
         .O_dst_valid(S_meta_valid), .O_dst_payload(S_meta_hdmi)
     );
 
-    xt_osd_overlay u_xt_osd_overlay(
+    xt_osd_overlay #(.BRIGHTNESS_COMPARE(1'b1)) u_xt_osd_overlay(
         .I_clk(S_hdmi_pixel_clk), .I_rst_n(S_hdmi_rst_n),
         .I_video_vsync(S_hdmi_out_vsync), .I_video_hsync(S_hdmi_out_hsync),
         .I_video_de(S_hdmi_out_de), .I_video_data(S_hdmi_out_data),

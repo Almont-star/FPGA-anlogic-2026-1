@@ -1,5 +1,11 @@
 # 06 Changelog — 变更记录
 
+## 2026-10-03 — 亮度曲线左右对照诊断候选
+
+- 用户报告 P0 与 K1-only 在人眼已觉明亮的环境中均偏暗。独立分支 `codex/brightness-diagnostic` 在 HDMI OSD 像素末端新增左右对照：左半保持原样、右半施加近似 sRGB 曲线、中央白线；不改变摄像头曝光/增益、目标统计路径、K1 与 KEY2/3/4 逻辑。
+- 新增 `tb_brightness_compare`，Questa Starter 2024.3 全量 13/13 通过，编译 0 errors/0 warnings；TD 6.2.178840 综合、布局、布线、bitgen 完成，setup +40 ps、hold +20 ps，TNS 0、0 违例端点，STA coverage 96.13%。候选 bit SHA-256 `3B5B5430AA69966B1732F8D99F6C5981B40A042B13EEC0AB5F4050E3ABC39294`，详见 `fpga/xt_vision/board_checkpoints/20261003_brightness_compare/README.md`。
+- 此候选尚未上板，未写 FPGA SRAM 或 Flash，未替代 2026-09-30 K1-only 基础功能检查点；等待用户同帧左右板测证据后再决定是否纳入正式工程。
+
 ## 2026-09-23 — P1 模式切换板级反馈与修复候选
 
 - 用户用 18:55 的正式 P1 bit 观察到摄像头实时视频、Logo、状态行和 ROI 框正常；KEY1 使 M0/M1/M2 数字切换，但红色物体在 M1/M2 仍保持红色，灰度/边缘板级测试未通过。

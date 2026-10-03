@@ -11,6 +11,7 @@
 | 流集成 | `tb_xt_video_pipeline_96.v` | 检测元数据与处理流时序一致 |
 | CDC | `tb_frame_metadata_cdc.v` | 快照完整，无坐标/计数撕裂 |
 | OSD | `tb_xt_osd_overlay.v` | ROI/目标框/状态颜色与坐标对齐 |
+| 亮度左右对照 | `tb_brightness_compare.v` | 左半原样、中央白线、右半亮度曲线与黑白端点正确 |
 | 顶层 | `tb_vision_app_top.v` | K1 模式、视频流、CDC 快照及 KEY2/3/4 暂停后的撤防状态符合预期 |
 
 ## TD 与上板顺序
@@ -25,6 +26,7 @@
 
 ## 本轮执行记录
 
+- 2026-10-03 亮度诊断独立分支：新增 HDMI 左右对照 RTL 和 `tb_brightness_compare`，Questa Starter 2024.3 全量 13/13 通过，编译 0 errors/0 warnings。TD 完成综合、布局、布线、bitgen，setup +40 ps、hold +20 ps，TNS 0、0 违例端点，STA coverage 96.13%。候选 bit SHA-256 `3B5B5430AA69966B1732F8D99F6C5981B40A042B13EEC0AB5F4050E3ABC39294`；尚未写板。由用户按检查点 README 在 M0 固定光照下拍摄同帧左右比较；结果不能用仿真替代。
 - 2026-09-30 K1-only 源码：`mode_control` 保留 K1 模式状态机和帧首提交，KEY2/3/4 不再改变布防、计数或阈值；`tb_mode_control` 分别施加三个按键并检查无动作，`tb_vision_app_top` 检查撤防、默认阈值、K1 模式与 CDC 元数据。Questa Starter 2024.3 全量编译 0 errors/0 warnings，12/12 通过。正式 TD 重跑综合、布局、布线和 bitgen：setup +6 ps、hold +20 ps、TNS 0、0 违例端点，STA coverage 96.12%。用户板级反馈 K1 选择正确，KEY2/3/4 无反应；本次没有下载日志或逐次状态行记录。
 - 2026-09-23 用户板级反馈：18:55 的 P1 bit 实时画面和 KEY1 数字切换正常，但红色物体在 M1/M2 仍呈红色，灰度/边缘未通过。针对 AWB 帧首与有效像素错开的情形补定向测试，原 RTL 失败，修复后 Questa 全量 12/12 通过（vlog 0 errors、0 warnings）；TD 正式工程重新路由 setup +3 ps、hold +20 ps，并生成独立候选 bit。下一步由用户上板核实画面模式，当前不计为板级通过。
 - 已完成：静态检查同步复位敏感表、OSD 源码中无 `/` 或 `%`、TD 工程文件列表包含新增 RTL；Questa Starter 2024.3 全量编译 0 errors、0 warnings。
