@@ -1,0 +1,4 @@
+# Keep frozen experiment inputs and evidence byte-identical across checkouts.
+/fpga/experiments/20261006_blacklevel_tone/** -text
+/fpga/experiments/20261005_brightness_parallel/control4x/** -text
+/bitstream_archive/test_versions/blacklevel_tone_20261006/** -text

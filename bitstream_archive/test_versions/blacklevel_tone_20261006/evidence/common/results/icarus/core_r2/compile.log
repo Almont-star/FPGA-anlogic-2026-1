@@ -1,0 +1,4 @@
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module xt_raw_blacklevel_tone declared here: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\common\xt_raw_blacklevel_tone.v:2

@@ -1,0 +1,947 @@
+[
+  {
+    "Path": "04_sensor_register_readback.bit",
+    "Bytes": 1789539,
+    "SHA256": "60AC9BB6233573D3A9F14A650B4F80893D460FECB9A68F2AD117BA334893D71A"
+  },
+  {
+    "Path": "05_raw_bayer_measure.bit",
+    "Bytes": 1789539,
+    "SHA256": "A806DCC07318BD919B8E59B2C008D8C21FFAE70B024BB1700E28530282F3687A"
+  },
+  {
+    "Path": "README.md",
+    "Bytes": 4736,
+    "SHA256": "EC3F7C18388D9F02F6DB6453C693AC22929AF1C69A47DC592169C8EEC674F79C"
+  },
+  {
+    "Path": "REPORT.md",
+    "Bytes": 15745,
+    "SHA256": "401BE6233E381BA48B4C8633DF984147A5A586948C8EAA9E761DE58367FC8B86"
+  },
+  {
+    "Path": "verified_candidates.json",
+    "Bytes": 1776,
+    "SHA256": "7793AAECC1D86B6BDC411DFFE3427D7C08AE8175359103E8EAF43C7F05341C3E"
+  },
+  {
+    "Path": "validation\\golden_initialization.json",
+    "Bytes": 8363,
+    "SHA256": "4ACEA00BA6706F3696EF738BC5B61637E30AE4D074BF941B9F0DB9E6A10BB095"
+  },
+  {
+    "Path": "validation\\protected_active_manifest.json",
+    "Bytes": 108181,
+    "SHA256": "B415447481FA3F44D1010370ED2491C8DEC499E6872D8E4625D75C650527F4D5"
+  },
+  {
+    "Path": "validation\\protected_p0_manifest.json",
+    "Bytes": 45968,
+    "SHA256": "7C1509907F055ADA08251E091C9B9D30C31D9119269123A017E9BBF10E4EA3BC"
+  },
+  {
+    "Path": "validation\\bayer_measure\\camera_to_dsi_display_chk.timing",
+    "Bytes": 8161,
+    "SHA256": "8859DCA8EAC0BC1256B0C49873F7CC23B9C4F26FCA92F6CFE387F8A709CCBD0F"
+  },
+  {
+    "Path": "validation\\bayer_measure\\camera_to_dsi_display_phy.area",
+    "Bytes": 50913,
+    "SHA256": "88F96D43F5FA3E9137F2FBC68DEC8E6B3701109A81B6B2FE904468C44FE2F273"
+  },
+  {
+    "Path": "validation\\bayer_measure\\console.log",
+    "Bytes": 215263,
+    "SHA256": "C1A81B1F34DF10A7E9245A5A44CD6C951FCEA85A86FEE84947ADC64B3F8C9C9E"
+  },
+  {
+    "Path": "validation\\bayer_measure\\constraint_hashes.json",
+    "Bytes": 794,
+    "SHA256": "FA13FFE533CF2F915082723FEA63A94273A0564D449E6C42E871499D43D1E7D3"
+  },
+  {
+    "Path": "validation\\bayer_measure\\final_timing.rpt",
+    "Bytes": 4798028,
+    "SHA256": "C1E0D0C584430D4618AA8A4AA14E81C48FCB89F9ABA970B0D4258AC01A48CBF3"
+  },
+  {
+    "Path": "validation\\bayer_measure\\formal_project_hash.json",
+    "Bytes": 288,
+    "SHA256": "F7AE566D7A5587DC398CF67F365D6C68AEE9D31E9ED0C26BA02BB2569C552805"
+  },
+  {
+    "Path": "validation\\bayer_measure\\io_mapping.txt",
+    "Bytes": 2039,
+    "SHA256": "6557DC01731B6FD3E6C5883195B5A68FE9D9288650F50766759D60A537BAD3A1"
+  },
+  {
+    "Path": "validation\\bayer_measure\\README.md",
+    "Bytes": 7263,
+    "SHA256": "257F3A3EA4FEDF9A07DB6D92610CBE10FEEA525FFC6C57E6E5571213796C3F3D"
+  },
+  {
+    "Path": "validation\\bayer_measure\\route.qor",
+    "Bytes": 1313,
+    "SHA256": "DA6BEBDB5577DB6E41AFE1B0AF84E66C43F28EC1502108EA552579A67BCFBF79"
+  },
+  {
+    "Path": "validation\\bayer_measure\\source_manifest.json",
+    "Bytes": 35794,
+    "SHA256": "3D2F4BA2DD2FC30E89253F264318391479CF2A164E3FA9383717F0716A7C69EE"
+  },
+  {
+    "Path": "validation\\bayer_measure\\source_snapshot.json",
+    "Bytes": 1036,
+    "SHA256": "51794A89515580143CF5F6E121F97DF6A70B13DBB65F90AFD3C29C8352A5A610"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\run_tests.ps1",
+    "Bytes": 2284,
+    "SHA256": "E24CF92F5791829A07B90AF0E2A6010B28333F08F96300069F373F6E727475E8"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\tb_c5_mailbox.v",
+    "Bytes": 2147,
+    "SHA256": "4D6524CF3E130706668F1009B82DA213CF78C8F8A947E5CCFDD2444DA16D546A"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\tb_c5_native.v",
+    "Bytes": 3237,
+    "SHA256": "B4C3B8B99A52DA9311F9D7C32256F393D8578D75973DC85F63B616C947884E38"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\tb_c5_observer_reset.v",
+    "Bytes": 1369,
+    "SHA256": "826600E8C4FDBFFC6C67C6EA522A10DE5ABB2BC88B61E2F33CFB5C9CE5C440AA"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\tb_c5_small.v",
+    "Bytes": 1064,
+    "SHA256": "D28984A73EEAEAADEF981F7344C0909979A8D86CD87CCF7529CF318447B3C135"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\tb_c5_video.v",
+    "Bytes": 3776,
+    "SHA256": "AECE976808F8250513682F834245CA25F55DC3D6CFD53E873D5596AEAE4A1039"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\failures\\r2_early_publish\\inputs.json",
+    "Bytes": 2004,
+    "SHA256": "DA56ABD980DD2BEC31BC1CD4D10157C9FD33C891F92003BC1E4EE7CF5F7455F0"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\failures\\r2_early_publish\\tb_c5_mailbox.log",
+    "Bytes": 283,
+    "SHA256": "E88E074B6E1AF11EB0D1CBBC3180AEF090833782C1BD17024B58CA98F790AC30"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\failures\\r2_early_publish\\tb_c5_native.log",
+    "Bytes": 280,
+    "SHA256": "08B651508436DCD349459530EBE8A1DC4B4018F7739DED4012BE2A2BC708EA6C"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\failures\\r2_early_publish\\tb_c5_small.log",
+    "Bytes": 249,
+    "SHA256": "FB08D2C79B5D3B19D7447758FC0618C1102B5746885BC0213AFBECFF8B363392"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\failures\\r2_early_publish\\tb_c5_video.log",
+    "Bytes": 185,
+    "SHA256": "C92B92FECB535E34AD59DEC84DA45AB64B337E8AB61C2BB997F98E691A2A6240"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\inputs.json",
+    "Bytes": 2004,
+    "SHA256": "DA56ABD980DD2BEC31BC1CD4D10157C9FD33C891F92003BC1E4EE7CF5F7455F0"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\tb_c5_mailbox.log",
+    "Bytes": 283,
+    "SHA256": "E88E074B6E1AF11EB0D1CBBC3180AEF090833782C1BD17024B58CA98F790AC30"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\tb_c5_native.log",
+    "Bytes": 280,
+    "SHA256": "08B651508436DCD349459530EBE8A1DC4B4018F7739DED4012BE2A2BC708EA6C"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\tb_c5_small.log",
+    "Bytes": 249,
+    "SHA256": "FB08D2C79B5D3B19D7447758FC0618C1102B5746885BC0213AFBECFF8B363392"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\tb_c5_video.log",
+    "Bytes": 185,
+    "SHA256": "C92B92FECB535E34AD59DEC84DA45AB64B337E8AB61C2BB997F98E691A2A6240"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\final_r3\\inputs.json",
+    "Bytes": 2251,
+    "SHA256": "9F694A0640DAA3F3B24AF4F2114E2372B9DE11121AAABCD80097055263FC031C"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\final_r3\\tb_c5_mailbox.log",
+    "Bytes": 283,
+    "SHA256": "E88E074B6E1AF11EB0D1CBBC3180AEF090833782C1BD17024B58CA98F790AC30"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\final_r3\\tb_c5_native.log",
+    "Bytes": 280,
+    "SHA256": "08B651508436DCD349459530EBE8A1DC4B4018F7739DED4012BE2A2BC708EA6C"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\final_r3\\tb_c5_observer_reset.log",
+    "Bytes": 281,
+    "SHA256": "C33A12670090DC34D5C484E1325FE6FAC06EA99DE33462AB1CC4CD5710E90BD2"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\final_r3\\tb_c5_small.log",
+    "Bytes": 249,
+    "SHA256": "FB08D2C79B5D3B19D7447758FC0618C1102B5746885BC0213AFBECFF8B363392"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\icarus\\final_r3\\tb_c5_video.log",
+    "Bytes": 260,
+    "SHA256": "F2BC54EE4EEE633F960A3BED835B4E2F2A6E9523347BC16D6F1755CDED18C365"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\compile.log",
+    "Bytes": 1804,
+    "SHA256": "70CB0463FC82FFEF6698F277C62C1733B482011B7A156832FAF353955ECE4519"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\inputs.json",
+    "Bytes": 2251,
+    "SHA256": "9F694A0640DAA3F3B24AF4F2114E2372B9DE11121AAABCD80097055263FC031C"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\tb_c5_mailbox.log",
+    "Bytes": 1635,
+    "SHA256": "835A55D412A96964BCCC9F366A837271F06EE11A884D33F514E874B7AE8AE612"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\tb_c5_native.log",
+    "Bytes": 1633,
+    "SHA256": "865C5099A44BBE5B18377AF75E79EE32012C488F0ADC7126B8587127864DACFB"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\tb_c5_observer_reset.log",
+    "Bytes": 1658,
+    "SHA256": "DDD289F10C1C4EA1E0657434E2D8B04590601676C3D4FD770EE41D391FB4E84F"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\tb_c5_small.log",
+    "Bytes": 1599,
+    "SHA256": "9E778C69FD2A2019E95F6A8E1F2937AEA15F1381336AD9DF2A823A29DFEC0D90"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\tb_c5_video.log",
+    "Bytes": 1732,
+    "SHA256": "A244CE506B513A601C1DD9D07ED58CC0D0954894932C613692247A997BB6C517"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\work\\@_opt\\href.log",
+    "Bytes": 230,
+    "SHA256": "C5BA2403E6F9DF18B3D5ADD45089B14A1F012C0F85C9BD90868A70477968EAC4"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\work\\@_opt1\\href.log",
+    "Bytes": 310,
+    "SHA256": "FA4D8BD0B571378D52DA400D4A36855A14B6B8EA6114EA5BF1BCFBA846045A19"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\questa\\final_c5\\work\\@_opt2\\href.log",
+    "Bytes": 243,
+    "SHA256": "9F68007C9D7D8B0643B6A6A79CB2C3BFD5BD69DA2859DD73DEBB5ABCBDD236A5"
+  },
+  {
+    "Path": "validation\\bayer_measure\\sim\\results\\reset_extra\\icarus.log",
+    "Bytes": 281,
+    "SHA256": "C91B1CEE5643D3890068EFC95C14E26FE88CA58BF09F7BFDF0AD38D5A15F18EF"
+  },
+  {
+    "Path": "validation\\bayer_measure\\source_snapshot\\fpga\\rtl\\app\\c5_bayer_stats.v",
+    "Bytes": 4174,
+    "SHA256": "69F68C2DBA72070014F758E1E3A0246C0EA91FF0F4291C60DDDDFA4B57BFD4E7"
+  },
+  {
+    "Path": "validation\\bayer_measure\\source_snapshot\\fpga\\rtl\\app\\c5_mailbox.v",
+    "Bytes": 1295,
+    "SHA256": "085E0F39FB536C1F3DB36E29E5AC630DE3166CFAE62C3F8C65914D008DAE04EB"
+  },
+  {
+    "Path": "validation\\bayer_measure\\source_snapshot\\fpga\\rtl\\app\\c5_overlay.v",
+    "Bytes": 4688,
+    "SHA256": "8FE6CE904815052948297BFFAEB20C9B6C7694729CF2D6E2121E1ED01AC0B8AA"
+  },
+  {
+    "Path": "validation\\bayer_measure\\source_snapshot\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+    "Bytes": 5874,
+    "SHA256": "3FAEC53ABDD2A23A10E46D902AE6EB17558F85802F3BFC8BCD6AE535E499E9B8"
+  },
+  {
+    "Path": "validation\\bayer_measure\\source_snapshot\\fpga\\scripts\\build_td.ps1",
+    "Bytes": 4276,
+    "SHA256": "D4D2E32AB979EE5871546584BB6EEF090B77C92C291ECDAD092D2E4F47B4DF01"
+  },
+  {
+    "Path": "validation\\bayer_measure\\source_snapshot\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "Bytes": 23660,
+    "SHA256": "ED77C1D0F933B00FDA6B15750D65BF459950FF4434D11431F8E7B634F7854489"
+  },
+  {
+    "Path": "validation\\bayer_measure\\source_snapshot\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "Bytes": 32642,
+    "SHA256": "8B4B1F503F1ACA71EEA167E28C125ED546BC888D5EFB3CC7AA7407D3B13B3473"
+  },
+  {
+    "Path": "validation\\config_readback\\added_constraint_hash.json",
+    "Bytes": 287,
+    "SHA256": "46DBBF3A1E4B8BA0201564FB7902D8598F832D48574358761101EBDCD9C91769"
+  },
+  {
+    "Path": "validation\\config_readback\\c4_diagnostic_cdc.sdc",
+    "Bytes": 2054,
+    "SHA256": "23F2E1695C205201B76E3B6C8C21BAFE5BB7598E55490B97E15AFE076FE1FEE6"
+  },
+  {
+    "Path": "validation\\config_readback\\c4_final_ack_second.timing",
+    "Bytes": 27953,
+    "SHA256": "7708FF20A2330A659CACBEC6B23F661702847C243636074FD9B6655EC272214F"
+  },
+  {
+    "Path": "validation\\config_readback\\c4_final_audit.log",
+    "Bytes": 8639,
+    "SHA256": "52FE5DBA2EA4A18F111A1A1E2275E975E6784A3BA9B8A6ADFEB9F5B9B545D81E"
+  },
+  {
+    "Path": "validation\\config_readback\\c4_final_exceptions.timing",
+    "Bytes": 1646194,
+    "SHA256": "358626068D9082110AFFC8B15A6B4392FCB4D53A3C23EEC3D5F62198D32940E6"
+  },
+  {
+    "Path": "validation\\config_readback\\c4_final_export.sdc",
+    "Bytes": 2335,
+    "SHA256": "2F58B3C5557501DBFC8764D90832AE07B63B9C525C8528BBDFD3B900F8F794B4"
+  },
+  {
+    "Path": "validation\\config_readback\\c4_final_health.rpt",
+    "Bytes": 553,
+    "SHA256": "0665F69ADE3ECC07B65B0EB894D6E4C94F12DCA058509E897708778F1965D0AB"
+  },
+  {
+    "Path": "validation\\config_readback\\c4_final_req_second.timing",
+    "Bytes": 14526,
+    "SHA256": "EBFB27225FD2F877B298EF422BF3FFBF5508BB16F585FDB4413A9E1710DA18E5"
+  },
+  {
+    "Path": "validation\\config_readback\\camera_to_dsi_display_chk.timing",
+    "Bytes": 8647,
+    "SHA256": "F1C9FA941CEE16FF002A75135DB9E03EAFE20A9F3F81E3A8F0B452A7C9A1F01A"
+  },
+  {
+    "Path": "validation\\config_readback\\camera_to_dsi_display_phy.area",
+    "Bytes": 50138,
+    "SHA256": "E1934C5B463F7D9370525064865EB7006C451CAC698F74B2A6C4BEB8D4FAF1A3"
+  },
+  {
+    "Path": "validation\\config_readback\\console.log",
+    "Bytes": 172964,
+    "SHA256": "E9D4784758ACE67E5F00871EFF4EDA0D6BB30603F03B1A90D907291AEEE5CEA5"
+  },
+  {
+    "Path": "validation\\config_readback\\constraint_hashes.json",
+    "Bytes": 794,
+    "SHA256": "FA13FFE533CF2F915082723FEA63A94273A0564D449E6C42E871499D43D1E7D3"
+  },
+  {
+    "Path": "validation\\config_readback\\final_timing.rpt",
+    "Bytes": 4780778,
+    "SHA256": "A8C0E2F35410372EEBB007CD3F7A87FCC47A0DAF0C4246C754B348C895B98464"
+  },
+  {
+    "Path": "validation\\config_readback\\formal_project_hash.json",
+    "Bytes": 290,
+    "SHA256": "3550CD004212F19906BFF307D40110404B164B940B6C60053EA1FF0873D6396B"
+  },
+  {
+    "Path": "validation\\config_readback\\io_mapping.txt",
+    "Bytes": 2039,
+    "SHA256": "6557DC01731B6FD3E6C5883195B5A68FE9D9288650F50766759D60A537BAD3A1"
+  },
+  {
+    "Path": "validation\\config_readback\\README_CONFIG_CORE.md",
+    "Bytes": 11581,
+    "SHA256": "361098C1C64881330B23A33C4E7CAE8A45D7AE915A288BBF764069FB08952AE2"
+  },
+  {
+    "Path": "validation\\config_readback\\README_CONFIG_DISPLAY.md",
+    "Bytes": 6106,
+    "SHA256": "48F150396660B33D0F1D40B4E89A6985E5D46B4E6C9E2F57487FFDBBFDCD6817"
+  },
+  {
+    "Path": "validation\\config_readback\\route.qor",
+    "Bytes": 1313,
+    "SHA256": "AE75712D953796D2059FD3F56C20A2A370528BEEDAD38E07B9EC825875A44FE1"
+  },
+  {
+    "Path": "validation\\config_readback\\source_manifest.json",
+    "Bytes": 36016,
+    "SHA256": "3F47E0EB11C2A02C38A0398F823DE9E001887F7751C211E80F3CB8DF2FB860AE"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot.json",
+    "Bytes": 1611,
+    "SHA256": "8A90532B934A7810C2B17978A61F71EEC648D033CBE7F3157F9C387525DDBC41"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\c4_r3_build.log",
+    "Bytes": 342792,
+    "SHA256": "9852BDBCB003479BB2DD6FD2F74F0045BB74EED8AB56CDB649C6D113A0ECE641"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_bound_audit.log",
+    "Bytes": 9566,
+    "SHA256": "F718001D705C336768E5D693D0E4CB04FC502B0BA3070BE52527B41EC4025C9B"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_bound_audit.timing",
+    "Bytes": 4823803,
+    "SHA256": "B5C8779C37D84CC50780D5D6DD29A555B7AF00C93E8FAC9CBAE94373449AE156"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_bound_inline_audit.log",
+    "Bytes": 10315,
+    "SHA256": "939128A37288313A2885CD68731FEBF7E5334F9C56A1023CC7884FAA188A56C3"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_bound_source_audit.log",
+    "Bytes": 9938,
+    "SHA256": "96D6065F396E32289F3A7065AD865D432F6AD402AE9F9B19FA1CB964A2D7FFB4"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_bound_update_audit.log",
+    "Bytes": 9256,
+    "SHA256": "67BB64E589D5E7CE0E062A8BD35C82094557C5278E27DB90C3FF37D6DFEFEA15"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_query_final.log",
+    "Bytes": 3517,
+    "SHA256": "C71FC77ABF84EE10E1EFDDB8E8B608395DBE0A594AE43F371FD6A6778262D2EC"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_query_timer.log",
+    "Bytes": 7727,
+    "SHA256": "C2CDEC96CA9FC5E34BD7C85581F35C76596269E0C263194BC47AB412C80841A7"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_query.log",
+    "Bytes": 56895,
+    "SHA256": "23AB1FF6BD4EE84BBCC5771988095E1D24F08F7F57E8A29752D31F3E4F15EDEE"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_query.tcl",
+    "Bytes": 1652,
+    "SHA256": "2A3039BEEFEE0F41B929ECC9C047A4C4B1C0BE2926F5CEAD0A65CED71410A667"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_ack_second.timing",
+    "Bytes": 14274,
+    "SHA256": "0C286C213087307D8E6C5D61469E68C27EF4AB81672FD6EAB999F211CA0E694B"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_ack.timing",
+    "Bytes": 9451,
+    "SHA256": "5C749BF45883DD4A2A4369F6AF53B20015EBC324A5F048F79A1DE53FF436DCF5"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_audit_plain.log",
+    "Bytes": 9352,
+    "SHA256": "E0B4962CA39F7B7442AB45B7406D55647DEC49E1F5BA19A09D538CE98EEA4527"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_audit_run.log",
+    "Bytes": 7578,
+    "SHA256": "1897D3B25628FFE07B31560671FE20E098EE40384FC6EE26A0350D2FAC588BE8"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_audit.log",
+    "Bytes": 485,
+    "SHA256": "5CD701321B3505B9D290BE22CC7D7275E2658D2919D28557565311B590BFB9D9"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_audit.tcl",
+    "Bytes": 1951,
+    "SHA256": "8B1370ECEE70582BA8782299B16F9A182F6382D189E50103D04BE533C76ADA5C"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_exceptions.timing",
+    "Bytes": 4759441,
+    "SHA256": "3608927CBC93F6ADF407C44B12D3864A4046667FA25E632D43486729AF5F9A72"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_export.sdc",
+    "Bytes": 2236,
+    "SHA256": "73F6A6791D8518653DF2059654946D41D6B8BDEBE64E8D55BF470BE73854409E"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_health.rpt",
+    "Bytes": 540,
+    "SHA256": "38EE7181759E9AA4CE5776970D9AFAEF89D19592C06BD73D74E6A283AB818833"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_payload.timing",
+    "Bytes": 2249248,
+    "SHA256": "B8CB671EAF1CA58E41220F60EAA263A197D058BDC7B5680C23B510562F99A2E3"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_req_second.timing",
+    "Bytes": 14530,
+    "SHA256": "1C8776DCEC8E8E8A120A01A24A7464CDFF01CCFF73B1F80ED9AAE7E742E4FA88"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_r2_req.timing",
+    "Bytes": 9487,
+    "SHA256": "97363816DE393B3565CE8A8FBE0A73A4A420B305C10FA8D4F87744BD270BC4CC"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_scoped_exceptions.timing",
+    "Bytes": 1645419,
+    "SHA256": "01455309A2180DEF57132442CEE02F07BD3C7144A30FE34EC73DCC863F63A779"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_scoped_health.rpt",
+    "Bytes": 540,
+    "SHA256": "38EE7181759E9AA4CE5776970D9AFAEF89D19592C06BD73D74E6A283AB818833"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_scoped_probe.log",
+    "Bytes": 8265,
+    "SHA256": "A230F9424A4EB1367EA2E66BDF36C5D1AABA31F7E150CD2659270C96E68359DA"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_scoped_probe.sdc",
+    "Bytes": 551,
+    "SHA256": "70216AF6D04BA5C9B2C4A645C019FED17E04CB6B63212F893728B06879D36CC9"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_scoped_probe.tcl",
+    "Bytes": 1102,
+    "SHA256": "07CDBF1933C8D2A03799DF210E79D524C3D3E6E8575F813214ED10B019FCA39A"
+  },
+  {
+    "Path": "validation\\config_readback\\cdc_development_audits\\cdc_scoped_summary.timing",
+    "Bytes": 4754291,
+    "SHA256": "017493B2E4370C5766BE1577A44042C74DDB336045C908F14E458881010420C5"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r1\\console.log",
+    "Bytes": 198426,
+    "SHA256": "F9C72FD51D378DDE64D822BE749B37BFCB93A1B2DD29FFAD7EC8E33EC8C983A5"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r1\\final_timing.rpt",
+    "Bytes": 4970736,
+    "SHA256": "ACBAFAD965099457EFD1C366E11F8D285CF67229CB04424C7E5D2A9A5673AA41"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r1\\formal_project_hash.json",
+    "Bytes": 290,
+    "SHA256": "6A575CBC74F7233F4CD59B9D2872D643FE8912BB4DC34B19B1EB8A64A19CE4F6"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r1\\route.qor",
+    "Bytes": 1313,
+    "SHA256": "60625B73403D2677078953B02055DF8E92BFA3867FB5723106479C0CA5C446D8"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r1\\source_manifest.json",
+    "Bytes": 35859,
+    "SHA256": "69AB328E2B67CD0B0935DA3344CFCA458ACA757CCE84C23483605A04DF97BA13"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r1\\source_project_before_cdc.al",
+    "Bytes": 24128,
+    "SHA256": "D05C872C8EFE84C9D1AD5ED6EA976E731D541F141BC4878D81A41E83D8FBEF85"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r2\\console.log",
+    "Bytes": 166316,
+    "SHA256": "FC706F216B69ACE1D70665A0D7378142FBF5A67FD761D197CE8A62CAD203AE3B"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r2\\final_timing.rpt",
+    "Bytes": 4754270,
+    "SHA256": "939B6B41CC94647E9C64B8CC0E9B6F071FD8492B6C159C0D36CE85DEA543B0F2"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r2\\formal_project_hash.json",
+    "Bytes": 290,
+    "SHA256": "250D6E317822C63FE5D94F86FD243D06D64727F1F178CDC8818A9AC40D4E1899"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r2\\route.qor",
+    "Bytes": 1313,
+    "SHA256": "F200DBECB575C68190B6414935F018CD4E4141325B42025D8FB491EC2469C186"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r2\\source_cdc_before_scope.sdc",
+    "Bytes": 1727,
+    "SHA256": "27979E90E2A5763D954CBA22E01CCC7C9EB6760CEC1CD19B25EB4BC829B54386"
+  },
+  {
+    "Path": "validation\\config_readback\\rejected_builds\\readback_20261005_r2\\source_manifest.json",
+    "Bytes": 36016,
+    "SHA256": "8FF46ED2B1D5153158D68FB81D6B4FF0B9AF8FD4266443B4987832A5E39731CD"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\golden_init.hex",
+    "Bytes": 812,
+    "SHA256": "A0524090CC7C4DF33FB4B54FBFA68BC03252AA21157FF6D1F0FE93AAFE396E97"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\run_config_tests.ps1",
+    "Bytes": 3065,
+    "SHA256": "D50BCD9D1825F73277A86A70F16BDD760406C702F2E6CCF06A0C68AD9B1F81D2"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\run_config.ps1",
+    "Bytes": 1624,
+    "SHA256": "44E42FE106D0EF064FC3685D9EE1786174FB988A446FF15FF42196E407F80867"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\sc500_i2c_model.v",
+    "Bytes": 3509,
+    "SHA256": "08C2C510FA0142BC06C7F84727494B6B5E2E657A46313B3A90368E4314EACF9B"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\tb_config_readback.v",
+    "Bytes": 6474,
+    "SHA256": "C28BE78E9E3E5D280ECFBB13C4BF2AB163CDA33406DBF99BD07B29A5340CCA7E"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\tb_i2c_errors.v",
+    "Bytes": 1982,
+    "SHA256": "EF9B429C6B0B78903692A76B7090ACAC846237EB8F27FAE1A2ADB63BC8F67F15"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\tb_i2c_timing.v",
+    "Bytes": 3274,
+    "SHA256": "803B422EEC737E90C3BDDC979D0B7359DBBFCE1456BE90038C92F1AF67118D14"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\run.log",
+    "Bytes": 306,
+    "SHA256": "7818ADE518DE252B7922E034AC2597C5F7986FD2AD99E3B0A959E48CDDA951FD"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\source_hashes.json",
+    "Bytes": 1901,
+    "SHA256": "1B87AB37F5F2E92A12E4C3C779EC222A64C802213C357F499BCBBA4CDF76A986"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\tb_config_readback.compile.log",
+    "Bytes": 2,
+    "SHA256": "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\tb_config_readback.run.log",
+    "Bytes": 306,
+    "SHA256": "16E665410EC13971218A9C165E956A9DC86E596F22064ECB6D289F62547EE3DF"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\tb_i2c_timing.compile.log",
+    "Bytes": 2,
+    "SHA256": "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\tb_i2c_timing.run.log",
+    "Bytes": 279,
+    "SHA256": "A0A9D95B9658E82B8BAA221284FF6B6A8D12AAF7336F81C1DCCEDD49D3A0FAFD"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\first_failure\\run.log",
+    "Bytes": 225,
+    "SHA256": "CEFD74324EC1B642A2BC63F6C59C8636B6F8D6C487CFD367DE3AABC968B177A3"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\first_failure\\TRACE_EXCERPT.md",
+    "Bytes": 2623,
+    "SHA256": "D0920CD44777B392E3CDC2498652BE03D7223C4A189FE1DEFD7C6F16B5B91F2F"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\icarus\\final_c4\\golden_init.hex",
+    "Bytes": 812,
+    "SHA256": "A0524090CC7C4DF33FB4B54FBFA68BC03252AA21157FF6D1F0FE93AAFE396E97"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\icarus\\final_c4\\inputs.json",
+    "Bytes": 2151,
+    "SHA256": "86477DBDA21EED7D7D5F5781D68CFB126652F92E5FF071A7892E513C3EB512EE"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\icarus\\final_c4\\tb_config_readback.compile.log",
+    "Bytes": 2,
+    "SHA256": "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\icarus\\final_c4\\tb_config_readback.log",
+    "Bytes": 306,
+    "SHA256": "16E665410EC13971218A9C165E956A9DC86E596F22064ECB6D289F62547EE3DF"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\icarus\\final_c4\\tb_i2c_errors.compile.log",
+    "Bytes": 2,
+    "SHA256": "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\icarus\\final_c4\\tb_i2c_errors.log",
+    "Bytes": 252,
+    "SHA256": "B8FB41EEDEA1D15FA1AE6A1AC1786AB7598AF1655E940D12039F47CF19A0B54D"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\icarus\\final_c4\\tb_i2c_timing.compile.log",
+    "Bytes": 2,
+    "SHA256": "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\icarus\\final_c4\\tb_i2c_timing.log",
+    "Bytes": 303,
+    "SHA256": "3F6E916BB0FD703267CE44C083B5D13A5C4F7FFD4D6C012A08B3ED3E38A92964"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\questa\\final_c4\\compile.log",
+    "Bytes": 1591,
+    "SHA256": "A806BF395D122B24D9E1E9DA5175AD9064C60DA0B26B0F1AB877B25C0A8335C6"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\questa\\final_c4\\golden_init.hex",
+    "Bytes": 812,
+    "SHA256": "A0524090CC7C4DF33FB4B54FBFA68BC03252AA21157FF6D1F0FE93AAFE396E97"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\questa\\final_c4\\inputs.json",
+    "Bytes": 2151,
+    "SHA256": "86477DBDA21EED7D7D5F5781D68CFB126652F92E5FF071A7892E513C3EB512EE"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\questa\\final_c4\\tb_config_readback.log",
+    "Bytes": 1423,
+    "SHA256": "ABCC88DCC4F4E69F2E23558263A1D44101B716981A45CBF2DA99BFD67340BD31"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\questa\\final_c4\\tb_i2c_errors.log",
+    "Bytes": 1354,
+    "SHA256": "56164C69948C4260598AC1279D198AC5E359470F453CB05007890A9B01D12D26"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\questa\\final_c4\\tb_i2c_timing.log",
+    "Bytes": 1408,
+    "SHA256": "5E0B6EE3511625A114DCCB9613A3ED27F0489FF18B348A655DCE0A894B56C4ED"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\config\\results\\questa\\final_c4\\work\\@_opt\\href.log",
+    "Bytes": 228,
+    "SHA256": "EB819F9CDA32CF7B0F00EAFE3BF1C0B1C4D8F3546C34C62C18372E387F92D729"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\production_freeze.json",
+    "Bytes": 1745,
+    "SHA256": "043B023F96D565CF83AF7BBE3C9AB80B24B4D38977EDBDBA0DDA7966F4C8EBDB"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\run_overlay.ps1",
+    "Bytes": 2865,
+    "SHA256": "5D34AA5E3CD70AFDD315C693F497D994E49A3AAB9A16BA340D478D0EA35FC7AC"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\tb_config_display.v",
+    "Bytes": 9403,
+    "SHA256": "27F1A97872623ACF1BC54FB9E96DF3BDA85DA83A72BA9C3963F51ED239FB1C18"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\tb_config_mailbox.v",
+    "Bytes": 3048,
+    "SHA256": "6B2AB91AECD532EBCB18A9AA9F3F249E28E2D1E0134C17827BFB04D69E09D8E5"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\tb_config_wrapper.v",
+    "Bytes": 3602,
+    "SHA256": "AB8504CDCE144A7012A04111B9B40A4C570A19186DA196239B077B7AFDE46585"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\actual_core_wrapper_elaboration.sources.json",
+    "Bytes": 2519,
+    "SHA256": "29646178C7796672FC531BE034F84E2F19E0BE2F78747322C599997491B66E8C"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\actual_core_wrapper_elaboration.summary.json",
+    "Bytes": 276,
+    "SHA256": "23C22DDAD4382D8C61ED07280DC4410E82C92356E764AEFB2A9E0E093BE07FA5"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\actual_wrapper_elaboration.compile.log",
+    "Bytes": 3534,
+    "SHA256": "5A4D79F2CD16BC783CFB1FF53D061B551ABF98D14C049EC0EA50DF41BB205A30"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\actual_wrapper_elaboration.sources.json",
+    "Bytes": 12369,
+    "SHA256": "668610DB25654BBE7C55CE06023B2735917A97E0BF1ED3C103EAF4044D0929B1"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\tb_config_display.log",
+    "Bytes": 358,
+    "SHA256": "E201951E28517E6DC638AA478771D144B161C4730ACE53126356B392088254D8"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\tb_config_display.sources.json",
+    "Bytes": 1044,
+    "SHA256": "5EEE9FE3A78981D98113910822F105D932170E5A828D802FF39728434D5D4789"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\tb_config_mailbox.log",
+    "Bytes": 279,
+    "SHA256": "BD88F65321F27A92C5DE4EEBA884D928B98068A15ABA68A0955E9CBD128100B3"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\tb_config_mailbox.sources.json",
+    "Bytes": 1044,
+    "SHA256": "46A2B90B5EE531B49F5FBF991C7D2E15BFFD047B96914A8F138BE63E7C465FC8"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\tb_config_wrapper.log",
+    "Bytes": 284,
+    "SHA256": "79A5C086B2D7ED3CE73918B0C0CC6F4D6C0427E581F0FF0C97E7528D3E867B57"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\tb_config_wrapper.sources.json",
+    "Bytes": 1885,
+    "SHA256": "0DC60660A70D8DA2A58967149EDD9DD7E01EED65976528FB4B91257F5BBB4436"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\final_actual_core_wrapper_20261005\\sources.json",
+    "Bytes": 2519,
+    "SHA256": "A84E32CA8F9E699AE1B2F444566C7A4A54BFCA64246BDE051B478DEC7CDFFEF3"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Icarus\\final_actual_core_wrapper_20261005\\summary.json",
+    "Bytes": 165,
+    "SHA256": "4C636DE476C507FBDFD32B3D7D697DF0D835D2E29C98C481957A32A0FFF77B4F"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Questa\\tb_config_display.compile.log",
+    "Bytes": 1007,
+    "SHA256": "845990B13FA5F1EA080BBE548A8090CBC289BDC0225046B439F2790B8B6475CB"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Questa\\tb_config_display.log",
+    "Bytes": 1472,
+    "SHA256": "B4797A2B2962B54E0CAB2C3A8930CD1E393C8855CCD87BA0027E348595FEB907"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Questa\\tb_config_display.sources.json",
+    "Bytes": 1044,
+    "SHA256": "5EEE9FE3A78981D98113910822F105D932170E5A828D802FF39728434D5D4789"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Questa\\tb_config_mailbox.compile.log",
+    "Bytes": 1040,
+    "SHA256": "4629194D569F9D51B546893161983D45E1BBF853AB599F38D0D56BAD614A3AF1"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Questa\\tb_config_mailbox.log",
+    "Bytes": 1393,
+    "SHA256": "A34A01F25FC6EBE63E6262AEDBE66120ED1BF0CB60D77E3FD1B9B69B44A059E9"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\results\\Questa\\tb_config_mailbox.sources.json",
+    "Bytes": 1044,
+    "SHA256": "46A2B90B5EE531B49F5FBF991C7D2E15BFFD047B96914A8F138BE63E7C465FC8"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\work\\@_opt\\href.log",
+    "Bytes": 131,
+    "SHA256": "76A8CCFB90651E7C2B47F687B2CEB046528D31375C6C2EBBBECB29B49430AC95"
+  },
+  {
+    "Path": "validation\\config_readback\\sim\\overlay\\work\\@_opt1\\href.log",
+    "Bytes": 150,
+    "SHA256": "4999AB8A870788C0D253068788705B02F342CC6C4D3777A12942316EBA6A6F19"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\rtl\\app\\xt_config_diagnostic_hdmi.v",
+    "Bytes": 6928,
+    "SHA256": "930EE38CB0E132EA8DE341D6F1729F67601798F637A8890385D721578B5CDFB1"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\rtl\\app\\xt_config_mailbox.v",
+    "Bytes": 2008,
+    "SHA256": "B08A88DD9125E3EC338317DDEEC1980159947D740464B41F23356716B6BB999A"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+    "Bytes": 5874,
+    "SHA256": "3FAEC53ABDD2A23A10E46D902AE6EB17558F85802F3BFC8BCD6AE535E499E9B8"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\scripts\\build_td.ps1",
+    "Bytes": 4619,
+    "SHA256": "906E99678B184AAEF880DA8E89BAFBD511770476DECA5CEDDBEBB1FEDCF13744"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\xt_vision\\td_project\\c4_diagnostic_cdc.sdc",
+    "Bytes": 2054,
+    "SHA256": "23F2E1695C205201B76E3B6C8C21BAFE5BB7598E55490B97E15AFE076FE1FEE6"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "Bytes": 24490,
+    "SHA256": "A2FF3C2668ABDBEC221B1FDF7C091B1DD41A9868491FB8FBBA588440CA9FA0C2"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "Bytes": 32872,
+    "SHA256": "C8504523A7B8A0D5DC6274B1D473C705E3EF6BCA57285C7D1F260FD543D08891"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\xt_vision\\user_source\\hdl_source\\uics500_cfg\\uicfgcs500_720p.v",
+    "Bytes": 5276,
+    "SHA256": "7FD1290878AECBE636D8982ED12B558F3733E97F8FD63673D14BA18F29D50473"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\xt_vision\\user_source\\hdl_source\\uics500_cfg\\uics500reg_720p60.v",
+    "Bytes": 5386,
+    "SHA256": "F4B9551FFC8629172ACF61DC5731336BDF51AC3C4B53CDDBB2E28BB8140287DE"
+  },
+  {
+    "Path": "validation\\config_readback\\source_snapshot\\fpga\\xt_vision\\user_source\\hdl_source\\uics500_cfg\\xt_sensor_i2c_master.v",
+    "Bytes": 4292,
+    "SHA256": "5175620F142182FFC6680993F6FC85A4B1F6304E323D1520B691095F7140B507"
+  },
+  {
+    "Path": "validation\\first_run_evidence\\c5_video_initial_failure.log",
+    "Bytes": 192,
+    "SHA256": "4804E996B6293581D575BC5E221EEC6DF09D442EA0B5132AFC1FBECA6273EB89"
+  },
+  {
+    "Path": "validation\\first_run_evidence\\config_core_initial_failure.log",
+    "Bytes": 225,
+    "SHA256": "CEFD74324EC1B642A2BC63F6C59C8636B6F8D6C487CFD367DE3AABC968B177A3"
+  },
+  {
+    "Path": "validation\\tools\\archive_evidence.ps1",
+    "Bytes": 5001,
+    "SHA256": "5FCACFCABB2159D2AC4A666E1565DD5A73BB003FE644A4BB43DBD7FA82878693"
+  },
+  {
+    "Path": "validation\\tools\\audit_c4_release.tcl",
+    "Bytes": 1250,
+    "SHA256": "ED17B2962FA2815603D3F3818403A6FF86BDA5860517EC4BDECE28A9864A8C00"
+  },
+  {
+    "Path": "validation\\tools\\collect_verified.ps1",
+    "Bytes": 10428,
+    "SHA256": "8AD26610E33DCFBF11AA29FE06DC5394C7FBFEDC27EAB45BE32EF80A374304B2"
+  }
+]

@@ -1,0 +1,2 @@
+tb_actual_isp_tone PASS MODE2 measured_frames3 warmup_frames1 native1280x720 RAWpixels3686400 high8pixels3686400 RGBpixels3686400 DDRbytes11059200 lines2880 SOF4 blackpixels921600 warmup_Xbeats243
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\tb_actual_isp_tone.v:163: $finish called at 13615980000 (1ps)

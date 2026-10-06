@@ -1,0 +1,17 @@
+{
+  "Mode": 0,
+  "Case": "bypass",
+  "Result": "PASS",
+  "NativeFrames": 3,
+  "NativeFramesMeaning": "measured frames only; legacy metadata field",
+  "Simulator": "Icarus",
+  "NativeMeasuredFrames": 3,
+  "WarmupFrames": 1,
+  "TotalNativeFrames": 4,
+  "WarmupUnknownDDRBeats": 243,
+  "MeasuredUnknownDDRBeats": 0,
+  "SummaryClarification": "Metadata clarified after PASS; original simulation log and source manifest unchanged",
+  "ModelBoundary": "PH1P_LOGIC_ERAM and divider behavioral models; not silicon/PHY/DDR timing",
+  "CompileExit": 0,
+  "RunExit": 0
+}

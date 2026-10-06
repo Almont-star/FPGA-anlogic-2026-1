@@ -1,5 +1,27 @@
 # 正式工程板级验收卡
 
+## 2026-10-06 C8短时图像改善获用户确认
+
+06正常、08正常/暗場三照片，用户确认08明显提升；见[24号报告](24_clarity_correction_checkpoint.md)。保存图像清晰矫正分支，未替换正式全功能工程或main。仅验证当前场景亮度/黑底，长期稳定、色准、高光、所有模式及检测仍待测。禁止据此把本批写入release/或Flash。
+
+## 2026-10-06 黑位/阴影提升06/07/08待板测
+
+[统一三bit教程](../bitstream_archive/test_versions/blacklevel_tone_20261006/README.md)、[23号报告](23_blacklevel_tone_experiment.md)。两仿真器和TD当前约束内时序通过；尚无实物改善、长时稳定或正式全功能迁移。先06旁路→08提亮同场景和08遮镜头，确认版本C6/C8、N400/V1；07仅扣黑位预计更暗。保留原成功bit，用户自行PROGRAM_SRAM禁止Flash；记录偏色/噪点/灰底/高光，不把提亮等同清晰度恢复。
+
+## 2026-10-06 隔离诊断04/05首轮反馈
+
+04用户确认S推进，照片显示初始化和15项扫描应答/有效值符合预期；05正常与暗场有效窗口均已收到，用户确认F推进，暗场四相位均值64/64/65/65。详见[22号报告](22_config_blacklevel_board_findings.md)。本次测量齐备，不要求重拍；尚未生成黑位/曲线修复版。仍缺下载路径/成功日志和长期验收，04新I²C层不能为旧层签核；05仅12ps setup余量，只短时诊断，不代替正式工程功能验收或画质修复。
+
+## 2026-10-05 隔离诊断04/05（尚未板测）
+
+[21号报告](21_config_blacklevel_batch.md)跟踪04配置读回、05 RAW四相位实验副本；不代替正式工程的功能验收。[操作步骤](../fpga/experiments/20261005_config_blacklevel/BOARD_TEST_GUIDE.md)要求明确最终bit身份：先04完整15行配置表与扫描推进，再05遮镜头/正常两张有效测量。C4 r1/r2禁止下载；05仅12ps setup余量，只作短时诊断。用户亲自PROGRAM_SRAM，禁止Flash；本批尚无实物通过结论，原成功检查点保留。
+
+## 2026-10-04 最新RGB诊断候选入口
+
+当前下一步测试使用桌面 `bitstream_archive/test_versions/wangyao_rgb_diagnostic_20261004.bit`，SHA-256 `36FC332D097EDEB136FC6D2F5821ED67033D5D0CAA503011437065AE151E309A`。真实构建源码位于独立 `codex/wangyao-brightness` 工作区，其绝对TD入口见 [工程总览](../docs/PROJECT_OVERVIEW.md)。本候选尚未板测；用户自行JTAG `PROGRAM_SRAM`，按 [RGB板测记录表](../docs/RGB_DIAGNOSTIC_BOARD_RECORD.md)记录下载身份、三组场景、功能与稳定性。新版保持撤防，K3/K4无实际用途。
+
+以下保留桌面基础版/历史报警候选验收卡；其中指定旧bit、KEY2布防或KEY3清计数的步骤不用于当前RGB诊断候选。
+
 本卡适用于 `fpga/xt_vision/td_project/camera_to_dsi_display.al`。队友 2026-09-21 的 PDF 与 RAR 是另一套工程，不能用其中的 `xingtong_native.al`、17/17 测试数量或画面预期来签核本工程。
 
 ## 候选版本

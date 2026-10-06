@@ -1,0 +1,2 @@
+tb_awb_zero_channels PASS pixels15360 allblackpixels5120 clamp_cycles1748 denominator_zero_requests0 accumulator_seed1_avoids_div0
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\tb_awb_zero_channels.v:61: $finish called at 56850000 (1ps)

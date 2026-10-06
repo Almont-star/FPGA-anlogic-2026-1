@@ -1,0 +1,636 @@
+{
+  "SchemaVersion": 1,
+  "IcarusPassed": true,
+  "QuestaPassed": true,
+  "IntegrationPassed": true,
+  "Tests": [
+    {
+      "Id": "core_icarus",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\icarus\\core_r2\\tb_raw_blacklevel_tone.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\icarus\\core_r2\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\icarus\\core_r2\\inputs.json",
+      "Marker": "tb_raw_blacklevel_tone PASS"
+    },
+    {
+      "Id": "core_questa",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\questa\\core_q2\\tb_raw_blacklevel_tone.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\questa\\core_q2\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\questa\\core_q2\\inputs.json",
+      "Marker": "tb_raw_blacklevel_tone PASS"
+    },
+    {
+      "Id": "isp_icarus_0",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\run.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\sources.json",
+      "Marker": "tb_actual_isp_tone PASS MODE0"
+    },
+    {
+      "Id": "isp_icarus_1",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\run.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\sources.json",
+      "Marker": "tb_actual_isp_tone PASS MODE1"
+    },
+    {
+      "Id": "isp_icarus_2",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\run.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\sources.json",
+      "Marker": "tb_actual_isp_tone PASS MODE2"
+    },
+    {
+      "Id": "isp_questa_0",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\run.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\sources.json",
+      "Marker": "tb_actual_isp_tone PASS MODE0"
+    },
+    {
+      "Id": "isp_questa_1",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\run.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\sources.json",
+      "Marker": "tb_actual_isp_tone PASS MODE1"
+    },
+    {
+      "Id": "isp_questa_2",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\run.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\sources.json",
+      "Marker": "tb_actual_isp_tone PASS MODE2"
+    },
+    {
+      "Id": "awb_icarus",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_ifinal\\Icarus\\run.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_ifinal\\Icarus\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_ifinal\\Icarus\\sources.json",
+      "Marker": "tb_awb_zero_channels PASS"
+    },
+    {
+      "Id": "awb_questa",
+      "Passed": true,
+      "ExitCode": 0,
+      "CompileExitCode": 0,
+      "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_qfinal\\Questa\\run.log",
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_qfinal\\Questa\\compile.log",
+      "InputManifest": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_qfinal\\Questa\\sources.json",
+      "Marker": "tb_awb_zero_channels PASS"
+    }
+  ],
+  "Files": [
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\curve_review.log",
+      "SHA256": "84F3F16C6EA99F0D5F488BE2F435B4BD716E145855757938F8AACD7056EADA89"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\curve_review.ps1",
+      "SHA256": "03212A0FC35BAAC2136C4FA622ED47A4FDFCECEBE28381DC77AE907DF55FB304"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\frozen_sources.json",
+      "SHA256": "1FAD9892F9E3D245562650ED9D4B2EA51F758D2DB23FBB793A643B94FE84F27C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\models\\divider_math_50.v",
+      "SHA256": "49D347E45D16EE61210ADA5A86B88CC6B165F89BCD1D8801DFC0A247AD4A6231"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\models\\ph1p_logic_eram_behavior.v",
+      "SHA256": "64CF5584CD0EAE9817F3520EAE8D378B18E962BE22C1F2F3CFE5180C4745BE7D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\README_AUDIT.md",
+      "SHA256": "C9DE3030BF255E1822876A448B0AE2329B9B1B564EE7EF0A9F6505775E0A412B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\compile.log",
+      "SHA256": "DCA84538A5DDAA9F049B896282C0653CE1F18D4465D7D21C87A2D5C931F0A8F6"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\demosaic_comment_normalized.v",
+      "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\demosaic_copy.json",
+      "SHA256": "3BD951C2F2F43EFC4A947351441073F68546D487568F1450CDB5CA6CDE3C5BB6"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\isp_top_reference.v",
+      "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\reference_copy.json",
+      "SHA256": "E552FAA25623FFEAC0E69502A4370CC6D6A0CFD3DD39EBF1D8EC6972FC909852"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\run.log",
+      "SHA256": "D42120CBF68E6D0C3605C818DDEC774C96971C6A4753EE72A9F37A1ED02E9049"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\sources_verified.json",
+      "SHA256": "5685EE427B2E163EAB8B1D1A3FB69CB0E7C34D3516E3EA430EFCED026240636B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\sources.json",
+      "SHA256": "68161EFA36992C177A2D3C9EA04658B90C27F0891A54FDB2326DC0D9E42A27F0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\summary.json",
+      "SHA256": "2D40E96142C4ECC78D38E2181BE31C3B21C30EFBC925B115394DE5669078036C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\compile.log",
+      "SHA256": "3D316681C3D798F9B91B821F88460C628A2DA239C9BE1EB38B91E4CC02D8AB01"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\demosaic_comment_normalized.v",
+      "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\demosaic_copy.json",
+      "SHA256": "F341AC6E0D1D65E9FC55B66846F0A908CED2E86C1300604924B05DEAC05E0C28"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\isp_top_reference.v",
+      "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\reference_copy.json",
+      "SHA256": "D49E35FA81640DD3EB8A17EE5EC60B7E6AD7D601F1E5077D6F4FE384EA384A55"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\run.log",
+      "SHA256": "690FB895F03E1EDCC981EC37653F1824A78D5624CD5E523BE47C96C7F94F8D6C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\sources_verified.json",
+      "SHA256": "00D43D7571D0B5E3E4588FFE0EB0D535F56C13DB2F0B391D3AB3604A9C5367A9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\sources.json",
+      "SHA256": "F34AA2FC923BDDD83E6C974729B1158A9A04F30EEE1917706117E2C02F2EBB59"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode0\\summary.json",
+      "SHA256": "D8463BAD2038AC266EB83496BD75F1329EF7FB7D3DAACF738D9C331571DF1E0F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\compile.log",
+      "SHA256": "16775D38C147829EAB67EB1C1DBE65FF61248DD0D0E6122B0F3471C7F0910704"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\demosaic_comment_normalized.v",
+      "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\demosaic_copy.json",
+      "SHA256": "368FCBBC1A7B8CDE399403CB40333F2C7DE445EF16A599500E7D7151F0051FE8"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\isp_top_reference.v",
+      "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\reference_copy.json",
+      "SHA256": "912572A9B77919629937E1CAC3A332995E4A4D8D2937A39E5F4F247D3A0565F1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\run.log",
+      "SHA256": "A0A7052FF3060DBFD64C794E747CA362B08B2FDEEBDF7F1A8F0D4497BF2DBAE0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\sources_verified.json",
+      "SHA256": "56B522D85328B11BBB286F84DC1797449266260C98B22B87E45FA4DAD7A90E37"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\sources.json",
+      "SHA256": "E35EA8B8A6F71A956D75F0CC556292F747B4BD84FA7C97F67DDACD3D94B1ED8A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode1\\summary.json",
+      "SHA256": "60D24EA7EDA7E61BA276EA5B238AA20F092C6161C505FCE45276EE56257F4F6D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\compile.log",
+      "SHA256": "EA80D2391A2EB02F22497BD428281D31A7F45E6EDAF23BC92B2F71761B0B430D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\demosaic_comment_normalized.v",
+      "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\demosaic_copy.json",
+      "SHA256": "9B0B83DA9E09CBDDA73C2111741EDC9DAE1BE4D4FF02A78C3AE58ADC88E333BA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\isp_top_reference.v",
+      "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\reference_copy.json",
+      "SHA256": "E9A0E100C43358C68C612A70853F565895A29233C3BBE3718CDB0698B4CC50D1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\run.log",
+      "SHA256": "987DB79A25446130A0346F246A67DBB7D500E43AC63F11E1D028316C9A7158BF"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\sources_verified.json",
+      "SHA256": "FAA32430A7757FC155C2C1BC9A7D19E1E23C7C1C87841A134E03E8370EC2815F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\sources.json",
+      "SHA256": "B6260F7FFBA45B50D75C344A0ED0B8A37DDDC9949A4E09908DCCE4D3EC8F3A0B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_qfinal\\Questa\\mode2\\summary.json",
+      "SHA256": "6DA27539BE9024A089ABC4FE0762707CD6066BADBBDA36B6531FF219DA913511"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\compile.log",
+      "SHA256": "9B29A007E7061BD6539CE985A3F639937320E5F39E1D4D7669A0A9AAA23D5360"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\demosaic_comment_normalized.v",
+      "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\demosaic_copy.json",
+      "SHA256": "5692C7FD06B008AE58FFBC5CB7DD6E14DC782277F5B5B1BEA5AEE0B97369ADA9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\isp_top_reference.v",
+      "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\reference_copy.json",
+      "SHA256": "D817E8197D8E8BC12FC67A6336BA5EF344C030FA1A13B52BF387BBE383DC0814"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\run.log",
+      "SHA256": "AB1117008C5D15661CEA08DB1F1CF7DA16FC803095B4435A9A64824545C22807"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\sources_verified.json",
+      "SHA256": "D4EC429FCD5EF8A35BE3CC4E84E546F7AD6E9C0BDCF07D2F0AB5434418D56FC0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\sources.json",
+      "SHA256": "7A06600B4C7BF352067179AA2E7C3292C8CCF65F3ABC8DDBECADE6BADBD852F3"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode1\\summary.json",
+      "SHA256": "1AD312D7DDE40B1D3CCE087C3C67DB192327E54AD05588A04A04918A4D685CCE"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\compile.log",
+      "SHA256": "AD8B88CB86741DD4F6DD9ADE52A50D963CEEF749708D9A416AC35B61D7F2D300"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\demosaic_comment_normalized.v",
+      "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\demosaic_copy.json",
+      "SHA256": "D2DEAA9727AB04C939CEB00ED06591B22C0043C70A285614E9A25BCF76FDDA6E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\isp_top_reference.v",
+      "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\reference_copy.json",
+      "SHA256": "1D4F414191C9616C3E7076B66FAC88F8CCFA900DD858CA2C71AABC2FEF09937F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\run.log",
+      "SHA256": "27CCA1B208CAC89F9B8E7AEF9A06C7F4BE1FBB77E1CCD08EC7BF4ED9180BE0DA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\sources_verified.json",
+      "SHA256": "14A5125E7BA9C44D60F81FFAB2448CB69537A34D4C04AE77C92F4FC239433FAC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\sources.json",
+      "SHA256": "A36B5D7E7F312FC9F74ECB59BA221D8E9B7C32D7D90EDC3A24013BB0ED412918"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\native_r2\\Icarus\\mode2\\summary.json",
+      "SHA256": "7F6AB4FC83E41A4E50DAFCEBCE98C60EA9CCF1DA46F78B82DA4A0F5C4C378489"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_ifinal\\Icarus\\compile.log",
+      "SHA256": "2829F724997796DCD5F58308091BC65B07822372E882F19063983E507FAAB231"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_ifinal\\Icarus\\run.log",
+      "SHA256": "4F9571E7B51B46F712EB6637E2E7108F9C5B63F320EE12A95656512F710D0D87"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_ifinal\\Icarus\\sources.json",
+      "SHA256": "609A7235EA99979D328582F27B3B370282D5822E8980DECAFE6BAB8437B799DC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_qfinal\\Questa\\compile.log",
+      "SHA256": "C321190F5111788C77CF7AD60768B17C762731AA5F9F68CDCD0507D076DFE355"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_qfinal\\Questa\\run.log",
+      "SHA256": "1E813A40BDA06593BF217E4FB132071D0F7646A0F64013A8A7A7760E0F17757B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\zero_qfinal\\Questa\\sources.json",
+      "SHA256": "609A7235EA99979D328582F27B3B370282D5822E8980DECAFE6BAB8437B799DC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\run_actual_isp.ps1",
+      "SHA256": "7DBA93C67F60F5667AABEB5186B7F4F48EDB426F898993C02317B6AC373FCE6E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\run_awb_zero.ps1",
+      "SHA256": "B96F17298E00E74AE922C033B976F3F5C90F6508E0B44DBC960943DFDCCBD211"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\tb_actual_isp_tone.v",
+      "SHA256": "EA8A645B20B15D953B1B975287E387CB18826AE7D68FB8AD633E3ACB2801380D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\tb_awb_zero_channels.v",
+      "SHA256": "DB5492DC7729359AA44EFA58A7C50B9464FDDAC95C4C3013C08EEEB1A282B77C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+      "SHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\awb.v",
+      "SHA256": "B6D9D83A6B48952CC9531DAF39BC6C6B94C4E45DDEFE603908E9CB275533E50A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\data_96bit_to_128bit.v",
+      "SHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\data128_96\\data128_96.v",
+      "SHA256": "B6ACCEB73CC76058D4AFE6EC593360BAE6701646FDDA780A9264ADA3BEFD5318"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\bilinear_interpolation.v",
+      "SHA256": "53A4FC3DEA805D59CEE9BDAB1A090C26C03EB555AB612A1A4698D810C1991BAF"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_demosaic\\blk_mem_gen_demosaic.v",
+      "SHA256": "F52E1A6EF3DA30B6B5342ED21FFFC1651B9D0574FD3331215DBC0FB21476B83F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_demosaic\\RTL\\ram_c36c2ca3b3a7.v",
+      "SHA256": "4C007B82769A2AF9474683EC27711133C735AC776FD1F3D037D4EB00CC20A832"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_zhenghe\\blk_mem_gen_zhenghe.v",
+      "SHA256": "C6B2064638CF7217B792E8F880840F46151A1C83158DD6E96D8D4C63631432BD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_zhenghe\\RTL\\ram_d32970204f32.v",
+      "SHA256": "FACBB17D5CF7AA37E7CB63764780C2C7ACC655FF421A766701C656ADBB9F8C26"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\line_buffer_demosaic.v",
+      "SHA256": "57D2626EF83F555D027CC442FAE0959A916CF1B0939C0115AAA9D414745F94C7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\mipi_to_raw_converter.v",
+      "SHA256": "B77E678034AF9968D0969655F403CAC3B992412B109DBA889E8CCB3F6F224975"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\raw_matrix_3x3_buffer.v",
+      "SHA256": "28F19502F5A70B48E9BDEEADDCB84500052B7BD0C6E15B4DA1EA9899265577C3"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\zhenghe.v",
+      "SHA256": "ABCC6447EA9C47185B0E93B5ACAEF001F19E5FF99D0F80CC6E4CB4BB852A4BDD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+      "SHA256": "95F8D873F15427FCC179C82ECEA126F3F8E90AD524AC288EFB36F9FB2D25673C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\signal_delay.v",
+      "SHA256": "B7A8156BC59BEE5DE2C1AF20CB31079388ACE1F4E767A18288A7DFF8BAE3D5FD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\blk_mem_gen_awb_delay_signal.v",
+      "SHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_only\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\ram_f84573da5ab5.v",
+      "SHA256": "2DCDA5EDBC2764E38137BF47B9AA0ED601DCAD32B150E5F135036AE92308A94B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+      "SHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\awb.v",
+      "SHA256": "B6D9D83A6B48952CC9531DAF39BC6C6B94C4E45DDEFE603908E9CB275533E50A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\data_96bit_to_128bit.v",
+      "SHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\data128_96\\data128_96.v",
+      "SHA256": "B6ACCEB73CC76058D4AFE6EC593360BAE6701646FDDA780A9264ADA3BEFD5318"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\bilinear_interpolation.v",
+      "SHA256": "53A4FC3DEA805D59CEE9BDAB1A090C26C03EB555AB612A1A4698D810C1991BAF"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_demosaic\\blk_mem_gen_demosaic.v",
+      "SHA256": "F52E1A6EF3DA30B6B5342ED21FFFC1651B9D0574FD3331215DBC0FB21476B83F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_demosaic\\RTL\\ram_c36c2ca3b3a7.v",
+      "SHA256": "4C007B82769A2AF9474683EC27711133C735AC776FD1F3D037D4EB00CC20A832"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_zhenghe\\blk_mem_gen_zhenghe.v",
+      "SHA256": "C6B2064638CF7217B792E8F880840F46151A1C83158DD6E96D8D4C63631432BD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_zhenghe\\RTL\\ram_d32970204f32.v",
+      "SHA256": "FACBB17D5CF7AA37E7CB63764780C2C7ACC655FF421A766701C656ADBB9F8C26"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\line_buffer_demosaic.v",
+      "SHA256": "57D2626EF83F555D027CC442FAE0959A916CF1B0939C0115AAA9D414745F94C7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\mipi_to_raw_converter.v",
+      "SHA256": "B77E678034AF9968D0969655F403CAC3B992412B109DBA889E8CCB3F6F224975"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\raw_matrix_3x3_buffer.v",
+      "SHA256": "28F19502F5A70B48E9BDEEADDCB84500052B7BD0C6E15B4DA1EA9899265577C3"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\zhenghe.v",
+      "SHA256": "ABCC6447EA9C47185B0E93B5ACAEF001F19E5FF99D0F80CC6E4CB4BB852A4BDD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+      "SHA256": "D27C69A1AC12A02CAF7CA2BF56E6487980225FA3CC0BDE7034F9357F417D6694"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\signal_delay.v",
+      "SHA256": "B7A8156BC59BEE5DE2C1AF20CB31079388ACE1F4E767A18288A7DFF8BAE3D5FD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\blk_mem_gen_awb_delay_signal.v",
+      "SHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\black_tone\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\ram_f84573da5ab5.v",
+      "SHA256": "2DCDA5EDBC2764E38137BF47B9AA0ED601DCAD32B150E5F135036AE92308A94B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+      "SHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\awb.v",
+      "SHA256": "B6D9D83A6B48952CC9531DAF39BC6C6B94C4E45DDEFE603908E9CB275533E50A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\data_96bit_to_128bit.v",
+      "SHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\data128_96\\data128_96.v",
+      "SHA256": "B6ACCEB73CC76058D4AFE6EC593360BAE6701646FDDA780A9264ADA3BEFD5318"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\bilinear_interpolation.v",
+      "SHA256": "53A4FC3DEA805D59CEE9BDAB1A090C26C03EB555AB612A1A4698D810C1991BAF"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_demosaic\\blk_mem_gen_demosaic.v",
+      "SHA256": "F52E1A6EF3DA30B6B5342ED21FFFC1651B9D0574FD3331215DBC0FB21476B83F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_demosaic\\RTL\\ram_c36c2ca3b3a7.v",
+      "SHA256": "4C007B82769A2AF9474683EC27711133C735AC776FD1F3D037D4EB00CC20A832"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_zhenghe\\blk_mem_gen_zhenghe.v",
+      "SHA256": "C6B2064638CF7217B792E8F880840F46151A1C83158DD6E96D8D4C63631432BD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_zhenghe\\RTL\\ram_d32970204f32.v",
+      "SHA256": "FACBB17D5CF7AA37E7CB63764780C2C7ACC655FF421A766701C656ADBB9F8C26"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\line_buffer_demosaic.v",
+      "SHA256": "57D2626EF83F555D027CC442FAE0959A916CF1B0939C0115AAA9D414745F94C7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\mipi_to_raw_converter.v",
+      "SHA256": "B77E678034AF9968D0969655F403CAC3B992412B109DBA889E8CCB3F6F224975"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\raw_matrix_3x3_buffer.v",
+      "SHA256": "28F19502F5A70B48E9BDEEADDCB84500052B7BD0C6E15B4DA1EA9899265577C3"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\zhenghe.v",
+      "SHA256": "ABCC6447EA9C47185B0E93B5ACAEF001F19E5FF99D0F80CC6E4CB4BB852A4BDD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+      "SHA256": "DB6055703307F63A30A28CA92FF73BBD52FE0BF1534D67B8F334DC7C4161055C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\signal_delay.v",
+      "SHA256": "B7A8156BC59BEE5DE2C1AF20CB31079388ACE1F4E767A18288A7DFF8BAE3D5FD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\blk_mem_gen_awb_delay_signal.v",
+      "SHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\ram_f84573da5ab5.v",
+      "SHA256": "2DCDA5EDBC2764E38137BF47B9AA0ED601DCAD32B150E5F135036AE92308A94B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\README.md",
+      "SHA256": "76815332772C2462E0D03AE5CE9DDCEC6A0C467141788A3D8593A1C2CE7C819E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\icarus\\core_r2\\compile.log",
+      "SHA256": "42AEC890F275BE65C83E8BF53AD43925F702A53D066416FE994425C8F7B6C7E7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\icarus\\core_r2\\inputs.json",
+      "SHA256": "D0CF22390C8D8718AA4D3FD36DDF2E558EC4AEC7C2407D41EDA166A5F5464452"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\icarus\\core_r2\\tb_raw_blacklevel_tone.log",
+      "SHA256": "477A33C9AB804AFCA25D2DCC594BBBE7A43E62F59D71C90B64FA96AA46A55DB6"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\questa\\core_q2\\compile.log",
+      "SHA256": "0D3428F24C9F2F7BBBA9BC17BD5FDF5F8382F6C84875C6954EF952CB674EBCE9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\questa\\core_q2\\inputs.json",
+      "SHA256": "D0CF22390C8D8718AA4D3FD36DDF2E558EC4AEC7C2407D41EDA166A5F5464452"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\results\\questa\\core_q2\\tb_raw_blacklevel_tone.log",
+      "SHA256": "A2831236E0B1383DBAF75DF6CEAE7787F6BA979C469669B57F187175BE84E881"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\run_tests.ps1",
+      "SHA256": "157710C6EA8049F7ABECD009C1B1D6295C9D74459FA260C0D81E3DF40239CA64"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\tb_raw_blacklevel_tone.v",
+      "SHA256": "13F87D402C4364889F8CC7021824C373FB40AADC2D089504127C3C61A3A58995"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\common\\xt_raw_blacklevel_tone.v",
+      "SHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0"
+    }
+  ],
+  "HardwareVerified": false,
+  "ModelBoundary": "Behavioral ERAM/divider; one inherited startup training frame, then three strictly checked native frames; no PHY/DDR/silicon verification"
+}

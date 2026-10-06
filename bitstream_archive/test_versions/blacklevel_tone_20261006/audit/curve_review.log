@@ -1,0 +1,18 @@
+curve_review PASS all1024 monotonic bounded endpoints
+plateau_steps=583 maximum_RAW10_step=12 distinct_RAW8_codes=192
+raw=0 z=0 mapped10=0 mapped8=0
+raw=63 z=0 mapped10=0 mapped8=0
+raw=64 z=0 mapped10=0 mapped8=0
+raw=65 z=1 mapped10=4 mapped8=1
+raw=68 z=4 mapped10=16 mapped8=4
+raw=69 z=5 mapped10=28 mapped8=7
+raw=81 z=17 mapped10=172 mapped8=43
+raw=86 z=22 mapped10=232 mapped8=58
+raw=96 z=32 mapped10=352 mapped8=88
+raw=128 z=64 mapped10=512 mapped8=128
+raw=192 z=128 mapped10=704 mapped8=176
+raw=320 z=256 mapped10=832 mapped8=208
+raw=576 z=512 mapped10=960 mapped8=240
+raw=577 z=513 mapped10=960 mapped8=240
+raw=1022 z=958 mapped10=1021 mapped8=255
+raw=1023 z=959 mapped10=1023 mapped8=255

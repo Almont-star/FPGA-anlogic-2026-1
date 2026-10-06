@@ -1,0 +1,942 @@
+[
+  {
+    "Path": "06_raw_bypass.bit",
+    "Bytes": 1789539,
+    "SHA256": "58A982C6364B08E7DA86D1E620C3D45CC9E040EE4CBB667D57236E336ABFC498"
+  },
+  {
+    "Path": "07_blacklevel_only.bit",
+    "Bytes": 1789539,
+    "SHA256": "BC65BB028BD12ADA120FB3F847527745EBE86CF072315707D88DE6E21E553607"
+  },
+  {
+    "Path": "08_blacklevel_shadow_lift.bit",
+    "Bytes": 1789539,
+    "SHA256": "EF5FBA8DE4975FEF184FF803041BD535118B33DE4615AC93871785FFDB5B451D"
+  },
+  {
+    "Path": "22_config_blacklevel_board_findings.md",
+    "Bytes": 11350,
+    "SHA256": "BDCC5FBE5029D1B31F589A21C063AD281B5F11155D8CE9C79CCF4471821EDB17"
+  },
+  {
+    "Path": "audit\\curve_review.log",
+    "Bytes": 713,
+    "SHA256": "84F3F16C6EA99F0D5F488BE2F435B4BD716E145855757938F8AACD7056EADA89"
+  },
+  {
+    "Path": "audit\\curve_review.ps1",
+    "Bytes": 1247,
+    "SHA256": "03212A0FC35BAAC2136C4FA622ED47A4FDFCECEBE28381DC77AE907DF55FB304"
+  },
+  {
+    "Path": "audit\\frozen_sources.json",
+    "Bytes": 1218,
+    "SHA256": "1FAD9892F9E3D245562650ED9D4B2EA51F758D2DB23FBB793A643B94FE84F27C"
+  },
+  {
+    "Path": "audit\\models\\divider_math_50.v",
+    "Bytes": 819,
+    "SHA256": "49D347E45D16EE61210ADA5A86B88CC6B165F89BCD1D8801DFC0A247AD4A6231"
+  },
+  {
+    "Path": "audit\\models\\ph1p_logic_eram_behavior.v",
+    "Bytes": 2937,
+    "SHA256": "64CF5584CD0EAE9817F3520EAE8D378B18E962BE22C1F2F3CFE5180C4745BE7D"
+  },
+  {
+    "Path": "audit\\README_AUDIT.md",
+    "Bytes": 8249,
+    "SHA256": "C9DE3030BF255E1822876A448B0AE2329B9B1B564EE7EF0A9F6505775E0A412B"
+  },
+  {
+    "Path": "audit\\run_actual_isp.ps1",
+    "Bytes": 5871,
+    "SHA256": "7DBA93C67F60F5667AABEB5186B7F4F48EDB426F898993C02317B6AC373FCE6E"
+  },
+  {
+    "Path": "audit\\run_awb_zero.ps1",
+    "Bytes": 2563,
+    "SHA256": "B96F17298E00E74AE922C033B976F3F5C90F6508E0B44DBC960943DFDCCBD211"
+  },
+  {
+    "Path": "audit\\tb_actual_isp_tone.v",
+    "Bytes": 7367,
+    "SHA256": "EA8A645B20B15D953B1B975287E387CB18826AE7D68FB8AD633E3ACB2801380D"
+  },
+  {
+    "Path": "audit\\tb_awb_zero_channels.v",
+    "Bytes": 2343,
+    "SHA256": "DB5492DC7729359AA44EFA58A7C50B9464FDDAC95C4C3013C08EEEB1A282B77C"
+  },
+  {
+    "Path": "BOARD_TEST_GUIDE.md",
+    "Bytes": 4166,
+    "SHA256": "BAA8CCC4E0A460B2834CEE7AC6C2DEB28A245C39643A91C34C48F522C5A55772"
+  },
+  {
+    "Path": "collect_verified.ps1",
+    "Bytes": 17771,
+    "SHA256": "5EFF8C649ABC95F678C0704F1736148D63DEA884D2546B1F978CCC0C1A21F097"
+  },
+  {
+    "Path": "common\\README.md",
+    "Bytes": 5406,
+    "SHA256": "76815332772C2462E0D03AE5CE9DDCEC6A0C467141788A3D8593A1C2CE7C819E"
+  },
+  {
+    "Path": "common\\run_tests.ps1",
+    "Bytes": 2209,
+    "SHA256": "157710C6EA8049F7ABECD009C1B1D6295C9D74459FA260C0D81E3DF40239CA64"
+  },
+  {
+    "Path": "common\\tb_raw_blacklevel_tone.v",
+    "Bytes": 6208,
+    "SHA256": "13F87D402C4364889F8CC7021824C373FB40AADC2D089504127C3C61A3A58995"
+  },
+  {
+    "Path": "common\\xt_raw_blacklevel_tone.v",
+    "Bytes": 3436,
+    "SHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0"
+  },
+  {
+    "Path": "evidence\\audit\\curve_review.log",
+    "Bytes": 713,
+    "SHA256": "84F3F16C6EA99F0D5F488BE2F435B4BD716E145855757938F8AACD7056EADA89"
+  },
+  {
+    "Path": "evidence\\audit\\curve_review.ps1",
+    "Bytes": 1247,
+    "SHA256": "03212A0FC35BAAC2136C4FA622ED47A4FDFCECEBE28381DC77AE907DF55FB304"
+  },
+  {
+    "Path": "evidence\\audit\\frozen_sources.json",
+    "Bytes": 1218,
+    "SHA256": "1FAD9892F9E3D245562650ED9D4B2EA51F758D2DB23FBB793A643B94FE84F27C"
+  },
+  {
+    "Path": "evidence\\audit\\models\\divider_math_50.v",
+    "Bytes": 819,
+    "SHA256": "49D347E45D16EE61210ADA5A86B88CC6B165F89BCD1D8801DFC0A247AD4A6231"
+  },
+  {
+    "Path": "evidence\\audit\\models\\ph1p_logic_eram_behavior.v",
+    "Bytes": 2937,
+    "SHA256": "64CF5584CD0EAE9817F3520EAE8D378B18E962BE22C1F2F3CFE5180C4745BE7D"
+  },
+  {
+    "Path": "evidence\\audit\\README_AUDIT.md",
+    "Bytes": 8249,
+    "SHA256": "C9DE3030BF255E1822876A448B0AE2329B9B1B564EE7EF0A9F6505775E0A412B"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\compile.log",
+    "Bytes": 13877,
+    "SHA256": "DCA84538A5DDAA9F049B896282C0653CE1F18D4465D7D21C87A2D5C931F0A8F6"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\demosaic_comment_normalized.v",
+    "Bytes": 5238,
+    "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\demosaic_copy.json",
+    "Bytes": 498,
+    "SHA256": "3BD951C2F2F43EFC4A947351441073F68546D487568F1450CDB5CA6CDE3C5BB6"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\first_compile_failed.log",
+    "Bytes": 612,
+    "SHA256": "232322817926E20A4A51B65AD3C0A868C378CE08B96EB3AA25A206DC5CA51BEC"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\first_run_failed.log",
+    "Bytes": 203,
+    "SHA256": "C0680CBBC08FCBD3FD3BB8A8EC189A3893CCDC7D0B96DD4AD73FDD0F655E3F7C"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\first_run_failed.sources_verified.json",
+    "Bytes": 6705,
+    "SHA256": "62CA6DFE1A2CE52E330135B996B158DEB95ACA423CE37549A5ED46730F27CF48"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\isp_top_reference.v",
+    "Bytes": 3598,
+    "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\reference_copy.json",
+    "Bytes": 468,
+    "SHA256": "E552FAA25623FFEAC0E69502A4370CC6D6A0CFD3DD39EBF1D8EC6972FC909852"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\run.log",
+    "Bytes": 347,
+    "SHA256": "D42120CBF68E6D0C3605C818DDEC774C96971C6A4753EE72A9F37A1ED02E9049"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\sources_verified.json",
+    "Bytes": 6705,
+    "SHA256": "5685EE427B2E163EAB8B1D1A3FB69CB0E7C34D3516E3EA430EFCED026240636B"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\sources.json",
+    "Bytes": 6177,
+    "SHA256": "68161EFA36992C177A2D3C9EA04658B90C27F0891A54FDB2326DC0D9E42A27F0"
+  },
+  {
+    "Path": "evidence\\audit\\results\\mode0\\summary.json",
+    "Bytes": 577,
+    "SHA256": "2D40E96142C4ECC78D38E2181BE31C3B21C30EFBC925B115394DE5669078036C"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode0\\compile.log",
+    "Bytes": 4630,
+    "SHA256": "3D316681C3D798F9B91B821F88460C628A2DA239C9BE1EB38B91E4CC02D8AB01"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode0\\demosaic_comment_normalized.v",
+    "Bytes": 5238,
+    "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode0\\demosaic_copy.json",
+    "Bytes": 521,
+    "SHA256": "F341AC6E0D1D65E9FC55B66846F0A908CED2E86C1300604924B05DEAC05E0C28"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode0\\isp_top_reference.v",
+    "Bytes": 3598,
+    "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode0\\reference_copy.json",
+    "Bytes": 491,
+    "SHA256": "D49E35FA81640DD3EB8A17EE5EC60B7E6AD7D601F1E5077D6F4FE384EA384A55"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode0\\run.log",
+    "Bytes": 8144,
+    "SHA256": "690FB895F03E1EDCC981EC37653F1824A78D5624CD5E523BE47C96C7F94F8D6C"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode0\\sources_verified.json",
+    "Bytes": 6751,
+    "SHA256": "00D43D7571D0B5E3E4588FFE0EB0D535F56C13DB2F0B391D3AB3604A9C5367A9"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode0\\sources.json",
+    "Bytes": 6223,
+    "SHA256": "F34AA2FC923BDDD83E6C974729B1158A9A04F30EEE1917706117E2C02F2EBB59"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode0\\summary.json",
+    "Bytes": 274,
+    "SHA256": "D8463BAD2038AC266EB83496BD75F1329EF7FB7D3DAACF738D9C331571DF1E0F"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode1\\compile.log",
+    "Bytes": 4698,
+    "SHA256": "16775D38C147829EAB67EB1C1DBE65FF61248DD0D0E6122B0F3471C7F0910704"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode1\\demosaic_comment_normalized.v",
+    "Bytes": 5238,
+    "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode1\\demosaic_copy.json",
+    "Bytes": 525,
+    "SHA256": "368FCBBC1A7B8CDE399403CB40333F2C7DE445EF16A599500E7D7151F0051FE8"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode1\\isp_top_reference.v",
+    "Bytes": 3598,
+    "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode1\\reference_copy.json",
+    "Bytes": 491,
+    "SHA256": "912572A9B77919629937E1CAC3A332995E4A4D8D2937A39E5F4F247D3A0565F1"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode1\\run.log",
+    "Bytes": 8237,
+    "SHA256": "A0A7052FF3060DBFD64C794E747CA362B08B2FDEEBDF7F1A8F0D4497BF2DBAE0"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode1\\sources_verified.json",
+    "Bytes": 6819,
+    "SHA256": "56B522D85328B11BBB286F84DC1797449266260C98B22B87E45FA4DAD7A90E37"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode1\\sources.json",
+    "Bytes": 6291,
+    "SHA256": "E35EA8B8A6F71A956D75F0CC556292F747B4BD84FA7C97F67DDACD3D94B1ED8A"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode1\\summary.json",
+    "Bytes": 278,
+    "SHA256": "60D24EA7EDA7E61BA276EA5B238AA20F092C6161C505FCE45276EE56257F4F6D"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode2\\compile.log",
+    "Bytes": 4698,
+    "SHA256": "EA80D2391A2EB02F22497BD428281D31A7F45E6EDAF23BC92B2F71761B0B430D"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode2\\demosaic_comment_normalized.v",
+    "Bytes": 5238,
+    "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode2\\demosaic_copy.json",
+    "Bytes": 525,
+    "SHA256": "9B0B83DA9E09CBDDA73C2111741EDC9DAE1BE4D4FF02A78C3AE58ADC88E333BA"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode2\\isp_top_reference.v",
+    "Bytes": 3598,
+    "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode2\\reference_copy.json",
+    "Bytes": 491,
+    "SHA256": "E9A0E100C43358C68C612A70853F565895A29233C3BBE3718CDB0698B4CC50D1"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode2\\run.log",
+    "Bytes": 8237,
+    "SHA256": "987DB79A25446130A0346F246A67DBB7D500E43AC63F11E1D028316C9A7158BF"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode2\\sources_verified.json",
+    "Bytes": 6819,
+    "SHA256": "FAA32430A7757FC155C2C1BC9A7D19E1E23C7C1C87841A134E03E8370EC2815F"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode2\\sources.json",
+    "Bytes": 6291,
+    "SHA256": "B6260F7FFBA45B50D75C344A0ED0B8A37DDDC9949A4E09908DCCE4D3EC8F3A0B"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_qfinal\\Questa\\mode2\\summary.json",
+    "Bytes": 278,
+    "SHA256": "6DA27539BE9024A089ABC4FE0762707CD6066BADBBDA36B6531FF219DA913511"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode1\\compile.log",
+    "Bytes": 14089,
+    "SHA256": "9B29A007E7061BD6539CE985A3F639937320E5F39E1D4D7669A0A9AAA23D5360"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode1\\demosaic_comment_normalized.v",
+    "Bytes": 5238,
+    "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode1\\demosaic_copy.json",
+    "Bytes": 521,
+    "SHA256": "5692C7FD06B008AE58FFBC5CB7DD6E14DC782277F5B5B1BEA5AEE0B97369ADA9"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode1\\isp_top_reference.v",
+    "Bytes": 3598,
+    "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode1\\reference_copy.json",
+    "Bytes": 487,
+    "SHA256": "D817E8197D8E8BC12FC67A6336BA5EF344C030FA1A13B52BF387BBE383DC0814"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode1\\run.log",
+    "Bytes": 352,
+    "SHA256": "AB1117008C5D15661CEA08DB1F1CF7DA16FC803095B4435A9A64824545C22807"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode1\\sources_verified.json",
+    "Bytes": 6811,
+    "SHA256": "D4EC429FCD5EF8A35BE3CC4E84E546F7AD6E9C0BDCF07D2F0AB5434418D56FC0"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode1\\sources.json",
+    "Bytes": 6283,
+    "SHA256": "7A06600B4C7BF352067179AA2E7C3292C8CCF65F3ABC8DDBECADE6BADBD852F3"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode1\\summary.json",
+    "Bytes": 405,
+    "SHA256": "1AD312D7DDE40B1D3CCE087C3C67DB192327E54AD05588A04A04918A4D685CCE"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode2\\compile.log",
+    "Bytes": 14089,
+    "SHA256": "AD8B88CB86741DD4F6DD9ADE52A50D963CEEF749708D9A416AC35B61D7F2D300"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode2\\demosaic_comment_normalized.v",
+    "Bytes": 5238,
+    "SHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode2\\demosaic_copy.json",
+    "Bytes": 521,
+    "SHA256": "D2DEAA9727AB04C939CEB00ED06591B22C0043C70A285614E9A25BCF76FDDA6E"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode2\\isp_top_reference.v",
+    "Bytes": 3598,
+    "SHA256": "BAEE3E3AF0C1FED1A446D3B52A99A46E0578DFBED467FF9DFD51CF1ABF04F58E"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode2\\reference_copy.json",
+    "Bytes": 487,
+    "SHA256": "1D4F414191C9616C3E7076B66FAC88F8CCFA900DD858CA2C71AABC2FEF09937F"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode2\\run.log",
+    "Bytes": 352,
+    "SHA256": "27CCA1B208CAC89F9B8E7AEF9A06C7F4BE1FBB77E1CCD08EC7BF4ED9180BE0DA"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode2\\sources_verified.json",
+    "Bytes": 6811,
+    "SHA256": "14A5125E7BA9C44D60F81FFAB2448CB69537A34D4C04AE77C92F4FC239433FAC"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode2\\sources.json",
+    "Bytes": 6283,
+    "SHA256": "A36B5D7E7F312FC9F74ECB59BA221D8E9B7C32D7D90EDC3A24013BB0ED412918"
+  },
+  {
+    "Path": "evidence\\audit\\results\\native_r2\\Icarus\\mode2\\summary.json",
+    "Bytes": 405,
+    "SHA256": "7F6AB4FC83E41A4E50DAFCEBCE98C60EA9CCF1DA46F78B82DA4A0F5C4C378489"
+  },
+  {
+    "Path": "evidence\\audit\\results\\zero_ifinal\\Icarus\\compile.log",
+    "Bytes": 1533,
+    "SHA256": "2829F724997796DCD5F58308091BC65B07822372E882F19063983E507FAAB231"
+  },
+  {
+    "Path": "evidence\\audit\\results\\zero_ifinal\\Icarus\\run.log",
+    "Bytes": 284,
+    "SHA256": "4F9571E7B51B46F712EB6637E2E7108F9C5B63F320EE12A95656512F710D0D87"
+  },
+  {
+    "Path": "evidence\\audit\\results\\zero_ifinal\\Icarus\\sources.json",
+    "Bytes": 1869,
+    "SHA256": "609A7235EA99979D328582F27B3B370282D5822E8980DECAFE6BAB8437B799DC"
+  },
+  {
+    "Path": "evidence\\audit\\results\\zero_qfinal\\Questa\\compile.log",
+    "Bytes": 1538,
+    "SHA256": "C321190F5111788C77CF7AD60768B17C762731AA5F9F68CDCD0507D076DFE355"
+  },
+  {
+    "Path": "evidence\\audit\\results\\zero_qfinal\\Questa\\run.log",
+    "Bytes": 4137,
+    "SHA256": "1E813A40BDA06593BF217E4FB132071D0F7646A0F64013A8A7A7760E0F17757B"
+  },
+  {
+    "Path": "evidence\\audit\\results\\zero_qfinal\\Questa\\sources.json",
+    "Bytes": 1869,
+    "SHA256": "609A7235EA99979D328582F27B3B370282D5822E8980DECAFE6BAB8437B799DC"
+  },
+  {
+    "Path": "evidence\\audit\\run_actual_isp.ps1",
+    "Bytes": 5871,
+    "SHA256": "7DBA93C67F60F5667AABEB5186B7F4F48EDB426F898993C02317B6AC373FCE6E"
+  },
+  {
+    "Path": "evidence\\audit\\run_awb_zero.ps1",
+    "Bytes": 2563,
+    "SHA256": "B96F17298E00E74AE922C033B976F3F5C90F6508E0B44DBC960943DFDCCBD211"
+  },
+  {
+    "Path": "evidence\\audit\\tb_actual_isp_tone.v",
+    "Bytes": 7367,
+    "SHA256": "EA8A645B20B15D953B1B975287E387CB18826AE7D68FB8AD633E3ACB2801380D"
+  },
+  {
+    "Path": "evidence\\audit\\tb_awb_zero_channels.v",
+    "Bytes": 2343,
+    "SHA256": "DB5492DC7729359AA44EFA58A7C50B9464FDDAC95C4C3013C08EEEB1A282B77C"
+  },
+  {
+    "Path": "evidence\\common\\README.md",
+    "Bytes": 5406,
+    "SHA256": "76815332772C2462E0D03AE5CE9DDCEC6A0C467141788A3D8593A1C2CE7C819E"
+  },
+  {
+    "Path": "evidence\\common\\results\\icarus\\core_r2\\compile.log",
+    "Bytes": 351,
+    "SHA256": "42AEC890F275BE65C83E8BF53AD43925F702A53D066416FE994425C8F7B6C7E7"
+  },
+  {
+    "Path": "evidence\\common\\results\\icarus\\core_r2\\inputs.json",
+    "Bytes": 919,
+    "SHA256": "D0CF22390C8D8718AA4D3FD36DDF2E558EC4AEC7C2407D41EDA166A5F5464452"
+  },
+  {
+    "Path": "evidence\\common\\results\\icarus\\core_r2\\tb_raw_blacklevel_tone.log",
+    "Bytes": 298,
+    "SHA256": "477A33C9AB804AFCA25D2DCC594BBBE7A43E62F59D71C90B64FA96AA46A55DB6"
+  },
+  {
+    "Path": "evidence\\common\\results\\questa\\core_q2\\compile.log",
+    "Bytes": 589,
+    "SHA256": "0D3428F24C9F2F7BBBA9BC17BD5FDF5F8382F6C84875C6954EF952CB674EBCE9"
+  },
+  {
+    "Path": "evidence\\common\\results\\questa\\core_q2\\inputs.json",
+    "Bytes": 919,
+    "SHA256": "D0CF22390C8D8718AA4D3FD36DDF2E558EC4AEC7C2407D41EDA166A5F5464452"
+  },
+  {
+    "Path": "evidence\\common\\results\\questa\\core_q2\\tb_raw_blacklevel_tone.log",
+    "Bytes": 1833,
+    "SHA256": "A2831236E0B1383DBAF75DF6CEAE7787F6BA979C469669B57F187175BE84E881"
+  },
+  {
+    "Path": "evidence\\common\\run_tests.ps1",
+    "Bytes": 2209,
+    "SHA256": "157710C6EA8049F7ABECD009C1B1D6295C9D74459FA260C0D81E3DF40239CA64"
+  },
+  {
+    "Path": "evidence\\common\\tb_raw_blacklevel_tone.v",
+    "Bytes": 6208,
+    "SHA256": "13F87D402C4364889F8CC7021824C373FB40AADC2D089504127C3C61A3A58995"
+  },
+  {
+    "Path": "evidence\\common\\xt_raw_blacklevel_tone.v",
+    "Bytes": 3436,
+    "SHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0"
+  },
+  {
+    "Path": "protection\\config_blacklevel_package_manifest.json",
+    "Bytes": 37898,
+    "SHA256": "83097EC98F18F63DFE59F06CEA611CF85E9DDB3720426BA8E548477A8EE182A0"
+  },
+  {
+    "Path": "protection\\protected_active_manifest.json",
+    "Bytes": 108181,
+    "SHA256": "B415447481FA3F44D1010370ED2491C8DEC499E6872D8E4625D75C650527F4D5"
+  },
+  {
+    "Path": "protection\\protected_p0_manifest.json",
+    "Bytes": 45968,
+    "SHA256": "7C1509907F055ADA08251E091C9B9D30C31D9119269123A017E9BBF10E4EA3BC"
+  },
+  {
+    "Path": "protection\\protected_parallel_package.json",
+    "Bytes": 36899,
+    "SHA256": "8158F930F3D5842AB49CC4CB7EDDDC424F7D314A37052BCE768E80CB8A4D95E2"
+  },
+  {
+    "Path": "qualify_simulation.ps1",
+    "Bytes": 4548,
+    "SHA256": "A52259535B0AD849270D61A52D41301853FCB6EF0EEF6FB7CB62C53134185A2C"
+  },
+  {
+    "Path": "README.md",
+    "Bytes": 4166,
+    "SHA256": "BAA8CCC4E0A460B2834CEE7AC6C2DEB28A245C39643A91C34C48F522C5A55772"
+  },
+  {
+    "Path": "REPORT.md",
+    "Bytes": 10887,
+    "SHA256": "ACE4FB055BCEC4CB5A3FCF3800ADFA92B54281B9E1594DC398820A322608FFE0"
+  },
+  {
+    "Path": "simulation_qualification.json",
+    "Bytes": 43347,
+    "SHA256": "38526BC226DAAC15E37DD30F82C3325063F433A97518ACBD4562C2B3DAC50298"
+  },
+  {
+    "Path": "sources\\black_only\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+    "Bytes": 3436,
+    "SHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0"
+  },
+  {
+    "Path": "sources\\black_only\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+    "Bytes": 5874,
+    "SHA256": "3FAEC53ABDD2A23A10E46D902AE6EB17558F85802F3BFC8BCD6AE535E499E9B8"
+  },
+  {
+    "Path": "sources\\black_only\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "Bytes": 23337,
+    "SHA256": "C1F10D74988475A494ABE52A8C5235DD31476A57D17C6F3E4C05768E29D0D115"
+  },
+  {
+    "Path": "sources\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "Bytes": 31787,
+    "SHA256": "713D4E7A9302750A553451D2F1B34087AF447429D849D3E08082054B1081492F"
+  },
+  {
+    "Path": "sources\\black_only\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+    "Bytes": 4179,
+    "SHA256": "95F8D873F15427FCC179C82ECEA126F3F8E90AD524AC288EFB36F9FB2D25673C"
+  },
+  {
+    "Path": "sources\\black_only\\INTEGRATION.md",
+    "Bytes": 2579,
+    "SHA256": "B6146BA2535F8B53D4F7457796A3729FA0DAE6E7947A8181A01ADDF54111D171"
+  },
+  {
+    "Path": "sources\\black_only\\source_freeze.json",
+    "Bytes": 35667,
+    "SHA256": "3598898029B420D3FF9EF7CE08ED79A7EFA5B2895B463C9245AE7B13722F4147"
+  },
+  {
+    "Path": "sources\\black_only\\td_verified.json",
+    "Bytes": 1013,
+    "SHA256": "C82517655E62E6EB84D68D055A7829EB9E9B7F644137E739890FB61653491734"
+  },
+  {
+    "Path": "sources\\black_tone\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+    "Bytes": 3436,
+    "SHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0"
+  },
+  {
+    "Path": "sources\\black_tone\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+    "Bytes": 5874,
+    "SHA256": "3FAEC53ABDD2A23A10E46D902AE6EB17558F85802F3BFC8BCD6AE535E499E9B8"
+  },
+  {
+    "Path": "sources\\black_tone\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "Bytes": 23337,
+    "SHA256": "28653537AE79376C660737ED5C11541F85728B3079C2ACACE705D7E36D75EA75"
+  },
+  {
+    "Path": "sources\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "Bytes": 31787,
+    "SHA256": "B7F53429BD512E18213D51970DF826B1C450E199B8A4A34B6246687098F3CD29"
+  },
+  {
+    "Path": "sources\\black_tone\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+    "Bytes": 4179,
+    "SHA256": "D27C69A1AC12A02CAF7CA2BF56E6487980225FA3CC0BDE7034F9357F417D6694"
+  },
+  {
+    "Path": "sources\\black_tone\\INTEGRATION.md",
+    "Bytes": 2579,
+    "SHA256": "89206AB71473A22FDACB88FEE76BBB2949714A0BAED643B65D6E4E8D4FE412A7"
+  },
+  {
+    "Path": "sources\\black_tone\\source_freeze.json",
+    "Bytes": 35667,
+    "SHA256": "2D9431D04E1FA8CA5BF3524D01071B76A411ACAF8B78C3924C7C5038C955BF1D"
+  },
+  {
+    "Path": "sources\\black_tone\\td_verified.json",
+    "Bytes": 1013,
+    "SHA256": "7505D18B7BF0491DDCC3A0663E7F365796CE98D9BF2E23631B71B19AC75FB0A8"
+  },
+  {
+    "Path": "sources\\bypass\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+    "Bytes": 3436,
+    "SHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0"
+  },
+  {
+    "Path": "sources\\bypass\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+    "Bytes": 5874,
+    "SHA256": "3FAEC53ABDD2A23A10E46D902AE6EB17558F85802F3BFC8BCD6AE535E499E9B8"
+  },
+  {
+    "Path": "sources\\bypass\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "Bytes": 23333,
+    "SHA256": "C134BC314994FCAC5EF943E6AD68B50B7BBA5DDCF4269360484452EE68516C49"
+  },
+  {
+    "Path": "sources\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "Bytes": 31787,
+    "SHA256": "BC33922D1C8EEA486414F0EDD784CED164BF2CB0B22E3EE1B6C1358BF4319E30"
+  },
+  {
+    "Path": "sources\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+    "Bytes": 4179,
+    "SHA256": "DB6055703307F63A30A28CA92FF73BBD52FE0BF1534D67B8F334DC7C4161055C"
+  },
+  {
+    "Path": "sources\\bypass\\INTEGRATION.md",
+    "Bytes": 2579,
+    "SHA256": "D2DCB3A463CE86417E49A3231AEFC9E1BA5022C8492882A080364152463FF7B2"
+  },
+  {
+    "Path": "sources\\bypass\\source_freeze.json",
+    "Bytes": 35667,
+    "SHA256": "1F2708887DEBBAD96777661D099CC5EC80421863210CEB41D44A0B030F954F9B"
+  },
+  {
+    "Path": "sources\\bypass\\td_verified.json",
+    "Bytes": 1001,
+    "SHA256": "F7CDDA519B9B0BFF1C8D71CABA2B5EEA37275671791427D0FED514EFA5564FA7"
+  },
+  {
+    "Path": "sources\\bypass\\VERIFY_BUILD.ps1",
+    "Bytes": 4383,
+    "SHA256": "852C2B905E04F314B4A5864A145C2B2636F1AF2D292D9C83F8E473620E7C50D1"
+  },
+  {
+    "Path": "validation\\black_only\\constraint_hashes.json",
+    "Bytes": 794,
+    "SHA256": "FA13FFE533CF2F915082723FEA63A94273A0564D449E6C42E871499D43D1E7D3"
+  },
+  {
+    "Path": "validation\\black_only\\constraints\\td_project\\camera_to_dsi_display.sdc",
+    "Bytes": 1156,
+    "SHA256": "457379C949A59DA39579D996BEA3C56F066F85BE422CEC9A3B320D558E8F5C0D"
+  },
+  {
+    "Path": "validation\\black_only\\constraints\\user_source\\constraints_source\\pin.adc",
+    "Bytes": 1415,
+    "SHA256": "99C31A6C3D949E35848184C7CEF3C11487E98FA5E803123E84541FBE96D98DBE"
+  },
+  {
+    "Path": "validation\\black_only\\constraints\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\adc\\ddr2.adc",
+    "Bytes": 6482,
+    "SHA256": "9B579AEF1DD260789B02B7012CA9689AF6280EC9AF530A1A946C5AC0A8C43E81"
+  },
+  {
+    "Path": "validation\\black_only\\constraints\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\sdc\\ddr2.sdc",
+    "Bytes": 792,
+    "SHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6"
+  },
+  {
+    "Path": "validation\\black_only\\constraints\\user_source\\ip_source\\w128_d512_fifo\\w128_d512_fifo.tcl",
+    "Bytes": 556,
+    "SHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235"
+  },
+  {
+    "Path": "validation\\black_only\\formal_project_hash.json",
+    "Bytes": 283,
+    "SHA256": "FA8C553B17C97F15CCD7A6E6F3720790C405627A183D522702E4564B50FB3BE9"
+  },
+  {
+    "Path": "validation\\black_only\\io_mapping.txt",
+    "Bytes": 2039,
+    "SHA256": "6557DC01731B6FD3E6C5883195B5A68FE9D9288650F50766759D60A537BAD3A1"
+  },
+  {
+    "Path": "validation\\black_only\\phy_1\\camera_to_dsi_display_chk.timing",
+    "Bytes": 8155,
+    "SHA256": "48D16DA8B7E634F49BEEFB025E44DAE0168235DCEBB37B4D55D510FB4E431D5A"
+  },
+  {
+    "Path": "validation\\black_only\\phy_1\\camera_to_dsi_display_phy.area",
+    "Bytes": 50467,
+    "SHA256": "8271C3E0DDC33A89062AB23C0587CD9A5A801014B6DBFA7CEADECA8E05CE44DB"
+  },
+  {
+    "Path": "validation\\black_only\\phy_1\\console.log",
+    "Bytes": 169940,
+    "SHA256": "693072A07F02A626239490949F9AD3947F8BD0EA3981BD851B5EDBC048A4E1D0"
+  },
+  {
+    "Path": "validation\\black_only\\phy_1\\final_timing.rpt",
+    "Bytes": 4714025,
+    "SHA256": "C1FB8715825005B8A63439A2CAED2049F0CA310683A571A9AE0BAB32802124A7"
+  },
+  {
+    "Path": "validation\\black_only\\phy_1\\route.qor",
+    "Bytes": 1313,
+    "SHA256": "0F21593E4AEB795D7758B47644901373C613F7293419F0073F0E3DFF622181DF"
+  },
+  {
+    "Path": "validation\\black_only\\source_manifest.json",
+    "Bytes": 35532,
+    "SHA256": "139D1889B5C1609805DD64188B9B5627D119543664E5CA893E9765D555CE737D"
+  },
+  {
+    "Path": "validation\\black_only\\syn_1\\console.log",
+    "Bytes": 164752,
+    "SHA256": "97F91FDF180F38818FE1F3FB258CBAA22191AC0BDE70FB0CC2E12DF114F9FAFC"
+  },
+  {
+    "Path": "validation\\black_only\\syn_1\\td_20261006_095150.log",
+    "Bytes": 164745,
+    "SHA256": "B091133AC3B9ED2092E02BBC4FF19EBAF1A4D17B25E8506D5273000E95886FD6"
+  },
+  {
+    "Path": "validation\\black_only\\warning_review.json",
+    "Bytes": 338,
+    "SHA256": "F46142E436B5AA5DA4851477D7712C7F8DBCCA91A6DD24C3705150739794684F"
+  },
+  {
+    "Path": "validation\\black_tone\\constraint_hashes.json",
+    "Bytes": 794,
+    "SHA256": "FA13FFE533CF2F915082723FEA63A94273A0564D449E6C42E871499D43D1E7D3"
+  },
+  {
+    "Path": "validation\\black_tone\\constraints\\td_project\\camera_to_dsi_display.sdc",
+    "Bytes": 1156,
+    "SHA256": "457379C949A59DA39579D996BEA3C56F066F85BE422CEC9A3B320D558E8F5C0D"
+  },
+  {
+    "Path": "validation\\black_tone\\constraints\\user_source\\constraints_source\\pin.adc",
+    "Bytes": 1415,
+    "SHA256": "99C31A6C3D949E35848184C7CEF3C11487E98FA5E803123E84541FBE96D98DBE"
+  },
+  {
+    "Path": "validation\\black_tone\\constraints\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\adc\\ddr2.adc",
+    "Bytes": 6482,
+    "SHA256": "9B579AEF1DD260789B02B7012CA9689AF6280EC9AF530A1A946C5AC0A8C43E81"
+  },
+  {
+    "Path": "validation\\black_tone\\constraints\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\sdc\\ddr2.sdc",
+    "Bytes": 792,
+    "SHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6"
+  },
+  {
+    "Path": "validation\\black_tone\\constraints\\user_source\\ip_source\\w128_d512_fifo\\w128_d512_fifo.tcl",
+    "Bytes": 556,
+    "SHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235"
+  },
+  {
+    "Path": "validation\\black_tone\\formal_project_hash.json",
+    "Bytes": 283,
+    "SHA256": "09B35911F9D4FEBA659290B093CA06A14C34D2633E2E97D0D5CD2E7158FDE0E3"
+  },
+  {
+    "Path": "validation\\black_tone\\io_mapping.txt",
+    "Bytes": 2039,
+    "SHA256": "6557DC01731B6FD3E6C5883195B5A68FE9D9288650F50766759D60A537BAD3A1"
+  },
+  {
+    "Path": "validation\\black_tone\\phy_1\\camera_to_dsi_display_chk.timing",
+    "Bytes": 8162,
+    "SHA256": "61A7CC5CCD23D1FBE584667F52A2912871B556905CC6CA6C1E3961CC981B7D82"
+  },
+  {
+    "Path": "validation\\black_tone\\phy_1\\camera_to_dsi_display_phy.area",
+    "Bytes": 50467,
+    "SHA256": "FD976037BAEF2011BEFD0FEBFE15D097768FF8FAC1B46613E51A5C0E5AC7C2BA"
+  },
+  {
+    "Path": "validation\\black_tone\\phy_1\\console.log",
+    "Bytes": 169301,
+    "SHA256": "20AE726E1C226C7560C33DF0554E89B0C2D3E394AC837BACF94B84EBD6DA2D1B"
+  },
+  {
+    "Path": "validation\\black_tone\\phy_1\\final_timing.rpt",
+    "Bytes": 4783236,
+    "SHA256": "32BB5E4E557604E5D37FA5621CE8F25F1ED11F327536F8BC4C75361BC965FC5E"
+  },
+  {
+    "Path": "validation\\black_tone\\phy_1\\route.qor",
+    "Bytes": 1313,
+    "SHA256": "9AADF45FDCC38AD5C216912E39AD459967419238EAFCC8CDB66229984E5C11A7"
+  },
+  {
+    "Path": "validation\\black_tone\\source_manifest.json",
+    "Bytes": 35532,
+    "SHA256": "499941D812B1B1FBC948D146A65DB7731B254103C17F29469A66EE6975BBD6B6"
+  },
+  {
+    "Path": "validation\\black_tone\\syn_1\\console.log",
+    "Bytes": 164612,
+    "SHA256": "38EC275D98812699FD08E43906FE40A30C319772A1837557D665ECF89C19AA94"
+  },
+  {
+    "Path": "validation\\black_tone\\syn_1\\td_20261006_095802.log",
+    "Bytes": 164605,
+    "SHA256": "4D7D61613B7F2C22FBA1AB9484FF114EDA1387B5D9C649EDE9D9BB0727DA7369"
+  },
+  {
+    "Path": "validation\\black_tone\\warning_review.json",
+    "Bytes": 338,
+    "SHA256": "F46142E436B5AA5DA4851477D7712C7F8DBCCA91A6DD24C3705150739794684F"
+  },
+  {
+    "Path": "validation\\bypass\\constraint_hashes.json",
+    "Bytes": 794,
+    "SHA256": "FA13FFE533CF2F915082723FEA63A94273A0564D449E6C42E871499D43D1E7D3"
+  },
+  {
+    "Path": "validation\\bypass\\constraints\\td_project\\camera_to_dsi_display.sdc",
+    "Bytes": 1156,
+    "SHA256": "457379C949A59DA39579D996BEA3C56F066F85BE422CEC9A3B320D558E8F5C0D"
+  },
+  {
+    "Path": "validation\\bypass\\constraints\\user_source\\constraints_source\\pin.adc",
+    "Bytes": 1415,
+    "SHA256": "99C31A6C3D949E35848184C7CEF3C11487E98FA5E803123E84541FBE96D98DBE"
+  },
+  {
+    "Path": "validation\\bypass\\constraints\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\adc\\ddr2.adc",
+    "Bytes": 6482,
+    "SHA256": "9B579AEF1DD260789B02B7012CA9689AF6280EC9AF530A1A946C5AC0A8C43E81"
+  },
+  {
+    "Path": "validation\\bypass\\constraints\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\sdc\\ddr2.sdc",
+    "Bytes": 792,
+    "SHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6"
+  },
+  {
+    "Path": "validation\\bypass\\constraints\\user_source\\ip_source\\w128_d512_fifo\\w128_d512_fifo.tcl",
+    "Bytes": 556,
+    "SHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235"
+  },
+  {
+    "Path": "validation\\bypass\\formal_project_hash.json",
+    "Bytes": 279,
+    "SHA256": "9EF300CD1E923DC76B0E8260E55CFAACF069901DAC383B6C09D1CA198047B33C"
+  },
+  {
+    "Path": "validation\\bypass\\io_mapping.txt",
+    "Bytes": 2039,
+    "SHA256": "6557DC01731B6FD3E6C5883195B5A68FE9D9288650F50766759D60A537BAD3A1"
+  },
+  {
+    "Path": "validation\\bypass\\phy_1\\camera_to_dsi_display_chk.timing",
+    "Bytes": 8161,
+    "SHA256": "0EE49C04452B0AB7BB114CE267F208D1A52AEA7D4030471170E970934ADB92EB"
+  },
+  {
+    "Path": "validation\\bypass\\phy_1\\camera_to_dsi_display_phy.area",
+    "Bytes": 50467,
+    "SHA256": "3B4C279E684B6A638FDD2FE44C2A907071E18DBD6BBD46DEF7AAD500E66B4D94"
+  },
+  {
+    "Path": "validation\\bypass\\phy_1\\console.log",
+    "Bytes": 168528,
+    "SHA256": "B4337A7ED0C07C8A6B170AC5742A2FEBB1927EF40343A51659C39C4B558EA189"
+  },
+  {
+    "Path": "validation\\bypass\\phy_1\\final_timing.rpt",
+    "Bytes": 4834048,
+    "SHA256": "DBC9F4155CF400A087F478C84DA9E4F66D75225B1D1D62E0E1ED1F7D5FF46B38"
+  },
+  {
+    "Path": "validation\\bypass\\phy_1\\route.qor",
+    "Bytes": 1313,
+    "SHA256": "E77295321A9969A8F3CD3A309F84DD9406058AFB29B70377B3B206510F78A412"
+  },
+  {
+    "Path": "validation\\bypass\\source_manifest.json",
+    "Bytes": 35532,
+    "SHA256": "2D2E633C8490E692DF0A6B8C346EAE6BF26C193AA90EC0330B39A6FBE6F006E6"
+  },
+  {
+    "Path": "validation\\bypass\\syn_1\\console.log",
+    "Bytes": 164720,
+    "SHA256": "EF91F26C2A24887673A97F8F103DEA32FE6B1B33431825920B45060CEF732C48"
+  },
+  {
+    "Path": "validation\\bypass\\syn_1\\td_20261006_095150.log",
+    "Bytes": 164713,
+    "SHA256": "0EFC958A81C56C3C7DC2E4CBC4D93035FD6144A2AB20A437625A4370F105AF8B"
+  },
+  {
+    "Path": "validation\\bypass\\warning_review.json",
+    "Bytes": 338,
+    "SHA256": "F46142E436B5AA5DA4851477D7712C7F8DBCCA91A6DD24C3705150739794684F"
+  },
+  {
+    "Path": "verified_candidates.json",
+    "Bytes": 3109,
+    "SHA256": "E6D02DEBE753EE5662D8BC7009C8439F00D2EFA0FFD16DF0DCAF14EDD674CF79"
+  }
+]

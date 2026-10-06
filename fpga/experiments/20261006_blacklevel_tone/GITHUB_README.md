@@ -1,0 +1,34 @@
+# 星瞳实时视觉系统：图像清晰矫正版
+
+此分支 `codex/image-clarity-correction` 保存2026-10-06用户实测改善明显的08/C8版本。实现是RAW黑位扣除＋阴影提亮，不是自动调焦或最终赛题发布版。**未合入main，也未替换最新队友全功能工程。**
+
+## 先看哪里
+
+- [本次板测结果与后续整合建议](md/24_clarity_correction_checkpoint.md)
+- [详细下载教程](bitstream_archive/test_versions/blacklevel_tone_20261006/README.md)
+- [实现、仿真和时序报告](md/23_blacklevel_tone_experiment.md)
+- [当前项目进度](md/05_progress.md)
+
+## 直接测试的文件
+
+| 文件 | 用途 |
+|---|---|
+| [08_blacklevel_shadow_lift.bit](bitstream_archive/test_versions/blacklevel_tone_20261006/08_blacklevel_shadow_lift.bit) | 本次成功提亮检查点，屏幕C8 |
+| [06_raw_bypass.bit](bitstream_archive/test_versions/blacklevel_tone_20261006/06_raw_bypass.bit) | 等延迟原始旁路，屏幕C6 |
+| [07_blacklevel_only.bit](bitstream_archive/test_versions/blacklevel_tone_20261006/07_blacklevel_only.bit) | 仅扣黑位的控制版，预计更暗，屏幕C7 |
+
+08 SHA-256：`EF5FBA8DE4975FEF184FF803041BD535118B33DE4615AC93871785FFDB5B451D`。在本地BitWriter选PH1P35MDG324、PROGRAM_SRAM、5MHz，**不要Flash**。固定镜头/光照/显示器参数，每版等3秒；先06→08拍同一场景，08遮镜头看黑底。此隔离版不提供K1模式切换，不能按键选择三个bit。
+
+用户确认08“非常大的提升”。本组HDMI RGB均值：06正常21/22/21，08正常63/64/58，08暗场0/1/0。门板文字、箱包细节明显更可见；颗粒/偏色、高光和长期稳定仍待优化/验收。房间照片仅保留本地，公开仓库记录数值与结论。
+
+## 源码与验证
+
+成功版源码位于 `fpga/experiments/20261006_blacklevel_tone/black_tone/`，核心位于该批common/xt_raw_blacklevel_tone.v；保留06/07、control4x参考源及回归脚本。不覆盖P0或正式工程。唯一正式开发入口仍为 `fpga/xt_vision/td_project/camera_to_dsi_display.al`；这不是最新全功能版已经获得提亮功能的声明。
+
+Icarus/Questa各5/5；三版完成综合、布局布线及bitgen，C8 setup+1.055ns/hold+0.020ns、TNS/违例0。STA95.75%不是完整签核；行为RAM/除法器和首训练帧限制、所有已知告警保留。详情和冻结SHA在测试包内，TD运行产物/仿真工作库/许可证不提交。
+
+复现需要已安装本地TD、Icarus或授权Questa；详细命令与移植边界见24号报告。克隆位置改变后新建BuildTag/RunTag和日志，不篡改旧绝对路径清单或source freeze。测试包关键快照不是独立完整工程，完整构建使用实验源码目录。
+
+## 接下来
+
+建议先把已验证RAW core最小迁入最新全功能工程，保留K1/风格/OSD/检测逻辑，旁路旧HDMI提亮曲线，避免双重增强；再回归/TD/板测。随后针对偏色、噪点和高光调整曲线与降噪，暂不追加锐化。当前只保存成功回退点与建议，未执行迁移或main合并。

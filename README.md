@@ -1,26 +1,34 @@
-# FPGA Anlogic 2026：团队工作区
+# 星瞳实时视觉系统：图像清晰矫正版
 
-这是“星瞳实时视觉系统”的唯一 Git 入口。复现当前赛题二基础功能请先阅读 [P1 使用教程](docs/P1_BASIC_USER_GUIDE.md)；[P0 快速开始](docs/QUICK_START.md)保留为历史基线参考。赛题要求以 [md/00_requirements.md](md/00_requirements.md) 为准。
+此分支 `codex/image-clarity-correction` 保存2026-10-06用户实测改善明显的08/C8版本。实现是RAW黑位扣除＋阴影提亮，不是自动调焦或最终赛题发布版。**未合入main，也未替换最新队友全功能工程。**
 
-## 赛题二当前基线：基础功能完成（短时板验）
+## 先看哪里
 
-截至 2026-09-30，用户确认 SC500CS 实时画面与 HDMI 显示正常，K1 模式选择正确，KEY2～KEY4 按下无反应，符合当前版本的设计。模式包括原彩、灰度、黑白边缘和画面同为原彩的预留 M3。安防报警、其余按键功能与长时间稳定性尚未验收。
+- [本次板测结果与后续整合建议](md/24_clarity_correction_checkpoint.md)
+- [详细下载教程](bitstream_archive/test_versions/blacklevel_tone_20261006/README.md)
+- [实现、仿真和时序报告](md/23_blacklevel_tone_experiment.md)
+- [当前项目进度](md/05_progress.md)
 
-本阶段唯一推荐测试文件为 [xt_k1_only_20260930.bit](fpga/xt_vision/board_checkpoints/20260930_k1_only_controls/xt_k1_only_20260930.bit)，SHA-256 `4650AC4DAE152972BD32A333A42F5AADF00C661F174581C4CE70D7FB1E516D8F`。它属于板级检查点，尚未进入 `release/`。请从 [详细使用教程与阶段计划](docs/P1_BASIC_USER_GUIDE.md) 开始，再查看 [进度真源](md/05_progress.md) 和 [板级验收卡](md/09_board_acceptance.md)。
+## 直接测试的文件
 
-## 从哪里开始
+| 文件 | 用途 |
+|---|---|
+| [08_blacklevel_shadow_lift.bit](bitstream_archive/test_versions/blacklevel_tone_20261006/08_blacklevel_shadow_lift.bit) | 本次成功提亮检查点，屏幕C8 |
+| [06_raw_bypass.bit](bitstream_archive/test_versions/blacklevel_tone_20261006/06_raw_bypass.bit) | 等延迟原始旁路，屏幕C6 |
+| [07_blacklevel_only.bit](bitstream_archive/test_versions/blacklevel_tone_20261006/07_blacklevel_only.bit) | 仅扣黑位的控制版，预计更暗，屏幕C7 |
 
-- 已验证可上板的 P0 工程：`fpga/p0_baseline/td_project/camera_to_dsi_display.al`
-- 已验证的 P0 下载文件：`release/p0_baseline/p0_camera_to_dsi_display.bit`
-- 赛题二唯一正式开发工程：`fpga/xt_vision/td_project/camera_to_dsi_display.al`
-- 当前赛题二基础功能 bit：`fpga/xt_vision/board_checkpoints/20260930_k1_only_controls/xt_k1_only_20260930.bit`
-- 自定义 RTL：`fpga/rtl/app/`
-- 仿真：`fpga/sim/`
-- 项目记忆与接口真源：`md/`
-- 历史板卡、下载与交接参考：`docs/`
+08 SHA-256：`EF5FBA8DE4975FEF184FF803041BD535118B33DE4615AC93871785FFDB5B451D`。在本地BitWriter选PH1P35MDG324、PROGRAM_SRAM、5MHz，**不要Flash**。固定镜头/光照/显示器参数，每版等3秒；先06→08拍同一场景，08遮镜头看黑底。此隔离版不提供K1模式切换，不能按键选择三个bit。
 
-## 当前真实状态
+用户确认08“非常大的提升”。本组HDMI RGB均值：06正常21/22/21，08正常63/64/58，08暗场0/1/0。门板文字、箱包细节明显更可见；颗粒/偏色、高光和长期稳定仍待优化/验收。房间照片仅保留本地，公开仓库记录数值与结论。
 
-P0 已在 PH1P35MDG324 + SC500CS + HDMI 实际硬件上完成 JTAG `PROGRAM_SRAM` 下载与短时实时画面验证。正式开发位于 `fpga/xt_vision`；当前 K1-only 基础功能也获得用户短时板级确认，Questa 回归 12/12 通过，TD 布线 setup WNS +6 ps、hold WNS +20 ps。完整赛题与稳定性验收仍未签核，不能作为最终发布成品。
+## 源码与验证
 
-TD 工程和下载文件均位于纯英文路径下。不要从 `工程/` 这类历史归档目录启动 TangDynasty；它们只保留为历史资料。
+成功版源码位于 `fpga/experiments/20261006_blacklevel_tone/black_tone/`，核心位于该批common/xt_raw_blacklevel_tone.v；保留06/07、control4x参考源及回归脚本。不覆盖P0或正式工程。唯一正式开发入口仍为 `fpga/xt_vision/td_project/camera_to_dsi_display.al`；这不是最新全功能版已经获得提亮功能的声明。
+
+Icarus/Questa各5/5；三版完成综合、布局布线及bitgen，C8 setup+1.055ns/hold+0.020ns、TNS/违例0。STA95.75%不是完整签核；行为RAM/除法器和首训练帧限制、所有已知告警保留。详情和冻结SHA在测试包内，TD运行产物/仿真工作库/许可证不提交。
+
+复现需要已安装本地TD、Icarus或授权Questa；详细命令与移植边界见24号报告。克隆位置改变后新建BuildTag/RunTag和日志，不篡改旧绝对路径清单或source freeze。测试包关键快照不是独立完整工程，完整构建使用实验源码目录。
+
+## 接下来
+
+建议先把已验证RAW core最小迁入最新全功能工程，保留K1/风格/OSD/检测逻辑，旁路旧HDMI提亮曲线，避免双重增强；再回归/TD/板测。随后针对偏色、噪点和高光调整曲线与降噪，暂不追加锐化。当前只保存成功回退点与建议，未执行迁移或main合并。

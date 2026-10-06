@@ -1,0 +1,50 @@
+Reading pref.tcl
+
+# 2024.3
+
+# vsim -c -do "run -all; quit -f" work.tb_actual_isp_tone 
+# Start time: 10:00:08 on Oct 06,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\ip_source\blk_mem_gen_awb_delay_signal\ram_f84573da5ab5.v(60): (vopt-2241) Connection width does not match width of port 'ecc_sbiterrinj'. The port definition is at: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\models\ph1p_logic_eram_behavior.v(24).
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\ip_source\blk_mem_gen_awb_delay_signal\ram_f84573da5ab5.v(60): (vopt-2241) Connection width does not match width of port 'ecc_dbiterrinj'. The port definition is at: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\models\ph1p_logic_eram_behavior.v(24).
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\raw_matrix_3x3_buffer.v(136): (vopt-2241) Connection width does not match width of port 'O_raw_tready'. The port definition is at: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\mipi_to_raw_converter.v(37).
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\blk_mem_gen_demosaic\RTL\ram_c36c2ca3b3a7.v(91): (vopt-2241) Connection width does not match width of port 'ecc_sbiterrinj'. The port definition is at: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\models\ph1p_logic_eram_behavior.v(24).
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\blk_mem_gen_demosaic\RTL\ram_c36c2ca3b3a7.v(91): (vopt-2241) Connection width does not match width of port 'ecc_dbiterrinj'. The port definition is at: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\models\ph1p_logic_eram_behavior.v(24).
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\blk_mem_gen_zhenghe\RTL\ram_d32970204f32.v(91): (vopt-2241) Connection width does not match width of port 'ecc_sbiterrinj'. The port definition is at: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\models\ph1p_logic_eram_behavior.v(24).
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\blk_mem_gen_zhenghe\RTL\ram_d32970204f32.v(91): (vopt-2241) Connection width does not match width of port 'ecc_dbiterrinj'. The port definition is at: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\models\ph1p_logic_eram_behavior.v(24).
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\raw_matrix_3x3_buffer.v(136): (vopt-2241) Connection width does not match width of port 'O_raw_tready'. The port definition is at: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\mipi_to_raw_converter.v(37).
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\zhenghe.v(167): (vopt-2685) [TFMPC] - Too few port connections for 'blk_mem_gen_zhenghe_d1'.  Expected 10, found 7.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\zhenghe.v(167): (vopt-2718) [TFMPC] - Missing connection for port 'doa'.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\zhenghe.v(167): (vopt-2718) [TFMPC] - Missing connection for port 'web'.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\zhenghe.v(167): (vopt-2718) [TFMPC] - Missing connection for port 'dib'.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\line_buffer_demosaic.v(98): (vopt-2685) [TFMPC] - Too few port connections for 'blk_mem_gen_demosaic_r0'.  Expected 10, found 7.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\line_buffer_demosaic.v(98): (vopt-2718) [TFMPC] - Missing connection for port 'doa'.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\line_buffer_demosaic.v(98): (vopt-2718) [TFMPC] - Missing connection for port 'web'.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\line_buffer_demosaic.v(98): (vopt-2718) [TFMPC] - Missing connection for port 'dib'.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\signal_delay.v(120): (vopt-2685) [TFMPC] - Too few port connections for 'blk_mem_gen_awb_delay_signal_d'.  Expected 10, found 7.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\signal_delay.v(120): (vopt-2718) [TFMPC] - Missing connection for port 'web'.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\signal_delay.v(120): (vopt-2718) [TFMPC] - Missing connection for port 'dib'.
+# ** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\bypass\fpga\xt_vision\user_source\hdl_source\signal_delay.v(120): (vopt-2718) [TFMPC] - Missing connection for port 'doa'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=20.
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 win64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.tb_actual_isp_tone(fast)
+# run -all
+# tb_actual_isp_tone PASS MODE0 measured_frames3 warmup_frames1 native1280x720 RAWpixels3686400 high8pixels3686400 RGBpixels3686400 DDRbytes11059200 lines2880 SOF4 blackpixels0 warmup_Xbeats243
+# ** Note: $finish    : C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261006_blacklevel_tone/audit/tb_actual_isp_tone.v(163)
+#    Time: 13615980 ns  Iteration: 1  Instance: /tb_actual_isp_tone
+# End time: 10:01:42 on Oct 06,2026, Elapsed time: 0:01:34
+# Errors: 0, Warnings: 20

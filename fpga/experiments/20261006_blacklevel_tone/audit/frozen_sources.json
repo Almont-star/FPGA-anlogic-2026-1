@@ -1,0 +1,20 @@
+{
+  "ProductionEditedByReviewer": false,
+  "Files": [
+    {"Path":"run_actual_isp.ps1","SHA256":"7DBA93C67F60F5667AABEB5186B7F4F48EDB426F898993C02317B6AC373FCE6E"},
+    {"Path":"tb_actual_isp_tone.v","SHA256":"EA8A645B20B15D953B1B975287E387CB18826AE7D68FB8AD633E3ACB2801380D"},
+    {"Path":"models/ph1p_logic_eram_behavior.v","SHA256":"64CF5584CD0EAE9817F3520EAE8D378B18E962BE22C1F2F3CFE5180C4745BE7D"},
+    {"Path":"models/divider_math_50.v","SHA256":"49D347E45D16EE61210ADA5A86B88CC6B165F89BCD1D8801DFC0A247AD4A6231"},
+    {"Path":"run_awb_zero.ps1","SHA256":"B96F17298E00E74AE922C033B976F3F5C90F6508E0B44DBC960943DFDCCBD211"},
+    {"Path":"tb_awb_zero_channels.v","SHA256":"DB5492DC7729359AA44EFA58A7C50B9464FDDAC95C4C3013C08EEEB1A282B77C"}
+  ],
+  "NativeIcarusMode0":"results/mode0",
+  "NativeIcarusMode1":"results/native_r2/Icarus/mode1",
+  "NativeIcarusMode2":"results/native_r2/Icarus/mode2",
+  "WarmupFrames":1,
+  "MeasuredNativeFrames":3,
+  "FirstFailureLog":"results/mode0/first_run_failed.log",
+  "FirstFailureSources":"results/mode0/first_run_failed.sources_verified.json",
+  "FirstFailureTBSHA256":"062C342F4A7114C4F53C694B2206EDE40AC4E45FCACA772BD893C49DB2A82FD4",
+  "FirstFailureTBTextRetained":false
+}

@@ -1,0 +1,15 @@
+{
+  "Mode": 1,
+  "Case": "black_only",
+  "Simulator": "Icarus",
+  "Result": "PASS",
+  "NativeMeasuredFrames": 3,
+  "WarmupFrames": 1,
+  "TotalNativeFrames": 4,
+  "WarmupUnknownDDRBeats": 243,
+  "MeasuredUnknownDDRBeats": 0,
+  "MeasuredBlackPixels": 921600,
+  "ModelBoundary": "PH1P_LOGIC_ERAM and divider behavioral models; not silicon/PHY/DDR timing",
+  "CompileExit": 0,
+  "RunExit": 0
+}

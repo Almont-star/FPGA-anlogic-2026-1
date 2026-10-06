@@ -1,0 +1,534 @@
+[
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\00_control_4x.bit",
+    "SHA256": "11709AE9B9C7D060D5C84BE1E58F0FC234770A5A6E4476356945EEFC969CBE52"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\01_raw_stage_probe.bit",
+    "SHA256": "A3E4CD9BD5DF4EAA8C67478BE83CFD60ECC4DEE19C959D75D1DD925C2111B915"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\02_awb_unity.bit",
+    "SHA256": "97D216ADA6ED63CE3583FCFF96798B20737C05E6874C5953EDEEE12CA1EC16D2"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\03_sensor_8x.bit",
+    "SHA256": "CC84293ABD123393B37236EDBF3EC20CA0DDFB91A52D75C931EE2F81C595715D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\BOARD_FINDINGS.md",
+    "SHA256": "C76C0B038989D8E5D1A1BC96B8A25D139EF793CA1BED8D371C7320A1F4D14C81"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\README.md",
+    "SHA256": "2A15D544A860B87B5E67FDE147A02FE7D7AE680F2FD3E10F9D658608A72D4E31"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\REPORT.md",
+    "SHA256": "B07D56BFA461BE04CADA03805354A1DE071B9EAB7751BF3B4DC3D3A0FDDA8B8C"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\camera_to_dsi_display_chk.timing",
+    "SHA256": "8DC5FF70B1EAE05719582E116C3D215A9362BE66C1C726316ECF0AB196E19F6E"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\camera_to_dsi_display_phy.area",
+    "SHA256": "F64DE3DA2CFCB86C446408E45B419B3A8580A7508C1AFF554142CBB5D2869E10"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\console.log",
+    "SHA256": "0EE09D8D1878FBE484031BCD7BF2B1A14A1D297886491028C170E4F140C2C09E"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\constraint_hashes.json",
+    "SHA256": "FA13FFE533CF2F915082723FEA63A94273A0564D449E6C42E871499D43D1E7D3"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\final_timing.rpt",
+    "SHA256": "E7AEA9913099E18F69DCE83B6D7942DF7E197CEC367E3107498C545BDEE8F499"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\formal_project_hash.json",
+    "SHA256": "DDCF7F1D48C12BFE0354B91D01971183B0B906F8F11CFA204E6124E5C0A29304"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\io_mapping.txt",
+    "SHA256": "6557DC01731B6FD3E6C5883195B5A68FE9D9288650F50766759D60A537BAD3A1"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\README_AWB.md",
+    "SHA256": "5900AA8BAFE9F84A14DDA7A53B90840F1B25FE52F4B708A91FA2D34B047AB4B4"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\route.qor",
+    "SHA256": "52079ACF9051513ECEC232A3AAF1094B84B6A73BF6CDFF5C409CEAF29B50087B"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\divider_math_50.v",
+    "SHA256": "49D347E45D16EE61210ADA5A86B88CC6B165F89BCD1D8801DFC0A247AD4A6231"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\models\\al_map_adder.v",
+    "SHA256": "9D48502576B1E6B6B1493DCDF760D90184634C807338A0D123F88C8DE978AACA"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\models\\al_map_basic.v",
+    "SHA256": "60FA759D34C9D836CC9CD1EF0509E2BBAED5D1B40B77CAAA6FD9685FDA1AEDFC"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\models\\al_map_lut.v",
+    "SHA256": "7198EF59821DB851CE592FB0A73904B9BD334756DF2131DEBEF5B8F6B1A29301"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\models\\al_phy_glbl.v",
+    "SHA256": "A026C593AAF16BA6156E4387CBF63893D6695D481356A6DC20DCB5EA290E35D5"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\models\\ph1p_logic_eram_behavior.v",
+    "SHA256": "7246C209FD0ACF2C53B6F0922EC35A15824B76F1018CE011DEBD9F05E738FE96"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\questa_stream_parallel.log",
+    "SHA256": "EFD3599223D59961B180B38854DBDB78410E487A9EEE846DDF261B61607E6BF5"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\questa_stream.compile.log",
+    "SHA256": "1886C46015107F5FFFDFC089D005DA9D569FC8624F3630FE615183081669C4F0"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\questa_stream.log",
+    "SHA256": "891B8BCFA055407AFF5EE472A5771B77C188777DF01C4455272A1EFB8629421C"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\stream_compile_sources.json",
+    "SHA256": "61A98A6A59C947C6D65982E8E12D01A860109791BE74F76E4297D1243482467D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\stream_sources_verified.json",
+    "SHA256": "0F93DE7CFB26A1EAD5DDDEE825DD7B8797CED770BC0F429FEC907BF6B94EE83D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\tb_awb_unity_stream.compile.log",
+    "SHA256": "0F9D48E6B470FCC0D4A6E56FFF1B8002D11345E6349EA803E8F6A1D3256E95E9"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\tb_awb_unity_stream.log",
+    "SHA256": "E0318ADE06F33673545823D5DBDF245935A97639DF83B256203D04CF9700B975"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\tb_divider_reference.compile.log",
+    "SHA256": "2F9BE8765AF285C84EE316AB4F69A829BB097DA92B7F7C5D7C914337E21005DD"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\tb_divider_reference.log",
+    "SHA256": "601AC1DD42D64D825198BF3887992E1CF4FA37FF5842859CBA4C5AAAE9E2AC5F"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\validation_summary.json",
+    "SHA256": "8816638D400C419D24833480FA3E39C50EC832F26AC4046B1435C6BC8F2C7667"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\results\\vendor_primitive_provenance.json",
+    "SHA256": "9D15F2ACBB4F05FD48D248D8A868A51F3F45FDE4EEF2D7B89848E346CDA0EBB2"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\run_checks.ps1",
+    "SHA256": "A77708B6A59F2C779756061A524DD6D07E8833CCD1A33B8BAB44158840FFB924"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\tb_awb_unity_stream.v",
+    "SHA256": "4AF21A7CE3802537097F8F30CB34195425D079653DD3AD55F43C453B5594BBCA"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\tb_divider_reference.v",
+    "SHA256": "F63F19AA09104D050D4667526FCA49831C1B108D158CF1305A581AABE8747D85"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\sim\\work_fast\\@_opt\\href.log",
+    "SHA256": "E99B1F5FB1336545EA98FA67397BC5029D93DF1DBE36F91235C5E7DF0478D408"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\source_changes_manifest.json",
+    "SHA256": "3B786846541A2B3FD9875CD4BFAF280BB4EA8E85FE1991DACCEAAF0663C42EA5"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\source_changes\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+    "SHA256": "3FAEC53ABDD2A23A10E46D902AE6EB17558F85802F3BFC8BCD6AE535E499E9B8"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\source_changes\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "SHA256": "138D3C0F52525594C9A89E6560CB9FA87F2893895AAFE4F80C624297C58F94BF"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\source_changes\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.sdc",
+    "SHA256": "457379C949A59DA39579D996BEA3C56F066F85BE422CEC9A3B320D558E8F5C0D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\awb.v",
+    "SHA256": "AF86D10C5926C5346A06A105A9F6C1369A0965DD5C85725BE4543B26B636A74F"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "SHA256": "A3A98F1C6766328AE65C4350D50FDC8B3F9869B39CFD7B0361B847379E36ACCA"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\awb_unity\\source_manifest.json",
+    "SHA256": "C3B4701B4F826E2E52D71C7D42D57317A6B14E155EED57092E82E728B6AA94C9"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\camera_to_dsi_display_chk.timing",
+    "SHA256": "B7A156139FC46F60E0317C065DAC07622FFE37B2665F31569F72161F8918C581"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\camera_to_dsi_display_phy.area",
+    "SHA256": "5656BE9A10FCCB7AA35A70D3A6A6498F1548AC3B4D80A7A99F768405CE4E5175"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\console.log",
+    "SHA256": "F41EB1AF7210B409E44EB91AFE3BB42C3D57E5B0CCE7004F066505E0B8FA4F03"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\constraint_hashes.json",
+    "SHA256": "FA13FFE533CF2F915082723FEA63A94273A0564D449E6C42E871499D43D1E7D3"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\final_timing.rpt",
+    "SHA256": "4EC6C37F23B933A43D7BEA87E453509C2711ECAA1E4D2B953726B6DA8873C5BA"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\formal_project_hash.json",
+    "SHA256": "92D54A794E2D6FB40CE39BC5761D2DBA18E46B1FCB77778F94BFA4FB5FFF4738"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\io_mapping.txt",
+    "SHA256": "6557DC01731B6FD3E6C5883195B5A68FE9D9288650F50766759D60A537BAD3A1"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\route.qor",
+    "SHA256": "CBAF0648A240C50071E8B3D22B7F881E4C24CB849CBA3A7F70D40379F4C13E95"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\sim\\results\\questa_overlay\\compile.log",
+    "SHA256": "D3C48273F74E6E305B7CDCCDD07381AAB0A5FA3831484DD7E223F45706CC7017"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\sim\\results\\questa_overlay\\run.log",
+    "SHA256": "392A5B580B575720AD08C2B4CBBB270FCFD26FB6326D5AB7F117759EE7ADCFB0"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\sim\\results\\questa_overlay\\source_hashes.json",
+    "SHA256": "E7A26382030097D93C6D29CB6256ED8BDC3E5AE8DAA7FBC4706FD4AC385F713F"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\sim\\run_overlay_questa.ps1",
+    "SHA256": "B8334B55B64A0D784B77D77568235B3DA9E225E89C0DA9152398238CC437F63C"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\sim\\tb_xt_rgb_diagnostic_hdmi.v",
+    "SHA256": "9E52FC9399777F797336B5BA759EBFF864326A243860FAF503417D82C2434C6E"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\source_changes_manifest.json",
+    "SHA256": "C14A9E8C47438CA848109DB68028C19C3FF9A60E9903E1642775778256CF00BB"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\source_changes\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+    "SHA256": "3FAEC53ABDD2A23A10E46D902AE6EB17558F85802F3BFC8BCD6AE535E499E9B8"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\source_changes\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "SHA256": "48AAF7A8F5A60020D5E43C5C2FC3F1220CEA5B70AB979BD0857B22256F3A1E3C"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\source_changes\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.sdc",
+    "SHA256": "457379C949A59DA39579D996BEA3C56F066F85BE422CEC9A3B320D558E8F5C0D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "SHA256": "CEAE8523AA300A4B57F540BF328E853A17DE78EDA84D37CF5107CDAEB4A8CE9F"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\control4x\\source_manifest.json",
+    "SHA256": "E8458F5547753A0D6068E7FA15D9DDBB416891F82B20FC8E8CD1843CB5F883D1"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\protected_active_manifest.json",
+    "SHA256": "B415447481FA3F44D1010370ED2491C8DEC499E6872D8E4625D75C650527F4D5"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\protected_p0_manifest.json",
+    "SHA256": "7C1509907F055ADA08251E091C9B9D30C31D9119269123A017E9BBF10E4EA3BC"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\camera_to_dsi_display_chk.timing",
+    "SHA256": "F40AABCE7254250A6FF16DAE735F6B5FCAA6C5309E663B77E131CA9C286124CA"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\camera_to_dsi_display_phy.area",
+    "SHA256": "5877BF073342A70A772EE45AFBBC265EA6A3896F3C7E213500C657A256358945"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\console.log",
+    "SHA256": "BCE9910C53F48AA6EDA1AB0AF9A72745A40A4DEF2E343388DA6D2E87A4472535"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\constraint_hashes.json",
+    "SHA256": "FA13FFE533CF2F915082723FEA63A94273A0564D449E6C42E871499D43D1E7D3"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\final_timing.rpt",
+    "SHA256": "E0ACA6DFDAB369C7F9551B2DB3FB0A57403DC76203AE363B5945025D1BC31DC4"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\formal_project_hash.json",
+    "SHA256": "C5D207F02B68E16A17A75F7E185CB41157BE509632799750BAD12B36DDAB365E"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\io_mapping.txt",
+    "SHA256": "6557DC01731B6FD3E6C5883195B5A68FE9D9288650F50766759D60A537BAD3A1"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\README.md",
+    "SHA256": "03CA8261212E35460B35A486E4588B411D88A651B28EF21109825F79462D3C7D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\route.qor",
+    "SHA256": "3F9125298E50F338C00BC645F0C2F0DF2D2C0EC7492CB0C6F6138D6ECF8CDD0D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\icarus\\inputs.json",
+    "SHA256": "7ED6F2D5FD4310C241C2C84DF407E2B542E8C44BBE563AF7BFCE1FA597352F6F"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\icarus\\tb_a_mailbox.log",
+    "SHA256": "A45F432E355693C62E50181340F641285AAF1ACC3CAC2E060DDFE58DD120C12D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\icarus\\tb_a_probe_top.log",
+    "SHA256": "2BBDD55BCE38377B6B22445F090354730BD64591CE8F22A0A1010D2ADE17C06F"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\icarus\\tb_a_small.log",
+    "SHA256": "DE43CC7A343DD8EC50BBF653A12268945F181CDD2A3DB1F3006DDAE49AD6A864"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\icarus\\tb_a_stream_stats.log",
+    "SHA256": "D5A125C7D62ECB6FFEBFF754C88D7097CB23A0CBBCCB8E047BDAF55AB50FB0E4"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\last_selected\\compile.log",
+    "SHA256": "8E577B47AF9CC4F752AC8B4CC4159EC2086CD765DE165063A4CC6D0B991EA54D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\last_selected\\icarus.log",
+    "SHA256": "400F7D6F1752CEB5887B6075E61D42438D05BEBF54136C8B32CCAEE8EB0F4AC8"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\last_selected\\questa.log",
+    "SHA256": "86D6AFD70EB82AF292CEDCBB71FD60585C2876AA21F5640B899FD913F35E934D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\questa\\compile.log",
+    "SHA256": "B1F6FF9D991692218546659EFFB9583B84832F490D75B320593FC9B88F73BB81"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\questa\\inputs.json",
+    "SHA256": "7ED6F2D5FD4310C241C2C84DF407E2B542E8C44BBE563AF7BFCE1FA597352F6F"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\questa\\tb_a_mailbox.log",
+    "SHA256": "B705AC516B7DFC70DD804BE1F1886BA4D3F66E5688927E75BADA5C22AD3D9FF3"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\questa\\tb_a_probe_top.log",
+    "SHA256": "54A984BC86AD8CC5E99321074EFD2FE7EBF60BF80496CD64CCD83A0479923E11"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\questa\\tb_a_small.log",
+    "SHA256": "0B801337B95AC272C9FDB5D88474A82832B538AE267058DCC7D9BC06338B0CA5"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\results\\questa\\tb_a_stream_stats.log",
+    "SHA256": "885759920E2A9F6ACF74EF622BA99C3317A38FA11D14808A7CEB8A2690DA8920"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\run_tests.ps1",
+    "SHA256": "B2093CC71F2AD730C6F184ABDC711B7B7C2F4EC22BB41EB8262E6C1279593041"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\tb_a_mailbox.v",
+    "SHA256": "8CC643C4BA66CD8DE9981D4A91BE8CDB40936B1E2F55903BCDBA39A1BE3D2893"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\tb_a_probe_top.v",
+    "SHA256": "F78761238C0B691014EC54EC0AA30006DB570E033C0FB1C2C5C645C883CA3B4D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\tb_a_small.v",
+    "SHA256": "3090CB905920C91B20F23F42EBA4676BF3CABD05BDEF2B02742340638C2A7B16"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\sim\\tb_a_stream_stats.v",
+    "SHA256": "BE63BF9038A023BC13974A2A73F8E8466FC141A5B573C45B80851CF3A7B6F608"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_changes_manifest.json",
+    "SHA256": "F7B705F03D6ABF883594A6B56B9434E6CA7C4AE5AC6240A7BB3F7E689E9C1D5A"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_changes\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "SHA256": "3C133D15F0B03E96ABA1BBBA64691AAD3B24304F29580FFC8A7D5EBAFC5DB8CA"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_changes\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.sdc",
+    "SHA256": "457379C949A59DA39579D996BEA3C56F066F85BE422CEC9A3B320D558E8F5C0D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\a_mailbox.v",
+    "SHA256": "094DB4044555FA7A25096B8427B3C6C8118D4C3AE7C8E3B6651B57690C6D67C5"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\a_probe_osd.v",
+    "SHA256": "2EEFD64AD7D0966BE2F874A803FA37918FEA3C84EF38FDEE836A73F449AB6F30"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\a_probe_top.v",
+    "SHA256": "5D7F501765B0444E565352353EC4162A6A4941CB5AC8443A799A2813123F4895"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\a_stream_stats.v",
+    "SHA256": "039940596BD90E62124135E75BBBE249B530ACC62AB903532779D38718A7B0C4"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "SHA256": "0562C3779E09C1BBB85BBE51DB2BBD52F73046CAB0ED274C6BDFB0572076B7A4"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+    "SHA256": "402B665654BC450EE1E56F86BF290D81D83F3AF0929273DF034912ABA965E4E7"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\raw_probe\\source_manifest.json",
+    "SHA256": "22E5839A5DB295847C36080B7BB484C0234B2E4BB76401D6BCE3035E18BD0D67"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\camera_to_dsi_display_chk.timing",
+    "SHA256": "B800DC9B9B15CE0A9B05EAB96536183AB9F60A7D3D53DCCC16C5F060BD3FDE4D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\camera_to_dsi_display_phy.area",
+    "SHA256": "8F14655ECDB3F2796FE77BC19DEF0FA463BA27C033DDAD988238EC00330DC245"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\console.log",
+    "SHA256": "8E5FCDFA96F8CA2A6EED3E1F91430B03B93C461AC9893DD6FCE37807489912FB"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\constraint_hashes.json",
+    "SHA256": "FA13FFE533CF2F915082723FEA63A94273A0564D449E6C42E871499D43D1E7D3"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\final_timing.rpt",
+    "SHA256": "21A1992684F1958A4F4C80BF6C874161CDF228EB43F6B492AA8A000F44B8E05B"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\formal_project_hash.json",
+    "SHA256": "C24A6DB18E8B74C86C1DA1C4AA31BE5F2C4CDC8938A362AFA96DA61DA2A828B0"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\io_mapping.txt",
+    "SHA256": "6557DC01731B6FD3E6C5883195B5A68FE9D9288650F50766759D60A537BAD3A1"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\README.md",
+    "SHA256": "BDE4BDB00F433EEFC6F8DABA9D96D3A89CA62189F828788D19F9777806677725"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\route.qor",
+    "SHA256": "D4EDF7C1F47BC754F113A77BE263944E56FF061E0FAD940A97CC22ED7A552BAA"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\control4x.compile.log",
+    "SHA256": "6D895A09DDB08BE723CE69D8B95F1570D4E9BFC1DF2D78CF628E9235604CF73D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\control4x.log",
+    "SHA256": "3444190F08522D54DC516EBE52F42A4610D92472B0E4DF250E1D9D234E10C5D8"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\questa\\control4x\\compile.log",
+    "SHA256": "F18805B287EAA23EDE59B875B7AE9F3538640DE6A286D80032E62A361D5FCDD3"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\questa\\control4x\\run.log",
+    "SHA256": "7870D572063CA9E79D0D223784F0CD7B8D8489D00A239ACB387763462387C259"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\questa\\sensor8x\\compile.log",
+    "SHA256": "A8326BC96607306062FFB3AECC649F8ED85223811D07D3C1D9BA3BBF3E6955C2"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\questa\\sensor8x\\run.log",
+    "SHA256": "4A2CF635859B10AD6D9DBDA47BF333FD5BFC63C22D6A50133A0C6552AF37FA5B"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\questa\\source_hashes.json",
+    "SHA256": "87037D5FB27F6C36B2335DFF2A3A437EB3425490DDB53DACD8DE1C7DF671A750"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\sensor8x.compile.log",
+    "SHA256": "A8395FA8E6A42635BB5484A85A4BF48BD94C645EC012C9A4B1C6566EAECBEF7C"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\sensor8x.log",
+    "SHA256": "5C3A55E0A7C9C9FA309055847EEC92236FFFE264DE55DDC081C66615D6342374"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\results\\source_hashes.json",
+    "SHA256": "15EE9C67F47E60EA4209E5E92300542799B4E87EDA4E104A6BE18E70B1C75002"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\run_sensor_gain.ps1",
+    "SHA256": "628CEAC0D1D551F19BE2160C210FCB521C34863A05A6B13601370BF716D14E8E"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\run_sensor_questa.ps1",
+    "SHA256": "8E8B281A83582A057471F50844D18A71BE667C2F8DDA4F45BD41CA8212DBEA5E"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\sim\\tb_sensor_gain.v",
+    "SHA256": "40A36FC061BE9528AA2059AC7181801E80E79238A7AAB73B14F8B6CB4ECB35C6"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\source_changes_manifest.json",
+    "SHA256": "38E63DEE219E59B75287621E830A191C5C0B04143F52EEFF8F618AD9987B5B0B"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\source_changes\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+    "SHA256": "3FAEC53ABDD2A23A10E46D902AE6EB17558F85802F3BFC8BCD6AE535E499E9B8"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\source_changes\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "SHA256": "4900C7DC049D51772928B31BC45DCB281AFA5C1BF3584A2F24FA78228521C66B"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\source_changes\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.sdc",
+    "SHA256": "457379C949A59DA39579D996BEA3C56F066F85BE422CEC9A3B320D558E8F5C0D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "SHA256": "27FEE13A27B156C3C652BF8D3BEBE94C7C6DA5DABA19A64A9FB1C3F30D87663D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\source_changes\\fpga\\xt_vision\\user_source\\hdl_source\\uics500_cfg\\uics500reg_720p60.v",
+    "SHA256": "E158DEBE1EDA127F10CCF4C9DA80950ECD2CB85BC66A5FDB667B9DD727956BDF"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\validation\\sensor8x\\source_manifest.json",
+    "SHA256": "D9ADF59B1D08F389205EDF1ABC2BD3E0DDC139058DA40A7CD0F749A553BFA99A"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\parallel_brightness_20261005\\verified_candidates.json",
+    "SHA256": "F3F23462B10D5900C2BFF74BC5E030B9D115587D57509CD6B7DDE2D290E29385"
+  }
+]

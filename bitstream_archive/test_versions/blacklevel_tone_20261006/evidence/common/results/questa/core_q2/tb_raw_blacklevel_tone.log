@@ -1,0 +1,35 @@
+Reading pref.tcl
+
+# 2024.3
+
+# vsim -c -voptargs="+acc" -do "run -all; quit -f" work.tb_raw_blacklevel_tone 
+# Start time: 09:53:07 on Oct 06,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 win64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.tb_raw_blacklevel_tone(fast)
+# Loading work.xt_raw_blacklevel_tone(fast)
+# Loading work.xt_raw_blacklevel_tone(fast__1)
+# Loading work.xt_raw_blacklevel_tone(fast__2)
+# Loading work.xt_raw_blacklevel_tone(fast__3)
+# run -all
+# tb_raw_blacklevel_tone PASS checks=303184 cycles=14144 modes=4 lanes=4 exhaustive=1024 standalone_user=54 valid_user=29 gaps=3145 resets=11
+# ** Note: $finish    : C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261006_blacklevel_tone/common/tb_raw_blacklevel_tone.v(149)
+#    Time: 141440 ns  Iteration: 1  Instance: /tb_raw_blacklevel_tone
+# End time: 09:53:15 on Oct 06,2026, Elapsed time: 0:00:08
+# Errors: 0, Warnings: 1

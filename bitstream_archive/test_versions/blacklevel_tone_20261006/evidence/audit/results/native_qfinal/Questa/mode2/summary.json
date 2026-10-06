@@ -1,0 +1,11 @@
+{
+  "Mode": 2,
+  "Case": "black_tone",
+  "Simulator": "Questa",
+  "Result": "PASS",
+  "NativeMeasuredFrames": 3,
+  "WarmupFrames": 1,
+  "ModelBoundary": "PH1P_LOGIC_ERAM and divider behavioral models; not silicon/PHY/DDR timing",
+  "CompileExit": 0,
+  "RunExit": 0
+}

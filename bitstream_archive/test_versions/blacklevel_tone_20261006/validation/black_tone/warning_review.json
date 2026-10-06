@@ -1,0 +1,7 @@
+{
+  "KnownNewWarning": "PRJ-5611: RAW and HDMI independent Verilog modules both CompileOrder=51; frozen build unchanged",
+  "Occurrences": [
+    "PRJ-5611 WARNING: ../../../../rtl/app/xt_raw_blacklevel_tone.v and ../../../../rtl/app/xt_rgb_diagnostic_hdmi.v have the same CompileOrder value."
+  ],
+  "ZeroWarningsClaimed": false
+}

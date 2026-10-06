@@ -1,0 +1,6 @@
+{
+  "Original": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\bypass\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\demosaic.v",
+  "OriginalSHA256": "95FF3EAA0E99FD1DBE63C153164E36FAA1A97B19D071E4A0B0BB3936287F22D4",
+  "Copy": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_blacklevel_tone\\audit\\results\\mode0\\demosaic_comment_normalized.v",
+  "Transformation": "two comment prefixes only"
+}

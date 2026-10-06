@@ -1,0 +1,15 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 10:05:28 on Oct 06,2026
+vlog -sv -work work C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\black_tone\fpga\xt_vision\user_source\hdl_source\awb.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\black_tone\fpga\xt_vision\user_source\hdl_source\signal_delay.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\black_tone\fpga\xt_vision\user_source\ip_source\blk_mem_gen_awb_delay_signal\blk_mem_gen_awb_delay_signal.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\black_tone\fpga\xt_vision\user_source\ip_source\blk_mem_gen_awb_delay_signal\ram_f84573da5ab5.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\models\ph1p_logic_eram_behavior.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\models\divider_math_50.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\audit\tb_awb_zero_channels.v 
+-- Compiling module awb
+-- Compiling module signal_delay
+-- Compiling module blk_mem_gen_awb_delay_signal
+-- Compiling module ram_f84573da5ab5
+-- Compiling module PH1P_LOGIC_ERAM
+-- Compiling module divider
+-- Compiling module tb_awb_zero_channels
+
+Top level modules:
+	tb_awb_zero_channels
+End time: 10:05:28 on Oct 06,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

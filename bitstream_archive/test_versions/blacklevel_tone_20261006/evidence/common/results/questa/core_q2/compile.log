@@ -1,0 +1,10 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 09:53:03 on Oct 06,2026
+vlog -sv -work work C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\common\xt_raw_blacklevel_tone.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261006_blacklevel_tone\common\tb_raw_blacklevel_tone.v 
+-- Compiling module xt_raw_blacklevel_tone
+-- Compiling module tb_raw_blacklevel_tone
+
+Top level modules:
+	tb_raw_blacklevel_tone
+End time: 09:53:03 on Oct 06,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
