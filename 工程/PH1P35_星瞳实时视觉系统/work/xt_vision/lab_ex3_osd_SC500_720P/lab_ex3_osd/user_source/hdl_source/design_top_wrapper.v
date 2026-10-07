@@ -448,7 +448,14 @@ module design_top_wrapper (
   ae_set u_ae_set (
       .I_clk(S_24m_clk),
       .I_rst(~S_rst_n),
-      .I_btn({I_button,2'b11}),
+      // ===== 修改点 1：断开机上按键，防止演示时误改摄像头曝光 =====
+      // 原来接的是 {I_button,2'b11}（会读取板上按键），
+      // 导致按 KEY1 切画面模式的同时会往摄像头写一次错误的曝光值，
+      // 画面会在按键后突然变得很暗，而且按一下就更暗一次、断电前不会恢复。
+      // 本工程用不到 ae_set 的手动调参功能，所以把 4 个按键位全部固定为 1
+      //（高电平 = 按键未按下，等价于"永远没人按"），这段逻辑就再也不会动摄像头。
+      // 效果：KEY1/KEY2/KEY3/KEY4 只做模式、布防、清告警、阈值档位，不再影响亮度。
+      .I_btn(4'b1111),
       .I_cam_cfg_done(S_cam_cfg_done),
       .I_ae_cfg_done(S_ae_cfg_done),
       .O_ae_req(S_ae_req),

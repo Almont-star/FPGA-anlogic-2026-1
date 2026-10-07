@@ -1,12 +1,30 @@
 # 06 Changelog — 变更记录
 
-## 2026-09-26 — ModelSim 仿真环境与全量 testbench 通过
+## 2026-09-23 — P1 模式切换板级反馈与修复候选
 
-- 建立 ModelSim ASE 10.5b 仿真流程：`fpga/sim/run_sim.bat`（一键重新编译 + 逐个运行 12 个 tb + 汇总结果到 `sim_results.txt`）、工程 `fpga/sim/xt_vision_sim.mpf`。
-- 26 个文件（14 RTL + 12 tb）编译 0 错误；**12 个 testbench 全部通过**。
-- 修复 6 个 testbench 的时序/语法问题（**RTL 未改动**）：连续位选非法语法（`tb_gray_96`、`tb_video_mode_mux_96`）、单周期脉冲未锁存（`tb_target_stats_96`、`tb_xt_video_pipeline_96`）、检查点早于流水延迟（`tb_video_mode_mux_96`、`tb_key_control`）、驱动信号与采样沿同 delta 竞态（`tb_alert_control`）。
-- 新增 `fpga/sim/.gitignore`，排除 `work/`、`*.mpf`、`*.mti`、`*.log`、`sim_results.txt` 与 `_backup_tb_before_fix/` 等仿真产物。
-- 影响：`07_testplan.md` 中「自定义模块编译与仿真」一步已可签核；下一步为 TD 综合与布局布线。
+- 用户用 18:55 的正式 P1 bit 观察到摄像头实时视频、Logo、状态行和 ROI 框正常；KEY1 使 M0/M1/M2 数字切换，但红色物体在 M1/M2 仍保持红色，灰度/边缘板级测试未通过。
+- `video_mode_mux_96` 原先仅在帧首与有效像素同时到达时更新模式。AWB 帧首可能独立于有效像素；定向仿真先复现灰度输出失败，改为帧首脉冲更新模式后通过。Questa Starter 2024.3 全量 12/12 通过，vlog 0 errors、0 warnings。
+- 正式 TD 6.2.178840 重跑综合、布局布线和 bitgen：setup +3 ps、hold +20 ps，TNS 0、0 FEP，STA coverage 96.12%，slices 16622/21216。模式修复候选 bit SHA-256 `B830041F43E93BDF4AB67D301E0F4CF0E5C0614513530251B94B8927CC9B96D3`，尚未上板。时序余量很小，保留原约束风险；本任务未操作板卡。
+
+## 2026-09-23 — P1 下一版安防语义与上板交接
+
+- 追加上板前管脚审计：新旧 P1 布线报告的 71 项 IO 映射相同。用户照片显示 HX1P35A V1.0，与官方手册第 4 页图相符；手册的 KEY、LED、蜂鸣器、摄像头和 HDMI 引脚表与约束一致。纠正此前仅凭正文 HX1P35C 文字及 HX1P35B 原理图文件名就否定手册适用性的判断；完整 A 板同修订版原理图仍待复核。
+- 保存旧候选 bit 及独立报告，记录 SHA-256；生成产物加入忽略规则，保留 P0 既有本地变更。
+- 四像素统计新增 ROI 内红色像素计数，并修正最后一行 `frame_done` 判断；有效目标的 ROI 像素连续 3 帧达到门限 16 后置报警，离开或撤防即解除。运动位单独表示框中心位移；KEY3 仅清累计次数，报警上升沿计数一次。
+- OSD 状态移至画面右上方，显示 `M0 P1 A0 T0 V0 L0 C0000`，计数为完整 16 位十六进制，避开左上角官方 Logo；CDC 在帧统计更新后发布元数据。
+- 增加 ROI 边界、静止目标、离开/重入、清零、撤防和顶层实际输出检查；Questa Starter 2024.3 全量 12/12 通过，vlog 0 errors、0 warnings。
+- TD 6.2.178840 对正式工程重新完成综合、布局、路由和 bitgen；新版 setup WNS +5 ps、hold WNS +20 ps，TNS 均为 0，STA coverage 96.13%，slices 16751/21216（78.95%）、ERAM 40、DSP 9。新版 bit SHA-256 为 `B07071ABDB1C6764422B0726341977E1992023FA80552AB8F09EA70D5A4C6E47`。HDMI mixer 的 +5 ps 路径及约束检查警告留作后续风险记录，板级结果待用户提供。
+- 用户要求亲自进行板级实验；本轮不运行 JTAG 下载，也不写 FPGA SRAM 或 Flash。操作与验收卡见 `md/09_board_acceptance.md`。
+
+## 2026-09-23 — 正式工程验证与 testbench 兼容修复（本轮）
+
+- 将 `tb_gray_96.v` 与 `tb_video_mode_mux_96.v` 的嵌套位选改为扁平位段比较，兼容 ModelSim Verilog 编译器；app/ref RTL 与全部 12 个 testbench 已 `vlog` 通过（0 errors、0 warnings）。
+- ModelSim 执行被本机 `Invalid license environment` 阻断，未把“可编译”误记为 testbench 已通过。
+- 使用 Tang Dynasty 6.2.178840 对唯一正式工程 `fpga/xt_vision/td_project/camera_to_dsi_display.al` 完成综合、布局、路由和时序检查：最终 setup WNS +13 ps、hold WNS +20 ps，均为 TNS 0、0 FEP；已生成候选 `camera_to_dsi_display.bit`。
+- 仅以 `download -mode jtag` 尝试 `PROGRAM_SRAM`；下载器 USB 打开失败且芯片校验失败，未写入 SRAM，未执行任何 Flash 操作。
+- 定位到 `C:\\Users\\35087\\Documents\\Licenses\\Questa\\LR-188613_License.dat` 的 Questa Starter 节点锁定许可证；改用 `SALT_LICENSE_SERVER` 后实际执行 `tb_alert_control`，暴露 45 ns 的 `clear failed` 断言失败，待单独修复。
+- 使用 Questa Starter 2024.3 完成 12/12 个 testbench 的实际回归，app/ref RTL 与全部 testbench 最终 `vlog` 为 0 errors、0 warnings。通过时间：alert 50 ns、gray 35 ns、red mask 25 ns、video mode 36 ns、target stats 100 ns、key 95 ns、mode 70 ns、motion 50 ns、metadata CDC 91 ns、OSD 65 ns、video pipeline 60 ns、app top 105 ns。
+- 修正五个 testbench 的同步采样契约，未改变应用 RTL：`tb_alert_control` 在下降沿驱动 clear；`tb_video_mode_mux_96` 在非阻塞赋值稳定后检查；`tb_target_stats_96` 与 `tb_xt_video_pipeline_96` 在 `O_frame_done` 单周期脉冲时检查；`tb_key_control` 覆盖两级同步器和两拍去抖延迟。
 
 ## 2026-09-22 — 文档真源和工程规范（本轮）
 

@@ -17,6 +17,7 @@ module isp_top (
     output 			O_frame_done,
     output 			O_target_valid,
     output [19:0]	O_pixel_count,
+    output [19:0]	O_roi_pixel_count,
     output [11:0]	O_min_x,
     output [11:0]	O_max_x,
     output [11:0]	O_min_y,
@@ -122,7 +123,7 @@ xt_video_pipeline_96 u_xt_video_pipeline_96(
     .I_clk(axi4s_video_aclk), .I_rst_n(I_rst_n), .I_mode(I_mode), .I_preset(I_preset),
     .I_tdata(awb_O_tdata), .I_tlast(awb_O_tlast), .I_tuser(awb_O_tuser), .I_tvalid(awb_O_tvalid),
     .O_tdata(xt_O_tdata), .O_tlast(xt_O_tlast), .O_tuser(xt_O_tuser), .O_tvalid(xt_O_tvalid),
-    .O_frame_done(O_frame_done), .O_target_valid(O_target_valid), .O_pixel_count(O_pixel_count),
+    .O_frame_done(O_frame_done), .O_target_valid(O_target_valid), .O_pixel_count(O_pixel_count), .O_roi_pixel_count(O_roi_pixel_count),
     .O_min_x(O_min_x), .O_max_x(O_max_x), .O_min_y(O_min_y), .O_max_y(O_max_y)
 );
 

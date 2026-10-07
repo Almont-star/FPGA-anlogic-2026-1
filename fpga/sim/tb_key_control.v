@@ -8,10 +8,10 @@ module tb_key_control;
     initial begin
         #20 rst_n=1;
         @(negedge clk) key_n[0]=0;
-        repeat(4) @(negedge clk);
-        if(press != 4'b0001) $fatal(1, "debounced press missing");
+        repeat(4) @(posedge clk);
+        #1 if(press != 4'b0001) $fatal(1, "debounced press missing");
         @(negedge clk) key_n[0]=1;
-        repeat(2) @(negedge clk);
+        repeat(4) @(posedge clk);
         $display("tb_key_control PASS");
         $finish;
     end

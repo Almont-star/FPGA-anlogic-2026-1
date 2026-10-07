@@ -17,7 +17,7 @@ SC500CS -> 官方 MIPI/ISP -> vision_app_top -> DDR 写入
                                   | 96-bit / 4 pixels per cycle
 key_control -> mode_control ------+-> xt_video_pipeline_96
                                      -> red_mask_96 -> target_stats_96
-target_stats_96 -> motion_intrusion -> alert_control
+target_stats_96 -> ROI 像素计数 + motion_intrusion -> alert_control
                          | frame-end metadata (CSI/ISP clock)
                          v
                   frame_metadata_cdc (request/ack mailbox)
@@ -47,5 +47,5 @@ DDR 读取 -> video_out -> hdmi_mixer -> xt_osd_overlay -> 官方 hdmi_tx -> HDM
 ## 时序策略
 
 - 统计采用比较/累加逻辑，资源与像素计数位宽相关。
-- OSD 像素路径不得使用 `/`、`%`；报警计数先格式化为 BCD。
+- OSD 像素路径不得使用 `/`、`%`；16 位报警计数按四位十六进制直接显示。
 - 帧边界更新模式与元数据，保障切换和跨域稳定。
