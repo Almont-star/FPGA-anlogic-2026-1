@@ -1,0 +1,2 @@
+CHROMA_STATS_HUD_PASS version=00000017 checks=158429 glyphs=5760 outside=152669
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261007_all_modes_optimized\integration\tb_chroma_stats_hud.v:106: $finish called at 2218062000 (1ps)

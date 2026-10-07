@@ -1,0 +1,5 @@
+# Preserve build-time bytes for all frozen artifacts and their SHA manifests.
+* -text
+source/** -text
+evidence/** -text
+reference/** -text

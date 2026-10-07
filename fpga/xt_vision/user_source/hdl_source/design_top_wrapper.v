@@ -11,6 +11,7 @@ module design_top_wrapper (
       
     inout wire [1:0]  I_button,
     input wire [3:0]  I_key_n,
+    input wire I_sw1,I_sw4,
     output wire [3:0] O_led,
     output wire       O_buzzer_n,
 
@@ -91,13 +92,18 @@ module design_top_wrapper (
 	wire [19:0] S_pixel_count, S_roi_pixel_count;
 	wire [11:0] S_target_min_x, S_target_max_x, S_target_min_y, S_target_max_y;
 	wire [3:0]  S_key_press;
+    wire [3:0] S_display_key_press,S_alternate_key_press;
+    wire [1:0] S_switch_stable;
+    wire [2:0] S_style_active,S_style_requested,S_style_displayed;
+    wire [1:0] S_mode_requested,S_mode_displayed;
+    wire S_enhance_active;
 	wire [1:0]  S_mode_active, S_threshold_preset;
 	wire        S_armed, S_clear_count, S_detected, S_motion, S_intrusion;
 	wire        S_alarm_active;
 	wire [15:0] S_alarm_count;
 	// Frame-level ISP-to-HDMI metadata mailbox.  HDMI consumes only this stable snapshot.
 	wire        S_meta_valid;
-	wire [71:0] S_meta_hdmi;
+	wire [76:0] S_meta_hdmi;
 	reg S_meta_publish_d1, S_meta_publish_d2;
 	
 
@@ -166,6 +172,12 @@ module design_top_wrapper (
     wire        S_hdmi_out_hsync;
     wire        S_hdmi_out_de;
     wire[23:0]  S_hdmi_out_data;
+    wire S_detail_vsync,S_detail_hsync,S_detail_de;
+    wire [23:0] S_detail_data;
+    wire S_diag_vsync,S_diag_hsync,S_diag_de;
+    wire [23:0] S_diag_data;
+    reg [76:0] S_detail_meta;
+    reg S_detail_vs_d;
 	wire        S_xt_hdmi_vsync, S_xt_hdmi_hsync, S_xt_hdmi_de;
 	wire[23:0]  S_xt_hdmi_data;
 
@@ -452,7 +464,7 @@ module design_top_wrapper (
   ae_set u_ae_set (
       .I_clk(S_24m_clk),
       .I_rst(~S_rst_n),
-      .I_btn({I_button,2'b11}),
+      .I_btn(4'b1111), // Keep the C8 sensor settings; app keys use I_key_n.
       .I_cam_cfg_done(S_cam_cfg_done),
       .I_ae_cfg_done(S_ae_cfg_done),
       .O_ae_req(S_ae_req),
@@ -602,10 +614,16 @@ key_control u_key_control(
     .I_clk(S_csi_rx_clk), .I_rst_n(S_rst_n), .I_key_n(I_key_n), .O_press(S_key_press)
 );
 
+switch_control u_switch_control(.I_clk(S_csi_rx_clk),.I_rst_n(S_rst_n),
+    .I_switch({I_sw4,I_sw1}),.O_switch(S_switch_stable));
+key_bank_router u_key_bank_router(.I_clk(S_csi_rx_clk),.I_rst_n(S_rst_n),
+    .I_display_bank(S_switch_stable[0]),.I_key_press(S_key_press),
+    .O_display_press(S_display_key_press),.O_alternate_press(S_alternate_key_press));
+// S_alternate_key_press[3:0] reserves SW1=0 functions for K1..K4, unused here.
 mode_control u_mode_control(
-    .I_clk(S_csi_rx_clk), .I_rst_n(S_rst_n), .I_key_press(S_key_press),
-    .I_frame_start(S_axis_tuser && S_axis_tvalid), .O_mode_active(S_mode_active),
-    .O_threshold_preset(S_threshold_preset), .O_armed(S_armed), .O_clear_count(S_clear_count)
+    .I_clk(S_csi_rx_clk), .I_rst_n(S_rst_n), .I_key_press(S_display_key_press),
+    .I_frame_start(S_axis_tuser), .O_mode_active(S_mode_active),
+    .O_threshold_preset(S_threshold_preset), .O_style_active(S_style_active), .O_mode_requested(S_mode_requested), .O_style_requested(S_style_requested), .O_armed(S_armed), .O_clear_count(S_clear_count)
 );
 
 isp_top u_isp_top (
@@ -617,8 +635,13 @@ isp_top u_isp_top (
 .I_tvalid        (S_raw_tvalid	),
 .I_tdest         (),
 .O_tready        (S_ISP_O_tready),
-.I_mode          (S_mode_active),
+.I_mode          (S_mode_requested),
 .I_preset        (S_threshold_preset),
+.I_style         (S_style_requested),
+.I_enhance       (~S_switch_stable[1]),
+.O_mode_displayed(S_mode_displayed),
+.O_style_displayed(S_style_displayed),
+.O_enhance_active(S_enhance_active),
 .O_tdata         (S_ISP_O_tdata ),
 .O_tlast         (S_ISP_O_tlast ),
 .O_tuser         (S_ISP_O_tuser ),
@@ -824,23 +847,66 @@ end
         .O_hdmi_data     ( S_hdmi_out_data    )
     );
 
-    frame_metadata_cdc #(.WIDTH(72)) u_frame_metadata_cdc(
+    frame_metadata_cdc #(.WIDTH(77)) u_frame_metadata_cdc(
         .I_src_clk(S_csi_rx_clk), .I_src_rst_n(S_rst_n), .I_publish(S_meta_publish_d2),
-        .I_src_payload({S_armed, S_detected, S_motion, S_alarm_active, S_mode_active,
+        .I_src_payload({S_style_displayed, S_enhance_active, S_switch_stable[0], S_armed, S_detected, S_motion, S_alarm_active, S_mode_displayed,
                         S_threshold_preset, S_alarm_count, S_target_min_x, S_target_max_x,
                         S_target_min_y, S_target_max_y}),
         .I_dst_clk(S_hdmi_pixel_clk), .I_dst_rst_n(S_hdmi_rst_n),
         .O_dst_valid(S_meta_valid), .O_dst_payload(S_meta_hdmi)
     );
 
-    xt_osd_overlay #(.BRIGHTNESS_COMPARE(1'b1)) u_xt_osd_overlay(
-        .I_clk(S_hdmi_pixel_clk), .I_rst_n(S_hdmi_rst_n),
+    // Freeze one HDMI-frame snapshot for the filter and downstream OSD.
+    always @(posedge S_hdmi_pixel_clk) begin
+        if(!S_hdmi_rst_n) begin S_detail_meta<=0; S_detail_vs_d<=0; end
+        else begin
+            S_detail_vs_d<=S_hdmi_out_vsync;
+            if(S_hdmi_out_vsync && !S_detail_vs_d) S_detail_meta<=S_meta_hdmi;
+        end
+    end
+
+    // Assert immediately; release the color core after two HDMI clock edges.
+    (* async_reg = "true" *) reg [1:0] S_chroma_reset_release;
+    always @(posedge S_hdmi_pixel_clk or negedge S_hdmi_rst_n) begin
+        if(!S_hdmi_rst_n) S_chroma_reset_release<=2'b00;
+        else S_chroma_reset_release<={S_chroma_reset_release[0],1'b1};
+    end
+
+    wire [19:0] S_chroma_e,S_chroma_a,S_chroma_l,S_chroma_c,S_chroma_r,S_chroma_d;
+    xt_chroma_denoise_hdmi #(.IMG_WIDTH(1280), .IMG_HEIGHT(720),
+        .H_TOTAL(1650), .STRENGTH(1), .ROBUST_GATE(1), .ALL_MODES(1'b1)) u_xt_chroma_denoise(
+        .I_clk(S_hdmi_pixel_clk), .I_rst_n(S_chroma_reset_release[1]),
+        .I_mode(S_meta_hdmi[67:66]), .I_style(S_meta_hdmi[76:74]),
         .I_video_vsync(S_hdmi_out_vsync), .I_video_hsync(S_hdmi_out_hsync),
         .I_video_de(S_hdmi_out_de), .I_video_data(S_hdmi_out_data),
-        .I_mode(S_meta_hdmi[67:66]), .I_preset(S_meta_hdmi[65:64]), .I_armed(S_meta_hdmi[71]),
-        .I_detected(S_meta_hdmi[70]), .I_motion(S_meta_hdmi[69]), .I_alarm(S_meta_hdmi[68]),
-        .I_alarm_count(S_meta_hdmi[63:48]), .I_min_x(S_meta_hdmi[47:36]), .I_max_x(S_meta_hdmi[35:24]),
-        .I_min_y(S_meta_hdmi[23:12]), .I_max_y(S_meta_hdmi[11:0]),
+        .O_video_vsync(S_detail_vsync), .O_video_hsync(S_detail_hsync),
+        .O_video_de(S_detail_de), .O_video_data(S_detail_data),
+        .O_stat_eligible(S_chroma_e), .O_stat_accept(S_chroma_a),
+        .O_stat_luma_reject(S_chroma_l), .O_stat_chroma_reject(S_chroma_c),
+        .O_stat_range_reject(S_chroma_r), .O_stat_changed(S_chroma_d)
+    );
+
+    xt_rgb_diagnostic_hdmi u_xt_rgb_diagnostic(
+        .I_clk(S_hdmi_pixel_clk), .I_rst_n(S_hdmi_rst_n),
+        .I_video_vsync(S_detail_vsync), .I_video_hsync(S_detail_hsync),
+        .I_video_de(S_detail_de), .I_video_data(S_detail_data),
+        .O_video_vsync(S_diag_vsync), .O_video_hsync(S_diag_hsync),
+        .O_video_de(S_diag_de), .O_video_data(S_diag_data),
+        .O_valid(), .O_count(), .O_dark(), .O_high(), .O_mean(), .O_min(), .O_max()
+    );
+
+    // RAW-stage C8 correction is already applied; no second HDMI tone curve.
+    xt_osd_overlay #(.BRIGHTNESS_COMPARE(1'b0), .BRIGHTNESS_FULL(1'b0),
+                     .BRIGHTNESS_MILD_COMPARE(1'b0), .CHROMA_STATS(1'b1), .CHROMA_VERSION(8'h17)) u_xt_osd_overlay(
+        .I_clk(S_hdmi_pixel_clk), .I_rst_n(S_hdmi_rst_n),
+        .I_video_vsync(S_diag_vsync), .I_video_hsync(S_diag_hsync),
+        .I_video_de(S_diag_de), .I_video_data(S_diag_data),
+        .I_style(S_detail_meta[76:74]), .I_enhance(S_detail_meta[73]), .I_key_bank(S_detail_meta[72]),
+        .I_mode(S_detail_meta[67:66]), .I_preset(S_detail_meta[65:64]), .I_armed(S_detail_meta[71]),
+        .I_detected(S_detail_meta[70]), .I_motion(S_detail_meta[69]), .I_alarm(S_detail_meta[68]),
+        .I_alarm_count(S_detail_meta[63:48]), .I_min_x(S_detail_meta[47:36]), .I_max_x(S_detail_meta[35:24]),
+        .I_min_y(S_detail_meta[23:12]), .I_max_y(S_detail_meta[11:0]),
+        .I_chroma_stats({S_chroma_e,S_chroma_a,S_chroma_d,S_chroma_l,S_chroma_c,S_chroma_r}),
         .O_video_vsync(S_xt_hdmi_vsync), .O_video_hsync(S_xt_hdmi_hsync),
         .O_video_de(S_xt_hdmi_de), .O_video_data(S_xt_hdmi_data)
     );

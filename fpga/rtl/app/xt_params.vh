@@ -5,6 +5,19 @@
 `define XT_MODE_GRAY      2'd1
 `define XT_MODE_EDGE      2'd2
 `define XT_MODE_SECURITY  2'd3
+`define XT_HIGHLIGHT_RGB  24'h20ff20
+`define XT_STYLE_RAW      3'd0
+`define XT_STYLE_GRAY     3'd1
+`define XT_STYLE_BINARY   3'd2
+`define XT_STYLE_POSTER   3'd3
+`define XT_STYLE_PSEUDO   3'd4
+`define XT_STYLE_DUOTONE  3'd5
+// The camera's normal indoor luminance occupies roughly the lower half of the
+// 8-bit range.  A mid-code threshold made binary/duotone frames almost all
+// dark on hardware, so use a fixed low-dynamic-range display threshold.
+`define XT_BINARY_THRESHOLD 8'd72
+`define XT_DUOTONE_DARK   24'h192040
+`define XT_DUOTONE_LIGHT  24'hffe0a0
 
 `define XT_IMG_WIDTH      12'd1280
 `define XT_IMG_HEIGHT     12'd720

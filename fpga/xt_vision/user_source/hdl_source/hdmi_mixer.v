@@ -468,6 +468,49 @@ module hdmi_mixer #(
         end
     endfunction
 
+    // Exact low-four-bit result of floor(local * 16 / 24).
+    // Only local < 24 is rendered; all 32 inputs are defined for testing.
+    function [3:0] F_scale_24_to_16;
+        input [4:0] local_pos;
+        begin
+            case (local_pos)
+                5'd0: F_scale_24_to_16 = 4'd0;
+                5'd1: F_scale_24_to_16 = 4'd0;
+                5'd2: F_scale_24_to_16 = 4'd1;
+                5'd3: F_scale_24_to_16 = 4'd2;
+                5'd4: F_scale_24_to_16 = 4'd2;
+                5'd5: F_scale_24_to_16 = 4'd3;
+                5'd6: F_scale_24_to_16 = 4'd4;
+                5'd7: F_scale_24_to_16 = 4'd4;
+                5'd8: F_scale_24_to_16 = 4'd5;
+                5'd9: F_scale_24_to_16 = 4'd6;
+                5'd10: F_scale_24_to_16 = 4'd6;
+                5'd11: F_scale_24_to_16 = 4'd7;
+                5'd12: F_scale_24_to_16 = 4'd8;
+                5'd13: F_scale_24_to_16 = 4'd8;
+                5'd14: F_scale_24_to_16 = 4'd9;
+                5'd15: F_scale_24_to_16 = 4'd10;
+                5'd16: F_scale_24_to_16 = 4'd10;
+                5'd17: F_scale_24_to_16 = 4'd11;
+                5'd18: F_scale_24_to_16 = 4'd12;
+                5'd19: F_scale_24_to_16 = 4'd12;
+                5'd20: F_scale_24_to_16 = 4'd13;
+                5'd21: F_scale_24_to_16 = 4'd14;
+                5'd22: F_scale_24_to_16 = 4'd14;
+                5'd23: F_scale_24_to_16 = 4'd15;
+                5'd24: F_scale_24_to_16 = 4'd0;
+                5'd25: F_scale_24_to_16 = 4'd0;
+                5'd26: F_scale_24_to_16 = 4'd1;
+                5'd27: F_scale_24_to_16 = 4'd2;
+                5'd28: F_scale_24_to_16 = 4'd2;
+                5'd29: F_scale_24_to_16 = 4'd3;
+                5'd30: F_scale_24_to_16 = 4'd4;
+                5'd31: F_scale_24_to_16 = 4'd4;
+                default: F_scale_24_to_16 = 4'd0;
+            endcase
+        end
+    endfunction
+
     assign O_video_rd_en = I_video_de;
 
     anlogic_logo_rom u_anlogic_logo_rom(
@@ -616,7 +659,10 @@ module hdmi_mixer #(
                (S_y_2d >= LOGO_Y) && (S_y_2d < (LOGO_Y + LOGO_H))) begin
                 S_logo_x = S_x_2d - LOGO_X;
                 S_logo_y = S_y_2d - LOGO_Y;
-                S_logo_addr = S_logo_y * LOGO_W + S_logo_x;
+                // Window limits both coordinates to 0..159; no DSP required.
+                S_logo_addr = {S_logo_y[7:0], 7'b0} +
+                              {2'b0, S_logo_y[7:0], 5'b0} +
+                              {7'b0, S_logo_x[7:0]};
                 if(S_logo_pixel[24]) begin
                     S_osd_hit   = 1'b1;
                     S_osd_color = S_logo_pixel[23:0];
@@ -648,10 +694,9 @@ module hdmi_mixer #(
                         end
 
                         if((S_pf_local_x < 5'd24) && (S_pf_local_y < 5'd24)) begin
-                            S_pf_scale_x = S_pf_local_x * 10'd16;
-                            S_pf_scale_y = S_pf_local_y * 10'd16;
-                            S_pf_col = S_pf_scale_x / 10'd24;
-                            S_pf_row = S_pf_scale_y / 10'd24;
+
+                            S_pf_col = F_scale_24_to_16(S_pf_local_x);
+                            S_pf_row = F_scale_24_to_16(S_pf_local_y);
                             case(S_pf_col)
                                 4'd0:  S_pf_on = S_pf_row_bits[15];
                                 4'd1:  S_pf_on = S_pf_row_bits[14];
@@ -713,8 +758,8 @@ module hdmi_mixer #(
                         S_pf_char = CHAR_COLON;
                         S_pf_local_x = S_dyn_x - 12'd100;
                         S_pf_local_y = S_dyn_y - 12'd4;
-                        S_pf_scale_x = S_pf_local_x * 10'd16;
-                        S_pf_col = S_pf_scale_x / 10'd8;
+
+                        S_pf_col = {S_pf_local_x[2:0], 1'b0};
                         S_pf_row = S_pf_local_y[3:0];
                         case(S_pf_col)
                             4'd0:  S_pf_on = S_pf_row_bits[15];
@@ -780,10 +825,10 @@ module hdmi_mixer #(
                         S_pf_char = CHAR_0 + {4'd0, S_dyn_dec_digit};
                         S_pf_local_x = S_dyn_digit_x[4:0];
                         S_pf_local_y = S_dyn_y[4:0];
-                        S_pf_scale_x = S_pf_local_x * 10'd16;
-                        S_pf_scale_y = S_pf_local_y * 10'd16;
-                        S_pf_col = S_pf_scale_x / 10'd15;
-                        S_pf_row = S_pf_scale_y / 10'd24;
+
+                        // floor(16*x/15) == x for the rendered range x=0..14.
+                        S_pf_col = S_pf_local_x[3:0];
+                        S_pf_row = F_scale_24_to_16(S_pf_local_y);
                         case(S_pf_col)
                             4'd0:  S_pf_on = S_pf_row_bits[15];
                             4'd1:  S_pf_on = S_pf_row_bits[14];

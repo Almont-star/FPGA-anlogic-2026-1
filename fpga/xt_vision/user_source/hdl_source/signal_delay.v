@@ -31,20 +31,28 @@ module signal_delay #(
     output wire                  O_tuser   //synthesis keep 
 );
 
+    // Four RGB pixels per word. Round actual line capacity up to a power
+    // of two; 1280/4=320 and 1920/4=480 both fit 512 words, not 2048.
+    localparam IMG_WIDTH_4x = (IMG_WIDTH >> 2);
+    localparam LINE_ADDR_WIDTH = (IMG_WIDTH_4x > 1) ? $clog2(IMG_WIDTH_4x) : 1;
+    localparam LINE_DEPTH = (1 << LINE_ADDR_WIDTH);
+    localparam RD_COUNT_WIDTH = (IMG_WIDTH_4x > 1) ? $clog2(IMG_WIDTH_4x+1) : 1;
+    localparam V_COUNT_WIDTH = (IMG_HEIGHT > 1) ? $clog2(IMG_HEIGHT) : 1;
+
     wire        rd_en;  //synthesis keep 
 
-    reg  [10:0] addra;  //synthesis keep 
-    reg  [10:0] addrb;  //synthesis keep 
+    reg  [LINE_ADDR_WIDTH-1:0] addra;  //synthesis keep 
+    reg  [LINE_ADDR_WIDTH-1:0] addrb;  //synthesis keep 
 
 
-    reg  [13:0] h_cnt;
-    reg  [13:0] v_cnt;
-    reg  [13:0] rd_cnt;
+    reg  [LINE_ADDR_WIDTH-1:0] h_cnt;
+    reg  [V_COUNT_WIDTH-1:0] v_cnt;
+    reg  [RD_COUNT_WIDTH-1:0] rd_cnt;
     
     reg  [DATA_WIDTH-1:0] I_data_r;
     reg         rd_valid,I_valid_r;
 
-    localparam IMG_WIDTH_4x = (IMG_WIDTH >> 2);
+
     always @(posedge I_clk or negedge I_rst_n) begin
         if (!I_rst_n ) begin
             I_valid_r <= 0;
@@ -117,14 +125,20 @@ module signal_delay #(
     assign O_valid = rd_valid_d;
     assign O_tuser = (v_cnt == 0) && (rd_cnt == 1);
 
-    blk_mem_gen_awb_delay_signal blk_mem_gen_awb_delay_signal_d (
-      .clka (I_clk   ),  // input wire clka
-      .wea  (I_valid_r),  // input wire [0 : 0] wea
-      .addra(addra   ),  // input wire [10 : 0] addra
-      .dia  (I_data_r ),  // input wire [95 : 0] dina
-      .clkb (I_clk   ),  // input wire clkb
-      .addrb(addrb   ),  // input wire [10 : 0] addrb
-      .dob  (O_data  )   // output wire [95 : 0] doutb
+    // Same vendor generic ERAM wrapper and modes as the committed IP;
+    // only address width/depth are reduced. No read/valid control changes.
+    ram_f84573da5ab5 #(
+        .DATA_WIDTH_A(DATA_WIDTH), .ADDR_WIDTH_A(LINE_ADDR_WIDTH),
+        .DATA_DEPTH_A(LINE_DEPTH), .DATA_WIDTH_B(DATA_WIDTH),
+        .ADDR_WIDTH_B(LINE_ADDR_WIDTH), .DATA_DEPTH_B(LINE_DEPTH),
+        .REGMODE_A("NOREG"), .REGMODE_B("NOREG"),
+        .WRITEMODE_A("NORMAL"), .WRITEMODE_B("READBEFOREWRITE"),
+        .RESETMODE_A("ASYNC"), .RESETMODE_B("ASYNC"),
+        .INIT_FILE("NONE"), .FILL_ALL("NONE")
+    ) blk_mem_gen_awb_delay_signal_d (
+        .clka(I_clk), .wea(I_valid_r), .addra(addra), .dia(I_data_r), .doa(),
+        .clkb(I_clk), .addrb(addrb), .dob(O_data),
+        .dib({DATA_WIDTH{1'b0}}), .web(1'b0)
     );
 
 

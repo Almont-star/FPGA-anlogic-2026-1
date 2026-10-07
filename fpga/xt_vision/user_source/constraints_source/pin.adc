@@ -28,3 +28,7 @@ set_pin_assignment { O_led[3] } { LOCATION = D6; IOSTANDARD = LVCMOS33; DRIVESTR
 set_pin_assignment { O_buzzer_n } { LOCATION = C12; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; }
 
 
+
+# HX1P35A manual and official key_sw.adc: SW1=A4, SW4=D11.
+set_pin_assignment { I_sw1 } { LOCATION = A4; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }
+set_pin_assignment { I_sw4 } { LOCATION = D11; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }

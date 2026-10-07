@@ -1,0 +1,9 @@
+{
+  "Candidate": "optimized17",
+  "Stage": "TD",
+  "RunTag": "r1",
+  "StartedUtc": "2026-10-07T09:06:12.7417537Z",
+  "Result": "PASS",
+  "InputCount": 254,
+  "EndedUtc": "2026-10-07T09:18:22.7589845Z"
+}

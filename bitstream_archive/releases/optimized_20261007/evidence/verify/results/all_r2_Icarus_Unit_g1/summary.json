@@ -1,0 +1,16 @@
+{
+  "Result": "FAIL",
+  "Robust": 1,
+  "Kind": "Unit",
+  "AllModes": true,
+  "Simulator": "Icarus",
+  "RunTag": "all_r2",
+  "Equivalence": false,
+  "CompileExit": 2,
+  "RunExit": null,
+  "InputCount": 6,
+  "Started": "2026-10-07T17:15:04.2519721+08:00",
+  "Marker": "CHROMA_GATE_PASS ROBUST=1 NATIVE=0 ",
+  "Error": "Compilation failed",
+  "Ended": "2026-10-07T17:15:04.5094071+08:00"
+}

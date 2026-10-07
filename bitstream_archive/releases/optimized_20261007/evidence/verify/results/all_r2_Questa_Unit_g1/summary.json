@@ -1,0 +1,16 @@
+{
+  "Result": "FAIL",
+  "Robust": 1,
+  "Kind": "Unit",
+  "AllModes": true,
+  "Simulator": "Questa",
+  "RunTag": "all_r2",
+  "Equivalence": false,
+  "CompileExit": 0,
+  "RunExit": 12,
+  "InputCount": 6,
+  "Started": "2026-10-07T17:15:09.7683770+08:00",
+  "Marker": "CHROMA_GATE_PASS ROBUST=1 NATIVE=0 ",
+  "Error": "Simulation failed or marker absent",
+  "Ended": "2026-10-07T17:15:17.8735860+08:00"
+}

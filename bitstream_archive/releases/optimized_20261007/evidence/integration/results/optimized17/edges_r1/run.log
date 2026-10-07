@@ -1,0 +1,2 @@
+CHROMA_RESET_EDGES_PASS checks=3066 releases=18 phases=8
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261007_all_modes_optimized\integration\tb_chroma_reset_edges.v:62: $finish called at 252168000 (1ps)

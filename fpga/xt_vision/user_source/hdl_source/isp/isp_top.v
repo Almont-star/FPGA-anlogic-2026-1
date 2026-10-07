@@ -9,6 +9,11 @@ module isp_top (
     input 			O_tready		,
     input [1:0] 	I_mode			,
     input [1:0] 	I_preset		,
+    input [2:0] I_style,
+    input I_enhance,
+    output [1:0] O_mode_displayed,
+    output [2:0] O_style_displayed,
+    output O_enhance_active,
     output [127:0] 	O_tdata			,
     output 			O_tlast			,
     output 			O_tuser			,
@@ -60,6 +65,19 @@ wire         m_aixs_tvalid;  //synthesis keep
   //assign O_tvalid = m_aixs_tvalid   ;
  
  
+// Same RAW correction as the board-verified C8 checkpoint. All stream
+// qualifiers, including destination, pass through its two registered stages.
+wire [39:0] S_black_tdata;
+wire S_black_tvalid, S_black_tuser, S_black_tlast;
+wire [9:0] S_black_tdest;
+xt_raw_blacklevel_tone #(.MODE(2), .BLACK_LEVEL(10'd64)) u_raw_blacklevel_tone (
+    .I_clk(axi4s_video_aclk), .I_rst_n(I_rst_n),
+    .I_tdata(I_tdata), .I_tvalid(I_tvalid), .I_tuser(I_tuser),
+    .I_tlast(I_tlast), .I_tdest(I_tdest),
+    .O_tdata(S_black_tdata), .O_tvalid(S_black_tvalid), .O_tuser(S_black_tuser),
+    .O_tlast(S_black_tlast), .O_tdest(S_black_tdest)
+);
+
 demosaic #(
     .IMG_HEIGHT          (720 ), // 图像高度
     .IMG_WIDTH           (1280), // 图像宽度
@@ -70,11 +88,11 @@ u_demosaic
 (
     .I_clk   			(axi4s_video_aclk)	,   // 时钟信号
     .I_rst_n 			(I_rst_n)	,   // 复位信号，低有效
-    .axi4s_video_tdata 	(I_tdata)	,  // AXI4-Stream视频数据
-    .axi4s_video_tdest 	(I_tdest)	,
-    .axi4s_video_tlast 	(I_tlast)	,  // 行结束信号
-    .axi4s_video_tvalid	(I_tvalid)	,  // 数据有效信号
-    .axi4s_video_tuser 	(I_tuser)	,  // 帧开始信号
+    .axi4s_video_tdata 	(S_black_tdata)	,  // AXI4-Stream视频数据
+    .axi4s_video_tdest 	(S_black_tdest)	,
+    .axi4s_video_tlast 	(S_black_tlast)	,  // 行结束信号
+    .axi4s_video_tvalid	(S_black_tvalid)	,  // 数据有效信号
+    .axi4s_video_tuser 	(S_black_tuser)	,  // 帧开始信号
     .axi4s_video_tready	(I_tready)	,  // 从模块准备好接受数据
     .O_tlast  			(m_aixs_tlast)	,  // 输出行结束信号
     .O_tuser  			(m_aixs_tuser)	,  // 输出帧开始信号
@@ -120,9 +138,10 @@ awb #(
     );
 
 xt_video_pipeline_96 u_xt_video_pipeline_96(
-    .I_clk(axi4s_video_aclk), .I_rst_n(I_rst_n), .I_mode(I_mode), .I_preset(I_preset),
+    .I_clk(axi4s_video_aclk), .I_rst_n(I_rst_n), .I_mode(I_mode), .I_preset(I_preset), .I_style(I_style), .I_enhance(I_enhance),
     .I_tdata(awb_O_tdata), .I_tlast(awb_O_tlast), .I_tuser(awb_O_tuser), .I_tvalid(awb_O_tvalid),
     .O_tdata(xt_O_tdata), .O_tlast(xt_O_tlast), .O_tuser(xt_O_tuser), .O_tvalid(xt_O_tvalid),
+    .O_mode_displayed(O_mode_displayed), .O_style_displayed(O_style_displayed), .O_enhance_active(O_enhance_active),
     .O_frame_done(O_frame_done), .O_target_valid(O_target_valid), .O_pixel_count(O_pixel_count), .O_roi_pixel_count(O_roi_pixel_count),
     .O_min_x(O_min_x), .O_max_x(O_max_x), .O_min_y(O_min_y), .O_max_y(O_max_y)
 );

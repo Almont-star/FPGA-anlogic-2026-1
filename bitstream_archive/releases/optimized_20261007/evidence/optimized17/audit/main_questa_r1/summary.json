@@ -1,0 +1,32 @@
+{
+  "Candidate": "optimized17",
+  "Stage": "Questa",
+  "RunTag": "r1",
+  "StartedUtc": "2026-10-07T09:06:10.9039716Z",
+  "Result": "PASS",
+  "InputCount": 254,
+  "Tests": [
+    "tb_alert_control",
+    "tb_brightness_compare",
+    "tb_contrast_enhance_96",
+    "tb_display_stream_96",
+    "tb_frame_metadata_cdc",
+    "tb_gray_96",
+    "tb_key_bank_router",
+    "tb_key_control",
+    "tb_mode_control",
+    "tb_motion_intrusion",
+    "tb_red_mask",
+    "tb_style_map_96",
+    "tb_switch_control",
+    "tb_target_stats_96",
+    "tb_video_mode_mux_96",
+    "tb_vision_app_top",
+    "tb_xt_detail_enhance_hdmi",
+    "tb_xt_osd_overlay",
+    "tb_xt_rgb_diagnostic_hdmi",
+    "tb_xt_video_pipeline_96"
+  ],
+  "TestCount": 20,
+  "EndedUtc": "2026-10-07T09:10:09.8178855Z"
+}

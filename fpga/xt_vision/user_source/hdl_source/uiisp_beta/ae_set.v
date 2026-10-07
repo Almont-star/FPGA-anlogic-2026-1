@@ -70,12 +70,15 @@ end
 	
 //	Use button to add / sub idelay values. I_button[0]:IncDatDly, [1]DecDatDly, [2]IncI_clkDly, [3]DecI_clkDly
 reg 	[3:0] 	r_button_0 = 0, r_button_1 = 0; 
-reg 	[15:0] 	r_ae_set = 3000, r_ag_set = 80; 
+// HD 60 fps mode uses VTS=1000.  Exposure 1990 is about 995 lines
+// (half-line units), already close to the legal maximum.  AG=48 maps through
+// SC500GainTbl to 0x0f20, approximately 4x analogue gain.
+reg 	[15:0] 	r_ae_set = 1990, r_ag_set = 80; 
 always @(posedge I_clk or posedge I_rst) begin
 	if(I_rst) begin
 		r_button_0 <= 0; 
 		r_button_1 <= 0; 
-		r_ae_set <= 3000; 
+		r_ae_set <= 1990; 
 		r_ag_set <= 80; 
 	end else begin
 	//	When button pressed, r_button_1 bit is 1. 
@@ -85,7 +88,7 @@ always @(posedge I_clk or posedge I_rst) begin
 		if(r_button_1[0]) begin
 			r_ae_set <= (r_ae_set > 2) ? r_ae_set - r_ae_tick : r_ae_set; 
 		end else if(r_button_1[1]) begin
-			r_ae_set <= (r_ae_set < 2246) ? r_ae_set + r_ae_tick : r_ae_set; 
+			r_ae_set <= (r_ae_set < 1990) ? r_ae_set + r_ae_tick : r_ae_set; 
 		end 
 		if(r_button_1[2]) begin
 				r_ag_set <= (r_ag_set > 16) ? r_ag_set - r_ag_tick : r_ag_set; 
@@ -106,7 +109,7 @@ assign O_ae_req = r_ae_req;
 always @(posedge I_clk or posedge I_rst) begin
 	if(I_rst) begin
 		r_ae_req <= 0; 
-		r_ae     <= 3000; 
+		r_ae     <= 1990; 
 		r_ag     <= 80; 
 	end else if(r_ae_req) begin
 		r_ae_req <= 0; 

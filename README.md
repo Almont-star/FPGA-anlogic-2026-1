@@ -1,4 +1,15 @@
-# 星瞳实时视觉系统：图像清晰矫正版
+# 星瞳实时视觉系统：优化版
+
+main 现为 **17 全模式色度降噪整合版**，以用户已上板认可的16为画质基线，将同一算法扩展到全部M/S显示组合。按键、目标检测、RAW提亮、曝光和AWB保持原有功能，对焦暂缓。
+
+- [优化版说明](OPTIMIZED_VERSION.md)
+- [17 bit、SHA与源码快照](bitstream_archive/releases/optimized_20261007/)
+- [独立验证报告](bitstream_archive/releases/optimized_20261007/REPORT.md)
+- [上板验证表](bitstream_archive/releases/optimized_20261007/BOARD_CHECK.md)
+
+16自然画面获用户认可；17已完成独立仿真/综合布线，全部模式与长期稳定性仍待上板验证。灰度/黑白不含色度，本版不消除其亮度颗粒。已保留原16回退bit和08历史分支。
+
+## 以下为08历史检查点记录（非当前main状态）
 
 此分支 `codex/image-clarity-correction` 保存2026-10-06用户实测改善明显的08/C8版本。实现是RAW黑位扣除＋阴影提亮，不是自动调焦或最终赛题发布版。**未合入main，也未替换最新队友全功能工程。**
 

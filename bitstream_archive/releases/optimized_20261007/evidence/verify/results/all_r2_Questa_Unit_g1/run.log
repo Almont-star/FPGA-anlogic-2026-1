@@ -1,0 +1,16 @@
+Reading pref.tcl
+
+# 2024.3
+
+# vsim -c -do "run -all; quit -f" work.tb_chroma_gate 
+# Start time: 17:15:13 on Oct 07,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Error (suppressible): C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261007_all_modes_optimized\verify\tb_chroma_gate.v(51): (vopt-2732) Module parameter 'ALL_MODES' not found for override.
+# ** Error: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261007_all_modes_optimized\verify\tb_chroma_gate.v(58): Module 'xt_detail_enhance_hdmi' is not defined.
+#  For instance 'baseline09' at path 'tb_chroma_gate'
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=2, Warnings=0.
+# Error loading design
+Error loading design
+# End time: 17:15:17 on Oct 07,2026, Elapsed time: 0:00:04
+# Errors: 2, Warnings: 0

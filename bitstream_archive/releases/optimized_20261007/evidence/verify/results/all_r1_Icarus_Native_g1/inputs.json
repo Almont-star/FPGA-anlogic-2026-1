@@ -1,0 +1,18 @@
+[
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\rtl\\app\\xt_chroma_denoise_hdmi.v",
+    "SHA256": "1FC462ADB92417ACE9D3C44DF40CA982D8596B350851C2C9AFA7E07A26E1B64D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\rtl\\app\\xt_detail_enhance_hdmi.v",
+    "SHA256": "96365DC3F623AFCDD69455604512D98BEB4EDECBD79EF88F180E10BEF54DEFAC"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\verify\\tb_chroma_gate.v",
+    "SHA256": "A85B3896D2BEA8EF4C8EB9D530225765C84AF5E46472A8393B1FC43D3CA1964E"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\verify\\run_gate.ps1",
+    "SHA256": "9F35C41FB92976C62CB581CD3C094D5D4CDC4024D1459253B61C1DBAE6E9FB7D"
+  }
+]

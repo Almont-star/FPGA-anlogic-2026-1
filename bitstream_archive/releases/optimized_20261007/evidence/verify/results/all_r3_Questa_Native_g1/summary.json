@@ -1,0 +1,15 @@
+{
+  "Result": "PASS",
+  "Robust": 1,
+  "Kind": "Native",
+  "AllModes": true,
+  "Simulator": "Questa",
+  "RunTag": "all_r3",
+  "Equivalence": false,
+  "CompileExit": 0,
+  "RunExit": 0,
+  "InputCount": 6,
+  "Started": "2026-10-07T17:16:44.2432322+08:00",
+  "Marker": "CHROMA_GATE_PASS ROBUST=1 NATIVE=1 ",
+  "Ended": "2026-10-07T17:24:35.1476195+08:00"
+}

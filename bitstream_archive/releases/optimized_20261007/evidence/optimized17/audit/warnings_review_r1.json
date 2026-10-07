@@ -1,0 +1,758 @@
+{
+  "Result": "PASS",
+  "Candidate": "optimized17",
+  "BuildTag": "chroma_optimized17_r1",
+  "Reviewer": "Primary agent, exact warning multiset comparison against board-tested 09",
+  "ReviewedUtc": "2026-10-07T09:19:01.5848843Z",
+  "AcceptanceScope": "Warning inventory and inherited-warning risk review only; experimental board-comparison candidates, not timing/release signoff",
+  "WarningsExplicitlyAccepted": true,
+  "AcceptanceRationale": [
+    "All 136 warning lines, with run names and occurrence counts, exactly match the already-board-tested 09 baseline. No new warning is waived.",
+    "HDL width/unconnected/vendor undriven pins, DDR encrypted latch and async reset/set, ignored I2C initialization and RAM_STYLE fallback remain inherited implementation limitations; unchanged sources and unchanged observed warning instances accepted only for this controlled experiment.",
+    "Anonymous-name warnings are netlist traceability limits, not proof of RAM behavior. New-core inferred RAM mode requires separate mapped-netlist verification.",
+    "Two PHY-5060 critical warnings, PLL/IO and clock-buffer warnings, and unmatched clock queries are inherited. Final HDMI clock/path evidence exists, but this does not certify I2C, camera-clock output, all CDC or unconstrained paths.",
+    "The original 95 percent coverage gate remains unchanged and is decided by the separate TD checker. This warning-only review cannot override that gate."
+  ],
+  "Inputs": [
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\td_project\\chroma_optimized17_r1\\syn_1\\console.log",
+      "SHA256": "0CE1352ADC75801AB8E9DD395FE42FF361EDFCFB427EB4EE0BADBE14869DDE80"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\td_project\\chroma_optimized17_r1\\phy_1\\console.log",
+      "SHA256": "2B637EB4C67B2826086880EE568552DABF85BEC86D2E272E4326E05BDE4EFB6B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\td_project\\chroma_optimized17_r1\\phy_1\\final_timing.rpt",
+      "SHA256": "F09011305DF8080C339651D58A1FA13A6C081E2B863D7655CA310A0EC61A6169"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\td_project\\chroma_optimized17_r1\\phy_1\\camera_to_dsi_display_chk.timing",
+      "SHA256": "0FB4962BD5046909899D7F138F8675C87359A0B4C8CDF35ADB67368D5C56D34E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\td_project\\chroma_optimized17_r1\\phy_1\\camera_to_dsi_display_exception.timing",
+      "SHA256": "9594907B5503B992511191D4D3BB8E0092CCC6BDD4829F54E8C34B1C0F5564BC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\td_project\\chroma_optimized17_r1\\phy_1\\camera_to_dsi_display_phy.area",
+      "SHA256": "CA6A3FAACD5842F17748951EF71FB4BF3B98A5BC7E1BD61848FC5CD457EB7EFD"
+    }
+  ],
+  "BaselineInputs": [
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\td_project\\clarity_full_20261006_r1\\syn_1\\console.log",
+      "SHA256": "7BAA73DD5816CFAC49814B1931DD85504CBE1AFA938B97AFA3853040F668B0FE"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\td_project\\clarity_full_20261006_r1\\phy_1\\console.log",
+      "SHA256": "41688D221CD9296AF7D9322B576B1B3C2A10EBDD30D50BB2FBEEB8AEFA4DD02B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\td_project\\clarity_full_20261006_r1\\phy_1\\final_timing.rpt",
+      "SHA256": "7485C77BA62696813BA254308EE6C9915278C23DD26BF118DD9A23C319F911CD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\td_project\\clarity_full_20261006_r1\\phy_1\\camera_to_dsi_display_chk.timing",
+      "SHA256": "875C529EF9AF0EBC89192745C756040CB3DF551D06E77A41B8273034319DBF35"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\td_project\\clarity_full_20261006_r1\\phy_1\\camera_to_dsi_display_exception.timing",
+      "SHA256": "8933522776695C541FA2A8C21EC927ABA10EF44624D176857064D3EC6B9D3804"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\td_project\\clarity_full_20261006_r1\\phy_1\\camera_to_dsi_display_phy.area",
+      "SHA256": "8715B544666AB98CC35B53BB5569731D9A2DD92772CF2D815F5ADE529DFD0F49"
+    }
+  ],
+  "Constraints": [
+    {
+      "RelativePath": "fpga/xt_vision/user_source/constraints_source/pin.adc",
+      "Candidate": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\user_source\\constraints_source\\pin.adc",
+        "SHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86"
+      },
+      "Baseline": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\user_source\\constraints_source\\pin.adc",
+        "SHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86"
+      },
+      "Unchanged": true
+    },
+    {
+      "RelativePath": "fpga/xt_vision/td_project/camera_to_dsi_display.sdc",
+      "Candidate": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.sdc",
+        "SHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A"
+      },
+      "Baseline": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.sdc",
+        "SHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A"
+      },
+      "Unchanged": true
+    },
+    {
+      "RelativePath": "fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/adc/ddr2.adc",
+      "Candidate": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\adc\\ddr2.adc",
+        "SHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA"
+      },
+      "Baseline": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\adc\\ddr2.adc",
+        "SHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA"
+      },
+      "Unchanged": true
+    },
+    {
+      "RelativePath": "fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/sdc/ddr2.sdc",
+      "Candidate": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\sdc\\ddr2.sdc",
+        "SHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6"
+      },
+      "Baseline": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\user_source\\hdl_source\\ph1p35_ddr\\ddr2\\src\\sdc\\ddr2.sdc",
+        "SHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6"
+      },
+      "Unchanged": true
+    },
+    {
+      "RelativePath": "fpga/xt_vision/user_source/ip_source/w128_d512_fifo/w128_d512_fifo.tcl",
+      "Candidate": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261007_all_modes_optimized\\optimized17\\fpga\\xt_vision\\user_source\\ip_source\\w128_d512_fifo\\w128_d512_fifo.tcl",
+        "SHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235"
+      },
+      "Baseline": {
+        "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261006_full_feature_clarity\\fpga\\xt_vision\\user_source\\ip_source\\w128_d512_fifo\\w128_d512_fifo.tcl",
+        "SHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235"
+      },
+      "Unchanged": true
+    }
+  ],
+  "WarningCount": 136,
+  "BaselineWarningCount": 136,
+  "WarningMultisetExactlyMatchesBaseline": true,
+  "NewWarnings": [],
+  "RemovedWarnings": [],
+  "WarningCodeCounts": [
+    {
+      "Code": "phy_1|PHY-5016",
+      "Count": 4
+    },
+    {
+      "Code": "phy_1|PHY-5060",
+      "Count": 2
+    },
+    {
+      "Code": "phy_1|PHY-5088",
+      "Count": 6
+    },
+    {
+      "Code": "phy_1|USR-6001",
+      "Count": 3
+    },
+    {
+      "Code": "syn_1|HDL-5001",
+      "Count": 4
+    },
+    {
+      "Code": "syn_1|HDL-5007",
+      "Count": 41
+    },
+    {
+      "Code": "syn_1|HDL-5106",
+      "Count": 2
+    },
+    {
+      "Code": "syn_1|HDL-5314",
+      "Count": 20
+    },
+    {
+      "Code": "syn_1|HDL-5317",
+      "Count": 10
+    },
+    {
+      "Code": "syn_1|HDL-5323",
+      "Count": 6
+    },
+    {
+      "Code": "syn_1|HDL-5369",
+      "Count": 1
+    },
+    {
+      "Code": "syn_1|SYN-5011",
+      "Count": 12
+    },
+    {
+      "Code": "syn_1|SYN-5013",
+      "Count": 10
+    },
+    {
+      "Code": "syn_1|SYN-5025",
+      "Count": 3
+    },
+    {
+      "Code": "syn_1|SYN-5041",
+      "Count": 5
+    },
+    {
+      "Code": "syn_1|SYN-5065",
+      "Count": 1
+    },
+    {
+      "Code": "syn_1|USR-6001",
+      "Count": 6
+    }
+  ],
+  "Warnings": [
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: /* is inside a comment in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/demosaic.v(89)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: /* is inside a comment in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/demosaic.v(100)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 24 differs from formal bit length 32 for port 'REG_DATA' in ../../../user_source/hdl_source/uics500_cfg/uicfgcs500_720p.v(120)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 32 differs from formal bit length 7 for port 'I' in ../../../user_source/hdl_source/uics500_cfg/uicfgcs500_720p.v(128)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 24 differs from formal bit length 32 for port 'REG_DATA' in ../../../user_source/hdl_source/uics500_cfg/uicfgcs500_720p.v(134)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 4 differs from formal bit length 2 for port 'I_lane_invert' in ../../../user_source/hdl_source/design_top_wrapper.v(505)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 32 differs from formal bit length 1 for port 'O_raw_tready' in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/raw_matrix_3x3_buffer.v(149)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5323 WARNING: input port 'dib[31]' remains unconnected for this instance in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/zhenghe.v(167)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5323 WARNING: input port 'dib[32]' remains unconnected for this instance in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/line_buffer_demosaic.v(98)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 32 differs from formal bit length 1 for port 'ceb' in ../../../user_source/ip_source/w128_d512_fifo/soft_fifo_al_4057d6b76aa6.v(230)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 32 differs from formal bit length 9 for port 'addrb' in ../../../user_source/ip_source/w128_d512_fifo/soft_fifo_al_4057d6b76aa6.v(233)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'dib[127]' is not connected on this instance in ../../../user_source/ip_source/w128_d512_fifo/soft_fifo_al_4057d6b76aa6.v(221)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 32 differs from formal bit length 1 for port 'cea' in ../../../user_source/ip_source/w155_d512_fifo/soft_fifo_al_f58e8b3e1f3d.v(203)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 32 differs from formal bit length 1 for port 'ocea' in ../../../user_source/ip_source/w155_d512_fifo/soft_fifo_al_f58e8b3e1f3d.v(205)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 32 differs from formal bit length 1 for port 'ceb' in ../../../user_source/ip_source/w155_d512_fifo/soft_fifo_al_f58e8b3e1f3d.v(210)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 32 differs from formal bit length 1 for port 'web' in ../../../user_source/ip_source/w155_d512_fifo/soft_fifo_al_f58e8b3e1f3d.v(211)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 32 differs from formal bit length 9 for port 'addrb' in ../../../user_source/ip_source/w155_d512_fifo/soft_fifo_al_f58e8b3e1f3d.v(213)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'dib[154]' is not connected on this instance in ../../../user_source/ip_source/w155_d512_fifo/soft_fifo_al_f58e8b3e1f3d.v(201)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 16 differs from formal bit length 32 for port 'O_mc_app_wdf_mask' in ../../../user_source/hdl_source/design_top_wrapper.v(762)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'rom_w52' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(36)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'usr_vld[8]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v(132)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'init_gate[80]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v(134)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'init_wdqs[80]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v(135)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'init_wdq[80]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v(136)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'init_rdqsp[80]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v(137)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'init_rdqsn[80]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v(138)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'init_wsl[35]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v(139)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'init_rsl[35]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v(140)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'lcdl_mdl_r[8]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_dcu.v(94)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 1 differs from formal bit length 2 for port 'dhi_wdata_en' in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_top.v(605)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'phy_rdata[103]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(152)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'phy_rdqs[7]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(157)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'dl_in' is not connected on this instance in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(390)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'phy_rdata[103]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(152)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'phy_rdqs[7]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(157)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'dl_in' is not connected on this instance in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(390)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'phy_rdata[103]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(152)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'dl_in' is not connected on this instance in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(390)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'phy_rdata[103]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(152)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'dl_in' is not connected on this instance in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(390)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 2 differs from formal bit length 1 for port 'dx_rfifo_en' in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy.v(620)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'phy_rdata[103]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(152)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'dl_in' is not connected on this instance in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v(390)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length 2 differs from formal bit length 1 for port 'dx_rfifo_en' in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy.v(620)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'dx2_wdata[103]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy.v(187)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'dx3_wdata[103]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy.v(188)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5314 WARNING: net 'dx4_wdata[103]' does not have a driver in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy.v(189)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'i_scan_clk' is not connected on this instance in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy.v(438)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5323 WARNING: input port 'dqs_pupd_en' remains unconnected for this instance in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy.v(528)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'dly_full[1]' is not connected on this instance in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_top.v(457)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5323 WARNING: input port 'dhi_bg[11]' remains unconnected for this instance in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_top.v(658)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(49)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(51)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(58)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(60)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(67)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(74)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(75)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(76)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(78)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(79)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(49)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(51)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(58)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(60)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(67)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(74)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(75)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(76)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: delay control is not supported for synthesis in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v(78)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length ** differs from formal bit length *** for port '**' in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/mc/alc_mc_top_all.enc.sv(4019)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length ** differs from formal bit length *** for port '**' in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/mc/alc_mc_top_all.enc.sv(4019)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length ** differs from formal bit length *** for port '**' in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/mc/alc_mc_top_all.enc.sv(177)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5369 WARNING: latch inferred for net '**' in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/mc/alc_mc_top_all.enc.sv(2464)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5323 WARNING: input port 'apb_psel' remains unconnected for this instance in ../../../user_source/hdl_source/ph1p35_ddr/ph1p35_324_ddr_wrapper.v(78)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5007 WARNING: actual bit length ** differs from formal bit length *** for port '**' in ../../../user_source/hdl_source/hdmi_1_4b_transmitter_core_wrapper.enc.v(3307)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5317 WARNING: input port 'I_camera_black_level[9]' is not connected on this instance in ../../../user_source/hdl_source/design_top_wrapper.v(551)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5323 WARNING: input port 'I_tdest[9]' remains unconnected for this instance in ../../../user_source/hdl_source/design_top_wrapper.v(629)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5106 WARNING: Initial value omitted on non-DFF net \"scl_r\" in ../../../user_source/hdl_source/uics500_cfg/uii2c.v(127) "
+    },
+    {
+      "Run": "syn_1",
+      "Text": "HDL-5106 WARNING: Initial value omitted on non-DFF net \"sda_o\" in ../../../user_source/hdl_source/uics500_cfg/uii2c.v(135) "
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5065 WARNING: Register \"genCA$op\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/mc/alc_mc_top_all.enc.sv(0) is described with both an asynchronous reset and an asynchronous set. It may have an uncertainty of the timing. Please conside rewriting code."
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_hdmi_tx/u_key_remove_shakes/I_rst_n\" in ../../../user_source/hdl_source/key_remove_shakes.v(14)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_isp_top/O_tready\" in ../../../user_source/hdl_source/isp/isp_top.v(9)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_isp_top/u_awb/signal_delay_d/rd_en_syn_3\" in ../../../user_source/hdl_source/signal_delay.v(42)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_isp_top/u_demosaic/raw_matrix_3x3_buffer_d/two_line_buffer[1]$line_buffer_demosaic_r1/blk_mem_gen_demosaic_r0/ram_c36c2ca3b3a7_Inst/dib[32]\" in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v(43)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_isp_top/u_demosaic/raw_matrix_3x3_buffer_d/two_line_buffer[1]$line_buffer_demosaic_r1/blk_mem_gen_demosaic_r0/ram_c36c2ca3b3a7_Inst/dib[31]\" in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v(43)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_isp_top/u_demosaic/raw_matrix_3x3_buffer_d/two_line_buffer[1]$line_buffer_demosaic_r1/blk_mem_gen_demosaic_r0/ram_c36c2ca3b3a7_Inst/dib[30]\" in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v(43)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_isp_top/u_demosaic/raw_matrix_3x3_buffer_d/two_line_buffer[1]$line_buffer_demosaic_r1/blk_mem_gen_demosaic_r0/ram_c36c2ca3b3a7_Inst/dib[29]\" in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v(43)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_isp_top/u_demosaic/raw_matrix_3x3_buffer_d/two_line_buffer[1]$line_buffer_demosaic_r1/blk_mem_gen_demosaic_r0/ram_c36c2ca3b3a7_Inst/dib[28]\" in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v(43)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_isp_top/u_demosaic/raw_matrix_3x3_buffer_d/two_line_buffer[1]$line_buffer_demosaic_r1/blk_mem_gen_demosaic_r0/ram_c36c2ca3b3a7_Inst/dib[27]\" in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v(43)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5013 WARNING: Undriven net: model \"design_top_wrapper\" / net \"u_isp_top/u_demosaic/raw_matrix_3x3_buffer_d/two_line_buffer[1]$line_buffer_demosaic_r1/blk_mem_gen_demosaic_r0/ram_c36c2ca3b3a7_Inst/dib[26]\" in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v(43)"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5025 WARNING: Using 0 for all undriven pins and nets"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_isp_top/u_demosaic/raw_matrix_3x3_buffer_d/two_line_buffer[2]$line_buffer_demosaic_r1/blk_mem_gen_demosaic_r0/ram_c36c2ca3b3a7_Inst/username_inst\" in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v(91) / pin \"bea[0]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_isp_top/u_demosaic/raw_matrix_3x3_buffer_d/two_line_buffer[2]$line_buffer_demosaic_r1/blk_mem_gen_demosaic_r0/ram_c36c2ca3b3a7_Inst/username_inst\" in ../../../user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v(91) / pin \"beb[0]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5025 WARNING: Using 0 for all undriven pins and nets"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5041 WARNING: Ram Inst: u_isp_top/u_xt_video_pipeline_96/u_mode/u_edge/ramread0_syn_21 has wrong RAM_STYLE/ROM_STYLE setting, AUTO is really used in ram inference"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5041 WARNING: Ram Inst: u_isp_top/u_xt_video_pipeline_96/u_mode/u_edge/ramread1_syn_21 has wrong RAM_STYLE/ROM_STYLE setting, AUTO is really used in ram inference"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5041 WARNING: Ram Inst: u_mc_to_user_interface/U_w155_d512_fifo/soft_fifo_al_f58e8b3e1f3d_Inst/ram_inst/ramread0_syn_22 has wrong RAM_STYLE/ROM_STYLE setting, AUTO is really used in ram inference"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5041 WARNING: Ram Inst: u_video_in/U_w128_d512_fifo/soft_fifo_al_4057d6b76aa6_Inst/ram_inst/ramread0_syn_21 has wrong RAM_STYLE/ROM_STYLE setting, AUTO is really used in ram inference"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5041 WARNING: Ram Inst: u_video_out/U_w128_d512_fifo/soft_fifo_al_4057d6b76aa6_Inst/ram_inst/ramread0_syn_21 has wrong RAM_STYLE/ROM_STYLE setting, AUTO is really used in ram inference"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "USR-6001 WARNING: No clocks matched 'get_clocks u_mipi_dphy_rx_ph1p_mipiio_wrapper/u_ph1p_mipiio_rx_wrapper/u_PH1P_LOGIC_DPHY_MIPI_RX.o_fabric_div4_8_clk'"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "USR-6001 WARNING: No clocks matched 'get_clocks mipi_rx_ck_pad MIPI_RX_BYTE_CLK'"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "USR-6001 WARNING: No clocks matched 'get_clocks u_ph1p35_324_ddr_wrapper/u_ddr2/ddr_clk u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk'"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_24\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[7]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_24\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[6]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_24\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[5]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_24\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[4]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_24\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[3]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_24\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[2]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_24\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[1]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_24\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[0]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_25\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[7]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5011 WARNING: Undriven pin: model \"design_top_wrapper\" / inst \"u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_init/ramread0_syn_25\" in ../../../user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v(73) / pin \"di[6]\""
+    },
+    {
+      "Run": "syn_1",
+      "Text": "SYN-5025 WARNING: Using 0 for all undriven pins and nets"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "USR-6001 WARNING: No clocks matched 'get_clocks u_mipi_dphy_rx_ph1p_mipiio_wrapper/u_ph1p_mipiio_rx_wrapper/u_PH1P_LOGIC_DPHY_MIPI_RX.o_fabric_div4_8_clk'"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "USR-6001 WARNING: No clocks matched 'get_clocks mipi_rx_ck_pad MIPI_RX_BYTE_CLK'"
+    },
+    {
+      "Run": "syn_1",
+      "Text": "USR-6001 WARNING: No clocks matched 'get_clocks u_ph1p35_324_ddr_wrapper/u_ddr2/ddr_clk u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk'"
+    },
+    {
+      "Run": "phy_1",
+      "Text": "USR-6001 WARNING: No clocks matched 'get_clocks u_mipi_dphy_rx_ph1p_mipiio_wrapper/u_ph1p_mipiio_rx_wrapper/u_PH1P_LOGIC_DPHY_MIPI_RX.o_fabric_div4_8_clk'"
+    },
+    {
+      "Run": "phy_1",
+      "Text": "USR-6001 WARNING: No clocks matched 'get_clocks mipi_rx_ck_pad MIPI_RX_BYTE_CLK'"
+    },
+    {
+      "Run": "phy_1",
+      "Text": "USR-6001 WARNING: No clocks matched 'get_clocks u_ph1p35_324_ddr_wrapper/u_ddr2/ddr_clk u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk'"
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5060 CRITICAL-WARNING: Clock net candidate u_uicfgcs500/u_i2c/scl_clk has mixed fanouts of 1 clock pins; 2 data/ctrl pins. Please check connection of the net in design."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5060 CRITICAL-WARNING: Clock net candidate O_cam_24m_syn_3 has mixed fanouts of 76 clock pins; 1 data/ctrl pins. Please check connection of the net in design."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5016 WARNING: PLL clkc is driving an IO without location."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5016 WARNING: PLL clkc is not driving a clock-capable IO."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5016 WARNING: PLL clkc is driving an IO without location."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5016 WARNING: PLL clkc is not driving a clock-capable IO."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5088 WARNING: Clock_Analyzer: Detected 1 buffer(s) clkin net because they drive non-clock sinks. Run \"analyze_clock -detail\" for more infomation."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5088 WARNING: Clock_Analyzer: Detected 1 buffer(s) clkout net because they drive non-clock sinks. Run \"analyze_clock -detail\" for more infomation."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5088 WARNING: Clock_Analyzer: 3 clock-net(s) because they drive other clock net, may cause clock skew. Run \"analyze_clock -detail\" for more infomation."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5088 WARNING: Clock_Analyzer: Detected 1 buffer(s) clkin net because they drive non-clock sinks. Run \"analyze_clock -detail\" for more infomation."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5088 WARNING: Clock_Analyzer: Detected 1 buffer(s) clkout net because they drive non-clock sinks. Run \"analyze_clock -detail\" for more infomation."
+    },
+    {
+      "Run": "phy_1",
+      "Text": "PHY-5088 WARNING: Clock_Analyzer: 2 clock-net(s) because they drive other clock net, may cause clock skew. Run \"analyze_clock -detail\" for more infomation."
+    }
+  ],
+  "TimingGatePassed": null,
+  "TimingGateDecisionMade": false,
+  "CoveragePercent": 96.23,
+  "RequiredCoveragePercent": 95,
+  "CoverageRootCauseResolved": false,
+  "StaScope": "Routed both corners and positive reported setup/hold; partial STA, not full signoff. Coverage investigation tracked separately.",
+  "BoardImageQualityValidated": false
+}

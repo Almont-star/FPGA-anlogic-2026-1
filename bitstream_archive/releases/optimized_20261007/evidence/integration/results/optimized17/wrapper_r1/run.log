@@ -1,0 +1,2 @@
+tb_wrapper_chroma_reset_probe PASS strength=1 robust=1 checks=1690264 active=3011 changed=33 release_checks=6
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261007_all_modes_optimized\integration\tb_wrapper_chroma_reset_probe.v:219: $finish called at 11901736000 (1ps)

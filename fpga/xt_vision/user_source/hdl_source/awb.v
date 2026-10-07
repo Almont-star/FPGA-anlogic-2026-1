@@ -162,27 +162,21 @@ assign  rgb888_b_d0[0] = I_tdata_d0[0+:8];
 *****************************************************************/
     //为了保证合理的延迟，这里使用了除法器
 
-      divider div_gen_G_R_r1 (
-          .clk(I_clk),  // input wire aclk
-          .rst(!I_rst_n),
-          .start(I_tvalid_r1),
-          .denominator(sum_r[0]),  // input wire [31 : 0] s_axis_divisor_tdata
-          .numerator({sum_g[0],16'd0}),  // input wire [47 : 0] s_axis_dividend_tdata
-          .quotient(dout_R[0]),  // output wire [79 : 0] m_axis_dout_tdata
-          .done(done[0])
+      // Exact saturated gain and vendor-compatible 50-stage alignment.
+      // The old upper quotient bits were used ONLY to saturate to 20'hfffff.
+      assign dout_R[0][47:20] = 28'd0;
+      assign dout_B[0][47:20] = 28'd0;
+      awb_gain_pipe div_gen_G_R_r1 (
+          .I_clk(I_clk), .I_rst_n(I_rst_n), .I_valid(I_tvalid_r1),
+          .I_sum_g(sum_g[0]), .I_denominator(sum_r[0]),
+          .O_gain(dout_R[0][19:0]), .O_valid(done[0])
+      );
+      awb_gain_pipe divide_G_B_r1 (
+          .I_clk(I_clk), .I_rst_n(I_rst_n), .I_valid(I_tvalid_r1),
+          .I_sum_g(sum_g[0]), .I_denominator(sum_b[0]),
+          .O_gain(dout_B[0][19:0]), .O_valid()
       );
 
-      divider divide_G_B_r1 (
-          .clk(I_clk),  // input wire aclk
-          .rst(!I_rst_n),
-          .start(I_tvalid_r1),
-          .denominator(sum_b[0]),  // input wire [31 : 0] s_axis_divisor_tdata
-          .numerator({sum_g[0],16'd0}),  // input wire [47 : 0] s_axis_dividend_tdata
-          .quotient(dout_B[0]),  // output wire [79 : 0] m_axis_dout_tdata
-          .done()
-      );
-
-     
     signal_delay #(
         .IMG_HEIGHT   (IMG_HEIGHT),
         .IMG_WIDTH    (IMG_WIDTH ),

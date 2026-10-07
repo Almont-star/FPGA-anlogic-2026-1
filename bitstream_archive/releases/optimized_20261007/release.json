@@ -1,0 +1,20 @@
+{
+  "Status": "QUALIFIED",
+  "Version": 17,
+  "BasedOnBoardAccepted": 16,
+  "Bit": "17_all_modes_optimized.bit",
+  "SHA256": "3A04BCD3C7D3375B7DFEB03FA6D77969D79A52E6A4822D4452D64C56EA312BDA",
+  "SetupNs": 0.15,
+  "HoldNs": 0.02,
+  "CoveragePercent": 96.23,
+  "Warnings": 136,
+  "ImplementationInputs": 219,
+  "IcarusAppTests": 27,
+  "QuestaAppTests": 20,
+  "AllModeCombinations": 24,
+  "NativeFramesPerSimulator": 2,
+  "Approved16PixelReference": true,
+  "BoardVerified17": false,
+  "Scope": "RTL and routed partial timing qualification, not all CDC/electrical signoff",
+  "Created": "2026-10-07T17:51:32.5582787+08:00"
+}

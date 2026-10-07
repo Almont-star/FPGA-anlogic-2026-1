@@ -1,0 +1,4 @@
+bitstream_archive/test_versions/chroma_gate_20261007/sources/trim16/fpga/rtl/app/xt_chroma_denoise_hdmi.v:3: error: 'xt_chroma_denoise_hdmi' has already been declared in this scope.
+fpga/experiments/20261007_all_modes_optimized/optimized17/fpga/rtl/app/xt_chroma_denoise_hdmi.v:3:      : It was declared here as a module.
+bitstream_archive/test_versions/chroma_gate_20261007/sources/trim16/fpga/rtl/app/xt_chroma_denoise_hdmi.v:319: error: Module xt_chroma_denoise_hdmi was already declared here: fpga/experiments/20261007_all_modes_optimized/optimized17/fpga/rtl/app/xt_chroma_denoise_hdmi.v:3
+

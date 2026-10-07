@@ -1,0 +1,13 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 17:15:10 on Oct 07,2026
+vlog "+define+ALL_MODES_TEST=1" -sv -work work "+define+ROBUST=1" "+define+NATIVE=0" C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261007_all_modes_optimized\optimized17\fpga\rtl\app\xt_chroma_denoise_hdmi.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\bitstream_archive\test_versions\chroma_gate_20261007\sources\trim16\fpga\rtl\app\xt_chroma_denoise_hdmi.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261007_all_modes_optimized\verify\tb_chroma_gate.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261007_all_modes_optimized\verify\xt_chroma_board16_hdmi.v 
+-- Compiling module xt_chroma_denoise_hdmi
+-- Compiling module xt_chroma_denoise_hdmi
+** Warning: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\bitstream_archive\test_versions\chroma_gate_20261007\sources\trim16\fpga\rtl\app\xt_chroma_denoise_hdmi.v(3): (vlog-2275) Existing module 'xt_chroma_denoise_hdmi' at C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261007_all_modes_optimized\optimized17\fpga\rtl\app\xt_chroma_denoise_hdmi.v(3) will be overwritten.
+-- Compiling module tb_chroma_gate
+-- Compiling module xt_chroma_board16_hdmi
+
+Top level modules:
+	tb_chroma_gate
+End time: 17:15:10 on Oct 07,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 1
