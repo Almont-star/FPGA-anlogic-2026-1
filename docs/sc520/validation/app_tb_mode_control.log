@@ -1,0 +1,2 @@
+tb_mode_control PASS
+C:\Users\35087\Desktop\FPGA-local-tools\sc520-archive-20261019\clean_p5_tests\color_tone\fpga\sim\tb_mode_control.v:45: $finish called at 420000 (1ps)

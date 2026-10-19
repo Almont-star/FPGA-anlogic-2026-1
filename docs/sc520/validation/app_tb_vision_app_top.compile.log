@@ -1,0 +1,1 @@
+C:\Users\35087\Desktop\FPGA-local-tools\sc520-archive-20261019\clean_p5_tests\color_tone\fpga\rtl\app\vision_app_top.v:34: warning: Instantiating module xt_osd_overlay with dangling input port 21 (I_chroma_stats) floating.

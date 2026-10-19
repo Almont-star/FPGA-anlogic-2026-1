@@ -1,0 +1,10 @@
+tb_style_map_96 PASS
+tb_xt_video_pipeline_96 PASS
+tb_vision_app_top PASS
+tb_xt_osd_overlay PASS
+tb_key_control PASS
+tb_switch_control PASS
+tb_mode_control PASS
+tb_alert_control PASS
+tb_design_top_wrapper_controls PASS
+Icarus regression: 9/9 PASS

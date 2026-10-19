@@ -1,0 +1,2 @@
+tb_switch_control PASS
+C:\Users\35087\Desktop\FPGA-local-tools\sc520-archive-20261019\clean_p5_tests\color_tone\fpga\sim\tb_switch_control.v:15: $finish called at 360000 (1ps)

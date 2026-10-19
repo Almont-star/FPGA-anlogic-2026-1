@@ -1,0 +1,100 @@
+{
+  "frozen": "PASS: 231 build hashes; 89 local TD references; 0 relocated metadata file(s)",
+  "relocate": "P5 project paths verified: C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sc520-archive-20261019\\clean_p5_relocation\\color_tone\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+  "relocated": "PASS: 231 build hashes; 89 local TD references; 1 relocated metadata file(s)",
+  "only_relocation_changed": [
+    "color_tone/fpga/xt_vision/td_project/camera_to_dsi_display.al"
+  ],
+  "non_relocation_mutation_rejected": true,
+  "unsafe_restore_paths_rejected": true,
+  "restore": "PASS: 15 assets; 1 indexed files; restore",
+  "different_existing_file_rejected": true,
+  "branch_frozen_members_verified": 285,
+  "historical_bits": [
+    {
+      "delivery": "sc520_20261011",
+      "file": "sc520_diag_720p60.bit",
+      "sha256": "5d4a83c01d251ba67423ea63eb9985f8ccf554ef05b5ba65abf1b6aa321cb020"
+    },
+    {
+      "delivery": "sc520_20261011",
+      "file": "sc520_full_720p60.bit",
+      "sha256": "9e821f5c185be29fd884dbe3e8a38f07994b92966adec1890cb973bdaec3c75e"
+    },
+    {
+      "delivery": "sc520_brightness_20261011",
+      "file": "sc520_full_bright_black0.bit",
+      "sha256": "dd54aaec9b3586d2f6d63ef2d969ca02396e216728429bc2f4331e9c0ae23fb4"
+    },
+    {
+      "delivery": "sc520_brightness_20261011",
+      "file": "sc520_full_bright_black64.bit",
+      "sha256": "8bbf55d3d8b2b0a7f7f933469420b4f6a8d108cc24563b94572f89bd79cca2d2"
+    },
+    {
+      "delivery": "sc520_F10_consensus_20261012",
+      "file": "sc520_full_F10_consensus.bit",
+      "sha256": "5779d51b1a571615722c803303eeb08509747834d1a6a08de164ca4d6f1a96d1"
+    },
+    {
+      "delivery": "sc520_F6_bright_detail_20261011",
+      "file": "sc520_full_F6_bright_detail.bit",
+      "sha256": "75a64fe280adb51412d03b3bef4bdccb33d30a42c5a5b861a72e4a3c3d66c9b5"
+    },
+    {
+      "delivery": "sc520_F7_color_spots_20261011",
+      "file": "sc520_full_F7_color_spots.bit",
+      "sha256": "4521b4cb224642c8dce01e7d2b21001589b564656b8163745a2035e141d3e82c"
+    },
+    {
+      "delivery": "sc520_F8_D8_crc_20261011",
+      "file": "sc520_D8_sensor_pattern.bit",
+      "sha256": "f1a5053cf49bbe3189830c1b5fa39e40ccb31a8af10e26029d7ce08b22d9fd4e"
+    },
+    {
+      "delivery": "sc520_F8_D8_crc_20261011",
+      "file": "sc520_F8_live_crc.bit",
+      "sha256": "096af4b03883ba5698758ffb01f4d4d2f2fe77cd8f7dcfa4f6903def5c18114f"
+    },
+    {
+      "delivery": "sc520_F9_raw_denoise_20261012",
+      "file": "sc520_full_F9_raw_denoise.bit",
+      "sha256": "9e0aa19da644178e57154d95c0f7ca587b934b73ef81bbe55289752755d5c6be"
+    },
+    {
+      "delivery": "sc520_P1_stage_probe_20261012",
+      "file": "sc520_P1_stage_probe.bit",
+      "sha256": "92ff922bf5b6aafd7fdc8bffbf5a9b4ecb0e72067e46721c352e5a078848d509"
+    },
+    {
+      "delivery": "sc520_P2_joint_20261012",
+      "file": "sc520_P2_joint.bit",
+      "sha256": "00d8036f9a5da1df3c359fab65c5b075d91f3afed269142ec1ae80a70dc7a13e"
+    },
+    {
+      "delivery": "sc520_P3_frame_awb_20261012",
+      "file": "sc520_P3_frame_awb.bit",
+      "sha256": "af6bc9973bc69add115ab50e521dfe9b6d39e685e42cf659b39d8efc481684c8"
+    },
+    {
+      "delivery": "sc520_P4_temporal_20261013",
+      "file": "sc520_P4_temporal.bit",
+      "sha256": "61c1b100b13353aa1179650924b549a67402a8997ad434bfc611ae0b2461a3e9"
+    },
+    {
+      "delivery": "sc520_P5_pre_tone_20261013",
+      "file": "sc520_P5_pre_tone.bit",
+      "sha256": "21bc2e4525a9e045f9bbffde05f332bffbdc3c77d69c99b8f1ac742f39ae7b03"
+    },
+    {
+      "delivery": "sc520_quality_fix_20261011",
+      "file": "sc520_full_F4_gain_verified.bit",
+      "sha256": "c9ffabb9312025532fbf0b5d8980a8aabf59de4ed60351918d6667f06b9cff0f"
+    },
+    {
+      "delivery": "sc520_quality_fix_20261011",
+      "file": "sc520_full_F5_color_tone.bit",
+      "sha256": "d7565fb194db730ac6e2bcaff1e80881a4da9a7ac9bb850a3d24d5e0dae87daa"
+    }
+  ]
+}

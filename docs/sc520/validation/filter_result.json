@@ -1,0 +1,81 @@
+{
+  "result": "PASS",
+  "seed": 52020261013,
+  "sources": {
+    "color_tone\\fpga\\rtl\\app\\sc520_rgb_denoise_4.v": "6864914a849501f3ea407128ef6382f5ad035751094a2af17d1e00cd89e761cf",
+    "pre_tone_tests\\tb_filter.v": "d682a47d60d18f6bda8d5742b8030877034b2701a15726bb720c5a821e8429a1",
+    "test_fixtures\\audit\\models\\ph1p_logic_eram_behavior.v": "64cf5584cd0eae9817f3520eae8d378b18e962be22c1f2f3cfe5180c4745be7d",
+    "pre_tone_tests\\run_filter.py": "c233a5a2d82e678358019587ea6a9c194b717cbf71586650ac83efb8edb92c96"
+  },
+  "tests": [
+    {
+      "name": "small",
+      "width": 20,
+      "height": 12,
+      "frames": 12,
+      "valid_pixels": 2760,
+      "clocks": 818,
+      "metrics": null,
+      "files": {
+        "small_archive20261019/compile.log": "bf03fdd15d3365bfb724f3ab3ec39b8959c6f03436e878e7932f3e7254c9e975",
+        "small_archive20261019/run.log": "ab3c1b246a19a53d0ea556e8a9b552d126bb69771a9437bb7d822e411588921b",
+        "small_archive20261019/vectors.hex": "6c97c798a50d07dd3de93c5204f8c2338cd47f1322a9ee089a3b707c51831575"
+      }
+    },
+    {
+      "name": "native",
+      "width": 1280,
+      "height": 720,
+      "frames": 2,
+      "valid_pixels": 1843200,
+      "clocks": 476915,
+      "metrics": [
+        {
+          "input_rms": [
+            4.899605230319515,
+            4.897166143569331,
+            4.900439432364559
+          ],
+          "output_rms": [
+            1.756480160702965,
+            1.7552916628406936,
+            1.7540006966721036
+          ],
+          "mean_bias": [
+            0.05950882446470214,
+            0.06297589392975761,
+            0.06156587873648505
+          ]
+        },
+        {
+          "input_rms": [
+            4.897408742884727,
+            4.896127294786162,
+            4.901630098778994
+          ],
+          "output_rms": [
+            1.7516248879467147,
+            1.7540746626227113,
+            1.7616207391025325
+          ],
+          "mean_bias": [
+            0.06402043141827432,
+            0.06568329976680093,
+            0.06764539608508233
+          ]
+        }
+      ],
+      "files": {
+        "native_archive20261019/compile.log": "bf03fdd15d3365bfb724f3ab3ec39b8959c6f03436e878e7932f3e7254c9e975",
+        "native_archive20261019/run.log": "2cfe429406a5bc732fd06c12e25dd30dfd41fdbd35fd7d9775ffb6af6890fd63",
+        "native_archive20261019/vectors.hex": "aae88e52f00179a5d1a0d5519c4d5d4fe8feb263a4fe733bf198fc3469837264"
+      }
+    }
+  ],
+  "high_contrast_edges_and_single_pixel_lines": "bit-exact",
+  "scope": "Independent spatial array oracle, 3-clock pipeline and per-clock flags; synthetic noise, not measured board SNR",
+  "limitations": [
+    "Causal neighborhoods can soften low-contrast texture.",
+    "Large isolated outliers outside RANGE may remain."
+  ]
+}

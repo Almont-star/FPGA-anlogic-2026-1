@@ -1,0 +1,9 @@
+{
+  "original_tracked_status_unchanged": true,
+  "original_dirty_files_verified": 7,
+  "original_sc520_files_verified": 13642,
+  "vendor_sha256": "84e1aaf0b7a2b2698837e2235ba2ab2d330e8403cf7809062ab1b33b624004e3",
+  "frozen_export_members": 285,
+  "build_inputs": 231,
+  "td_file_references": 89
+}

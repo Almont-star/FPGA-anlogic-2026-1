@@ -1,0 +1,11 @@
+__pycache__/
+*.vvp
+*.wlf
+*.vcd
+*.fst
+work/
+app_final*/
+pre_tone_tests/small_r*/
+pre_tone_tests/native_r*/
+temporal_integration/Questa_*/
+color_tone/fpga/xt_vision/td_project/*_r*/

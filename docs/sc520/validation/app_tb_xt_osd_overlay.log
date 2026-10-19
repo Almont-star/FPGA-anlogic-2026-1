@@ -1,0 +1,2 @@
+tb_xt_osd_overlay PASS
+C:\Users\35087\Desktop\FPGA-local-tools\sc520-archive-20261019\clean_p5_tests\color_tone\fpga\sim\tb_xt_osd_overlay.v:20: $finish called at 78000 (1ps)
