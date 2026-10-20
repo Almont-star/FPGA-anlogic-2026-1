@@ -1,0 +1,10 @@
+tb_alert_control PASS
+tb_awb_equivalence PASS
+tb_awb_gain_equivalence PASS
+tb_brightness_compare PASS
+tb_contrast_enhance_96 PASS
+tb_design_top_wrapper_controls PASS
+tb_display_stream_96 PASS
+tb_divider_reference PASS
+tb_frame_metadata_cdc PASS
+tb_gray_96 PASS

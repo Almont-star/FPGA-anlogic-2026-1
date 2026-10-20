@@ -1,0 +1,15 @@
+{
+  "Result": "PASS",
+  "Robust": 1,
+  "Kind": "Unit",
+  "AllModes": true,
+  "Simulator": "Icarus",
+  "RunTag": "mild19_r1",
+  "Equivalence": false,
+  "CompileExit": 0,
+  "RunExit": 0,
+  "InputCount": 6,
+  "Started": "2026-10-19T09:09:42.9407220+08:00",
+  "Marker": "CHROMA_GATE_PASS ROBUST=1 NATIVE=0 ",
+  "Ended": "2026-10-19T09:10:36.0092078+08:00"
+}

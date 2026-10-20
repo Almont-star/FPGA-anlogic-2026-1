@@ -1,0 +1,1563 @@
+{
+  "Result": "PASS",
+  "Candidate": "denoise20",
+  "RunTag": "r3",
+  "Simulator": "Icarus",
+  "Driver": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\run_iverilog.ps1",
+  "StartedUtc": "2026-10-19T08:58:02.3670157Z",
+  "PlannedTests": [
+    "tb_alert_control",
+    "tb_awb_equivalence",
+    "tb_awb_gain_equivalence",
+    "tb_brightness_compare",
+    "tb_contrast_enhance_96",
+    "tb_design_top_wrapper_controls",
+    "tb_display_stream_96",
+    "tb_divider_reference",
+    "tb_frame_metadata_cdc",
+    "tb_gray_96",
+    "tb_hdmi_mixer_equivalence",
+    "tb_key_bank_router",
+    "tb_key_control",
+    "tb_mode_control",
+    "tb_motion_intrusion",
+    "tb_red_mask",
+    "tb_signal_delay_equivalence",
+    "tb_style_map_96",
+    "tb_switch_control",
+    "tb_target_stats_96",
+    "tb_target_stats_equivalence",
+    "tb_video_mode_mux_96",
+    "tb_vision_app_top",
+    "tb_xt_detail_enhance_hdmi",
+    "tb_xt_osd_overlay",
+    "tb_xt_rgb_diagnostic_hdmi",
+    "tb_xt_video_pipeline_96"
+  ],
+  "ExpectedCount": 27,
+  "TestCount": 27,
+  "Inputs": [
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\alert_control.v",
+      "SHA256": "2763D9A5F2D2728CF4A2AF3F86DC3CDA4A4A3D4502A52A4F7E0A9246C6F6A6B3"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\awb_gain_pipe.v",
+      "SHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\contrast_enhance_96.v",
+      "SHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\frame_metadata_cdc.v",
+      "SHA256": "6B4BA79513D8935F1DE2158F931C936205C37E80FB420681085D874563E59A91"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\gray_96.v",
+      "SHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\key_bank_router.v",
+      "SHA256": "F32D4DF35E0C4FC8827BB410914650E48C9CEE613BFD29E9826BC0F841309610"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\key_control.v",
+      "SHA256": "3D83FBFF592620DDBCB47B87B8B4A0096FC34DC19B6B2419E77C2F74E731AA05"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\mode_control.v",
+      "SHA256": "57C7970B97784530C881E3069457E180820EEFF05450AFBF2D5B42911863566A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\motion_intrusion.v",
+      "SHA256": "F32E00F908280697464391665CF1876584A5B55F77C55E5F9BA40B483DC71BBC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\red_highlight_96.v",
+      "SHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\red_mask_96.v",
+      "SHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\style_map_96.v",
+      "SHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\switch_control.v",
+      "SHA256": "F52708CD97FFF09D2A0D43DE18A7A8A723DC35E97AA712DCD502B3E69109EB7F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\target_stats_96.v",
+      "SHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\video_mode_mux_96.v",
+      "SHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\vision_app_top.v",
+      "SHA256": "55A337A3C9420ADE6E5C70247835D47D6BE07AA5FAFC23C2D8CF7FD89297E079"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_chroma_denoise_hdmi.v",
+      "SHA256": "1FC462ADB92417ACE9D3C44DF40CA982D8596B350851C2C9AFA7E07A26E1B64D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_detail_enhance_hdmi.v",
+      "SHA256": "96365DC3F623AFCDD69455604512D98BEB4EDECBD79EF88F180E10BEF54DEFAC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_osd_overlay.v",
+      "SHA256": "5044FAA17E1AFB76FC9107C30141229AAAAC65A31B98B55AE49DE89FAD009C88"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_params.vh",
+      "SHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+      "SHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v",
+      "SHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+      "SHA256": "7455FF2CDFCCB85BCE85AB334CCC76FA0F2934AC7F860AE09C3AB6D1B36BFF2E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_status_formatter.v",
+      "SHA256": "4241CD7D354DA0D4F3CD49C338D63DCD7E3337B816A74EEF0635D8D4964F3DB1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_video_pipeline_96.v",
+      "SHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\reference\\edge_detect_96.v",
+      "SHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\models\\ph1p_logic_eram_behavior.v",
+      "SHA256": "7246C209FD0ACF2C53B6F0922EC35A15824B76F1018CE011DEBD9F05E738FE96"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\awb_reference.v",
+      "SHA256": "904309895AA03C010DE90780316DD0217D1BFBEC196FC3C02368376D7F865BAC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\hdmi_mixer_reference.v",
+      "SHA256": "B16E7A5BFC0593C7561D7174A917BC45EE037384608C1B42DA8964AF64325AED"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\signal_delay_reference.v",
+      "SHA256": "58BCC2AEBF22E758C608B6656FA261843828D1E35E64FBA867B06BCF3DA80D60"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\target_stats_reference.v",
+      "SHA256": "D7BBA1C5EF9A77D711B4CAC4B08BEF3AF6C8A54679528AD440674E8801E97D9C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\run_iverilog.ps1",
+      "SHA256": "5C1C6CD938B2C54469F9A1AC53213CA674EE21D85FA9E0F4D885611906FA3BBA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_alert_control.v",
+      "SHA256": "DAE917CA6C00B7CCA77AB3DEA2361ED0FD12F540698EF892242C66110AA827CD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_awb_equivalence.v",
+      "SHA256": "47994F7E33D268EF1AEFA5E5D30C866416D027F40E51B758CDFCDFC1D008512F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_awb_gain_equivalence.v",
+      "SHA256": "478DAB2D1B9B0C5A78F3D4E29E56B5A2B524E5E727604865C10447F7D81457D7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_brightness_compare.v",
+      "SHA256": "DD90CEC334FD0F940E1F370734C8A54D167DC822CE647899D6CB307EF50E0405"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_contrast_enhance_96.v",
+      "SHA256": "472A0C7AF8F2AE86280AFF6A11838D3EE215E2FE6F11537F526786C4434640E1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_design_top_wrapper_controls.v",
+      "SHA256": "5B2B3A9D26984F35A633ED5C0749FB9A7EAB0321BE2397247D05E6821C46EBC0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_display_stream_96.v",
+      "SHA256": "0936BD20FF3440342C7019986843A6EE9720F8040CE426F30329D859AFE8F25A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_divider_reference.v",
+      "SHA256": "F63F19AA09104D050D4667526FCA49831C1B108D158CF1305A581AABE8747D85"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_frame_metadata_cdc.v",
+      "SHA256": "53BCE192A13C34D12066C9900970B12661BF2C8C62E8217BEE7FC838AAB82938"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_gray_96.v",
+      "SHA256": "802C51F9AEB95A76D478E89C7BB31EA03444D15B6A718CC025D8BE26BD011730"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_hdmi_mixer_equivalence.v",
+      "SHA256": "162CBF9010C99F656C386529A5CA77A2F6EB5B08B0C6D0B4098FED7FF62F7BF0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_key_bank_router.v",
+      "SHA256": "D0EAC29CB1A5A2E7A3BBC1DC738F138A21037B558D24131068FEBF8A1B4CBCE1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_key_control.v",
+      "SHA256": "BD858F81BBD0DCBB4BA427C4605ACD48C9453EFE81E8A34FABAB3882BE4855B4"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_mode_control.v",
+      "SHA256": "F98B3F064C053F8105A0B88B9513BA9666F17F46DF3735FED9EC1D8996486EE5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_motion_intrusion.v",
+      "SHA256": "D29C9C5C5F4AEB9745FC8E6133759172C07A25758781BFC80B21015E3D0ECCB5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_red_mask.v",
+      "SHA256": "FF0EB5A227F443EB980759E74CA3A7FF862C273E850BABD0420BBE28314A4A78"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_signal_delay_equivalence.v",
+      "SHA256": "06606F0E5EC70C796A0FE66D9E44E5DB31418D8E3389250B964C8598E69FC618"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_style_map_96.v",
+      "SHA256": "69A6DFEB494A22C9E180A8A17A4654DA719464898C64B0B5B9C8753FC8F3505E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_switch_control.v",
+      "SHA256": "74F162AEEF643E49FCAA9E1E7FF3A4AF0DAF179BB20FAE128CB4DFF5EBA08553"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_target_stats_96.v",
+      "SHA256": "473FFDA0FC4DFAEE6D10AA4D4947F5023C250147A9A83F9AED56C7F55525BEC9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_target_stats_equivalence.v",
+      "SHA256": "96B0296CB932347A8A5EF7FF06CED3A749D199CD74163B250B3547973ACC93A9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_video_mode_mux_96.v",
+      "SHA256": "8753D0CF892A3A507794C77C6C4CF26BF75F73D78F5660A0824A1879D6E9F765"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_vision_app_top.v",
+      "SHA256": "318177006AAC1504AC9CA961EEC63F8BD2DB0040B2D25B32A71C2B7046DEC3DC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_detail_enhance_hdmi.v",
+      "SHA256": "A857730A559B91F6A2CA5BA43277847E5898445392E50F878D9562B3C9465DA9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_osd_overlay.v",
+      "SHA256": "A7A0BF40DE41FF35457026FBF42545F5C5A04260DB344717C7E1B681474E18A7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_rgb_diagnostic_hdmi.v",
+      "SHA256": "9E52FC9399777F797336B5BA759EBFF864326A243860FAF503417D82C2434C6E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_video_pipeline_96.v",
+      "SHA256": "44930C0807C103407EEDD3CCB7883821D49B3AE81967568C945139DE02A8FDC2"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\anlogic_logo_rom.v",
+      "SHA256": "37C76680345F17A85632B7835E46A3A197CF75FDD91CA6A970B75F5346E7A9F8"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\awb.v",
+      "SHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\data_96bit_to_128bit.v",
+      "SHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+      "SHA256": "D6464EF49C0A2567FB240D35CE3A2CE17901A90A1BE290A8389828D7CAC6193F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\hdmi_mixer.v",
+      "SHA256": "E91A1863C3212C3EBA7E099FD07CBB3BD1B9B2B9420F60BCAA31068702F15B10"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+      "SHA256": "DECB1AAA2304D162EC4DC6B7DA03C2C218792C8E18D3A699B8D0F7D352BF635E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\osd_char_lib.v",
+      "SHA256": "80269DEE8AF301D175A0B8BA0B0305149852916A3ED81082349BEBC27FEAC311"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\signal_delay.v",
+      "SHA256": "D733D724D718CC74B0B3A3C5D122B8D17E58CB3C7BB937D7AEF889B9DC143BBD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\blk_mem_gen_awb_delay_signal.v",
+      "SHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\ram_f84573da5ab5.v",
+      "SHA256": "C657A9E4911B370716A21038BD5BCEEB5058111F321F20C6E01F97D5CFA31785"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\ip_source\\divider\\divider_gate.v",
+      "SHA256": "9F7DDAB1D4AA3419C81061C3F14448B1475D22AAB02492B9BB67CA6A5842EE7D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\run_app_denoise20_r3.ps1",
+      "SHA256": "372F088E9E58E1424B7921A1896AAB8B1A30597A588A69DCB2665CAAD9B89356"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_map_adder.v",
+      "SHA256": "02DFBC0864687BCBA96CBED80C69DADA2C511E24C89B0E4E308FED3CCC8CCF84"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_map_basic.v",
+      "SHA256": "AC0AA7F986FDFBA39FB7B361B26ACE4BA1049807D6FECCDE09B2FA21EB0903DA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_map_lut.v",
+      "SHA256": "A8AF44DE361088C0BB66A58D5AF9B8EB5AA6E9B8CA56992D6164A9F689C488F0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_phy_glbl.v",
+      "SHA256": "C194F5335B54A6D707A8B633B8F4D3A171E52006337600F7433379B11FB3B2FF"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_adder.v",
+      "SHA256": "9D48502576B1E6B6B1493DCDF760D90184634C807338A0D123F88C8DE978AACA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_adder.v.provenance.json",
+      "SHA256": "5D52F31FA3E7FFB25BF6CD408BC3FBBE2C69697DB2D71BDCBB6D098532BD2ED6"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_basic.v",
+      "SHA256": "60FA759D34C9D836CC9CD1EF0509E2BBAED5D1B40B77CAAA6FD9685FDA1AEDFC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_basic.v.provenance.json",
+      "SHA256": "2C7769C66B91897345BA10DE54E50F642C06CD69FFDC05BD84BA1DC5158B0A9B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_lut.v",
+      "SHA256": "7198EF59821DB851CE592FB0A73904B9BD334756DF2131DEBEF5B8F6B1A29301"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_lut.v.provenance.json",
+      "SHA256": "7B29226E875D262E6CC59B4BF6D6361B4180FF7BF3FABE55464B7CE8D407EB0C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_phy_glbl.v",
+      "SHA256": "A026C593AAF16BA6156E4387CBF63893D6695D481356A6DC20DCB5EA290E35D5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_phy_glbl.v.provenance.json",
+      "SHA256": "4F632F86C10EB71823034ABAC59EE2C783B9059C2DB6C57C10A5C7F7E4ADEAEA"
+    }
+  ],
+  "InputsBefore": [
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\alert_control.v",
+      "SHA256": "2763D9A5F2D2728CF4A2AF3F86DC3CDA4A4A3D4502A52A4F7E0A9246C6F6A6B3"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\awb_gain_pipe.v",
+      "SHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\contrast_enhance_96.v",
+      "SHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\frame_metadata_cdc.v",
+      "SHA256": "6B4BA79513D8935F1DE2158F931C936205C37E80FB420681085D874563E59A91"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\gray_96.v",
+      "SHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\key_bank_router.v",
+      "SHA256": "F32D4DF35E0C4FC8827BB410914650E48C9CEE613BFD29E9826BC0F841309610"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\key_control.v",
+      "SHA256": "3D83FBFF592620DDBCB47B87B8B4A0096FC34DC19B6B2419E77C2F74E731AA05"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\mode_control.v",
+      "SHA256": "57C7970B97784530C881E3069457E180820EEFF05450AFBF2D5B42911863566A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\motion_intrusion.v",
+      "SHA256": "F32E00F908280697464391665CF1876584A5B55F77C55E5F9BA40B483DC71BBC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\red_highlight_96.v",
+      "SHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\red_mask_96.v",
+      "SHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\style_map_96.v",
+      "SHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\switch_control.v",
+      "SHA256": "F52708CD97FFF09D2A0D43DE18A7A8A723DC35E97AA712DCD502B3E69109EB7F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\target_stats_96.v",
+      "SHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\video_mode_mux_96.v",
+      "SHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\vision_app_top.v",
+      "SHA256": "55A337A3C9420ADE6E5C70247835D47D6BE07AA5FAFC23C2D8CF7FD89297E079"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_chroma_denoise_hdmi.v",
+      "SHA256": "1FC462ADB92417ACE9D3C44DF40CA982D8596B350851C2C9AFA7E07A26E1B64D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_detail_enhance_hdmi.v",
+      "SHA256": "96365DC3F623AFCDD69455604512D98BEB4EDECBD79EF88F180E10BEF54DEFAC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_osd_overlay.v",
+      "SHA256": "5044FAA17E1AFB76FC9107C30141229AAAAC65A31B98B55AE49DE89FAD009C88"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_params.vh",
+      "SHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+      "SHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v",
+      "SHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+      "SHA256": "7455FF2CDFCCB85BCE85AB334CCC76FA0F2934AC7F860AE09C3AB6D1B36BFF2E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_status_formatter.v",
+      "SHA256": "4241CD7D354DA0D4F3CD49C338D63DCD7E3337B816A74EEF0635D8D4964F3DB1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_video_pipeline_96.v",
+      "SHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\reference\\edge_detect_96.v",
+      "SHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\models\\ph1p_logic_eram_behavior.v",
+      "SHA256": "7246C209FD0ACF2C53B6F0922EC35A15824B76F1018CE011DEBD9F05E738FE96"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\awb_reference.v",
+      "SHA256": "904309895AA03C010DE90780316DD0217D1BFBEC196FC3C02368376D7F865BAC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\hdmi_mixer_reference.v",
+      "SHA256": "B16E7A5BFC0593C7561D7174A917BC45EE037384608C1B42DA8964AF64325AED"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\signal_delay_reference.v",
+      "SHA256": "58BCC2AEBF22E758C608B6656FA261843828D1E35E64FBA867B06BCF3DA80D60"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\target_stats_reference.v",
+      "SHA256": "D7BBA1C5EF9A77D711B4CAC4B08BEF3AF6C8A54679528AD440674E8801E97D9C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\run_iverilog.ps1",
+      "SHA256": "5C1C6CD938B2C54469F9A1AC53213CA674EE21D85FA9E0F4D885611906FA3BBA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_alert_control.v",
+      "SHA256": "DAE917CA6C00B7CCA77AB3DEA2361ED0FD12F540698EF892242C66110AA827CD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_awb_equivalence.v",
+      "SHA256": "47994F7E33D268EF1AEFA5E5D30C866416D027F40E51B758CDFCDFC1D008512F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_awb_gain_equivalence.v",
+      "SHA256": "478DAB2D1B9B0C5A78F3D4E29E56B5A2B524E5E727604865C10447F7D81457D7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_brightness_compare.v",
+      "SHA256": "DD90CEC334FD0F940E1F370734C8A54D167DC822CE647899D6CB307EF50E0405"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_contrast_enhance_96.v",
+      "SHA256": "472A0C7AF8F2AE86280AFF6A11838D3EE215E2FE6F11537F526786C4434640E1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_design_top_wrapper_controls.v",
+      "SHA256": "5B2B3A9D26984F35A633ED5C0749FB9A7EAB0321BE2397247D05E6821C46EBC0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_display_stream_96.v",
+      "SHA256": "0936BD20FF3440342C7019986843A6EE9720F8040CE426F30329D859AFE8F25A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_divider_reference.v",
+      "SHA256": "F63F19AA09104D050D4667526FCA49831C1B108D158CF1305A581AABE8747D85"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_frame_metadata_cdc.v",
+      "SHA256": "53BCE192A13C34D12066C9900970B12661BF2C8C62E8217BEE7FC838AAB82938"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_gray_96.v",
+      "SHA256": "802C51F9AEB95A76D478E89C7BB31EA03444D15B6A718CC025D8BE26BD011730"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_hdmi_mixer_equivalence.v",
+      "SHA256": "162CBF9010C99F656C386529A5CA77A2F6EB5B08B0C6D0B4098FED7FF62F7BF0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_key_bank_router.v",
+      "SHA256": "D0EAC29CB1A5A2E7A3BBC1DC738F138A21037B558D24131068FEBF8A1B4CBCE1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_key_control.v",
+      "SHA256": "BD858F81BBD0DCBB4BA427C4605ACD48C9453EFE81E8A34FABAB3882BE4855B4"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_mode_control.v",
+      "SHA256": "F98B3F064C053F8105A0B88B9513BA9666F17F46DF3735FED9EC1D8996486EE5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_motion_intrusion.v",
+      "SHA256": "D29C9C5C5F4AEB9745FC8E6133759172C07A25758781BFC80B21015E3D0ECCB5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_red_mask.v",
+      "SHA256": "FF0EB5A227F443EB980759E74CA3A7FF862C273E850BABD0420BBE28314A4A78"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_signal_delay_equivalence.v",
+      "SHA256": "06606F0E5EC70C796A0FE66D9E44E5DB31418D8E3389250B964C8598E69FC618"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_style_map_96.v",
+      "SHA256": "69A6DFEB494A22C9E180A8A17A4654DA719464898C64B0B5B9C8753FC8F3505E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_switch_control.v",
+      "SHA256": "74F162AEEF643E49FCAA9E1E7FF3A4AF0DAF179BB20FAE128CB4DFF5EBA08553"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_target_stats_96.v",
+      "SHA256": "473FFDA0FC4DFAEE6D10AA4D4947F5023C250147A9A83F9AED56C7F55525BEC9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_target_stats_equivalence.v",
+      "SHA256": "96B0296CB932347A8A5EF7FF06CED3A749D199CD74163B250B3547973ACC93A9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_video_mode_mux_96.v",
+      "SHA256": "8753D0CF892A3A507794C77C6C4CF26BF75F73D78F5660A0824A1879D6E9F765"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_vision_app_top.v",
+      "SHA256": "318177006AAC1504AC9CA961EEC63F8BD2DB0040B2D25B32A71C2B7046DEC3DC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_detail_enhance_hdmi.v",
+      "SHA256": "A857730A559B91F6A2CA5BA43277847E5898445392E50F878D9562B3C9465DA9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_osd_overlay.v",
+      "SHA256": "A7A0BF40DE41FF35457026FBF42545F5C5A04260DB344717C7E1B681474E18A7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_rgb_diagnostic_hdmi.v",
+      "SHA256": "9E52FC9399777F797336B5BA759EBFF864326A243860FAF503417D82C2434C6E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_video_pipeline_96.v",
+      "SHA256": "44930C0807C103407EEDD3CCB7883821D49B3AE81967568C945139DE02A8FDC2"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\anlogic_logo_rom.v",
+      "SHA256": "37C76680345F17A85632B7835E46A3A197CF75FDD91CA6A970B75F5346E7A9F8"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\awb.v",
+      "SHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\data_96bit_to_128bit.v",
+      "SHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+      "SHA256": "D6464EF49C0A2567FB240D35CE3A2CE17901A90A1BE290A8389828D7CAC6193F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\hdmi_mixer.v",
+      "SHA256": "E91A1863C3212C3EBA7E099FD07CBB3BD1B9B2B9420F60BCAA31068702F15B10"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+      "SHA256": "DECB1AAA2304D162EC4DC6B7DA03C2C218792C8E18D3A699B8D0F7D352BF635E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\osd_char_lib.v",
+      "SHA256": "80269DEE8AF301D175A0B8BA0B0305149852916A3ED81082349BEBC27FEAC311"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\signal_delay.v",
+      "SHA256": "D733D724D718CC74B0B3A3C5D122B8D17E58CB3C7BB937D7AEF889B9DC143BBD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\blk_mem_gen_awb_delay_signal.v",
+      "SHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\ram_f84573da5ab5.v",
+      "SHA256": "C657A9E4911B370716A21038BD5BCEEB5058111F321F20C6E01F97D5CFA31785"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\ip_source\\divider\\divider_gate.v",
+      "SHA256": "9F7DDAB1D4AA3419C81061C3F14448B1475D22AAB02492B9BB67CA6A5842EE7D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\run_app_denoise20_r3.ps1",
+      "SHA256": "372F088E9E58E1424B7921A1896AAB8B1A30597A588A69DCB2665CAAD9B89356"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_map_adder.v",
+      "SHA256": "02DFBC0864687BCBA96CBED80C69DADA2C511E24C89B0E4E308FED3CCC8CCF84"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_map_basic.v",
+      "SHA256": "AC0AA7F986FDFBA39FB7B361B26ACE4BA1049807D6FECCDE09B2FA21EB0903DA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_map_lut.v",
+      "SHA256": "A8AF44DE361088C0BB66A58D5AF9B8EB5AA6E9B8CA56992D6164A9F689C488F0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_phy_glbl.v",
+      "SHA256": "C194F5335B54A6D707A8B633B8F4D3A171E52006337600F7433379B11FB3B2FF"
+    }
+  ],
+  "InputsAfter": [
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\alert_control.v",
+      "SHA256": "2763D9A5F2D2728CF4A2AF3F86DC3CDA4A4A3D4502A52A4F7E0A9246C6F6A6B3"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\awb_gain_pipe.v",
+      "SHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\contrast_enhance_96.v",
+      "SHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\frame_metadata_cdc.v",
+      "SHA256": "6B4BA79513D8935F1DE2158F931C936205C37E80FB420681085D874563E59A91"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\gray_96.v",
+      "SHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\key_bank_router.v",
+      "SHA256": "F32D4DF35E0C4FC8827BB410914650E48C9CEE613BFD29E9826BC0F841309610"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\key_control.v",
+      "SHA256": "3D83FBFF592620DDBCB47B87B8B4A0096FC34DC19B6B2419E77C2F74E731AA05"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\mode_control.v",
+      "SHA256": "57C7970B97784530C881E3069457E180820EEFF05450AFBF2D5B42911863566A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\motion_intrusion.v",
+      "SHA256": "F32E00F908280697464391665CF1876584A5B55F77C55E5F9BA40B483DC71BBC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\red_highlight_96.v",
+      "SHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\red_mask_96.v",
+      "SHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\style_map_96.v",
+      "SHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\switch_control.v",
+      "SHA256": "F52708CD97FFF09D2A0D43DE18A7A8A723DC35E97AA712DCD502B3E69109EB7F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\target_stats_96.v",
+      "SHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\video_mode_mux_96.v",
+      "SHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\vision_app_top.v",
+      "SHA256": "55A337A3C9420ADE6E5C70247835D47D6BE07AA5FAFC23C2D8CF7FD89297E079"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_chroma_denoise_hdmi.v",
+      "SHA256": "1FC462ADB92417ACE9D3C44DF40CA982D8596B350851C2C9AFA7E07A26E1B64D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_detail_enhance_hdmi.v",
+      "SHA256": "96365DC3F623AFCDD69455604512D98BEB4EDECBD79EF88F180E10BEF54DEFAC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_osd_overlay.v",
+      "SHA256": "5044FAA17E1AFB76FC9107C30141229AAAAC65A31B98B55AE49DE89FAD009C88"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_params.vh",
+      "SHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+      "SHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v",
+      "SHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+      "SHA256": "7455FF2CDFCCB85BCE85AB334CCC76FA0F2934AC7F860AE09C3AB6D1B36BFF2E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_status_formatter.v",
+      "SHA256": "4241CD7D354DA0D4F3CD49C338D63DCD7E3337B816A74EEF0635D8D4964F3DB1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_video_pipeline_96.v",
+      "SHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\reference\\edge_detect_96.v",
+      "SHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\models\\ph1p_logic_eram_behavior.v",
+      "SHA256": "7246C209FD0ACF2C53B6F0922EC35A15824B76F1018CE011DEBD9F05E738FE96"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\awb_reference.v",
+      "SHA256": "904309895AA03C010DE90780316DD0217D1BFBEC196FC3C02368376D7F865BAC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\hdmi_mixer_reference.v",
+      "SHA256": "B16E7A5BFC0593C7561D7174A917BC45EE037384608C1B42DA8964AF64325AED"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\signal_delay_reference.v",
+      "SHA256": "58BCC2AEBF22E758C608B6656FA261843828D1E35E64FBA867B06BCF3DA80D60"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\reference\\target_stats_reference.v",
+      "SHA256": "D7BBA1C5EF9A77D711B4CAC4B08BEF3AF6C8A54679528AD440674E8801E97D9C"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\run_iverilog.ps1",
+      "SHA256": "5C1C6CD938B2C54469F9A1AC53213CA674EE21D85FA9E0F4D885611906FA3BBA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_alert_control.v",
+      "SHA256": "DAE917CA6C00B7CCA77AB3DEA2361ED0FD12F540698EF892242C66110AA827CD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_awb_equivalence.v",
+      "SHA256": "47994F7E33D268EF1AEFA5E5D30C866416D027F40E51B758CDFCDFC1D008512F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_awb_gain_equivalence.v",
+      "SHA256": "478DAB2D1B9B0C5A78F3D4E29E56B5A2B524E5E727604865C10447F7D81457D7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_brightness_compare.v",
+      "SHA256": "DD90CEC334FD0F940E1F370734C8A54D167DC822CE647899D6CB307EF50E0405"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_contrast_enhance_96.v",
+      "SHA256": "472A0C7AF8F2AE86280AFF6A11838D3EE215E2FE6F11537F526786C4434640E1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_design_top_wrapper_controls.v",
+      "SHA256": "5B2B3A9D26984F35A633ED5C0749FB9A7EAB0321BE2397247D05E6821C46EBC0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_display_stream_96.v",
+      "SHA256": "0936BD20FF3440342C7019986843A6EE9720F8040CE426F30329D859AFE8F25A"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_divider_reference.v",
+      "SHA256": "F63F19AA09104D050D4667526FCA49831C1B108D158CF1305A581AABE8747D85"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_frame_metadata_cdc.v",
+      "SHA256": "53BCE192A13C34D12066C9900970B12661BF2C8C62E8217BEE7FC838AAB82938"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_gray_96.v",
+      "SHA256": "802C51F9AEB95A76D478E89C7BB31EA03444D15B6A718CC025D8BE26BD011730"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_hdmi_mixer_equivalence.v",
+      "SHA256": "162CBF9010C99F656C386529A5CA77A2F6EB5B08B0C6D0B4098FED7FF62F7BF0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_key_bank_router.v",
+      "SHA256": "D0EAC29CB1A5A2E7A3BBC1DC738F138A21037B558D24131068FEBF8A1B4CBCE1"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_key_control.v",
+      "SHA256": "BD858F81BBD0DCBB4BA427C4605ACD48C9453EFE81E8A34FABAB3882BE4855B4"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_mode_control.v",
+      "SHA256": "F98B3F064C053F8105A0B88B9513BA9666F17F46DF3735FED9EC1D8996486EE5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_motion_intrusion.v",
+      "SHA256": "D29C9C5C5F4AEB9745FC8E6133759172C07A25758781BFC80B21015E3D0ECCB5"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_red_mask.v",
+      "SHA256": "FF0EB5A227F443EB980759E74CA3A7FF862C273E850BABD0420BBE28314A4A78"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_signal_delay_equivalence.v",
+      "SHA256": "06606F0E5EC70C796A0FE66D9E44E5DB31418D8E3389250B964C8598E69FC618"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_style_map_96.v",
+      "SHA256": "69A6DFEB494A22C9E180A8A17A4654DA719464898C64B0B5B9C8753FC8F3505E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_switch_control.v",
+      "SHA256": "74F162AEEF643E49FCAA9E1E7FF3A4AF0DAF179BB20FAE128CB4DFF5EBA08553"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_target_stats_96.v",
+      "SHA256": "473FFDA0FC4DFAEE6D10AA4D4947F5023C250147A9A83F9AED56C7F55525BEC9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_target_stats_equivalence.v",
+      "SHA256": "96B0296CB932347A8A5EF7FF06CED3A749D199CD74163B250B3547973ACC93A9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_video_mode_mux_96.v",
+      "SHA256": "8753D0CF892A3A507794C77C6C4CF26BF75F73D78F5660A0824A1879D6E9F765"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_vision_app_top.v",
+      "SHA256": "318177006AAC1504AC9CA961EEC63F8BD2DB0040B2D25B32A71C2B7046DEC3DC"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_detail_enhance_hdmi.v",
+      "SHA256": "A857730A559B91F6A2CA5BA43277847E5898445392E50F878D9562B3C9465DA9"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_osd_overlay.v",
+      "SHA256": "A7A0BF40DE41FF35457026FBF42545F5C5A04260DB344717C7E1B681474E18A7"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_rgb_diagnostic_hdmi.v",
+      "SHA256": "9E52FC9399777F797336B5BA759EBFF864326A243860FAF503417D82C2434C6E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\sim\\tb_xt_video_pipeline_96.v",
+      "SHA256": "44930C0807C103407EEDD3CCB7883821D49B3AE81967568C945139DE02A8FDC2"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\anlogic_logo_rom.v",
+      "SHA256": "37C76680345F17A85632B7835E46A3A197CF75FDD91CA6A970B75F5346E7A9F8"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\awb.v",
+      "SHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\data_96bit_to_128bit.v",
+      "SHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+      "SHA256": "D6464EF49C0A2567FB240D35CE3A2CE17901A90A1BE290A8389828D7CAC6193F"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\hdmi_mixer.v",
+      "SHA256": "E91A1863C3212C3EBA7E099FD07CBB3BD1B9B2B9420F60BCAA31068702F15B10"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+      "SHA256": "DECB1AAA2304D162EC4DC6B7DA03C2C218792C8E18D3A699B8D0F7D352BF635E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\osd_char_lib.v",
+      "SHA256": "80269DEE8AF301D175A0B8BA0B0305149852916A3ED81082349BEBC27FEAC311"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\hdl_source\\signal_delay.v",
+      "SHA256": "D733D724D718CC74B0B3A3C5D122B8D17E58CB3C7BB937D7AEF889B9DC143BBD"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\blk_mem_gen_awb_delay_signal.v",
+      "SHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\ram_f84573da5ab5.v",
+      "SHA256": "C657A9E4911B370716A21038BD5BCEEB5058111F321F20C6E01F97D5CFA31785"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\user_source\\ip_source\\divider\\divider_gate.v",
+      "SHA256": "9F7DDAB1D4AA3419C81061C3F14448B1475D22AAB02492B9BB67CA6A5842EE7D"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\run_app_denoise20_r3.ps1",
+      "SHA256": "372F088E9E58E1424B7921A1896AAB8B1A30597A588A69DCB2665CAAD9B89356"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_map_adder.v",
+      "SHA256": "02DFBC0864687BCBA96CBED80C69DADA2C511E24C89B0E4E308FED3CCC8CCF84"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_map_basic.v",
+      "SHA256": "AC0AA7F986FDFBA39FB7B361B26ACE4BA1049807D6FECCDE09B2FA21EB0903DA"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_map_lut.v",
+      "SHA256": "A8AF44DE361088C0BB66A58D5AF9B8EB5AA6E9B8CA56992D6164A9F689C488F0"
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\sim_release\\common\\al_phy_glbl.v",
+      "SHA256": "C194F5335B54A6D707A8B633B8F4D3A171E52006337600F7433379B11FB3B2FF"
+    }
+  ],
+  "InputsUnchanged": true,
+  "LogsVerified": true,
+  "Tests": [
+    {
+      "Name": "tb_alert_control",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_alert_control.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_alert_control.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_alert_control.log",
+      "RunLogSHA256": "BFFCC6788DE15EF10798D42BC7B5FA01718EF17EC3E5D84908977768B13B52D6",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_awb_equivalence",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_awb_equivalence.log",
+      "CompileLogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_awb_equivalence.compile.log",
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_awb_equivalence.compile.log",
+      "CompileLogSHA256": "FC8FD2A7B48CC0DB7C98CE8519F96B3C1D73C4FAEFC4433F859F7C3C13B8C026",
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_awb_equivalence.log",
+      "RunLogSHA256": "E7505204AB74228D7E1F16AF3BE3F7A530615D7AED16EDB3176D2A270ADE3F28",
+      "CompileLogEmptyOrAbsent": false,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_awb_gain_equivalence",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_awb_gain_equivalence.log",
+      "CompileLogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_awb_gain_equivalence.compile.log",
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_awb_gain_equivalence.compile.log",
+      "CompileLogSHA256": "244BBD3B82679A598CE698FCA9C26DEC52A46C0FD5CACEB78D35DCCFCD216B59",
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_awb_gain_equivalence.log",
+      "RunLogSHA256": "34CE7F59F2AF83806EABC13534E94E754959982B2360C498847E52C4A651B531",
+      "CompileLogEmptyOrAbsent": false,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_brightness_compare",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_brightness_compare.log",
+      "CompileLogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_brightness_compare.compile.log",
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_brightness_compare.compile.log",
+      "CompileLogSHA256": "FDB31448692BD0F36E9EAEF9BF693F7C6BA91B3BB282FAC0F5D1EB168D47FF8D",
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_brightness_compare.log",
+      "RunLogSHA256": "F490B8410C0A52F9204D79D04C1FDDE70708425EA97B17F84700B3E78536ED9E",
+      "CompileLogEmptyOrAbsent": false,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_contrast_enhance_96",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_contrast_enhance_96.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_contrast_enhance_96.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_contrast_enhance_96.log",
+      "RunLogSHA256": "A2D1DF3EC0E079915DBF90211FCD0401776582ABCA812ABABAF5DE785A237F30",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_design_top_wrapper_controls",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_design_top_wrapper_controls.log",
+      "CompileLogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_design_top_wrapper_controls.compile.log",
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_design_top_wrapper_controls.compile.log",
+      "CompileLogSHA256": "B0D28DE3555DD7B6DC90CEE91B85BD1E94326818610E2DDD58C06D4156E5C954",
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_design_top_wrapper_controls.log",
+      "RunLogSHA256": "46519D01C1F87DCDA36C0EC234B28F76C70A47860E3F3108052A56DA06C7D2B6",
+      "CompileLogEmptyOrAbsent": false,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_display_stream_96",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_display_stream_96.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_display_stream_96.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_display_stream_96.log",
+      "RunLogSHA256": "A190D9A690581107C00388C75817764EDFBDE3328D14BC1D01A5F0336F063939",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_divider_reference",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_divider_reference.log",
+      "CompileLogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_divider_reference.compile.log",
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_divider_reference.compile.log",
+      "CompileLogSHA256": "244BBD3B82679A598CE698FCA9C26DEC52A46C0FD5CACEB78D35DCCFCD216B59",
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_divider_reference.log",
+      "RunLogSHA256": "50C285E86354B9049D5145DAFB0545587A915EA94B1D8510CDC72313CD159FDE",
+      "CompileLogEmptyOrAbsent": false,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_frame_metadata_cdc",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_frame_metadata_cdc.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_frame_metadata_cdc.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_frame_metadata_cdc.log",
+      "RunLogSHA256": "B55790D4DE8162C49CD871CF10CE85B08C735AE65B7EBD0A3D176BDE262448BC",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_gray_96",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_gray_96.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_gray_96.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_gray_96.log",
+      "RunLogSHA256": "E8DF111135DAF9386612B1189B361816D33010D23CD018DCF64E5CD1D9C26C2B",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_hdmi_mixer_equivalence",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_hdmi_mixer_equivalence.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_hdmi_mixer_equivalence.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_hdmi_mixer_equivalence.log",
+      "RunLogSHA256": "2CA77F862FC0946004ABE23EC439CAC36C684053DE38D351157BA6623FE5B751",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_key_bank_router",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_key_bank_router.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_key_bank_router.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_key_bank_router.log",
+      "RunLogSHA256": "3BC2F9D3356D53B94B49B6F684815DB71F6931169D8490B9C62443C49FA6F863",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_key_control",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_key_control.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_key_control.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_key_control.log",
+      "RunLogSHA256": "0EEB75E9AD8E4B9D8D5F7811D383AB7026033C827D2D20C1DC310494819A22A6",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_mode_control",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_mode_control.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_mode_control.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_mode_control.log",
+      "RunLogSHA256": "E2F25F3A33E55DD4D05A820EF6407402C7F1CF02C763F12A770DCA8BB90D5AF6",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_motion_intrusion",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_motion_intrusion.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_motion_intrusion.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_motion_intrusion.log",
+      "RunLogSHA256": "9885262740CAED75A5BD8A0831BC75ED77F7D9AFF363FE9E9BC2DE08E7F72DB8",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_red_mask",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_red_mask.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_red_mask.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_red_mask.log",
+      "RunLogSHA256": "04279B5721C0B34252A2A18C9FFA654AE2BE147E185924769AEAAFEF02D2CB1B",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_signal_delay_equivalence",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_signal_delay_equivalence.log",
+      "CompileLogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_signal_delay_equivalence.compile.log",
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_signal_delay_equivalence.compile.log",
+      "CompileLogSHA256": "88FEB311ABD7767952ED1ED3DB7A44CBA950AF34429E37CFBEDD86CF4CF00A45",
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_signal_delay_equivalence.log",
+      "RunLogSHA256": "C3C4BE266E89454643623F228CE3685B933941B6F38A8A8ED0D376BFE7AB303A",
+      "CompileLogEmptyOrAbsent": false,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_style_map_96",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_style_map_96.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_style_map_96.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_style_map_96.log",
+      "RunLogSHA256": "AF9494534DA1AB9B771B3D3DDFFCA2CDB93005A8425E8972789AB3ABEDF4BF05",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_switch_control",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_switch_control.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_switch_control.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_switch_control.log",
+      "RunLogSHA256": "D7D96A6D7232ACC1F5B8BB8A0A5D84DD3126ED3BEE42B32D288EDC9DB8A41E37",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_target_stats_96",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_target_stats_96.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_target_stats_96.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_target_stats_96.log",
+      "RunLogSHA256": "73AF8B58DE2AFE2473360AAADC56816DF082D5A3F86B9DC0653A2CA3C7E5DFFF",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_target_stats_equivalence",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_target_stats_equivalence.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_target_stats_equivalence.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_target_stats_equivalence.log",
+      "RunLogSHA256": "CAF871D0CF3BEBFC06BE1B4AE5206A8B88B821B7F31A231BF6699C804F2C86EE",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_video_mode_mux_96",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_video_mode_mux_96.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_video_mode_mux_96.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_video_mode_mux_96.log",
+      "RunLogSHA256": "C632A4AC8DC8EDE4D144961C57E27A3F52CC76C061BABF309441C12406145DB8",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_vision_app_top",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_vision_app_top.log",
+      "CompileLogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_vision_app_top.compile.log",
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_vision_app_top.compile.log",
+      "CompileLogSHA256": "D1A1F035BC6CFF7D8CD27EDE23359100B612A15CE0D6F50B0C56F84AA33FEAE6",
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_vision_app_top.log",
+      "RunLogSHA256": "E76A1AB3B7A1AA97A0FB34318ED9F02D53A299B8C2FBD977B29FA7CC65AF4E4C",
+      "CompileLogEmptyOrAbsent": false,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_xt_detail_enhance_hdmi",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_detail_enhance_hdmi.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_detail_enhance_hdmi.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_detail_enhance_hdmi.log",
+      "RunLogSHA256": "02C4FDF4049F4C282533F56B251CF566C6A6E43C2266698D50E62021EB3730CA",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_xt_osd_overlay",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_osd_overlay.log",
+      "CompileLogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_osd_overlay.compile.log",
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_osd_overlay.compile.log",
+      "CompileLogSHA256": "746A0C48E7478FE15D8BA20661F81DEFF65479ED9616C41882433701B9654969",
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_osd_overlay.log",
+      "RunLogSHA256": "111CD2DEF354A1E348377A71ED45082EE547DF2AE28E9907C8908FAEAF32CD2F",
+      "CompileLogEmptyOrAbsent": false,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_xt_rgb_diagnostic_hdmi",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_rgb_diagnostic_hdmi.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_rgb_diagnostic_hdmi.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_rgb_diagnostic_hdmi.log",
+      "RunLogSHA256": "8C6798F8DAA402EE319D1CE8CD5A647A9242F1750BDB266C142774373A1DA2CB",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    },
+    {
+      "Name": "tb_xt_video_pipeline_96",
+      "Result": "PASS",
+      "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_video_pipeline_96.log",
+      "CompileLogPath": null,
+      "Provenance": "fresh r3",
+      "CompileExit": 0,
+      "RunExit": 0,
+      "ExitCodeBasis": "Original driver emitted PASS after both zero-exit assertions",
+      "DriverPASS": true,
+      "RunPASSMarker": true,
+      "ErrorOrFatalFound": false,
+      "CompileLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_video_pipeline_96.compile.log",
+      "CompileLogSHA256": null,
+      "RunLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\tb_xt_video_pipeline_96.log",
+      "RunLogSHA256": "E29FAF9CFC1B93D020AA03667244E06A46A419FC791033E1FE4044162F12D2E0",
+      "CompileLogEmptyOrAbsent": true,
+      "DiagnosticPrefixCheckPassed": true
+    }
+  ],
+  "DriverSuccess": true,
+  "DriverExitCode": 0,
+  "EvidenceNote": "Original driver asserts compile exit zero, run exit zero and the per-test PASS marker before emitting its success line. Per-test zero exits are inferred only for confirmed emitted PASS lines; unavailable exit codes remain null. No DUT or test source is changed.",
+  "ChangedInputs": [],
+  "PassedCount": 27,
+  "CompletedUtc": "2026-10-19T09:21:57.9160757Z",
+  "Log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\app_denoise20_r3.log",
+  "LogSHA256": "3FBEDA703DD62EE9A6E2EB266556E212DEFCFA63B4669673043DE73FE7DE1B85",
+  "GeneratedModelChecks": [
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_adder.v",
+      "SHA256": "9D48502576B1E6B6B1493DCDF760D90184634C807338A0D123F88C8DE978AACA",
+      "SnapshotSHA256": "9D48502576B1E6B6B1493DCDF760D90184634C807338A0D123F88C8DE978AACA",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_adder.v.provenance.json",
+      "SHA256": "5D52F31FA3E7FFB25BF6CD408BC3FBBE2C69697DB2D71BDCBB6D098532BD2ED6",
+      "SnapshotSHA256": "5D52F31FA3E7FFB25BF6CD408BC3FBBE2C69697DB2D71BDCBB6D098532BD2ED6",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_basic.v",
+      "SHA256": "60FA759D34C9D836CC9CD1EF0509E2BBAED5D1B40B77CAAA6FD9685FDA1AEDFC",
+      "SnapshotSHA256": "60FA759D34C9D836CC9CD1EF0509E2BBAED5D1B40B77CAAA6FD9685FDA1AEDFC",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_basic.v.provenance.json",
+      "SHA256": "2C7769C66B91897345BA10DE54E50F642C06CD69FFDC05BD84BA1DC5158B0A9B",
+      "SnapshotSHA256": "2C7769C66B91897345BA10DE54E50F642C06CD69FFDC05BD84BA1DC5158B0A9B",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_lut.v",
+      "SHA256": "7198EF59821DB851CE592FB0A73904B9BD334756DF2131DEBEF5B8F6B1A29301",
+      "SnapshotSHA256": "7198EF59821DB851CE592FB0A73904B9BD334756DF2131DEBEF5B8F6B1A29301",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_map_lut.v.provenance.json",
+      "SHA256": "7B29226E875D262E6CC59B4BF6D6361B4180FF7BF3FABE55464B7CE8D407EB0C",
+      "SnapshotSHA256": "7B29226E875D262E6CC59B4BF6D6361B4180FF7BF3FABE55464B7CE8D407EB0C",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_phy_glbl.v",
+      "SHA256": "A026C593AAF16BA6156E4387CBF63893D6695D481356A6DC20DCB5EA290E35D5",
+      "SnapshotSHA256": "A026C593AAF16BA6156E4387CBF63893D6695D481356A6DC20DCB5EA290E35D5",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\audit\\app_icarus_r3\\td_models\\al_phy_glbl.v.provenance.json",
+      "SHA256": "4F632F86C10EB71823034ABAC59EE2C783B9059C2DB6C57C10A5C7F7E4ADEAEA",
+      "SnapshotSHA256": "4F632F86C10EB71823034ABAC59EE2C783B9059C2DB6C57C10A5C7F7E4ADEAEA",
+      "Unchanged": true
+    }
+  ],
+  "GeneratedModelSnapshotNote": "Generated plaintext model and provenance snapshot after first generation, before regression completes; original model and transforming driver hashes are in InputsBefore",
+  "IndependentFailures": [],
+  "IndependentReviewedUtc": "2026-10-19T09:22:42.292652+00:00",
+  "OriginalDriverSummary": {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\app_denoise20_r3_driver.json",
+    "SHA256": "8F86607B89F00FAAD4810327EEF5D68A4CBF5F50C869935E58CE311F7FC500C0"
+  },
+  "IndependentReviewScript": {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\finalize_app_denoise20_r3.py",
+    "SHA256": "AB359AEDE3D3C053D83C37CCD645F0F6C07AD6226D8F50B924E4FDF6A3775FEF"
+  }
+}

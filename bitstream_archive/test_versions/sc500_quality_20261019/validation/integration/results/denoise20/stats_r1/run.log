@@ -1,0 +1,2 @@
+WRAPPER_CHROMA_STATS_PASS strength=1 robust=1 video_checks=1690264 active=3011 changed=33 release_checks=6 stats_checks=850115 snapshots=10 hud_latches=12
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\integration\tb_wrapper_chroma_stats.v:249: $finish called at 11901736000 (1ps)

@@ -1,0 +1,2 @@
+tb_xt_rgb_diagnostic_hdmi PASS 6708735 checks 7 full frames mean/min/max/dark/high grid/lastsample/partial/reset/render/sync
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_xt_rgb_diagnostic_hdmi.v:99: $finish called at 67087356000 (1ps)

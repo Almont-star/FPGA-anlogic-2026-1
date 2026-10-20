@@ -2,3 +2,26 @@
 /fpga/experiments/20261006_blacklevel_tone/** -text
 /fpga/experiments/20261005_brightness_parallel/control4x/** -text
 /bitstream_archive/test_versions/blacklevel_tone_20261006/** -text
+
+# SC500 20: preserve tested checkout bytes without whole-file CRLF diffs.
+/fpga/rtl/app/xt_raw_horizontal_denoise_4.v text eol=lf
+/fpga/rtl/app/xt_raw_blacklevel_tone.v text eol=lf
+/fpga/xt_vision/user_source/hdl_source/isp/isp_top.v text eol=lf
+/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v text eol=lf
+/fpga/xt_vision/td_project/camera_to_dsi_display.al text eol=lf
+/fpga/rtl/app/awb_gain_pipe.v text eol=lf
+/fpga/rtl/app/style_map_96.v text eol=lf
+/fpga/rtl/app/target_stats_96.v text eol=lf
+/fpga/rtl/app/xt_chroma_denoise_hdmi.v text eol=lf
+/fpga/rtl/app/xt_detail_enhance_hdmi.v text eol=lf
+/fpga/rtl/app/xt_osd_overlay.v text eol=lf
+/fpga/rtl/app/xt_params.vh text eol=lf
+/fpga/rtl/app/xt_rgb_diagnostic_hdmi.v text eol=lf
+/fpga/xt_vision/user_source/hdl_source/awb.v text eol=lf
+/fpga/xt_vision/user_source/hdl_source/hdmi_mixer.v text eol=lf
+/fpga/xt_vision/user_source/hdl_source/signal_delay.v text eol=lf
+/fpga/xt_vision/user_source/hdl_source/uiisp_beta/ae_set.v text eol=lf
+/fpga/sim/reference/** -text
+/fpga/sim/models/** -text
+/bitstream_archive/test_versions/sc500_quality_20261019/** -text
+/fpga/sim/raw_quality/** -text

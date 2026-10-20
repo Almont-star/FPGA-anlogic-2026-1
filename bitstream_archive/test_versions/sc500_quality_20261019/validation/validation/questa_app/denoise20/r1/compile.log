@@ -1,0 +1,77 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 09:14:57 on Oct 19,2026
+vlog -sv -work work "+incdir+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app" C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\reference\edge_detect_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\alert_control.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\awb_gain_pipe.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\contrast_enhance_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\frame_metadata_cdc.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\gray_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\key_bank_router.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\key_control.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\mode_control.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\motion_intrusion.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\red_highlight_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\red_mask_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\style_map_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\switch_control.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\target_stats_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\video_mode_mux_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\vision_app_top.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_chroma_denoise_hdmi.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_detail_enhance_hdmi.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_osd_overlay.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_raw_blacklevel_tone.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_raw_horizontal_denoise_4.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_rgb_diagnostic_hdmi.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_status_formatter.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_video_pipeline_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_alert_control.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_brightness_compare.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_contrast_enhance_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_display_stream_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_frame_metadata_cdc.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_gray_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_key_bank_router.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_key_control.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_mode_control.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_motion_intrusion.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_red_mask.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_style_map_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_switch_control.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_target_stats_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_video_mode_mux_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_vision_app_top.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_xt_detail_enhance_hdmi.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_xt_osd_overlay.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_xt_rgb_diagnostic_hdmi.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_xt_video_pipeline_96.v 
+-- Compiling module edge_detect_96
+-- Compiling module alert_control
+-- Compiling module awb_gain_pipe
+-- Compiling module contrast_enhance_96
+-- Compiling module frame_metadata_cdc
+-- Compiling module gray_96
+-- Compiling module key_bank_router
+-- Compiling module key_control
+-- Compiling module mode_control
+-- Compiling module motion_intrusion
+-- Compiling module red_highlight_96
+-- Compiling module red_mask_96
+-- Compiling module style_map_96
+-- Compiling module switch_control
+-- Compiling module target_stats_96
+-- Compiling module video_mode_mux_96
+-- Compiling module vision_app_top
+-- Compiling module xt_chroma_denoise_hdmi
+-- Compiling module xt_detail_enhance_hdmi
+-- Compiling module xt_osd_overlay
+-- Compiling module xt_raw_blacklevel_tone
+-- Compiling module xt_raw_horizontal_denoise_4
+-- Compiling module xt_rgb_diagnostic_hdmi
+-- Compiling module xt_status_formatter
+-- Compiling module xt_video_pipeline_96
+-- Compiling module tb_alert_control
+-- Compiling module tb_brightness_compare
+-- Compiling module tb_contrast_enhance_96
+-- Compiling module tb_display_stream_96
+-- Compiling module tb_frame_metadata_cdc
+-- Compiling module tb_gray_96
+-- Compiling module tb_key_bank_router
+-- Compiling module tb_key_control
+-- Compiling module tb_mode_control
+-- Compiling module tb_motion_intrusion
+-- Compiling module tb_red_mask
+-- Compiling module tb_style_map_96
+-- Compiling module tb_switch_control
+-- Compiling module tb_target_stats_96
+-- Compiling module tb_video_mode_mux_96
+-- Compiling module tb_vision_app_top
+-- Compiling module tb_xt_detail_enhance_hdmi
+-- Compiling module tb_xt_osd_overlay
+-- Compiling module tb_xt_rgb_diagnostic_hdmi
+-- Compiling module tb_xt_video_pipeline_96
+
+Top level modules:
+	awb_gain_pipe
+	xt_chroma_denoise_hdmi
+	xt_raw_blacklevel_tone
+	xt_raw_horizontal_denoise_4
+	xt_status_formatter
+	tb_alert_control
+	tb_brightness_compare
+	tb_contrast_enhance_96
+	tb_display_stream_96
+	tb_frame_metadata_cdc
+	tb_gray_96
+	tb_key_bank_router
+	tb_key_control
+	tb_mode_control
+	tb_motion_intrusion
+	tb_red_mask
+	tb_style_map_96
+	tb_switch_control
+	tb_target_stats_96
+	tb_video_mode_mux_96
+	tb_vision_app_top
+	tb_xt_detail_enhance_hdmi
+	tb_xt_osd_overlay
+	tb_xt_rgb_diagnostic_hdmi
+	tb_xt_video_pipeline_96
+End time: 09:14:58 on Oct 19,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0

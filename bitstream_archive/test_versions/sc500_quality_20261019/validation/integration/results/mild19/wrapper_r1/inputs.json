@@ -1,0 +1,126 @@
+[
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\integration\\run_integration.ps1",
+    "SHA256": "9D80C09B21363AA78496776CC3B4FCCB7D939BB40C672BAA52296A446DF2FCD9"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\integration\\tb_wrapper_chroma_reset_probe.v",
+    "SHA256": "A655CAB982909FE7168AB059CBE90AE3253FB770377BD0A36EA3BF4C749440C2"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\alert_control.v",
+    "SHA256": "2763D9A5F2D2728CF4A2AF3F86DC3CDA4A4A3D4502A52A4F7E0A9246C6F6A6B3"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\awb_gain_pipe.v",
+    "SHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\contrast_enhance_96.v",
+    "SHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\frame_metadata_cdc.v",
+    "SHA256": "6B4BA79513D8935F1DE2158F931C936205C37E80FB420681085D874563E59A91"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\gray_96.v",
+    "SHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\key_bank_router.v",
+    "SHA256": "F32D4DF35E0C4FC8827BB410914650E48C9CEE613BFD29E9826BC0F841309610"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\key_control.v",
+    "SHA256": "3D83FBFF592620DDBCB47B87B8B4A0096FC34DC19B6B2419E77C2F74E731AA05"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\mode_control.v",
+    "SHA256": "57C7970B97784530C881E3069457E180820EEFF05450AFBF2D5B42911863566A"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\motion_intrusion.v",
+    "SHA256": "F32E00F908280697464391665CF1876584A5B55F77C55E5F9BA40B483DC71BBC"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\red_highlight_96.v",
+    "SHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\red_mask_96.v",
+    "SHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\style_map_96.v",
+    "SHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\switch_control.v",
+    "SHA256": "F52708CD97FFF09D2A0D43DE18A7A8A723DC35E97AA712DCD502B3E69109EB7F"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\target_stats_96.v",
+    "SHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\video_mode_mux_96.v",
+    "SHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\vision_app_top.v",
+    "SHA256": "55A337A3C9420ADE6E5C70247835D47D6BE07AA5FAFC23C2D8CF7FD89297E079"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_chroma_denoise_hdmi.v",
+    "SHA256": "1FC462ADB92417ACE9D3C44DF40CA982D8596B350851C2C9AFA7E07A26E1B64D"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_detail_enhance_hdmi.v",
+    "SHA256": "96365DC3F623AFCDD69455604512D98BEB4EDECBD79EF88F180E10BEF54DEFAC"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_osd_overlay.v",
+    "SHA256": "5044FAA17E1AFB76FC9107C30141229AAAAC65A31B98B55AE49DE89FAD009C88"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_params.vh",
+    "SHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+    "SHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v",
+    "SHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+    "SHA256": "7455FF2CDFCCB85BCE85AB334CCC76FA0F2934AC7F860AE09C3AB6D1B36BFF2E"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_status_formatter.v",
+    "SHA256": "4241CD7D354DA0D4F3CD49C338D63DCD7E3337B816A74EEF0635D8D4964F3DB1"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_video_pipeline_96.v",
+    "SHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\reference\\edge_detect_96.v",
+    "SHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\data_96bit_to_128bit.v",
+    "SHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "SHA256": "40C46385B5499762D6B0E2F38233E9C72154C2B870E3CEC8E1352937413B3962"
+  },
+  {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+    "SHA256": "4836AF4C599265BE7A29A9B7834DFD45B53AC82E4D9AAE959AE5978AAB402214"
+  }
+]

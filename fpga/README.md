@@ -1,5 +1,7 @@
 # FPGA 工程入口
 
+2026-10-20当前正式源码已迁入用户确认画质改善的SC500 20。TD入口仍为`xt_vision/td_project/camera_to_dsi_display.al`，上板使用[20 bit](../bitstream_archive/test_versions/sc500_quality_20261019/20_sc500_mild_raw_denoise.bit)。版本、验证和回退以[26号检查点](../md/26_sc500_20_board_checkpoint.md)为准；下方旧基础版表格是历史参考。
+
 | 目录 | 作用 | 是否可以直接下载 |
 | --- | --- | --- |
 | `p0_baseline/` | 官方 SC500CS MIPI → HDMI 720P 基线；已在板上验证 | 可以，使用 `release/p0_baseline/` 中的 bit |

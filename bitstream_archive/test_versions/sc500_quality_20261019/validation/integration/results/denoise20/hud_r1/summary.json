@@ -1,0 +1,13 @@
+{
+  "Candidate": "denoise20",
+  "Test": "hud",
+  "RunTag": "r1",
+  "Result": "PASS",
+  "StartedUtc": "2026-10-19T01:23:03.6310644Z",
+  "Scope": "actual wrapper/core/diagnostic/OSD with ideal clocks and controlled upstream image; not MIPI/DDR/electrical or physical CDC signoff",
+  "CompileExit": 0,
+  "RunExit": 0,
+  "Marker": "CHROMA_STATS_HUD_PASS",
+  "InputCount": 31,
+  "EndedUtc": "2026-10-19T01:23:47.5096056Z"
+}

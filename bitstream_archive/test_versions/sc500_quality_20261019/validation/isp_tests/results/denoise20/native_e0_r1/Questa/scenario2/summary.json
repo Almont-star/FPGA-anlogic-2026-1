@@ -1,0 +1,12 @@
+{
+  "Scenario": 2,
+  "Simulator": "Questa",
+  "Result": "PASS",
+  "WarmupFrames": 1,
+  "NativeMeasuredFrames": 2,
+  "TotalNativeFrames": 3,
+  "ProductionModule": "actual SC500 candidate ISP; independent scalar RAW filter/tone oracle feeding unchanged reference ISP",
+  "Boundary": "equal-width PH1P ERAM behavioral model; actual awb_gain_pipe RTL; no PHY/DDR/controller/board verification",
+  "CompileExit": 0,
+  "RunExit": 0
+}

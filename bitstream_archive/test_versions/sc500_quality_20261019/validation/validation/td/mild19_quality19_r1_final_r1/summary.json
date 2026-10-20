@@ -1,0 +1,125 @@
+{
+  "Result": "PASS",
+  "Candidate": "mild19",
+  "BuildTag": "quality19_r1",
+  "Baseline": "SC500 frozen17",
+  "BoardVerified": false,
+  "Failures": [],
+  "Scope": "Local experimental bit; routed partial STA, not electrical or full CDC signoff",
+  "FrozenInputs": 220,
+  "Constraints": [
+    {
+      "Path": "fpga/xt_vision/user_source/constraints_source/pin.adc",
+      "SHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+      "BaselineSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+      "Unchanged": true
+    },
+    {
+      "Path": "fpga/xt_vision/td_project/camera_to_dsi_display.sdc",
+      "SHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+      "BaselineSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+      "Unchanged": true
+    },
+    {
+      "Path": "fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/adc/ddr2.adc",
+      "SHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+      "BaselineSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+      "Unchanged": true
+    },
+    {
+      "Path": "fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/sdc/ddr2.sdc",
+      "SHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+      "BaselineSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+      "Unchanged": true
+    },
+    {
+      "Path": "fpga/xt_vision/user_source/ip_source/w128_d512_fifo/w128_d512_fifo.tcl",
+      "SHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+      "BaselineSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+      "Unchanged": true
+    }
+  ],
+  "Timing": {
+    "SetupNs": 0.132,
+    "HoldNs": 0.02,
+    "SetupTnsNs": 0.0,
+    "HoldTnsNs": 0.0,
+    "SetupViolations": 0,
+    "HoldViolations": 0,
+    "CoveragePercent": 96.23,
+    "RoutedBothCorners": true
+  },
+  "IO": {
+    "Count": 73,
+    "BaselineCount": 73,
+    "Unchanged": true,
+    "Differences": []
+  },
+  "Resources": {
+    "Candidate": {
+      "Slices": 16960,
+      "Lut6": 15610,
+      "Registers": 13911,
+      "Eram": 41,
+      "Dsp": 8
+    },
+    "Frozen17": {
+      "Slices": 16953,
+      "Lut6": 15526,
+      "Registers": 13844,
+      "Eram": 41,
+      "Dsp": 8
+    },
+    "Delta": {
+      "Slices": 7,
+      "Lut6": 84,
+      "Registers": 67,
+      "Eram": 0,
+      "Dsp": 0
+    }
+  },
+  "WarningComparison": {
+    "Count": 136,
+    "BaselineCount": 136,
+    "New": [],
+    "Removed": [],
+    "ByStage": [
+      {
+        "Stage": "phy_1, report_timing_summary",
+        "Count": 3
+      },
+      {
+        "Stage": "phy_1, start_timer",
+        "Count": 12
+      },
+      {
+        "Stage": "syn_1, commit_param",
+        "Count": 2
+      },
+      {
+        "Stage": "syn_1, elaborate",
+        "Count": 82
+      },
+      {
+        "Stage": "syn_1, optimize_rtl",
+        "Count": 15
+      },
+      {
+        "Stage": "syn_1, start_timer",
+        "Count": 3
+      },
+      {
+        "Stage": "syn_1, update_pll_param",
+        "Count": 19
+      }
+    ],
+    "Policy": "New or increased warnings require explicit technical review; no automatic waiver"
+  },
+  "Bit": {
+    "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\td_project\\quality19_r1\\phy_1\\camera_to_dsi_display.bit",
+    "SHA256": "ABE53A540E92DBF49BD02DB2D2910EF3C76AC971EE2BCD04D562C9F8581815C4",
+    "Bytes": 1789539,
+    "BitgenComplete": true
+  },
+  "CheckedUtc": "2026-10-19T01:21:51.9847707Z"
+}

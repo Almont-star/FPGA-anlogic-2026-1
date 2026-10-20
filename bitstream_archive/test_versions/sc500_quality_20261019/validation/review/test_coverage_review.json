@@ -1,0 +1,318 @@
+{
+  "reviewed_utc": "2026-10-19T01:14:40.224715+00:00",
+  "status": "PREPARATION_REVIEW_PASS_RELEASE_GATES_PENDING",
+  "raw_kernel_tests": {
+    "result": "PASS",
+    "sha_checks": [
+      {
+        "group": "inputs",
+        "path": "mild19\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v",
+        "expected": "5cd8a4c09035134b8e35da7719f70f1bcf3d09e9e647b1c986e8c83a61637413",
+        "actual": "5cd8a4c09035134b8e35da7719f70f1bcf3d09e9e647b1c986e8c83a61637413",
+        "match": true
+      },
+      {
+        "group": "inputs",
+        "path": "mild19\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+        "expected": "2ea78de87b890c7edaf441c025ce0b6f5b0aa6a8243dd15c8e0df25df9f56d53",
+        "actual": "2ea78de87b890c7edaf441c025ce0b6f5b0aa6a8243dd15c8e0df25df9f56d53",
+        "match": true
+      },
+      {
+        "group": "inputs",
+        "path": "denoise20\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v",
+        "expected": "5cd8a4c09035134b8e35da7719f70f1bcf3d09e9e647b1c986e8c83a61637413",
+        "actual": "5cd8a4c09035134b8e35da7719f70f1bcf3d09e9e647b1c986e8c83a61637413",
+        "match": true
+      },
+      {
+        "group": "inputs",
+        "path": "denoise20\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+        "expected": "2ea78de87b890c7edaf441c025ce0b6f5b0aa6a8243dd15c8e0df25df9f56d53",
+        "actual": "2ea78de87b890c7edaf441c025ce0b6f5b0aa6a8243dd15c8e0df25df9f56d53",
+        "match": true
+      },
+      {
+        "group": "test_source_sha256",
+        "path": "tests\\tb_raw_quality.v",
+        "expected": "62347cf0e7311335d59a08c05535fda80b590add0227bfda3a2c728c3bd7a26c",
+        "actual": "62347cf0e7311335d59a08c05535fda80b590add0227bfda3a2c728c3bd7a26c",
+        "match": true
+      },
+      {
+        "group": "test_source_sha256",
+        "path": "run_raw_tests.py",
+        "expected": "9f9b97c648d4849256d428132733f1a71641176e016a45ad0815826c2b0d20ba",
+        "actual": "9f9b97c648d4849256d428132733f1a71641176e016a45ad0815826c2b0d20ba",
+        "match": true
+      },
+      {
+        "group": "vectors",
+        "path": "tests\\raw_r2\\vectors.hex",
+        "expected": "a12bc787db6851c0abcf527f2a5bad4b84dcfc4abb951c3e4fd405a93d67a145",
+        "actual": "a12bc787db6851c0abcf527f2a5bad4b84dcfc4abb951c3e4fd405a93d67a145",
+        "match": true
+      }
+    ],
+    "actual_vector_counts": {
+      "rows": 464679,
+      "valid_nonreset_pixels": 1855932,
+      "reset_cycles": 4,
+      "sof_alone": 10,
+      "sof_valid": 1035,
+      "invalid_gaps": 682
+    },
+    "simulation_logs": {
+      "mild19": {
+        "clock_edges": 464686,
+        "output_pixels": 1855924,
+        "changed_words": 453805,
+        "raw_register_stages": 2,
+        "combined_register_stages": 4
+      },
+      "denoise20": {
+        "clock_edges": 464686,
+        "output_pixels": 1855924,
+        "changed_words": 453805,
+        "raw_register_stages": 2,
+        "combined_register_stages": 4
+      }
+    },
+    "coverage_limits": [
+      "The two native noise frames exercise the local RAW kernels; they do not by themselves verify full ISP, PHY, DDR, electrical timing, CDC, or camera image quality.",
+      "1,855,932 valid non-reset input pixels and 1,855,924 valid output pixels differ by eight intentionally discarded in-flight pixels at midstream resets.",
+      "Uniform RAW perturbation RMS improvement is synthetic; rounding introduces about +0.127 RAW-code mean error.",
+      "No forced replacement of large impulses. Low-contrast scene changed 240/768 pixels; high-contrast tested single-pixel lines and DC scenes stayed exact."
+    ]
+  },
+  "isp_e0_variant": {
+    "tb_only_expected_single_assignment_change": true,
+    "runner_only_tb_name_change": true,
+    "scenario2_frames": [
+      {
+        "f": 0,
+        "input": "RAW64 warmup black",
+        "old_E": 0,
+        "new_E": 0
+      },
+      {
+        "f": 1,
+        "input": "RAW64 measured black",
+        "old_E": 0,
+        "new_E": 1
+      },
+      {
+        "f": 2,
+        "input": "synthetic noisy color scene",
+        "old_E": 1,
+        "new_E": 0
+      }
+    ],
+    "scenarios_0_and_1_unchanged": true,
+    "execution_status": "NOT_RUN_BY_THIS_REVIEW",
+    "hashes": {
+      "isp_tests\\tb_actual_isp_tone.v": "b0126af7efab1be6f0d94eb2fea1e958d6988a7601d41c43c940e65e7f0163b5",
+      "isp_tests\\tb_actual_isp_tone_e0.v": "05af42c826a3632b04397b2c0b56b6ac293f2909790b3438fa24e3e5d2d1dd45",
+      "isp_tests\\run_full_isp.ps1": "58808311faca60632b54931550cf07b11c8bd4005ff18dc4ce8682c2fe511f6f",
+      "isp_tests\\run_full_isp_e0.ps1": "298738ed6369abca5f7611ce6d8a3935ca4f5753b2ba246d638eefec302afbfa"
+    }
+  },
+  "board_guide": {
+    "status": "ACCURATE_AS_EXPERIMENT_INSTRUCTIONS",
+    "sha256": "c9d71445ad5dfd169b68a4ebe7400dd321126f427b284ed8e6ec5c797b546974",
+    "notes": [
+      "F17/F19/F20 match CHROMA_VERSION source settings.",
+      "SRAM-only compare sequence, 5-second settling, M0/S0/E0 and same scene are appropriate.",
+      "No board image-quality or stability PASS is claimed.",
+      "Downloadability correctly deferred to delivery README/release.json.",
+      "Low-contrast vertical edges can be softened by the causal horizontal filter; the guide specifically asks the user to inspect this."
+    ]
+  },
+  "baseline_unchanged_checks": [
+    {
+      "candidate": "mild19",
+      "path": "xt_vision/user_source/hdl_source/awb.v",
+      "sha256": "69336919ff35fc4bbfe14e000bbe1934df2590fd9de35840a9be75133ed54c4e",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "rtl/app/xt_chroma_denoise_hdmi.v",
+      "sha256": "1fc462adb92417ace9d3c44df40ca982d8596b350851c2c9afa7e07a26e1b64d",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "rtl/app/xt_video_pipeline_96.v",
+      "sha256": "fed1520780ee9f3882ee05e01afd83d52b7a4ce90799618887141bfc3936c4bf",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "rtl/app/xt_params.vh",
+      "sha256": "a1d039d00c7575d56445b97090a01aa2701530c9056a27f90d733caedbf18c2c",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "xt_vision/user_source/hdl_source/awb.v",
+      "sha256": "69336919ff35fc4bbfe14e000bbe1934df2590fd9de35840a9be75133ed54c4e",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "rtl/app/xt_chroma_denoise_hdmi.v",
+      "sha256": "1fc462adb92417ace9d3c44df40ca982d8596b350851c2c9afa7e07a26e1b64d",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "rtl/app/xt_video_pipeline_96.v",
+      "sha256": "fed1520780ee9f3882ee05e01afd83d52b7a4ce90799618887141bfc3936c4bf",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "rtl/app/xt_params.vh",
+      "sha256": "a1d039d00c7575d56445b97090a01aa2701530c9056a27f90d733caedbf18c2c",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\SC500GainTbl.v",
+      "sha256": "574a37980c5353c8079ae870b0b60df3429b78b301dc58fc97954b9fb79fbfd3",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uicfgcs500.v",
+      "sha256": "e41da183eba57af58fdeb0152ad5ac7a5db7c45332c7b194ec2821d4bc121e52",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uicfgcs500_720p.v",
+      "sha256": "87bdaa1f29750817210b5dc0851b01f2196b39868a94eefe08ba6f7bc0d392cf",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uics500reg.v",
+      "sha256": "cedab84dcb0e8944ea3f01492b7192ea943c8c50d35dcfbca0bc438dc25aaaf5",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uics500reg_720p60.v",
+      "sha256": "b5ba27011b9b590d2b2e4a4a033c8f7549a63dad78e295373e88e66891422c55",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uics500regAE.v",
+      "sha256": "f37e71b95b8aaa8f1a4c3bc7a38492d15c5fbea076d8564c3498f54facb8996f",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "mild19",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uii2c.v",
+      "sha256": "032df05881f9bd7c7cf86cc1381adcb739a18f8a8744ed06b1160ac294a6dc0d",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\SC500GainTbl.v",
+      "sha256": "574a37980c5353c8079ae870b0b60df3429b78b301dc58fc97954b9fb79fbfd3",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uicfgcs500.v",
+      "sha256": "e41da183eba57af58fdeb0152ad5ac7a5db7c45332c7b194ec2821d4bc121e52",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uicfgcs500_720p.v",
+      "sha256": "87bdaa1f29750817210b5dc0851b01f2196b39868a94eefe08ba6f7bc0d392cf",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uics500reg.v",
+      "sha256": "cedab84dcb0e8944ea3f01492b7192ea943c8c50d35dcfbca0bc438dc25aaaf5",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uics500reg_720p60.v",
+      "sha256": "b5ba27011b9b590d2b2e4a4a033c8f7549a63dad78e295373e88e66891422c55",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uics500regAE.v",
+      "sha256": "f37e71b95b8aaa8f1a4c3bc7a38492d15c5fbea076d8564c3498f54facb8996f",
+      "baseline_equal": true
+    },
+    {
+      "candidate": "denoise20",
+      "path": "xt_vision\\user_source\\hdl_source\\uics500_cfg\\uii2c.v",
+      "sha256": "032df05881f9bd7c7cf86cc1381adcb739a18f8a8744ed06b1160ac294a6dc0d",
+      "baseline_equal": true
+    }
+  ],
+  "summary_inventory_snapshot": [
+    {
+      "path": "integration\\results\\mild19\\edges_r1\\summary.json",
+      "result": "PASS",
+      "sha256": "3ca3775a02acabdccc7475997475f5b62bdf41a1afc89ee674dbd63f24be67d9"
+    },
+    {
+      "path": "integration\\results\\mild19\\hud_r1\\summary.json",
+      "result": "PASS",
+      "sha256": "07c529ce68c8b7cd8d77a46c88cda38df5405d001d46ef3c5a9a669d7788489f"
+    },
+    {
+      "path": "integration\\results\\mild19\\stats_r1\\summary.json",
+      "result": "RUNNING",
+      "sha256": "5eb54d21b1c447c158b9ec281b0705eea0729e7fb0ce08c9fd5e4999d9d1b49b"
+    },
+    {
+      "path": "integration\\results\\mild19\\wrapper_r1\\summary.json",
+      "result": "PASS",
+      "sha256": "7472f69e6201116dd0e8437f7f82a459a4dc2a528166965c7b8e4f904f50b6ef"
+    },
+    {
+      "path": "isp_tests\\results\\mild19\\native_r2\\Icarus\\scenario2\\summary.json",
+      "result": "PASS",
+      "sha256": "88d14787e31c40cd5b7af0f58453b7d9236feb6b3dd49e42dc4a2edcd8f32c3d"
+    },
+    {
+      "path": "validation\\questa_probe_r1\\summary.json",
+      "result": "PASS",
+      "sha256": "04b239c7105d5ddc19736c254997b14a9aae47d3ecc38342c2c05fa921cf8748"
+    },
+    {
+      "path": "verify\\results\\denoise20_r1_Icarus_Unit_g1\\summary.json",
+      "result": "PASS",
+      "sha256": "7bfc93f73e6b3d21fec25a00afcbe754a3178341235112b085244337f721b0d2"
+    },
+    {
+      "path": "verify\\results\\mild19_r1_Icarus_Unit_g1\\summary.json",
+      "result": "PASS",
+      "sha256": "994c5548cc410df7e31c41fd595d4118d78fdb1a990618304cc73597682f3154"
+    }
+  ],
+  "required_package_gates": [
+    "Both TD qualification summary.json must be PASS: routed PH1P35MDG324 Slow/Fast setup>=0.100ns, hold>=0.020ns, zero TNS/violations, coverage>=95%, device capacity, all 73 physical IO equal, constraints equal frozen17; review any new/increased warnings explicitly.",
+    "Both source_manifest.json and formal_project_hash.json must match current candidate sources/project and source snapshot; bit hash/bytes must match qualified bitgen output and copied delivery bit.",
+    "RAW tests/raw_r2/result.json status PASS with all recorded kernel/test/fixture SHA values matching current files and both logs containing PASS without fatal/error.",
+    "Full ISP selected authoritative runs for each candidate must include scenario0, scenario1, and e0 scenario2 PASS with zero exits, PASS FULLFEATURE marker, all expected native frame/pixel/line/SOF/stat counts and E mask; sources.json and sources_verified.json must equal current inputs, including transformed reference/demosaic copies and e0 TB.",
+    "Scenario0 must exercise all four modes; scenario1 all six styles; scenario2 must document black E1 and color E0. Do not call the synthetic color scene an actual captured camera image.",
+    "Both Questa app summaries must show PASS for exactly the frozen17 20-test set, zero exit codes, each PASS marker and no error/fatal in all compile/run logs; inputs_before/after match each other and current sources.",
+    "Both integration wrapper/edges/hud summaries and chroma gate unit summaries must PASS, with recorded input SHA matching current sources; retain model/ideal-clock limitations.",
+    "Recheck original protected-file hashes and frozen17 release/rollback bit hash; record no main/source replacement. Release README/release.json must declare BoardVerified=false and physical/CDC/coverage limitations.",
+    "Gate against missing, RUNNING, FAIL, REVIEW_REQUIRED, compile-only, stale-source or unrelated probe summaries. Keep failed exploratory runs separate from authoritative evidence; do not count them as executed PASS."
+  ]
+}

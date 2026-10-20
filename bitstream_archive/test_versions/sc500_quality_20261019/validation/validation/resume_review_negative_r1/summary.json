@@ -1,0 +1,39 @@
+{
+  "Result": "PASS",
+  "PositiveExactReviewAccepted": true,
+  "NegativeCases": [
+    {
+      "Case": "wrong_bit",
+      "Rejected": true,
+      "Reason": "Technical review bit binding mismatch"
+    },
+    {
+      "Case": "wrong_added_count",
+      "Rejected": true,
+      "Reason": "Only the single exact reviewed HDL-5001 naming occurrence is accepted"
+    },
+    {
+      "Case": "extra_warning_key",
+      "Rejected": true,
+      "Reason": "Only the single exact reviewed HDL-5001 naming occurrence is accepted"
+    },
+    {
+      "Case": "different_input_hash",
+      "Rejected": true,
+      "Reason": "Technical review does not bind every current implementation input"
+    },
+    {
+      "Case": "wrong_candidate",
+      "Rejected": true,
+      "Reason": "Technical review identity does not match this approved naming-only case"
+    },
+    {
+      "Case": "wrong_evidence_hash",
+      "Rejected": true,
+      "Reason": "Technical review evidence hash mismatch"
+    }
+  ],
+  "ProductionFilesModified": false,
+  "OriginalReviewModified": false,
+  "CheckedUtc": "2026-10-19T09:14:05.1695758Z"
+}

@@ -1,0 +1,8 @@
+{
+  "Result": "FAIL",
+  "Candidate": "mild19",
+  "Error": "PASS log invalid tb_xt_detail_enhance_hdmi",
+  "InputsFile": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\app_mild19_resume_inputs.json",
+  "DriverTranscript": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\app_mild19_r3.log",
+  "CompletedUtc": "2026-10-19T09:04:29.5236250Z"
+}

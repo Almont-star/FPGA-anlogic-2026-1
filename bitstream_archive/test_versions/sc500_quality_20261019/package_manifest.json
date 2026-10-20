@@ -1,0 +1,1352 @@
+[
+  {
+    "Path": "19_sc500_mild_tone.bit",
+    "SHA256": "ABE53A540E92DBF49BD02DB2D2910EF3C76AC971EE2BCD04D562C9F8581815C4",
+    "Bytes": 1789539
+  },
+  {
+    "Path": "20_sc500_mild_raw_denoise.bit",
+    "SHA256": "C73A7303333AF570192E2DFD8E685FFBAB8A72E7C90A2839EC0544B11776BF94",
+    "Bytes": 1789539
+  },
+  {
+    "Path": "BOARD_TEST_GUIDE.md",
+    "SHA256": "C9D71445AD5DFD169B68A4EBE7400DD321126F427B284ED8E6EC5C797B546974",
+    "Bytes": 2667
+  },
+  {
+    "Path": "README.md",
+    "SHA256": "0DA8019CA488CA403455C35274CB9317F78757775FC1BDDF122AEEB56B603961",
+    "Bytes": 2940
+  },
+  {
+    "Path": "release.json",
+    "SHA256": "D8708E43B795B6BDC82181172B678B88C4158B57AA49AB05AC7A4C4A66A89B76",
+    "Bytes": 10543
+  },
+  {
+    "Path": "rollback/17_all_modes_optimized.bit",
+    "SHA256": "3A04BCD3C7D3375B7DFEB03FA6D77969D79A52E6A4822D4452D64C56EA312BDA",
+    "Bytes": 1789539
+  },
+  {
+    "Path": "SHA256SUMS.txt",
+    "SHA256": "C2A6A7722B69E6CB9B9BDC0784DA26E4F94A0D4507AB2D2B121D100B079CBE65",
+    "Bytes": 290
+  },
+  {
+    "Path": "sources/sc500_19_20_sources.zip",
+    "SHA256": "66857E7E989DFB717EE152E6DAD3CFD2E66BE5DD542F93B808DE5333B760E187",
+    "Bytes": 2335319
+  },
+  {
+    "Path": "validation/app19_r1.log",
+    "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "Bytes": 0
+  },
+  {
+    "Path": "validation/app_denoise20_r3.log",
+    "SHA256": "3FBEDA703DD62EE9A6E2EB266556E212DEFCFA63B4669673043DE73FE7DE1B85",
+    "Bytes": 754
+  },
+  {
+    "Path": "validation/app_mild19_r2.log",
+    "SHA256": "237ABDF7890CB81DB0F8EDB31B6DDE985CD2729C6851FD2C1ED44ED91E96BB10",
+    "Bytes": 271
+  },
+  {
+    "Path": "validation/app_mild19_r3.log",
+    "SHA256": "0F329F994CBFA91A400FAF572D00503E67D4FCD81726210F00EB5C445E317BEC",
+    "Bytes": 483
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_alert_control.log",
+    "SHA256": "BFFCC6788DE15EF10798D42BC7B5FA01718EF17EC3E5D84908977768B13B52D6",
+    "Bytes": 179
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_awb_equivalence.compile.log",
+    "SHA256": "FC8FD2A7B48CC0DB7C98CE8519F96B3C1D73C4FAEFC4433F859F7C3C13B8C026",
+    "Bytes": 1425449
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_awb_equivalence.log",
+    "SHA256": "E7505204AB74228D7E1F16AF3BE3F7A530615D7AED16EDB3176D2A270ADE3F28",
+    "Bytes": 255
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_awb_gain_equivalence.compile.log",
+    "SHA256": "244BBD3B82679A598CE698FCA9C26DEC52A46C0FD5CACEB78D35DCCFCD216B59",
+    "Bytes": 723793
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_awb_gain_equivalence.log",
+    "SHA256": "34CE7F59F2AF83806EABC13534E94E754959982B2360C498847E52C4A651B531",
+    "Bytes": 278
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_brightness_compare.compile.log",
+    "SHA256": "FDB31448692BD0F36E9EAEF9BF693F7C6BA91B3BB282FAC0F5D1EB168D47FF8D",
+    "Bytes": 924
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_brightness_compare.log",
+    "SHA256": "F490B8410C0A52F9204D79D04C1FDDE70708425EA97B17F84700B3E78536ED9E",
+    "Bytes": 271
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_contrast_enhance_96.log",
+    "SHA256": "A2D1DF3EC0E079915DBF90211FCD0401776582ABCA812ABABAF5DE785A237F30",
+    "Bytes": 193
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_design_top_wrapper_controls.compile.log",
+    "SHA256": "B0D28DE3555DD7B6DC90CEE91B85BD1E94326818610E2DDD58C06D4156E5C954",
+    "Bytes": 11932
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_design_top_wrapper_controls.log",
+    "SHA256": "46519D01C1F87DCDA36C0EC234B28F76C70A47860E3F3108052A56DA06C7D2B6",
+    "Bytes": 214
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_display_stream_96.log",
+    "SHA256": "A190D9A690581107C00388C75817764EDFBDE3328D14BC1D01A5F0336F063939",
+    "Bytes": 188
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_divider_reference.compile.log",
+    "SHA256": "244BBD3B82679A598CE698FCA9C26DEC52A46C0FD5CACEB78D35DCCFCD216B59",
+    "Bytes": 723793
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_divider_reference.log",
+    "SHA256": "50C285E86354B9049D5145DAFB0545587A915EA94B1D8510CDC72313CD159FDE",
+    "Bytes": 240
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_frame_metadata_cdc.log",
+    "SHA256": "B55790D4DE8162C49CD871CF10CE85B08C735AE65B7EBD0A3D176BDE262448BC",
+    "Bytes": 188
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_gray_96.log",
+    "SHA256": "E8DF111135DAF9386612B1189B361816D33010D23CD018DCF64E5CD1D9C26C2B",
+    "Bytes": 165
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_hdmi_mixer_equivalence.log",
+    "SHA256": "2CA77F862FC0946004ABE23EC439CAC36C684053DE38D351157BA6623FE5B751",
+    "Bytes": 272
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_key_bank_router.log",
+    "SHA256": "3BC2F9D3356D53B94B49B6F684815DB71F6931169D8490B9C62443C49FA6F863",
+    "Bytes": 184
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_key_control.log",
+    "SHA256": "0EEB75E9AD8E4B9D8D5F7811D383AB7026033C827D2D20C1DC310494819A22A6",
+    "Bytes": 175
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_mode_control.log",
+    "SHA256": "E2F25F3A33E55DD4D05A820EF6407402C7F1CF02C763F12A770DCA8BB90D5AF6",
+    "Bytes": 178
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_motion_intrusion.log",
+    "SHA256": "9885262740CAED75A5BD8A0831BC75ED77F7D9AFF363FE9E9BC2DE08E7F72DB8",
+    "Bytes": 186
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_red_mask.log",
+    "SHA256": "04279B5721C0B34252A2A18C9FFA654AE2BE147E185924769AEAAFEF02D2CB1B",
+    "Bytes": 168
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_signal_delay_equivalence.compile.log",
+    "SHA256": "88FEB311ABD7767952ED1ED3DB7A44CBA950AF34429E37CFBEDD86CF4CF00A45",
+    "Bytes": 5118
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_signal_delay_equivalence.log",
+    "SHA256": "C3C4BE266E89454643623F228CE3685B933941B6F38A8A8ED0D376BFE7AB303A",
+    "Bytes": 432
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_style_map_96.log",
+    "SHA256": "AF9494534DA1AB9B771B3D3DDFFCA2CDB93005A8425E8972789AB3ABEDF4BF05",
+    "Bytes": 179
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_switch_control.log",
+    "SHA256": "D7D96A6D7232ACC1F5B8BB8A0A5D84DD3126ED3BEE42B32D288EDC9DB8A41E37",
+    "Bytes": 182
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_target_stats_96.log",
+    "SHA256": "73AF8B58DE2AFE2473360AAADC56816DF082D5A3F86B9DC0653A2CA3C7E5DFFF",
+    "Bytes": 184
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_target_stats_equivalence.log",
+    "SHA256": "CAF871D0CF3BEBFC06BE1B4AE5206A8B88B821B7F31A231BF6699C804F2C86EE",
+    "Bytes": 226
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_video_mode_mux_96.log",
+    "SHA256": "C632A4AC8DC8EDE4D144961C57E27A3F52CC76C061BABF309441C12406145DB8",
+    "Bytes": 188
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_vision_app_top.compile.log",
+    "SHA256": "D1A1F035BC6CFF7D8CD27EDE23359100B612A15CE0D6F50B0C56F84AA33FEAE6",
+    "Bytes": 228
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_vision_app_top.log",
+    "SHA256": "E76A1AB3B7A1AA97A0FB34318ED9F02D53A299B8C2FBD977B29FA7CC65AF4E4C",
+    "Bytes": 183
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_xt_detail_enhance_hdmi.log",
+    "SHA256": "02C4FDF4049F4C282533F56B251CF566C6A6E43C2266698D50E62021EB3730CA",
+    "Bytes": 277
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_xt_osd_overlay.compile.log",
+    "SHA256": "746A0C48E7478FE15D8BA20661F81DEFF65479ED9616C41882433701B9654969",
+    "Bytes": 226
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_xt_osd_overlay.log",
+    "SHA256": "111CD2DEF354A1E348377A71ED45082EE547DF2AE28E9907C8908FAEAF32CD2F",
+    "Bytes": 181
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_xt_rgb_diagnostic_hdmi.log",
+    "SHA256": "8C6798F8DAA402EE319D1CE8CD5A647A9242F1750BDB266C142774373A1DA2CB",
+    "Bytes": 297
+  },
+  {
+    "Path": "validation/denoise20/audit/app_icarus_r3/tb_xt_video_pipeline_96.log",
+    "SHA256": "E29FAF9CFC1B93D020AA03667244E06A46A419FC791033E1FE4044162F12D2E0",
+    "Bytes": 192
+  },
+  {
+    "Path": "validation/denoise20/fpga/xt_vision/td_project/quality20_r2/formal_project_hash.json",
+    "SHA256": "032A08F282FFE64191F041B250C45CC2A78C1AA609564229ABE3B24BA9195084",
+    "Bytes": 280
+  },
+  {
+    "Path": "validation/denoise20/fpga/xt_vision/td_project/quality20_r2/phy_1/camera_to_dsi_display_phy.area",
+    "SHA256": "A838106CB1AC517CB2DDD627D00AA55590E9063235B4BCD94F515FD0A2D4F771",
+    "Bytes": 55432
+  },
+  {
+    "Path": "validation/denoise20/fpga/xt_vision/td_project/quality20_r2/phy_1/console.log",
+    "SHA256": "15133DF58B56FFD1CDF4A3F41B477976A64FA48F57B0D57C0444614F771D6DBF",
+    "Bytes": 178429
+  },
+  {
+    "Path": "validation/denoise20/fpga/xt_vision/td_project/quality20_r2/phy_1/final_timing.rpt",
+    "SHA256": "BA213AE45B2EF439393A0C7556415B2C7CDF1418AB687F3A427281004257719A",
+    "Bytes": 4759058
+  },
+  {
+    "Path": "validation/denoise20/fpga/xt_vision/td_project/quality20_r2/phy_1/route.qor",
+    "SHA256": "44A73B656CA831A35660ECAEE2E4500D27D6DBCB996C125317AD4BC69707523E",
+    "Bytes": 1313
+  },
+  {
+    "Path": "validation/denoise20/fpga/xt_vision/td_project/quality20_r2/source_manifest.json",
+    "SHA256": "312EA514D1AB752FEFFD6F4BFC18BB976C450ECD746058209C6626D4CBAEAAD7",
+    "Bytes": 39395
+  },
+  {
+    "Path": "validation/denoise20/fpga/xt_vision/td_project/quality20_r2/syn_1/console.log",
+    "SHA256": "D22376F73C4AC7EE75E920CF1B257CB47B73B0849BC7754B8262E911C66B53C4",
+    "Bytes": 164110
+  },
+  {
+    "Path": "validation/integration/results/denoise20/edges_r1/compile.log",
+    "SHA256": "679E957577AAF9B6E30AA43CED0C8A6100E560099F0FEDDB618BF9C4F5D953D7",
+    "Bytes": 11925
+  },
+  {
+    "Path": "validation/integration/results/denoise20/edges_r1/inputs.json",
+    "SHA256": "56097159F9AD777B7DDBDB30992241CEF289FA0E0DE8887DD109321493A21BD8",
+    "Bytes": 7694
+  },
+  {
+    "Path": "validation/integration/results/denoise20/edges_r1/run.log",
+    "SHA256": "E9C524612F9EE4E53A573AF82D3E7A91CEA663A58C594112895C3BFBD6453A91",
+    "Bytes": 216
+  },
+  {
+    "Path": "validation/integration/results/denoise20/edges_r1/summary.json",
+    "SHA256": "F4CAB2750A4D8955E187BD244DBD3E5ABA72EBB4A6C04CBF33D4D783A6F66E7E",
+    "Bytes": 436
+  },
+  {
+    "Path": "validation/integration/results/denoise20/hud_r1/compile.log",
+    "SHA256": "679E957577AAF9B6E30AA43CED0C8A6100E560099F0FEDDB618BF9C4F5D953D7",
+    "Bytes": 11925
+  },
+  {
+    "Path": "validation/integration/results/denoise20/hud_r1/inputs.json",
+    "SHA256": "B41C6F67BE19B8374F0D7CBE1CD24140217DC8AE02BC1CBB7B9EC98D354EED65",
+    "Bytes": 7692
+  },
+  {
+    "Path": "validation/integration/results/denoise20/hud_r1/run.log",
+    "SHA256": "C7422B4BAD54B64910AF5D5892D60AB540A8B36E95DF8BA77A5415EC66426546",
+    "Bytes": 239
+  },
+  {
+    "Path": "validation/integration/results/denoise20/hud_r1/summary.json",
+    "SHA256": "94FAC91AFDBF8F22E4002F612D8193155C4870CEF49250D867F1CC548773358F",
+    "Bytes": 432
+  },
+  {
+    "Path": "validation/integration/results/denoise20/stats_r1/compile.log",
+    "SHA256": "679E957577AAF9B6E30AA43CED0C8A6100E560099F0FEDDB618BF9C4F5D953D7",
+    "Bytes": 11925
+  },
+  {
+    "Path": "validation/integration/results/denoise20/stats_r1/inputs.json",
+    "SHA256": "B72A5A48C6B67E9714B6DA80A11CD0E41BAB31840A713295D6E6CEC630DF5C65",
+    "Bytes": 7702
+  },
+  {
+    "Path": "validation/integration/results/denoise20/stats_r1/run.log",
+    "SHA256": "1CB31321D884FEF05C9732DD0EF5A7612C0B26682C7614FFE628D3EB31D7A723",
+    "Bytes": 319
+  },
+  {
+    "Path": "validation/integration/results/denoise20/stats_r1/summary.json",
+    "SHA256": "FA0C43AAE31E33482CD1F29B8C90ABD7A388F20A99D810E9E961365E340463D9",
+    "Bytes": 438
+  },
+  {
+    "Path": "validation/integration/results/denoise20/wrapper_r1/compile.log",
+    "SHA256": "679E957577AAF9B6E30AA43CED0C8A6100E560099F0FEDDB618BF9C4F5D953D7",
+    "Bytes": 11925
+  },
+  {
+    "Path": "validation/integration/results/denoise20/wrapper_r1/inputs.json",
+    "SHA256": "9295B139C206F749B402D5B9C1046C8632AD0F1BE8BA636B13F86A4808F880AA",
+    "Bytes": 7702
+  },
+  {
+    "Path": "validation/integration/results/denoise20/wrapper_r1/run.log",
+    "SHA256": "3A2C4A380222A3005A9A79C06D741111FAC1905B883BE640D9173CBFD3F00DAE",
+    "Bytes": 280
+  },
+  {
+    "Path": "validation/integration/results/denoise20/wrapper_r1/summary.json",
+    "SHA256": "B0D3E05335B562BF997FF4DF3EC557BEC986A49FB5DAE0A530FFC27481463C57",
+    "Bytes": 449
+  },
+  {
+    "Path": "validation/integration/results/mild19/edges_r1/compile.log",
+    "SHA256": "63030F2F0DEA81A92020B0378C1320DD208EBF9424163D84942FDEC9DB141B5C",
+    "Bytes": 11745
+  },
+  {
+    "Path": "validation/integration/results/mild19/edges_r1/inputs.json",
+    "SHA256": "BF83E07586D6F5CFDD11F1A3CE588C9E590F759A937A6BE0F54BD363A065730E",
+    "Bytes": 7607
+  },
+  {
+    "Path": "validation/integration/results/mild19/edges_r1/run.log",
+    "SHA256": "E9C524612F9EE4E53A573AF82D3E7A91CEA663A58C594112895C3BFBD6453A91",
+    "Bytes": 216
+  },
+  {
+    "Path": "validation/integration/results/mild19/edges_r1/summary.json",
+    "SHA256": "3CA3775A02ACABDCCC7475997475F5B62BDF41A1AFC89EE674DBD63F24BE67D9",
+    "Bytes": 433
+  },
+  {
+    "Path": "validation/integration/results/mild19/hud_r1/compile.log",
+    "SHA256": "63030F2F0DEA81A92020B0378C1320DD208EBF9424163D84942FDEC9DB141B5C",
+    "Bytes": 11745
+  },
+  {
+    "Path": "validation/integration/results/mild19/hud_r1/inputs.json",
+    "SHA256": "BF6D702254AA0112F8AA165D7146FDBEC9907B455FDE1C8E20698C424FA6D853",
+    "Bytes": 7605
+  },
+  {
+    "Path": "validation/integration/results/mild19/hud_r1/run.log",
+    "SHA256": "5B7E47304E82CF08DA4437C9B19257C849EF350509F5B97F0AC0C556B5DBD4E8",
+    "Bytes": 239
+  },
+  {
+    "Path": "validation/integration/results/mild19/hud_r1/summary.json",
+    "SHA256": "07C529CE68C8B7CD8D77A46C88CDA38DF5405D001D46EF3C5A9A669D7788489F",
+    "Bytes": 429
+  },
+  {
+    "Path": "validation/integration/results/mild19/stats_r1/compile.log",
+    "SHA256": "63030F2F0DEA81A92020B0378C1320DD208EBF9424163D84942FDEC9DB141B5C",
+    "Bytes": 11745
+  },
+  {
+    "Path": "validation/integration/results/mild19/stats_r1/inputs.json",
+    "SHA256": "C4C84761652E960A78C693C8CF248F7525F4818288E5B3CDFFB42CF1CBD9A762",
+    "Bytes": 7615
+  },
+  {
+    "Path": "validation/integration/results/mild19/stats_r1/run.log",
+    "SHA256": "1CB31321D884FEF05C9732DD0EF5A7612C0B26682C7614FFE628D3EB31D7A723",
+    "Bytes": 319
+  },
+  {
+    "Path": "validation/integration/results/mild19/stats_r1/summary.json",
+    "SHA256": "1F511A23F6902B8265C732A667F4176F118C22B234B774A88EEDC0FE41C84223",
+    "Bytes": 435
+  },
+  {
+    "Path": "validation/integration/results/mild19/wrapper_r1/compile.log",
+    "SHA256": "63030F2F0DEA81A92020B0378C1320DD208EBF9424163D84942FDEC9DB141B5C",
+    "Bytes": 11745
+  },
+  {
+    "Path": "validation/integration/results/mild19/wrapper_r1/inputs.json",
+    "SHA256": "3817E961D9327611D5DE8BE1660FFD7A50C0969448FE1670DBC1CE1FCFBCF38A",
+    "Bytes": 7615
+  },
+  {
+    "Path": "validation/integration/results/mild19/wrapper_r1/run.log",
+    "SHA256": "3A2C4A380222A3005A9A79C06D741111FAC1905B883BE640D9173CBFD3F00DAE",
+    "Bytes": 280
+  },
+  {
+    "Path": "validation/integration/results/mild19/wrapper_r1/summary.json",
+    "SHA256": "7472F69E6201116DD0E8437F7F82A459A4DC2A528166965C7B8E4F904F50B6EF",
+    "Bytes": 446
+  },
+  {
+    "Path": "validation/isp19_r1.log",
+    "SHA256": "8DF7F1FDD01D40569805E58FF352CD68EDD81FB9E34E2BF1275660B51933B0DA",
+    "Bytes": 12765
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_e0_r1/Questa/scenario2/compile.log",
+    "SHA256": "74340358F90E936ADE8A65B8FBD2204F6E55ADF4374E1188A667BCCD56636992",
+    "Bytes": 6501
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_e0_r1/Questa/scenario2/copy_provenance.json",
+    "SHA256": "EF9C7324FC724C1F434930D191D6A72020BAE945B2C1464680255F6AF8D4CB76",
+    "Bytes": 268
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_e0_r1/Questa/scenario2/run.log",
+    "SHA256": "DCF06E9BF57EF031B9CFE57840EA8F282E09E6E6AAFC7946105941804BFE666C",
+    "Bytes": 7359
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_e0_r1/Questa/scenario2/sources.json",
+    "SHA256": "57C7C7A8EBB9E22C369DF17B2138C84B180B26CE97BAE4412187DA6AC68A4E36",
+    "Bytes": 9505
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_e0_r1/Questa/scenario2/sources_verified.json",
+    "SHA256": "1BC1BABDD88DAC3F5B83D7400305CAA154E003AD148631A616B7EB539FFFDF05",
+    "Bytes": 10345
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_e0_r1/Questa/scenario2/summary.json",
+    "SHA256": "474585BC3243C6E692B0BB67831C71B4C65CAC3EEAA33BBE7D1000B555EF507D",
+    "Bytes": 440
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_r2/Icarus/scenario2/compile.log",
+    "SHA256": "A91941930FBD7C5F831A6F7857DBA04F87DD780B849AB4D4C424C1530382D783",
+    "Bytes": 12912
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_r2/Icarus/scenario2/copy_provenance.json",
+    "SHA256": "EF9C7324FC724C1F434930D191D6A72020BAE945B2C1464680255F6AF8D4CB76",
+    "Bytes": 268
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_r2/Icarus/scenario2/run.log",
+    "SHA256": "035BE435E9745CCA1A06FECFF6701E8E32C77685AA9C96D25CD1EE7CD004A390",
+    "Bytes": 472
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_r2/Icarus/scenario2/sources.json",
+    "SHA256": "5772E17AD4C4D35B5918B5C35F70A13B614C4617E3CAB2C86048292B6F264D50",
+    "Bytes": 9496
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_r2/Icarus/scenario2/sources_verified.json",
+    "SHA256": "3A3445DD801F75E81C43956FF35A5EE8D823EA9D949AACF459F420923CEE29A9",
+    "Bytes": 10336
+  },
+  {
+    "Path": "validation/isp_tests/results/denoise20/native_r2/Icarus/scenario2/summary.json",
+    "SHA256": "88D14787E31C40CD5B7AF0F58453B7D9236FEB6B3DD49E42DC4A2EDCD8F32C3D",
+    "Bytes": 440
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_e0_r1/Questa/scenario2/compile.log",
+    "SHA256": "BAE681B272271BA6F5F836EE0F0A2AF15E7917802B494E150C3F34B6070DA244",
+    "Bytes": 6408
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_e0_r1/Questa/scenario2/copy_provenance.json",
+    "SHA256": "EF9C7324FC724C1F434930D191D6A72020BAE945B2C1464680255F6AF8D4CB76",
+    "Bytes": 268
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_e0_r1/Questa/scenario2/run.log",
+    "SHA256": "82F5FFB9B48B16961F842DA97B15EF75102358629E9E47D3028AF08E89B1494C",
+    "Bytes": 7305
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_e0_r1/Questa/scenario2/sources.json",
+    "SHA256": "FF6E79DA77A28E025EF0D1511D662E4D6F228FA587C9BF093772FEF50A071A1E",
+    "Bytes": 9409
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_e0_r1/Questa/scenario2/sources_verified.json",
+    "SHA256": "0EC0B620737DDFE1D3DB7B8407E62253C8C3D35431E28B28468DB11C9D011BEB",
+    "Bytes": 10249
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_e0_r1/Questa/scenario2/summary.json",
+    "SHA256": "474585BC3243C6E692B0BB67831C71B4C65CAC3EEAA33BBE7D1000B555EF507D",
+    "Bytes": 440
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_r2/Icarus/scenario2/compile.log",
+    "SHA256": "8DF7F1FDD01D40569805E58FF352CD68EDD81FB9E34E2BF1275660B51933B0DA",
+    "Bytes": 12765
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_r2/Icarus/scenario2/copy_provenance.json",
+    "SHA256": "EF9C7324FC724C1F434930D191D6A72020BAE945B2C1464680255F6AF8D4CB76",
+    "Bytes": 268
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_r2/Icarus/scenario2/run.log",
+    "SHA256": "035BE435E9745CCA1A06FECFF6701E8E32C77685AA9C96D25CD1EE7CD004A390",
+    "Bytes": 472
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_r2/Icarus/scenario2/sources.json",
+    "SHA256": "05772B8A795DED0DF26149170E8E20032101C54E917D7CC6109FC0CBA40264EA",
+    "Bytes": 9400
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_r2/Icarus/scenario2/sources_verified.json",
+    "SHA256": "B01A1E0A078F2539D712C935745FB4CC279D912079AC014AB8CA0A1F87ABC97B",
+    "Bytes": 10240
+  },
+  {
+    "Path": "validation/isp_tests/results/mild19/native_r2/Icarus/scenario2/summary.json",
+    "SHA256": "88D14787E31C40CD5B7AF0F58453B7D9236FEB6B3DD49E42DC4A2EDCD8F32C3D",
+    "Bytes": 440
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_alert_control.log",
+    "SHA256": "832F3F72C0A57B14C3A22CDB8AA91929573D4F0FA3A0CA28ED5EF728A38E835A",
+    "Bytes": 176
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_awb_equivalence.compile.log",
+    "SHA256": "22E06F2C864C307401E51F42572F6788387AA7FD6769383598500975B288C47B",
+    "Bytes": 1405343
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_awb_equivalence.log",
+    "SHA256": "2F9DD8F060C5311DE3D0FD668DF11A8571B51C0F266E5594D6B5DDCF0497905D",
+    "Bytes": 252
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_awb_gain_equivalence.compile.log",
+    "SHA256": "52E34C5D11AA87A890D36899CF3FE6575985D16DD65D457A24A61F283F0DB92C",
+    "Bytes": 713581
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_awb_gain_equivalence.log",
+    "SHA256": "80FCBA45870012AFEE47BF2D19493B485E765F0E92AF7C42CA6B127B3A883B2E",
+    "Bytes": 275
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_brightness_compare.compile.log",
+    "SHA256": "35D9062D7AA143C48D70084547D63D04BBE3CC78C598F5BA3D319770B8AC235E",
+    "Bytes": 912
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_brightness_compare.log",
+    "SHA256": "BA51BA3CF2E5B5588A2D43DD67FC0A246623DF51B685639AC0A50C9B75179299",
+    "Bytes": 268
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_contrast_enhance_96.log",
+    "SHA256": "9EDD356BBA1DC023E7BF8E32A2E4D8E1995DBDD40EA4265380380B818E884E5D",
+    "Bytes": 190
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_design_top_wrapper_controls.compile.log",
+    "SHA256": "B26D729D706832A71A847A2D15CD0DC6957AA283F725600A6451727F3C9C3783",
+    "Bytes": 11752
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_design_top_wrapper_controls.log",
+    "SHA256": "E56E437D59E066F9F5BB03F379FC93FB0B706D4B9ABA6DD0AF3322FE6331E304",
+    "Bytes": 211
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_display_stream_96.log",
+    "SHA256": "609254ADD66785BF0F7BF158B5AAD6AF411D322822E451F5B9F6705ABF085BA4",
+    "Bytes": 185
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_divider_reference.compile.log",
+    "SHA256": "52E34C5D11AA87A890D36899CF3FE6575985D16DD65D457A24A61F283F0DB92C",
+    "Bytes": 713581
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_divider_reference.log",
+    "SHA256": "7DAD5E2D3CD900C16F79AC847BD3592DAB0177CD8E994550C6D49DDB8957B870",
+    "Bytes": 237
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_frame_metadata_cdc.log",
+    "SHA256": "D00B9DEE14DE9111DA79C8262DBCAE817C991BE71F4C4200419A37D6206E81DE",
+    "Bytes": 185
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r2/tb_gray_96.log",
+    "SHA256": "D67B0067836D08A5AE610AD198B52C73333A765523F2F9B9C2DAD04082DB301A",
+    "Bytes": 162
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_hdmi_mixer_equivalence.log",
+    "SHA256": "9788B8EE5CC35D0DDDF4CE4527DD33D7D5E6652B2F43765D8CDBE2041EC922D2",
+    "Bytes": 269
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_key_bank_router.log",
+    "SHA256": "D4B21747067D6A5BC9BA43C790334AE38394BE50E31DF79DC0DB1036BB92F8D5",
+    "Bytes": 181
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_key_control.log",
+    "SHA256": "4D1232761C0521E2E780B2D380995C30BE6D7A4A61F4D2F0690B2F7DF069A68F",
+    "Bytes": 172
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_mode_control.log",
+    "SHA256": "1A1E9BF71D95C0998A23F557980DC025CA1D004EF7D8A3896AD14C59F3505011",
+    "Bytes": 175
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_motion_intrusion.log",
+    "SHA256": "C9BE44E7220CE24EE50F3D64C131069360103BB3C1545783966349E2372655E3",
+    "Bytes": 183
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_red_mask.log",
+    "SHA256": "ED60C4423E841223816653F56AEAB106D78A0A80EAFBEA8C0AAEC2A81C65CECE",
+    "Bytes": 165
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_signal_delay_equivalence.compile.log",
+    "SHA256": "CB47767A66147542F7E7E52C780A5D8CB0F0F2A73E0306E7956DB3A8120E8203",
+    "Bytes": 5058
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_signal_delay_equivalence.log",
+    "SHA256": "3F87D0C4DFC3F6D4B84B83C8D3AC51F4E6879597261352A9CB3607D5C3DBD62D",
+    "Bytes": 429
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_style_map_96.log",
+    "SHA256": "45274ED2D19A10C9BE36DC13EF281A071C3469C0D9BF134EB4239F0BC3ED2004",
+    "Bytes": 176
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_switch_control.log",
+    "SHA256": "63F04E284A2B38E073BFBB88BD1AF12C87DE862E1BAE08DC97E6C8CEB15AEA96",
+    "Bytes": 179
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_target_stats_96.log",
+    "SHA256": "FAA1DB37F70CA3D07C781B1FA58305B661235193A48820BFBB4D1A3B2E5613B6",
+    "Bytes": 181
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_target_stats_equivalence.log",
+    "SHA256": "EA0E820D40C6887E0FD2CBCC8739BB9879A9191E25185CB86D9F9B99A10C3B53",
+    "Bytes": 223
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_video_mode_mux_96.log",
+    "SHA256": "F5153F199BC5C9405709C276BB03309746ABEF37D234AD7FC9E869A3923E3AB5",
+    "Bytes": 185
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_vision_app_top.compile.log",
+    "SHA256": "1E95AC7218FB36EBCDD190B3E1A40818DDAAD18080450B3147EBB78F65E2F704",
+    "Bytes": 225
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_vision_app_top.log",
+    "SHA256": "A86AD17D0DE438273E4E8ECD35D39FAD509BD73E28F351972DC768E7727B2223",
+    "Bytes": 180
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_xt_detail_enhance_hdmi.log",
+    "SHA256": "2DC766540CAC812842D6336AFA23EEDFA3EF7EBCAC489453BE8601BA79CD46CC",
+    "Bytes": 274
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_xt_osd_overlay.compile.log",
+    "SHA256": "29FEC61A26ADDD3BC44328DE3B81E8F9EC2923B048AEB8BF8C0AF74D227A6506",
+    "Bytes": 223
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_xt_osd_overlay.log",
+    "SHA256": "60D4C7E30A6BD565E4F451AF0E3D1BB7F49B228C5F5B3AF2897280EF8A1BEBBB",
+    "Bytes": 178
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_xt_rgb_diagnostic_hdmi.log",
+    "SHA256": "A7B1890A57409E4B0B54C57685FE1C6A409F4F7BC6A47520385C0AEE6AF5985B",
+    "Bytes": 294
+  },
+  {
+    "Path": "validation/mild19/audit/app_icarus_r3/tb_xt_video_pipeline_96.log",
+    "SHA256": "E15D3AF7A44698A089AD8A4CA83732A166395305350487DEE158847319325671",
+    "Bytes": 189
+  },
+  {
+    "Path": "validation/mild19/fpga/xt_vision/td_project/quality19_r1/formal_project_hash.json",
+    "SHA256": "EF8942AE37F3CBB28E2A1C48D9D379273624DC2076E7DF89331A61041BF205C7",
+    "Bytes": 277
+  },
+  {
+    "Path": "validation/mild19/fpga/xt_vision/td_project/quality19_r1/phy_1/camera_to_dsi_display_phy.area",
+    "SHA256": "E8105F085E4FD04A9817782529263F920936840B775E2AD1D78F2C34928E9D32",
+    "Bytes": 55209
+  },
+  {
+    "Path": "validation/mild19/fpga/xt_vision/td_project/quality19_r1/phy_1/console.log",
+    "SHA256": "131E45723471AFD908870B32F847FFC0125E227AC0E53B49D8610F4275B0368C",
+    "Bytes": 175148
+  },
+  {
+    "Path": "validation/mild19/fpga/xt_vision/td_project/quality19_r1/phy_1/final_timing.rpt",
+    "SHA256": "03DD40DFF1BA5AA5A0F64A87E58F838433A36B8EFFFE11C90FA2DB583A1021C2",
+    "Bytes": 4779083
+  },
+  {
+    "Path": "validation/mild19/fpga/xt_vision/td_project/quality19_r1/phy_1/route.qor",
+    "SHA256": "F8731296F4AF03FD8CEF5CEBE65418F45215D6BC6F1ADDA82925B2B03326C9AE",
+    "Bytes": 1313
+  },
+  {
+    "Path": "validation/mild19/fpga/xt_vision/td_project/quality19_r1/source_manifest.json",
+    "SHA256": "694B0ACD944D39983800C289DEA903BDC42F15969F699F30801E82D2AF6D59BF",
+    "Bytes": 39395
+  },
+  {
+    "Path": "validation/mild19/fpga/xt_vision/td_project/quality19_r1/syn_1/console.log",
+    "SHA256": "B6E11099D0480365B06AC4C918B6986755769D21E4804371ECB07AF682CC592A",
+    "Bytes": 164032
+  },
+  {
+    "Path": "validation/raw_vectors.zip",
+    "SHA256": "42C928D42E866F2B823B63DF2B983CDFE4FDBF6F9564FAB1406F114B42592C87",
+    "Bytes": 11287816
+  },
+  {
+    "Path": "validation/review/isp_oracle_review.json",
+    "SHA256": "6E3DC8F2F2C3A9200F4029B2F1003F606D64F30739796F3B53835990CE33361F",
+    "Bytes": 19198
+  },
+  {
+    "Path": "validation/review/production_delta.json",
+    "SHA256": "64C6E77ECF498F90D1D38ED7393A029C1110B6471EB52F6A4CEE68B087242904",
+    "Bytes": 171326
+  },
+  {
+    "Path": "validation/review/test_coverage_review.json",
+    "SHA256": "6C71FD92E8112CE15DFFA37617D65C84B59A83C2DA9FD0237D60327A76BF9C14",
+    "Bytes": 14189
+  },
+  {
+    "Path": "validation/tests/raw_r1/mild19.compile.log",
+    "SHA256": "E4AA14B0E9DBC78670237B34EE398D59DDBADA8E644444BD96A8BC126DC71996",
+    "Bytes": 720
+  },
+  {
+    "Path": "validation/tests/raw_r2/denoise20.compile.log",
+    "SHA256": "A2AA9DB1FACAEBC07B1B09EC1ECD784C9E9F333C597BC9E0EE76B743A73781B7",
+    "Bytes": 726
+  },
+  {
+    "Path": "validation/tests/raw_r2/denoise20.run.log",
+    "SHA256": "CF8634250471DAA73C49F84B44174308CF74845607ED7DC7FB134782FDF4316C",
+    "Bytes": 247
+  },
+  {
+    "Path": "validation/tests/raw_r2/mild19.compile.log",
+    "SHA256": "E4AA14B0E9DBC78670237B34EE398D59DDBADA8E644444BD96A8BC126DC71996",
+    "Bytes": 720
+  },
+  {
+    "Path": "validation/tests/raw_r2/mild19.run.log",
+    "SHA256": "CF8634250471DAA73C49F84B44174308CF74845607ED7DC7FB134782FDF4316C",
+    "Bytes": 247
+  },
+  {
+    "Path": "validation/tests/raw_r2/result.json",
+    "SHA256": "3078852BB5429E3BBC383C925141D3B1AA5947E6A3A03ED292D52B82CE2A4FD8",
+    "Bytes": 2917
+  },
+  {
+    "Path": "validation/tests/README.md",
+    "SHA256": "5B8C6CFE972EB8B2A6744A852B4D1EB8108C2B877B90D74C2574D0814A887D04",
+    "Bytes": 2561
+  },
+  {
+    "Path": "validation/validation/app_denoise20_r3.json",
+    "SHA256": "558E61D57C6261C2560948A8058D74D198C58287BF264D125B7693EA727777EC",
+    "Bytes": 96934
+  },
+  {
+    "Path": "validation/validation/app_mild19_r3.json",
+    "SHA256": "33F8FEF5DDB18198703B6FC1A8D7594AA20B380146CBDB54CB25BD108A16E551",
+    "Bytes": 91136
+  },
+  {
+    "Path": "validation/validation/app_mild19_r3_false_positive.json",
+    "SHA256": "CD6B6409E093FC8DF2425958D91AB31AD64C9AB559EED3F02513D0B1C5118B40",
+    "Bytes": 449
+  },
+  {
+    "Path": "validation/validation/app_mild19_resume_inputs.json",
+    "SHA256": "3F39B95D0D83BBC0FC1F89C0A2B07B6F9C3A13601C0000100CA2D237BE0C59E7",
+    "Bytes": 191408
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/compile.log",
+    "SHA256": "116F2048DD89592DC13C15EACE53C2164CE6EA991B5988232D030B7A9969BB8B",
+    "Bytes": 8259
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/inputs_after.json",
+    "SHA256": "C61DCFBDDE678EC1E8D62ABC8F7198ABC52DFC4DEA09DA9DB80176282C0356DB",
+    "Bytes": 11501
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/inputs_before.json",
+    "SHA256": "C61DCFBDDE678EC1E8D62ABC8F7198ABC52DFC4DEA09DA9DB80176282C0356DB",
+    "Bytes": 11501
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/summary.json",
+    "SHA256": "A811B4C52A3A74404520C0D6EFDE1B0868FDC6A6305A7A8AEF7CE864E61027D3",
+    "Bytes": 2677
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_alert_control.log",
+    "SHA256": "473630D3C7FAC3BD9B84FBEFADB9EAD7FEA856B34BBA173B9EB62FFEB404DC44",
+    "Bytes": 1290
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_brightness_compare.log",
+    "SHA256": "628EDA767A4F4BBA1AD194BF747FE906FBC23A62F768E77CA68E678EAF796D15",
+    "Bytes": 3275
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_contrast_enhance_96.log",
+    "SHA256": "A900BA3DC0B680FF72C14F1E2B3FF6AA91735D6E819635EB2A3884FEF9E0400C",
+    "Bytes": 1322
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_display_stream_96.log",
+    "SHA256": "D04333B6783050EBAA3631107A96E53C3DB2C6371C9BBE2BE4DBDBF137F8A9D1",
+    "Bytes": 3950
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_frame_metadata_cdc.log",
+    "SHA256": "3AFD502242EF24E81FD0174DC691D2563F4E4C0DF6165D69D31D1EB3CF49E757",
+    "Bytes": 1314
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_gray_96.log",
+    "SHA256": "EDBA0D22CE45036FE12D2F8F40057B090940FE3CC4D359BEAA8280473997B60B",
+    "Bytes": 1258
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_key_bank_router.log",
+    "SHA256": "F7AF12159A8E909AF77303320F978EA981B1D16C5D94C6661426942F5A4394EE",
+    "Bytes": 1301
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_key_control.log",
+    "SHA256": "A3409B51BEB1B780F511EE40E8D05B7E285C98F5E03B62AD985D05285253CEE3",
+    "Bytes": 1280
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_mode_control.log",
+    "SHA256": "7B64E7AE1256DA1AA4EA967A8AF9024A710EAA84A685EC8842FA5D6BFF71A025",
+    "Bytes": 2028
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_motion_intrusion.log",
+    "SHA256": "66B2127C8D3604B082EF751F9772E3AA5E3861AF7A21FC1D47F0F26AB35F58B5",
+    "Bytes": 1306
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_red_mask.log",
+    "SHA256": "F100D350D619FE548A016F8B8B877E9F0C3B795033408C16E4DA71E6A87B55E9",
+    "Bytes": 1264
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_style_map_96.log",
+    "SHA256": "FEEB3DA580322C2A1E36791656FA1B53876CC3C2EBEB7077BF4B2C18D33D2AF6",
+    "Bytes": 1287
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_switch_control.log",
+    "SHA256": "622375C477FD9B3D5C90165418A50E1B92E8B1214705CE48A2CBB13A160511D8",
+    "Bytes": 1296
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_target_stats_96.log",
+    "SHA256": "CE269318FB45B55FFB99443AF1028E09FCC3A8580BC2925EF6A80774313AB6B1",
+    "Bytes": 1301
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_video_mode_mux_96.log",
+    "SHA256": "87A79BA76B7E6981028D5F4CA23FD412990C14EE085427AEF2D331B8D950FB8D",
+    "Bytes": 2063
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_vision_app_top.log",
+    "SHA256": "D873FF7D2032AAFBBD0C2C34D2A277092FB720767C95171DD391BF62EF00BE2F",
+    "Bytes": 1835
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_xt_detail_enhance_hdmi.log",
+    "SHA256": "6548E963F7BFCDC3F959A244FC8745F54878DC6F86629E6BA85FD18082C8E037",
+    "Bytes": 1417
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_xt_osd_overlay.log",
+    "SHA256": "F1E37D643B1AAB7F9C0292EEC1F7BAD231BCC05D2C211C4B48C7B0FA065EC762",
+    "Bytes": 1827
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_xt_rgb_diagnostic_hdmi.log",
+    "SHA256": "7BA0203B7E700089EDDA27B4717825C8AFAF3268C126B89EF395AF6811030B8A",
+    "Bytes": 1435
+  },
+  {
+    "Path": "validation/validation/questa_app/denoise20/r1/tb_xt_video_pipeline_96.log",
+    "SHA256": "0627267735D5A9EE9AF4B404C55DEBEE4D20C47293607BDB5FD84E17119BFE1F",
+    "Bytes": 2305
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/compile.log",
+    "SHA256": "C62BCCDF9D4FC183025C6B3625BB2E8B72F499988500016BD07A5D6DAF0C22C2",
+    "Bytes": 8121
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/inputs_after.json",
+    "SHA256": "9BE08A2335920E1FBC485E6786A216E51791E7ED9428B4746AF3F1DE4DDA3B23",
+    "Bytes": 11363
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/inputs_before.json",
+    "SHA256": "9BE08A2335920E1FBC485E6786A216E51791E7ED9428B4746AF3F1DE4DDA3B23",
+    "Bytes": 11363
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/summary.json",
+    "SHA256": "490E1999644B33E146F9FD4A60A07EF65B22012966BA9D7EF278BA2A3236CB1B",
+    "Bytes": 2674
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_alert_control.log",
+    "SHA256": "5AE8C8CD9125A77BE0D275BB1B5F1F0C52D68E4E662B936C057089C12B4C9CD8",
+    "Bytes": 1287
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_brightness_compare.log",
+    "SHA256": "C272CBC61823C5990857903FC438B028927293B7291D50A1942F6CE61C0FA991",
+    "Bytes": 3248
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_contrast_enhance_96.log",
+    "SHA256": "A6776AFD223EB5F930E0CFF697727CBC7E10D27C1DF88F5414FB816A9BB58D54",
+    "Bytes": 1319
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_display_stream_96.log",
+    "SHA256": "96336BD6B8C8B0166631532AA558EFB81B268C120A487A8A3CC1FAC79EF40DEC",
+    "Bytes": 3911
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_frame_metadata_cdc.log",
+    "SHA256": "0B04DFF0B2EA6074E882ED28B4DDB859B4159EE42CF13E2F7E68EE08D1B66925",
+    "Bytes": 1311
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_gray_96.log",
+    "SHA256": "8CB02A728151701605088E7EEBB5C3DB7B42405A4F6C3C8B887C39DC23028A71",
+    "Bytes": 1255
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_key_bank_router.log",
+    "SHA256": "2C6626CD4FF00F7B16A5B07817AC1473E0ECEA9202B1457ED502A1801B2FF0C1",
+    "Bytes": 1298
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_key_control.log",
+    "SHA256": "8B9BBE0091F792B874E9F1583396C4735AD24D3B32F914D5E704EA4A2C2F261C",
+    "Bytes": 1277
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_mode_control.log",
+    "SHA256": "659F8AC6990E13133D67A5972E8DDFF7727A7B441C7B36409EE4851EFCB43440",
+    "Bytes": 2016
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_motion_intrusion.log",
+    "SHA256": "502489DD2D8312A5AF6BA08E39DC2F86D725B6DFCDF7E5993A1B0289B132C07D",
+    "Bytes": 1303
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_red_mask.log",
+    "SHA256": "2AFA33C5CEB9EEBA5A1040D2FB8EBA791704EDFB7A8A2D8BD8D0A875BA8EF6AD",
+    "Bytes": 1261
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_style_map_96.log",
+    "SHA256": "53EC8052BA8E341C70EBDA24D80BA8E9ADBF8C35E8CDE1CDDDCF92DA6989DE15",
+    "Bytes": 1284
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_switch_control.log",
+    "SHA256": "CBF627754471BC7B0A6A09893F6DED481DD8FBADDC0CC0A147C4719E43E1460C",
+    "Bytes": 1293
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_target_stats_96.log",
+    "SHA256": "01AF9AC1C7D969A1EC6CA4FB42763F2FAEFD29B80D47AB807B6A57B478EBEACE",
+    "Bytes": 1298
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_video_mode_mux_96.log",
+    "SHA256": "3D7F851E95CB03E151D71BEAA914063F63C2414F2E0772A9C54C1F7E33F8F251",
+    "Bytes": 2051
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_vision_app_top.log",
+    "SHA256": "BAC3E92AB822332950F68A076823E64589ACCB8FFC208E9482D1A67F5DDB94CC",
+    "Bytes": 1826
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_xt_detail_enhance_hdmi.log",
+    "SHA256": "6D2E699893262AF155D7CB1D0D34F01E0C836B82568CF77C24C789F629151366",
+    "Bytes": 1414
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_xt_osd_overlay.log",
+    "SHA256": "B32296B3A425C65F1DA476C1C223A2F1BF1E7625C4F70F9CB3FE910E4B29265B",
+    "Bytes": 1818
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_xt_rgb_diagnostic_hdmi.log",
+    "SHA256": "578F4249BE366C9F6A48F41EB537699942A6F5AB265E4E73AFECD3EA070FF0FD",
+    "Bytes": 1432
+  },
+  {
+    "Path": "validation/validation/questa_app/mild19/r1/tb_xt_video_pipeline_96.log",
+    "SHA256": "DE8BF6A20A2CA55F6D042D6117690E2AE147267754EEAF0A5A79A733ABF0DFED",
+    "Bytes": 2290
+  },
+  {
+    "Path": "validation/validation/resume_quality20_r2_r1/copied_synthesis_after.json",
+    "SHA256": "2C3F38418483369B62D94C332BB601C4CFED4CCD3825CB16F5FDD00CB47D493D",
+    "Bytes": 3041
+  },
+  {
+    "Path": "validation/validation/resume_quality20_r2_r1/source_build_after.json",
+    "SHA256": "9A9C82435B2947DBFE96C61CBF0A137C92AAE7D33527B0D889727216A0BCEA04",
+    "Bytes": 4537
+  },
+  {
+    "Path": "validation/validation/resume_quality20_r2_r1/source_build_before.json",
+    "SHA256": "9A9C82435B2947DBFE96C61CBF0A137C92AAE7D33527B0D889727216A0BCEA04",
+    "Bytes": 4537
+  },
+  {
+    "Path": "validation/validation/resume_quality20_r2_r1/summary.json",
+    "SHA256": "C114A3B74E171B2C4307ABCBE5A9D61E30E131F914233F414B126F947C13177F",
+    "Bytes": 737
+  },
+  {
+    "Path": "validation/validation/resume_quality20_r2_r1/synthesis_origin.json",
+    "SHA256": "2C3F38418483369B62D94C332BB601C4CFED4CCD3825CB16F5FDD00CB47D493D",
+    "Bytes": 3041
+  },
+  {
+    "Path": "validation/validation/resume_review_negative_r1/summary.json",
+    "SHA256": "42228F1716482BA1F31283A05C810F02E4041F5DB0CDA1A045CD4D5F87EC3A0E",
+    "Bytes": 1136
+  },
+  {
+    "Path": "validation/validation/resume_review_negative_r1/tampered_evidence_review.json",
+    "SHA256": "A1BB6227D43B9795E6B5AA1524E75C57A1C219D87FDCFEF54D1620348A20A479",
+    "Bytes": 47473
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/console.log",
+    "SHA256": "2373643477A97B44CC4039456CBCD92B8883117E3DB5E041A697DAD6BAB53C7B",
+    "Bytes": 584
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/console_r2.log",
+    "SHA256": "33DC369C037EB8B7E46CAAAD7225CD5A7420BAE621B977C7E3B7AF7F1F78AA0E",
+    "Bytes": 1721
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/console_r3.log",
+    "SHA256": "2A76231E8A7DFD44883DF4350B444A04322F3C4FA226B979056CB84DAF44CF8B",
+    "Bytes": 1675
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/console_r4.log",
+    "SHA256": "A75F75E9C2CD8A221D5609325826C6886083B448D291DEB7B0A6CA3D85BFDAD6",
+    "Bytes": 5249
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/elaborated_r4.v",
+    "SHA256": "B20404F77F98ACC259039F5C91B649F5EF4C90745F2A89667BEA7D44E07B1518",
+    "Bytes": 117039
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/probe.prj",
+    "SHA256": "0964401DE69F8CAA24ED4F9C62107201B0F38D6EA24ABC9FC9F14AF4A84231BF",
+    "Bytes": 11001
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/probe.tcl",
+    "SHA256": "9DAD654F142C4243B231843167D1E76D2827A056DB0CBA0EF661B7E6841C0DB1",
+    "Bytes": 579
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/probe_r3.prj",
+    "SHA256": "132F2A45062E61FE3AE9C803D2ABF96429BABF6B4A56D70039590CE764982553",
+    "Bytes": 2593
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/probe_r3.tcl",
+    "SHA256": "8AA9C95351D698935082C5629386A345349AF5EDD92CCB86F3DE62364FB299D4",
+    "Bytes": 585
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/probe_r4.al",
+    "SHA256": "4DCB6BBABE1AD8D5128DEBA5D54AFC111A6879757927297512DD1FBE02946D8A",
+    "Bytes": 2750
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/probe_r4.prj",
+    "SHA256": "760106CE0BFCEE55CC06F6CEDF4929ECB9353F6F5AA248E00DF4E4B4B50CC063",
+    "Bytes": 2571
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/probe_r4.tcl",
+    "SHA256": "A148C3FC5599C4477681F872726AD689CEA9CCEAC1687A30583292CEB2CCFCC6",
+    "Bytes": 585
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/td_20261019_170725.log",
+    "SHA256": "1CB0D40F8F138F9A828C184A42C3CCC04B3A744C0582A998F28D9AF08189BD80",
+    "Bytes": 576
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/td_20261019_170747.log",
+    "SHA256": "8A010E0552E94F5909EBE800A5F69B2DE99965D40E6EF42DA2206617D983C2F5",
+    "Bytes": 1714
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/td_20261019_170906.log",
+    "SHA256": "3A22D269CAAE46F29E8A8E5E161B15FEDB1E61D4EA4F5312B6A7556021170339",
+    "Bytes": 1668
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/td_20261019_170944.log",
+    "SHA256": "B9B43F5B33B47D5C4930D1D0FE9C8752E39C9A3B52FB4BB09D1A356F32A3E3F1",
+    "Bytes": 5209
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass0/top.v",
+    "SHA256": "6A6B5D8DF1B88A3CDFF72BCC47E30B2543D781CA9521EA7E2F075DE49D92D8D4",
+    "Bytes": 535
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/console.log",
+    "SHA256": "E42B087DE1026BCE3437BC9520D3AC5AA776F64E00AEB86AB628499835B986C4",
+    "Bytes": 584
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/console_r4.log",
+    "SHA256": "6971E23844DD4A4B024297E9BAF22022F2229C0310AE8CB4BA81A4550383CFBB",
+    "Bytes": 5172
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/elaborated_r4.v",
+    "SHA256": "E608A91220ABB24577E268DED7483DEA458EAA3B192DA4B7AB1B5BD38C39A36F",
+    "Bytes": 48345
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/probe.prj",
+    "SHA256": "642274C0F3F6E241547C972DE0D2A0A0F4AD6AB75282A589B73803BC77768E0A",
+    "Bytes": 11001
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/probe.tcl",
+    "SHA256": "24FD86B6E1142A4EABDB3FF0EB2E4566F9E5992AAD504A367D11652B4FB3E8C0",
+    "Bytes": 579
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/probe_r3.prj",
+    "SHA256": "CC578A778EE29E95320988745B6064D52FA8C6DEDF7334FB26601FBCD4A9A5E3",
+    "Bytes": 2593
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/probe_r3.tcl",
+    "SHA256": "FC93D7D97571D1BBCEC326C417E0CEEDCEDEE652C05D88C8854462AA116CC99A",
+    "Bytes": 585
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/probe_r4.al",
+    "SHA256": "5241C85CEB1201CD84A15CA0B6FAC5BEB94B7B8E3D901ABCA1009A1A7C3899A3",
+    "Bytes": 2750
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/probe_r4.prj",
+    "SHA256": "768CD8EACE71CD229512274861A135C3E1AD05E52FB7AC9E88013CC6B47BE304",
+    "Bytes": 2571
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/probe_r4.tcl",
+    "SHA256": "989D72E20C737157C5FDEF9EF1FF261DF19A3CD5443DFCD918191E6D1C56607B",
+    "Bytes": 585
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/td_20261019_170726.log",
+    "SHA256": "D2BA0F13918F230837B53A82B9EAC3C894025F5E5F3AAC3F6630F9AAF4A52E38",
+    "Bytes": 576
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/td_20261019_170947.log",
+    "SHA256": "5152A0B20A7543557AD77E09A751CE093D95A1AA1950CDD678E4FA5CECA34C18",
+    "Bytes": 5132
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/bypass1/top.v",
+    "SHA256": "6EA3F166C026D240269B5FFD9A42AA0924BE7641CB9309246B802C00A1C655B5",
+    "Bytes": 535
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/core_after.json",
+    "SHA256": "6465BBAA224FDC142D713DC1FD51F821CC9F133B674029241020DA1C34F996CA",
+    "Bytes": 246
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/core_before.json",
+    "SHA256": "6465BBAA224FDC142D713DC1FD51F821CC9F133B674029241020DA1C34F996CA",
+    "Bytes": 246
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/summary.json",
+    "SHA256": "A76258A6405F89F3C1990DA422B7E028E963D91AD89C8020BA8D9A27B81708B2",
+    "Bytes": 2835
+  },
+  {
+    "Path": "validation/validation/resume_warning_probe_r1/technical_warning_review.json",
+    "SHA256": "95C7AD0C2F9D84E15E715A3668252A9BA97234CB9D9AF48A758F7E252CF9A7CB",
+    "Bytes": 47473
+  },
+  {
+    "Path": "validation/validation/td/denoise20_quality20_r2_final_r1/summary.json",
+    "SHA256": "ABE69D1D7988657AD9355F40888D32988AAEF6CE2276264DA1C59357EE5F16AD",
+    "Bytes": 4030
+  },
+  {
+    "Path": "validation/validation/td/denoise20_quality20_r2_final_r2/summary.json",
+    "SHA256": "CB057F5DE02DB9C0AAA703166DBAFF262B855B601CC19A2C7B21BC570C07791C",
+    "Bytes": 4435
+  },
+  {
+    "Path": "validation/validation/td/denoise20_quality20_r2_final_r2/warnings.json",
+    "SHA256": "04EEA99BC4D9A0010BFCE6A02309C82E3B7CB3BD932495F6E070B3BE66639B94",
+    "Bytes": 59781
+  },
+  {
+    "Path": "validation/validation/td/mild19_quality19_r1_final_r1/summary.json",
+    "SHA256": "0E768F185F8142E1AD10AD1E82420FE30991BF949EB8571F9C25F7BD23775DDF",
+    "Bytes": 3755
+  },
+  {
+    "Path": "validation/validation/td/mild19_quality19_r1_final_r1/warnings.json",
+    "SHA256": "09C094ACCDD308C8F314B4A441ECB184A7B2AF2E3AC2C8FB222390E06085C629",
+    "Bytes": 59515
+  },
+  {
+    "Path": "validation/verify/results/denoise20_r1_Icarus_Unit_g1/compile.log",
+    "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "Bytes": 0
+  },
+  {
+    "Path": "validation/verify/results/denoise20_r1_Icarus_Unit_g1/inputs.json",
+    "SHA256": "1B8E6131DB8599E1E86FDDD1192011473A0378DB9C0A13B82F0D60544508B761",
+    "Bytes": 1455
+  },
+  {
+    "Path": "validation/verify/results/denoise20_r1_Icarus_Unit_g1/run.log",
+    "SHA256": "1FF2867884C70934D6F21A7A8D5C4430E57AC26A3692562FBD0F95E7808C88AE",
+    "Bytes": 440
+  },
+  {
+    "Path": "validation/verify/results/denoise20_r1_Icarus_Unit_g1/summary.json",
+    "SHA256": "7BFC93F73E6B3D21FEC25A00AFCBE754A3178341235112B085244337F721B0D2",
+    "Bytes": 372
+  },
+  {
+    "Path": "validation/verify/results/mild19_r1_Icarus_Unit_g1/compile.log",
+    "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "Bytes": 0
+  },
+  {
+    "Path": "validation/verify/results/mild19_r1_Icarus_Unit_g1/inputs.json",
+    "SHA256": "78AD2790DF6310DFC658015B0F2056A268DAEB5E0E40424D8FF6840B8DA6663C",
+    "Bytes": 1452
+  },
+  {
+    "Path": "validation/verify/results/mild19_r1_Icarus_Unit_g1/run.log",
+    "SHA256": "1FF2867884C70934D6F21A7A8D5C4430E57AC26A3692562FBD0F95E7808C88AE",
+    "Bytes": 440
+  },
+  {
+    "Path": "validation/verify/results/mild19_r1_Icarus_Unit_g1/summary.json",
+    "SHA256": "994C5548CC410DF7E31C41FD595D4118D78FDB1A990618304CC73597682F3154",
+    "Bytes": 369
+  }
+]

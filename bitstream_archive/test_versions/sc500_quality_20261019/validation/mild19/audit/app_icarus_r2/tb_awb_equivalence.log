@@ -1,0 +1,2 @@
+tb_awb_equivalence PASS cycles=10698 valid_beats=7728 four_lanes frames=4 bubbles/SOF/reset
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\mild19\fpga\sim\tb_awb_equivalence.v:82: $finish called at 106980000 (1ps)

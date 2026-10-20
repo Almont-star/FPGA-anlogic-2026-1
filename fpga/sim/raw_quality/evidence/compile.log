@@ -1,0 +1,4 @@
+C:\Users\35087\.codex\worktrees\sc500-20-main\FPGA-anlogic-2026-1\fpga\rtl\app\xt_raw_horizontal_denoise_4.v:2: warning: timescale for xt_raw_horizontal_denoise_4 inherited from another file.
+C:\Users\35087\.codex\worktrees\sc500-20-main\FPGA-anlogic-2026-1\fpga\sim\raw_quality\tb_raw_quality.v:1: ...: The inherited timescale is here.
+C:\Users\35087\.codex\worktrees\sc500-20-main\FPGA-anlogic-2026-1\fpga\rtl\app\xt_raw_blacklevel_tone.v:2: warning: timescale for xt_raw_blacklevel_tone inherited from another file.
+C:\Users\35087\.codex\worktrees\sc500-20-main\FPGA-anlogic-2026-1\fpga\sim\raw_quality\tb_raw_quality.v:1: ...: The inherited timescale is here.

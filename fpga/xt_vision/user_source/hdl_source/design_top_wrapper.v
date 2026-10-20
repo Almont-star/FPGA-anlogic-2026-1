@@ -897,7 +897,7 @@ end
 
     // RAW-stage C8 correction is already applied; no second HDMI tone curve.
     xt_osd_overlay #(.BRIGHTNESS_COMPARE(1'b0), .BRIGHTNESS_FULL(1'b0),
-                     .BRIGHTNESS_MILD_COMPARE(1'b0), .CHROMA_STATS(1'b1), .CHROMA_VERSION(8'h17)) u_xt_osd_overlay(
+                     .BRIGHTNESS_MILD_COMPARE(1'b0), .CHROMA_STATS(1'b1), .CHROMA_VERSION(8'h20)) u_xt_osd_overlay(
         .I_clk(S_hdmi_pixel_clk), .I_rst_n(S_hdmi_rst_n),
         .I_video_vsync(S_diag_vsync), .I_video_hsync(S_diag_hsync),
         .I_video_de(S_diag_de), .I_video_data(S_diag_data),

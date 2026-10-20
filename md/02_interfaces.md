@@ -1,5 +1,9 @@
 # 02 Interfaces — 接口契约真源
 
+## 2026-10-20：20前置RAW降噪
+
+正式ISP新增`xt_raw_horizontal_denoise_4`，参数BYPASS=0、RANGE=8。CSI RAW域同步低有效复位；data[39:0]、valid/user/last/dest[9:0]统一两拍。只在valid更新原始历史，独立SOF清资格，每行首四像素旁路，valid行尾处理后清资格；不新增ready/backpressure。输出接原tone两拍，RAW新增两模块合计四拍。tone黑位64及MODE0/1/2契约保持，MODE2改温和曲线。下方早期实验/基础模式说明保留历史边界，当前连接以20源码为准。
+
 ## 2026-10-06 RAW黑位/阴影提升试验接口
 
 仅适用于20261006_blacklevel_tone三个隔离副本，不改变正式应用。`xt_raw_blacklevel_tone`参数MODE0/1/2为旁路/黑位/黑位+曲线，BLACK_LEVEL64为试验全局偏置；CSI RAW域、同步低有效复位，两级寄存。输入/输出data[39:0]四个10位lane、valid/user/last/dest[9:0]同延迟两拍；user独立于valid传递，无效data归零。原链不具完整停顿契约，模块没有新增ready/backpressure支持。

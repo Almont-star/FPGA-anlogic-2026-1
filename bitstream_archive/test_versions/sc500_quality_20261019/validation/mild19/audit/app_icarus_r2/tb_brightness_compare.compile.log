@@ -1,0 +1,4 @@
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\mild19\fpga\sim\tb_brightness_compare.v:13: warning: Instantiating module xt_osd_overlay with dangling input port 21 (I_chroma_stats) floating.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\mild19\fpga\sim\tb_brightness_compare.v:21: warning: Instantiating module xt_osd_overlay with dangling input port 21 (I_chroma_stats) floating.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\mild19\fpga\sim\tb_brightness_compare.v:29: warning: Instantiating module xt_osd_overlay with dangling input port 21 (I_chroma_stats) floating.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\mild19\fpga\sim\tb_brightness_compare.v:37: warning: Instantiating module xt_osd_overlay with dangling input port 21 (I_chroma_stats) floating.

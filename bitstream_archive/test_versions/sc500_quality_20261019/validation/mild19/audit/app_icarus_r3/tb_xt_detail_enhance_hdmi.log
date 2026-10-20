@@ -1,0 +1,3 @@
+horizontal-noise absolute error: 1024 -> 512
+tb_xt_detail_enhance_hdmi PASS checks=544886 changed=49997
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\mild19\fpga\sim\tb_xt_detail_enhance_hdmi.v:152: $finish called at 5448860000 (1ps)

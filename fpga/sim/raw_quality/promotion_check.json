@@ -1,0 +1,37 @@
+{
+  "Result": "PASS",
+  "ProductionInputs": 220,
+  "CheckoutLineEndingRestorations": [
+    "fpga/rtl/app/awb_gain_pipe.v",
+    "fpga/rtl/app/style_map_96.v",
+    "fpga/rtl/app/target_stats_96.v",
+    "fpga/rtl/app/xt_chroma_denoise_hdmi.v",
+    "fpga/rtl/app/xt_detail_enhance_hdmi.v",
+    "fpga/rtl/app/xt_osd_overlay.v",
+    "fpga/rtl/app/xt_params.vh",
+    "fpga/rtl/app/xt_rgb_diagnostic_hdmi.v",
+    "fpga/xt_vision/user_source/hdl_source/awb.v",
+    "fpga/xt_vision/user_source/hdl_source/hdmi_mixer.v",
+    "fpga/xt_vision/user_source/hdl_source/signal_delay.v",
+    "fpga/xt_vision/user_source/hdl_source/uiisp_beta/ae_set.v"
+  ],
+  "ProductionFilesChanged": [
+    "fpga/rtl/app/xt_raw_horizontal_denoise_4.v",
+    "fpga/rtl/app/xt_raw_blacklevel_tone.v",
+    "fpga/xt_vision/user_source/hdl_source/isp/isp_top.v",
+    "fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v",
+    "fpga/xt_vision/td_project/camera_to_dsi_display.al"
+  ],
+  "ComparisonPackageManifestSHA256": "58C4E511E81D39B36D3243CB262C7E2709A17F9F3D380EB69EF4CB8517852C86",
+  "BitSHA256": "C73A7303333AF570192E2DFD8E685FFBAB8A72E7C90A2839EC0544B11776BF94",
+  "BoardObservation": "User reports 20 has a very large improvement; full board acceptance remains incomplete.",
+  "GitIndexProductionInputs": 220,
+  "GitIndexComparison": "Exact content after CRLF-to-LF normalization; original bytes retained in frozen source ZIP",
+  "RawRegression": {
+    "RunTag": "promote20_r2",
+    "Result": "PASS",
+    "CompletedUtc": "2026-10-20T01:40:29.3636956Z",
+    "InputsUnchanged": true
+  },
+  "RawRunLogSHA256": "F795BB6B5DA40F91E2F62621DE2D15D868A70B96535E171368767B6BD7783984"
+}

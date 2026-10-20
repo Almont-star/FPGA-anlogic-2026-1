@@ -1,0 +1,107 @@
+{
+  "coverage": {
+    "cycles": 464679,
+    "valid_pixels": 1855932,
+    "sof_alone": 10,
+    "sof_valid": 1035,
+    "reset_cycles": 4,
+    "valid_gaps": 682,
+    "all_raw_codes": 1024
+  },
+  "scenes": {
+    "four_phase_dc": {
+      "pixels": 768,
+      "changed_pixels": 0
+    },
+    "dc_0": {
+      "pixels": 384,
+      "changed_pixels": 0
+    },
+    "dc_1": {
+      "pixels": 384,
+      "changed_pixels": 0
+    },
+    "dc_63": {
+      "pixels": 384,
+      "changed_pixels": 0
+    },
+    "dc_64": {
+      "pixels": 384,
+      "changed_pixels": 0
+    },
+    "dc_65": {
+      "pixels": 384,
+      "changed_pixels": 0
+    },
+    "dc_1019": {
+      "pixels": 384,
+      "changed_pixels": 0
+    },
+    "dc_1023": {
+      "pixels": 384,
+      "changed_pixels": 0
+    },
+    "vertical": {
+      "pixels": 768,
+      "changed_pixels": 0
+    },
+    "horizontal": {
+      "pixels": 768,
+      "changed_pixels": 0
+    },
+    "diagonal": {
+      "pixels": 768,
+      "changed_pixels": 0
+    },
+    "low_contrast": {
+      "pixels": 768,
+      "changed_pixels": 240
+    },
+    "gradient": {
+      "pixels": 768,
+      "changed_pixels": 0
+    },
+    "random_full_range": {
+      "pixels": 768,
+      "changed_pixels": 0
+    },
+    "range_edges": {
+      "pixels": 512,
+      "changed_pixels": 128
+    },
+    "native_noise_pm2": {
+      "pixels": 921600,
+      "changed_pixels": 559061,
+      "input_rms": 1.4140226725288516,
+      "output_rms": 0.919791387460891,
+      "input_mean": -0.0010993556252176942,
+      "output_mean": 0.1270506792058516
+    },
+    "native_noise_pm4": {
+      "pixels": 921600,
+      "changed_pixels": 715181,
+      "input_rms": 2.5813162061191823,
+      "output_rms": 1.609981708176149,
+      "input_mean": 0.0005148467432950192,
+      "output_mean": 0.12673502264019507
+    }
+  },
+  "seed": 50020261019,
+  "candidate_results": {
+    "mild19": "PASS",
+    "denoise20": "PASS"
+  },
+  "inputs": {
+    "mild19\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v": "5cd8a4c09035134b8e35da7719f70f1bcf3d09e9e647b1c986e8c83a61637413",
+    "mild19\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v": "2ea78de87b890c7edaf441c025ce0b6f5b0aa6a8243dd15c8e0df25df9f56d53",
+    "denoise20\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v": "5cd8a4c09035134b8e35da7719f70f1bcf3d09e9e647b1c986e8c83a61637413",
+    "denoise20\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v": "2ea78de87b890c7edaf441c025ce0b6f5b0aa6a8243dd15c8e0df25df9f56d53"
+  },
+  "status": "PASS",
+  "completed_utc": "2026-10-19T01:09:28.266331+00:00",
+  "test_source_sha256": {
+    "tests\\tb_raw_quality.v": "62347cf0e7311335d59a08c05535fda80b590add0227bfda3a2c728c3bd7a26c",
+    "run_raw_tests.py": "9f9b97c648d4849256d428132733f1a71641176e016a45ad0815826c2b0d20ba"
+  },
+  "vectors_sha256": "a12bc787db6851c0abcf527f2a5bad4b84dcfc4abb951c3e4fd405a93d67a145"
+}

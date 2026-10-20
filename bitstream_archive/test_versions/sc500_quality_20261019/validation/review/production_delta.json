@@ -1,0 +1,3114 @@
+{
+  "ReviewType": "Frozen production source delta and static arithmetic review; no synthesis or board outcome inferred",
+  "CreatedUtc": "2026-10-19T01:11:27.0936094Z",
+  "Baseline": "Frozen SC50017 source snapshot in bitstream_archive/releases/optimized_20261007/source/fpga",
+  "BaselineBitSHA256": "3A04BCD3C7D3375B7DFEB03FA6D77969D79A52E6A4822D4452D64C56EA312BDA",
+  "ComparisonBoundary": "All baseline rtl/ and xt_vision/ source snapshot files compared; newly generated TD build outputs and supplementary simulation reference/models excluded",
+  "Candidates": [
+    {
+      "Name": "mild19",
+      "BaselineProductionFilesChecked": 219,
+      "UnchangedBaselineFiles": 215,
+      "ChangedBaselineFiles": [
+        {
+          "Path": "rtl/app/xt_raw_blacklevel_tone.v",
+          "BaselineSHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0",
+          "CandidateSHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/td_project/camera_to_dsi_display.al",
+          "BaselineSHA256": "10D84528EAC49C24EA6DE927DDA9F0B6DE76197A4DBE4A5D963688C6A4E52010",
+          "CandidateSHA256": "64B0DE65C13D505AF78D9520493573A3B9DA096149A601D62004FCA7F9D61854",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/design_top_wrapper.v",
+          "BaselineSHA256": "DE7AAFDFE7FBB63DDFE2FDD2B47D7F60B96EF47E39A94E1D6D943EF6DB076D5D",
+          "CandidateSHA256": "40C46385B5499762D6B0E2F38233E9C72154C2B870E3CEC8E1352937413B3962",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/isp_top.v",
+          "BaselineSHA256": "3B679B007CFA27FCABA5BF2E9E9E7A72F1C3C5622C7C164A17D37B654136273E",
+          "CandidateSHA256": "4836AF4C599265BE7A29A9B7834DFD45B53AC82E4D9AAE959AE5978AAB402214",
+          "Unchanged": false
+        }
+      ],
+      "AddedProductionFiles": [
+        {
+          "Path": "rtl/app/xt_raw_horizontal_denoise_4.v",
+          "SHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413"
+        }
+      ],
+      "TotalChangedOrAddedProductionFiles": 5,
+      "HUDVersion": "19",
+      "FilterBypass": 1,
+      "VerilogFileCount": 61,
+      "NewCoreCompileOrder": 76,
+      "CompileOrderUnique": true,
+      "WrapperOnlyHUDChanged": true,
+      "ExposureAWBClockConstraintUnchangedProof": [
+        {
+          "Path": "rtl/app/awb_gain_pipe.v",
+          "BaselineSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+          "CandidateSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/td_project/camera_to_dsi_display.sdc",
+          "BaselineSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+          "CandidateSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/constraints_source/pin.adc",
+          "BaselineSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+          "CandidateSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/constraints_source/timing.sdc",
+          "BaselineSHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "CandidateSHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/awb.v",
+          "BaselineSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+          "CandidateSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/pll_hdmi.v",
+          "BaselineSHA256": "48FFD2505FBCD51ADE9F136906F1014726C75A667D3A57899145E976CD625C81",
+          "CandidateSHA256": "48FFD2505FBCD51ADE9F136906F1014726C75A667D3A57899145E976CD625C81",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/awb.v",
+          "BaselineSHA256": "BD7F8178ECDC372DCAAC28195F97CC52E23A8DB9824854A10376002B244E428C",
+          "CandidateSHA256": "BD7F8178ECDC372DCAAC28195F97CC52E23A8DB9824854A10376002B244E428C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/adc/ddr2.adc",
+          "BaselineSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+          "CandidateSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll0.v",
+          "BaselineSHA256": "A813B819285CA8BF9DA9661F6F4BB45A677AFB96B66B15415EE842581102512B",
+          "CandidateSHA256": "A813B819285CA8BF9DA9661F6F4BB45A677AFB96B66B15415EE842581102512B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v",
+          "BaselineSHA256": "34F8D8349CF37C4BD0367458E9773B53833DBF0C66D47FC9FE41A0335481D5DF",
+          "CandidateSHA256": "34F8D8349CF37C4BD0367458E9773B53833DBF0C66D47FC9FE41A0335481D5DF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/sdc/ddr2.sdc",
+          "BaselineSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+          "CandidateSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/SC500GainTbl.v",
+          "BaselineSHA256": "574A37980C5353C8079AE870B0B60DF3429B78B301DC58FC97954B9FB79FBFD3",
+          "CandidateSHA256": "574A37980C5353C8079AE870B0B60DF3429B78B301DC58FC97954B9FB79FBFD3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uicfgcs500_720p.v",
+          "BaselineSHA256": "87BDAA1F29750817210B5DC0851B01F2196B39868A94EEFE08BA6F7BC0D392CF",
+          "CandidateSHA256": "87BDAA1F29750817210B5DC0851B01F2196B39868A94EEFE08BA6F7BC0D392CF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uicfgcs500.v",
+          "BaselineSHA256": "E41DA183EBA57AF58FDEB0152AD5AC7A5DB7C45332C7B194EC2821D4BC121E52",
+          "CandidateSHA256": "E41DA183EBA57AF58FDEB0152AD5AC7A5DB7C45332C7B194EC2821D4BC121E52",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500reg_720p60.v",
+          "BaselineSHA256": "B5BA27011B9B590D2B2E4A4A033C8F7549A63DAD78E295373E88E66891422C55",
+          "CandidateSHA256": "B5BA27011B9B590D2B2E4A4A033C8F7549A63DAD78E295373E88E66891422C55",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500reg.v",
+          "BaselineSHA256": "CEDAB84DCB0E8944EA3F01492B7192EA943C8C50D35DCFBCA0BC438DC25AAAF5",
+          "CandidateSHA256": "CEDAB84DCB0E8944EA3F01492B7192EA943C8C50D35DCFBCA0BC438DC25AAAF5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500regAE.v",
+          "BaselineSHA256": "F37E71B95B8AAA8F1A4C3BC7A38492D15C5FBEA076D8564C3498F54FACB8996F",
+          "CandidateSHA256": "F37E71B95B8AAA8F1A4C3BC7A38492D15C5FBEA076D8564C3498F54FACB8996F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uii2c.v",
+          "BaselineSHA256": "032DF05881F9BD7C7CF86CC1381ADCB739A18F8A8744ED06B1160AC294A6DC0D",
+          "CandidateSHA256": "032DF05881F9BD7C7CF86CC1381ADCB739A18F8A8744ED06B1160AC294A6DC0D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.m_params_PLL.txt",
+          "BaselineSHA256": "2A9AEC5BC56EAF55D21BDF04D909DBA9F821359EDA82395E7A170508ECF0A819",
+          "CandidateSHA256": "2A9AEC5BC56EAF55D21BDF04D909DBA9F821359EDA82395E7A170508ECF0A819",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.params_PLL.txt",
+          "BaselineSHA256": "E73AFC6DB374FD675872530F5D57C162C75F708898C0C7493B61C499CA2D00EC",
+          "CandidateSHA256": "E73AFC6DB374FD675872530F5D57C162C75F708898C0C7493B61C499CA2D00EC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.ports_PLL.txt",
+          "BaselineSHA256": "BD8D1143B3926737D797E55F079433D4881E2029314EE46C4EA36802EEB246B4",
+          "CandidateSHA256": "BD8D1143B3926737D797E55F079433D4881E2029314EE46C4EA36802EEB246B4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/Design.xml",
+          "BaselineSHA256": "D72D72C78CA050DE67B898426664373E915A67EFFED434D44ABA3FF1FE30624F",
+          "CandidateSHA256": "D72D72C78CA050DE67B898426664373E915A67EFFED434D44ABA3FF1FE30624F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/DesignConfiguration.xml",
+          "BaselineSHA256": "890CCD3B2FAF9F3A2B0D36BD26FE5BFC81CC3A6C8BA9B8110311B97F43D55F65",
+          "CandidateSHA256": "890CCD3B2FAF9F3A2B0D36BD26FE5BFC81CC3A6C8BA9B8110311B97F43D55F65",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/PLL.v",
+          "BaselineSHA256": "1137946F04514E440B6C6CFD6695715DD6AE48D213AF0C7314932B9F5E671037",
+          "CandidateSHA256": "1137946F04514E440B6C6CFD6695715DD6AE48D213AF0C7314932B9F5E671037",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/PLL.xml",
+          "BaselineSHA256": "CDD3123C372C914EE1F71C7EDE955DC572EBA871EBB5752D0FF3220D16B89707",
+          "CandidateSHA256": "CDD3123C372C914EE1F71C7EDE955DC572EBA871EBB5752D0FF3220D16B89707",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/RTL/ph1p_phy_pll_wrapper_25a56e5ce2f9.v",
+          "BaselineSHA256": "2F6F2560129B950C9F5A36136F128A9304FF858BF1BAE0F2129EA0145D941A1E",
+          "CandidateSHA256": "2F6F2560129B950C9F5A36136F128A9304FF858BF1BAE0F2129EA0145D941A1E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/RTL/include/define.v",
+          "BaselineSHA256": "6C747D798A21ADD4498D24776CAAA1318E0A20F0B04BC5E6F759ECE127B53997",
+          "CandidateSHA256": "6C747D798A21ADD4498D24776CAAA1318E0A20F0B04BC5E6F759ECE127B53997",
+          "Unchanged": true
+        }
+      ],
+      "AllBaselineProductionSourceHashProof": [
+        {
+          "Path": "rtl/app/alert_control.v",
+          "BaselineSHA256": "2763D9A5F2D2728CF4A2AF3F86DC3CDA4A4A3D4502A52A4F7E0A9246C6F6A6B3",
+          "CandidateSHA256": "2763D9A5F2D2728CF4A2AF3F86DC3CDA4A4A3D4502A52A4F7E0A9246C6F6A6B3",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/awb_gain_pipe.v",
+          "BaselineSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+          "CandidateSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/contrast_enhance_96.v",
+          "BaselineSHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39",
+          "CandidateSHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/frame_metadata_cdc.v",
+          "BaselineSHA256": "6B4BA79513D8935F1DE2158F931C936205C37E80FB420681085D874563E59A91",
+          "CandidateSHA256": "6B4BA79513D8935F1DE2158F931C936205C37E80FB420681085D874563E59A91",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/gray_96.v",
+          "BaselineSHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1",
+          "CandidateSHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/key_bank_router.v",
+          "BaselineSHA256": "F32D4DF35E0C4FC8827BB410914650E48C9CEE613BFD29E9826BC0F841309610",
+          "CandidateSHA256": "F32D4DF35E0C4FC8827BB410914650E48C9CEE613BFD29E9826BC0F841309610",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/key_control.v",
+          "BaselineSHA256": "3D83FBFF592620DDBCB47B87B8B4A0096FC34DC19B6B2419E77C2F74E731AA05",
+          "CandidateSHA256": "3D83FBFF592620DDBCB47B87B8B4A0096FC34DC19B6B2419E77C2F74E731AA05",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/mode_control.v",
+          "BaselineSHA256": "57C7970B97784530C881E3069457E180820EEFF05450AFBF2D5B42911863566A",
+          "CandidateSHA256": "57C7970B97784530C881E3069457E180820EEFF05450AFBF2D5B42911863566A",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/motion_intrusion.v",
+          "BaselineSHA256": "F32E00F908280697464391665CF1876584A5B55F77C55E5F9BA40B483DC71BBC",
+          "CandidateSHA256": "F32E00F908280697464391665CF1876584A5B55F77C55E5F9BA40B483DC71BBC",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/red_highlight_96.v",
+          "BaselineSHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB",
+          "CandidateSHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/red_mask_96.v",
+          "BaselineSHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5",
+          "CandidateSHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/style_map_96.v",
+          "BaselineSHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99",
+          "CandidateSHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/switch_control.v",
+          "BaselineSHA256": "F52708CD97FFF09D2A0D43DE18A7A8A723DC35E97AA712DCD502B3E69109EB7F",
+          "CandidateSHA256": "F52708CD97FFF09D2A0D43DE18A7A8A723DC35E97AA712DCD502B3E69109EB7F",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/target_stats_96.v",
+          "BaselineSHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21",
+          "CandidateSHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/video_mode_mux_96.v",
+          "BaselineSHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA",
+          "CandidateSHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/vision_app_top.v",
+          "BaselineSHA256": "55A337A3C9420ADE6E5C70247835D47D6BE07AA5FAFC23C2D8CF7FD89297E079",
+          "CandidateSHA256": "55A337A3C9420ADE6E5C70247835D47D6BE07AA5FAFC23C2D8CF7FD89297E079",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_chroma_denoise_hdmi.v",
+          "BaselineSHA256": "1FC462ADB92417ACE9D3C44DF40CA982D8596B350851C2C9AFA7E07A26E1B64D",
+          "CandidateSHA256": "1FC462ADB92417ACE9D3C44DF40CA982D8596B350851C2C9AFA7E07A26E1B64D",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_detail_enhance_hdmi.v",
+          "BaselineSHA256": "96365DC3F623AFCDD69455604512D98BEB4EDECBD79EF88F180E10BEF54DEFAC",
+          "CandidateSHA256": "96365DC3F623AFCDD69455604512D98BEB4EDECBD79EF88F180E10BEF54DEFAC",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_osd_overlay.v",
+          "BaselineSHA256": "5044FAA17E1AFB76FC9107C30141229AAAAC65A31B98B55AE49DE89FAD009C88",
+          "CandidateSHA256": "5044FAA17E1AFB76FC9107C30141229AAAAC65A31B98B55AE49DE89FAD009C88",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_params.vh",
+          "BaselineSHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C",
+          "CandidateSHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_raw_blacklevel_tone.v",
+          "BaselineSHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0",
+          "CandidateSHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53",
+          "Unchanged": false
+        },
+        {
+          "Path": "rtl/app/xt_rgb_diagnostic_hdmi.v",
+          "BaselineSHA256": "7455FF2CDFCCB85BCE85AB334CCC76FA0F2934AC7F860AE09C3AB6D1B36BFF2E",
+          "CandidateSHA256": "7455FF2CDFCCB85BCE85AB334CCC76FA0F2934AC7F860AE09C3AB6D1B36BFF2E",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_status_formatter.v",
+          "BaselineSHA256": "4241CD7D354DA0D4F3CD49C338D63DCD7E3337B816A74EEF0635D8D4964F3DB1",
+          "CandidateSHA256": "4241CD7D354DA0D4F3CD49C338D63DCD7E3337B816A74EEF0635D8D4964F3DB1",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_video_pipeline_96.v",
+          "BaselineSHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF",
+          "CandidateSHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/reference/edge_detect_96.v",
+          "BaselineSHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B",
+          "CandidateSHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/td_project/camera_to_dsi_display.al",
+          "BaselineSHA256": "10D84528EAC49C24EA6DE927DDA9F0B6DE76197A4DBE4A5D963688C6A4E52010",
+          "CandidateSHA256": "64B0DE65C13D505AF78D9520493573A3B9DA096149A601D62004FCA7F9D61854",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/td_project/camera_to_dsi_display.sdc",
+          "BaselineSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+          "CandidateSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/constraints_source/pin.adc",
+          "BaselineSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+          "CandidateSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/constraints_source/timing.sdc",
+          "BaselineSHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "CandidateSHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/anlogic_logo_rom.v",
+          "BaselineSHA256": "37C76680345F17A85632B7835E46A3A197CF75FDD91CA6A970B75F5346E7A9F8",
+          "CandidateSHA256": "37C76680345F17A85632B7835E46A3A197CF75FDD91CA6A970B75F5346E7A9F8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/audio_arc_calculate.v",
+          "BaselineSHA256": "552D8D86AFD237666B30AE08F31247808E89EB024EFDE5EFC670B82EB617A7DC",
+          "CandidateSHA256": "552D8D86AFD237666B30AE08F31247808E89EB024EFDE5EFC670B82EB617A7DC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/auto_white_balance.v",
+          "BaselineSHA256": "248B841FDC7640D07768B0E6E086704A862DA24047DE40C80BEB8CC201180E0F",
+          "CandidateSHA256": "248B841FDC7640D07768B0E6E086704A862DA24047DE40C80BEB8CC201180E0F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/awb.v",
+          "BaselineSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+          "CandidateSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/csi_unpacket.v",
+          "BaselineSHA256": "CC66FEC1EE55FFF7E8A31964E6C27670006CAF294D153FEA8823C83FA9890233",
+          "CandidateSHA256": "CC66FEC1EE55FFF7E8A31964E6C27670006CAF294D153FEA8823C83FA9890233",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/data_96bit_to_128bit.v",
+          "BaselineSHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924",
+          "CandidateSHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/design_top_wrapper.v",
+          "BaselineSHA256": "DE7AAFDFE7FBB63DDFE2FDD2B47D7F60B96EF47E39A94E1D6D943EF6DB076D5D",
+          "CandidateSHA256": "40C46385B5499762D6B0E2F38233E9C72154C2B870E3CEC8E1352937413B3962",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/hdmi_1_4b_transmitter_core_wrapper.enc.v",
+          "BaselineSHA256": "867E0B0BDD874BC383D00918C9E1BE3FE01EDF41F343B6A0D73E262776596A63",
+          "CandidateSHA256": "867E0B0BDD874BC383D00918C9E1BE3FE01EDF41F343B6A0D73E262776596A63",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/hdmi_mixer.v",
+          "BaselineSHA256": "E91A1863C3212C3EBA7E099FD07CBB3BD1B9B2B9420F60BCAA31068702F15B10",
+          "CandidateSHA256": "E91A1863C3212C3EBA7E099FD07CBB3BD1B9B2B9420F60BCAA31068702F15B10",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/hdmi_phy_warpper.v",
+          "BaselineSHA256": "416B082B0987001BDBC0A7E20A557CB8FB1DCA34E25DC881E6D28A8CB3CF4300",
+          "CandidateSHA256": "416B082B0987001BDBC0A7E20A557CB8FB1DCA34E25DC881E6D28A8CB3CF4300",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/hdmi_tx.v",
+          "BaselineSHA256": "CABDAD144F343C3EC18D37FE5B4D6CE0B0C5875919CFB55681CC2D9CB8D41F6D",
+          "CandidateSHA256": "CABDAD144F343C3EC18D37FE5B4D6CE0B0C5875919CFB55681CC2D9CB8D41F6D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/I2S_receiver.v",
+          "BaselineSHA256": "08904598B42C2E1A4836CD9FB3293BC6C791EA2F79E35C7663A33127DC97F47B",
+          "CandidateSHA256": "08904598B42C2E1A4836CD9FB3293BC6C791EA2F79E35C7663A33127DC97F47B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/image_correction.v",
+          "BaselineSHA256": "6BF43322799BD1B4A727F0571EAE2224FCB4C1F8C72575CF005F0B3E56BD2DF8",
+          "CandidateSHA256": "6BF43322799BD1B4A727F0571EAE2224FCB4C1F8C72575CF005F0B3E56BD2DF8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/key_remove_shakes.v",
+          "BaselineSHA256": "8832F59E7BA94BFB8CF31E4F5A772EF7177D5257A5A2532D53CBFA1D9B7F5CD9",
+          "CandidateSHA256": "8832F59E7BA94BFB8CF31E4F5A772EF7177D5257A5A2532D53CBFA1D9B7F5CD9",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/lane_lvds_10_1.v",
+          "BaselineSHA256": "DE9529321354F04837E051D0EC1681CF44783D4BE3284703A788E081147500BC",
+          "CandidateSHA256": "DE9529321354F04837E051D0EC1681CF44783D4BE3284703A788E081147500BC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mc_to_user_interface.v",
+          "BaselineSHA256": "7D00F0058467A0F99E0E2D36FA360D59579B4B73BE7FB33B16274FC6B422F438",
+          "CandidateSHA256": "7D00F0058467A0F99E0E2D36FA360D59579B4B73BE7FB33B16274FC6B422F438",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_rx_error_detect.v",
+          "BaselineSHA256": "7AB5204D168148EC095B7DDC9E8156679D06A428D168CDC88BE47E82AFA5628E",
+          "CandidateSHA256": "7AB5204D168148EC095B7DDC9E8156679D06A428D168CDC88BE47E82AFA5628E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/osd_char_lib.v",
+          "BaselineSHA256": "80269DEE8AF301D175A0B8BA0B0305149852916A3ED81082349BEBC27FEAC311",
+          "CandidateSHA256": "80269DEE8AF301D175A0B8BA0B0305149852916A3ED81082349BEBC27FEAC311",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/pll_hdmi.v",
+          "BaselineSHA256": "48FFD2505FBCD51ADE9F136906F1014726C75A667D3A57899145E976CD625C81",
+          "CandidateSHA256": "48FFD2505FBCD51ADE9F136906F1014726C75A667D3A57899145E976CD625C81",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ps_wrapper.v",
+          "BaselineSHA256": "46D6F2C8E42724E28FFCD8516BC4F2A2D12E36F920E1F20CD42FE722BE461AFE",
+          "CandidateSHA256": "46D6F2C8E42724E28FFCD8516BC4F2A2D12E36F920E1F20CD42FE722BE461AFE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/raw10_unpacket.v",
+          "BaselineSHA256": "840C54C3EA5C025BEA90A751656DB98079E773FF7535B27F4AC11E8837D46798",
+          "CandidateSHA256": "840C54C3EA5C025BEA90A751656DB98079E773FF7535B27F4AC11E8837D46798",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/raw8_to_rgb888.v",
+          "BaselineSHA256": "FCC29DDD6942015D5E5FD43D148A9487CF3689C7C70C896A654A4E934FCADE2C",
+          "CandidateSHA256": "FCC29DDD6942015D5E5FD43D148A9487CF3689C7C70C896A654A4E934FCADE2C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/signal_delay.v",
+          "BaselineSHA256": "D733D724D718CC74B0B3A3C5D122B8D17E58CB3C7BB937D7AEF889B9DC143BBD",
+          "CandidateSHA256": "D733D724D718CC74B0B3A3C5D122B8D17E58CB3C7BB937D7AEF889B9DC143BBD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/video_cuttting.v",
+          "BaselineSHA256": "C1131787DA9C80029759EE2821C9C042A850CB459B812676D1CC6A144FF14480",
+          "CandidateSHA256": "C1131787DA9C80029759EE2821C9C042A850CB459B812676D1CC6A144FF14480",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/video_in.v",
+          "BaselineSHA256": "DAFCEAC2775D6A8C129B4C0A0EF71C4C9353F556EFC5DE8859BBA4C62E5E49BE",
+          "CandidateSHA256": "DAFCEAC2775D6A8C129B4C0A0EF71C4C9353F556EFC5DE8859BBA4C62E5E49BE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/video_out.v",
+          "BaselineSHA256": "1BD84F808D9A9D67909D6AA2B4AB99680061C704D485F84A41401F5E19C30617",
+          "CandidateSHA256": "1BD84F808D9A9D67909D6AA2B4AB99680061C704D485F84A41401F5E19C30617",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/dsi_tx_packet/config_data.mif",
+          "BaselineSHA256": "0F5842F2CA3E46634E0215CC55CF2C9B5AFAB16517E96D9E5DDE6BF3845813AD",
+          "CandidateSHA256": "0F5842F2CA3E46634E0215CC55CF2C9B5AFAB16517E96D9E5DDE6BF3845813AD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/dsi_tx_packet/config_data.mif.dat",
+          "BaselineSHA256": "4E05846962E371E436714AC3268109D6322E333620AD4E95E3391C6DA9F432E2",
+          "CandidateSHA256": "4E05846962E371E436714AC3268109D6322E333620AD4E95E3391C6DA9F432E2",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/csi_unpacket_2lane.v",
+          "BaselineSHA256": "B7E093E1E377F5A61A22216E9A4EC404068A3346923758297867B465679DACDD",
+          "CandidateSHA256": "B7E093E1E377F5A61A22216E9A4EC404068A3346923758297867B465679DACDD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/isp_top.v",
+          "BaselineSHA256": "3B679B007CFA27FCABA5BF2E9E9E7A72F1C3C5622C7C164A17D37B654136273E",
+          "CandidateSHA256": "4836AF4C599265BE7A29A9B7834DFD45B53AC82E4D9AAE959AE5978AAB402214",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/raw10_unpacket_2lane.v",
+          "BaselineSHA256": "83F89D7F8E2B19322A7F6A8DDC0CAE64FCBD83FED6B742C10F5D2339F59D30FD",
+          "CandidateSHA256": "83F89D7F8E2B19322A7F6A8DDC0CAE64FCBD83FED6B742C10F5D2339F59D30FD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/uial2axis.v",
+          "BaselineSHA256": "8CD4D98799DA50285BC381C16405AEB55EB4D28363E20B33836542A32539610E",
+          "CandidateSHA256": "8CD4D98799DA50285BC381C16405AEB55EB4D28363E20B33836542A32539610E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/awb.v",
+          "BaselineSHA256": "BD7F8178ECDC372DCAAC28195F97CC52E23A8DB9824854A10376002B244E428C",
+          "CandidateSHA256": "BD7F8178ECDC372DCAAC28195F97CC52E23A8DB9824854A10376002B244E428C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/signal_delay.v",
+          "BaselineSHA256": "C195CEFB01385F8436C019940120B8BC4BD4B4CA18D8FF1402600249B3BD23AF",
+          "CandidateSHA256": "C195CEFB01385F8436C019940120B8BC4BD4B4CA18D8FF1402600249B3BD23AF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/divider/divider_gate.v",
+          "BaselineSHA256": "FC1AC2635A0CF09C98BBC48CEA52E0640904A3505EB46B59F0B944935C491C53",
+          "CandidateSHA256": "FC1AC2635A0CF09C98BBC48CEA52E0640904A3505EB46B59F0B944935C491C53",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/divider/divider.ipc",
+          "BaselineSHA256": "DC1EB3E758ACC300E46284DED33F35E73B70C2FBE8884C82E8C38358FE92F15F",
+          "CandidateSHA256": "DC1EB3E758ACC300E46284DED33F35E73B70C2FBE8884C82E8C38358FE92F15F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/ram/blk_mem_gen_awb_delay_signal.ipc",
+          "BaselineSHA256": "C35A61AE1D2F1D5CAF95CD9165F441771DFEDF44A87A5BAABAE4C97FE460BCF7",
+          "CandidateSHA256": "C35A61AE1D2F1D5CAF95CD9165F441771DFEDF44A87A5BAABAE4C97FE460BCF7",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/ram/blk_mem_gen_awb_delay_signal.v",
+          "BaselineSHA256": "9110444F36261B8A4661056BAF88262A648503182467FC5CB1FC0C212CEEF44D",
+          "CandidateSHA256": "9110444F36261B8A4661056BAF88262A648503182467FC5CB1FC0C212CEEF44D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/ram/blk_mem_gen_awb_delay_signal.vhd",
+          "BaselineSHA256": "3C63595F98A7A38371F5935678A16DC80275BDEAFD273FABC17357F422AA398F",
+          "CandidateSHA256": "3C63595F98A7A38371F5935678A16DC80275BDEAFD273FABC17357F422AA398F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/BLC/BLC.v",
+          "BaselineSHA256": "011D09B3E1DE47B9E444945C257426836F4947E8DD9B3CD2E9C1539B44129221",
+          "CandidateSHA256": "011D09B3E1DE47B9E444945C257426836F4947E8DD9B3CD2E9C1539B44129221",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/data128_96/data128_96.v",
+          "BaselineSHA256": "B6ACCEB73CC76058D4AFE6EC593360BAE6701646FDDA780A9264ADA3BEFD5318",
+          "CandidateSHA256": "B6ACCEB73CC76058D4AFE6EC593360BAE6701646FDDA780A9264ADA3BEFD5318",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/data96_128/data96_128.v",
+          "BaselineSHA256": "C79A102378C70CE5FAACBC46A62B5AE6EAAC151B93891379EDA2880A7D68FE30",
+          "CandidateSHA256": "C79A102378C70CE5FAACBC46A62B5AE6EAAC151B93891379EDA2880A7D68FE30",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/bilinear_interpolation.v",
+          "BaselineSHA256": "53A4FC3DEA805D59CEE9BDAB1A090C26C03EB555AB612A1A4698D810C1991BAF",
+          "CandidateSHA256": "53A4FC3DEA805D59CEE9BDAB1A090C26C03EB555AB612A1A4698D810C1991BAF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/demosaic.v",
+          "BaselineSHA256": "95FF3EAA0E99FD1DBE63C153164E36FAA1A97B19D071E4A0B0BB3936287F22D4",
+          "CandidateSHA256": "95FF3EAA0E99FD1DBE63C153164E36FAA1A97B19D071E4A0B0BB3936287F22D4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/line_buffer_demosaic.v",
+          "BaselineSHA256": "1DAB4BE1CDB07F4AF65E7ADB9FE76742393F1502401D62DF3B37715CC7816772",
+          "CandidateSHA256": "1DAB4BE1CDB07F4AF65E7ADB9FE76742393F1502401D62DF3B37715CC7816772",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/mipi_to_raw_converter.v",
+          "BaselineSHA256": "B77E678034AF9968D0969655F403CAC3B992412B109DBA889E8CCB3F6F224975",
+          "CandidateSHA256": "B77E678034AF9968D0969655F403CAC3B992412B109DBA889E8CCB3F6F224975",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/raw_matrix_3x3_buffer.v",
+          "BaselineSHA256": "28F19502F5A70B48E9BDEEADDCB84500052B7BD0C6E15B4DA1EA9899265577C3",
+          "CandidateSHA256": "28F19502F5A70B48E9BDEEADDCB84500052B7BD0C6E15B4DA1EA9899265577C3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/zhenghe.v",
+          "BaselineSHA256": "ABCC6447EA9C47185B0E93B5ACAEF001F19E5FF99D0F80CC6E4CB4BB852A4BDD",
+          "CandidateSHA256": "ABCC6447EA9C47185B0E93B5ACAEF001F19E5FF99D0F80CC6E4CB4BB852A4BDD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/.m_params_blk_mem_gen_demosaic.txt",
+          "BaselineSHA256": "5E26EA4E1476686542CD496C81A4557AA1B674149BA313B3FD625AF5C9FD1A2C",
+          "CandidateSHA256": "5E26EA4E1476686542CD496C81A4557AA1B674149BA313B3FD625AF5C9FD1A2C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/.params_blk_mem_gen_demosaic.txt",
+          "BaselineSHA256": "FD29C924B47D1E48BDC3A2EAB4F7ABB679FB23AAB23B3C40E29372F0F2C8F1B1",
+          "CandidateSHA256": "FD29C924B47D1E48BDC3A2EAB4F7ABB679FB23AAB23B3C40E29372F0F2C8F1B1",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/.ports_blk_mem_gen_demosaic.txt",
+          "BaselineSHA256": "F9882B0975A77F758BAA98B74649159C7F4C6590A259591941C039BF1EF8EAB9",
+          "CandidateSHA256": "F9882B0975A77F758BAA98B74649159C7F4C6590A259591941C039BF1EF8EAB9",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/blk_mem_gen_demosaic.v",
+          "BaselineSHA256": "F52E1A6EF3DA30B6B5342ED21FFFC1651B9D0574FD3331215DBC0FB21476B83F",
+          "CandidateSHA256": "F52E1A6EF3DA30B6B5342ED21FFFC1651B9D0574FD3331215DBC0FB21476B83F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/blk_mem_gen_demosaic.xml",
+          "BaselineSHA256": "CA20F6D2A4EEE50DF848F510684AD5E96244B6725BBA4E755A4FE01E92122EFA",
+          "CandidateSHA256": "CA20F6D2A4EEE50DF848F510684AD5E96244B6725BBA4E755A4FE01E92122EFA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/Design.xml",
+          "BaselineSHA256": "15D9B59FEAC472CFDC73A0AB4BC78C76C8AF7CC9BBD3F1B09B3C10623770A559",
+          "CandidateSHA256": "15D9B59FEAC472CFDC73A0AB4BC78C76C8AF7CC9BBD3F1B09B3C10623770A559",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/DesignConfiguration.xml",
+          "BaselineSHA256": "B4B0392BA552C1631343AC2C7732075D9AA95460715723994AECABF399DA8868",
+          "CandidateSHA256": "B4B0392BA552C1631343AC2C7732075D9AA95460715723994AECABF399DA8868",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v",
+          "BaselineSHA256": "4C007B82769A2AF9474683EC27711133C735AC776FD1F3D037D4EB00CC20A832",
+          "CandidateSHA256": "4C007B82769A2AF9474683EC27711133C735AC776FD1F3D037D4EB00CC20A832",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/include/define.v",
+          "BaselineSHA256": "CE22C429ACD5D725B986015DB98A3A86609204620DC1BA9158123F1E335B6AC5",
+          "CandidateSHA256": "CE22C429ACD5D725B986015DB98A3A86609204620DC1BA9158123F1E335B6AC5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/.m_params_blk_mem_gen_zhenghe.txt",
+          "BaselineSHA256": "97A9F87B1F5AC927934D32BEBC00206A13B23830FACC6B2A2298CCF7924903FC",
+          "CandidateSHA256": "97A9F87B1F5AC927934D32BEBC00206A13B23830FACC6B2A2298CCF7924903FC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/.params_blk_mem_gen_zhenghe.txt",
+          "BaselineSHA256": "902190F496EEDD54C33824555EF6AF4E5553329C256CC046074F7B8F4468693B",
+          "CandidateSHA256": "902190F496EEDD54C33824555EF6AF4E5553329C256CC046074F7B8F4468693B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/.ports_blk_mem_gen_zhenghe.txt",
+          "BaselineSHA256": "F9882B0975A77F758BAA98B74649159C7F4C6590A259591941C039BF1EF8EAB9",
+          "CandidateSHA256": "F9882B0975A77F758BAA98B74649159C7F4C6590A259591941C039BF1EF8EAB9",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/blk_mem_gen_zhenghe.v",
+          "BaselineSHA256": "C6B2064638CF7217B792E8F880840F46151A1C83158DD6E96D8D4C63631432BD",
+          "CandidateSHA256": "C6B2064638CF7217B792E8F880840F46151A1C83158DD6E96D8D4C63631432BD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/blk_mem_gen_zhenghe.xml",
+          "BaselineSHA256": "DA1A6245B690F6E1943D391CA34DE46F6801FF381B88C0CC45387CB2338B3D96",
+          "CandidateSHA256": "DA1A6245B690F6E1943D391CA34DE46F6801FF381B88C0CC45387CB2338B3D96",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/Design.xml",
+          "BaselineSHA256": "DEE91DFD99DEE99429C37B0E7D57888C3AFF5473464176C1D848573F08143BA4",
+          "CandidateSHA256": "DEE91DFD99DEE99429C37B0E7D57888C3AFF5473464176C1D848573F08143BA4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/DesignConfiguration.xml",
+          "BaselineSHA256": "ABF427DEB516260163DBFE3677440C5BA3B75ADE76DE7BE5E13B9F02F65B2D33",
+          "CandidateSHA256": "ABF427DEB516260163DBFE3677440C5BA3B75ADE76DE7BE5E13B9F02F65B2D33",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/RTL/ram_d32970204f32.v",
+          "BaselineSHA256": "FACBB17D5CF7AA37E7CB63764780C2C7ACC655FF421A766701C656ADBB9F8C26",
+          "CandidateSHA256": "FACBB17D5CF7AA37E7CB63764780C2C7ACC655FF421A766701C656ADBB9F8C26",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/RTL/include/define.v",
+          "BaselineSHA256": "104EB8D9B626B944B1E2D3B8070F51C636AF132BC00B32EBED0236BBB2C144C0",
+          "CandidateSHA256": "104EB8D9B626B944B1E2D3B8070F51C636AF132BC00B32EBED0236BBB2C144C0",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/byte_aligner_wrapper.enc.sv",
+          "BaselineSHA256": "D98AE007D77AE262C0C34B53586A5AA8A840EDC7DCDBFCC9091EB89CC68A6776",
+          "CandidateSHA256": "D98AE007D77AE262C0C34B53586A5AA8A840EDC7DCDBFCC9091EB89CC68A6776",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/byte_aligner.enc.v",
+          "BaselineSHA256": "25A3581A512AD89BB43FED2758E32CE089CCCA29DEC445EF9B71DA36423F217C",
+          "CandidateSHA256": "25A3581A512AD89BB43FED2758E32CE089CCCA29DEC445EF9B71DA36423F217C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/channel_aligner_wrapper.enc.sv",
+          "BaselineSHA256": "C26AEF5AEB40A767633EFA21BE4E5E59C25B91E79D0EA1F7C05D70A958771846",
+          "CandidateSHA256": "C26AEF5AEB40A767633EFA21BE4E5E59C25B91E79D0EA1F7C05D70A958771846",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/channel_aligner.enc.v",
+          "BaselineSHA256": "3824E224A0B0B4E2B37CA4AC5533002221BCAEC2694EE86DE5C0F1A104DFFEBB",
+          "CandidateSHA256": "3824E224A0B0B4E2B37CA4AC5533002221BCAEC2694EE86DE5C0F1A104DFFEBB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/hs_detect.enc.v",
+          "BaselineSHA256": "BBF7A362273291A874793ABBBD027A8D668C6281A4DD81240EAE45572D5E5C92",
+          "CandidateSHA256": "BBF7A362273291A874793ABBBD027A8D668C6281A4DD81240EAE45572D5E5C92",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/mipi_dphy_rx_ph1p_mipiio_wrapper.sv",
+          "BaselineSHA256": "86B796060B0A133D1D10FC659B85C73EBFC98EBFA51904860A89AD5BDB68FE5A",
+          "CandidateSHA256": "86B796060B0A133D1D10FC659B85C73EBFC98EBFA51904860A89AD5BDB68FE5A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/ph1p_mipiio_rx_wrapper.v",
+          "BaselineSHA256": "F957019576D22A8322889AF73F8BFEE07F46006959F9EFCCA0595BC8FA3234AE",
+          "CandidateSHA256": "F957019576D22A8322889AF73F8BFEE07F46006959F9EFCCA0595BC8FA3234AE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ph1p35_324_ddr_wrapper.v",
+          "BaselineSHA256": "CDA144DA5E22B0593EC5EE4783B1C3CA2621FD53B62FCBEEF5A65651B1203925",
+          "CandidateSHA256": "CDA144DA5E22B0593EC5EE4783B1C3CA2621FD53B62FCBEEF5A65651B1203925",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/.m_params_ddr2.txt",
+          "BaselineSHA256": "2E7E92F7421EA8CDE90C09D90FC68472E2043801F5AB8115518B347E4617546A",
+          "CandidateSHA256": "2E7E92F7421EA8CDE90C09D90FC68472E2043801F5AB8115518B347E4617546A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/.params_ddr2.txt",
+          "BaselineSHA256": "05C307685A34E4E3FAFF48B3F67BCA22B992AD3A2CA39D67112347CA307D3CFB",
+          "CandidateSHA256": "05C307685A34E4E3FAFF48B3F67BCA22B992AD3A2CA39D67112347CA307D3CFB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/.ports_ddr2.txt",
+          "BaselineSHA256": "8C870855F11B7288369350FB8CAE50196DDAD60B7DF9108780ACA164825EE88F",
+          "CandidateSHA256": "8C870855F11B7288369350FB8CAE50196DDAD60B7DF9108780ACA164825EE88F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/ddr2.v",
+          "BaselineSHA256": "99910FCD06D61B728C4333F8EB15DD07B61DB32AF197AD3871995283461FE29E",
+          "CandidateSHA256": "99910FCD06D61B728C4333F8EB15DD07B61DB32AF197AD3871995283461FE29E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/ddr2.xml",
+          "BaselineSHA256": "1C0928264DCBC2217F7C1015042FC61E02BD444B727EAC8B2E8F9BC4B89FC720",
+          "CandidateSHA256": "1C0928264DCBC2217F7C1015042FC61E02BD444B727EAC8B2E8F9BC4B89FC720",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/Design.xml",
+          "BaselineSHA256": "05F2DF14236DAE523772394418C4BFC68949FD9BC0C5A25FE9A5C82B815B3538",
+          "CandidateSHA256": "05F2DF14236DAE523772394418C4BFC68949FD9BC0C5A25FE9A5C82B815B3538",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/DesignConfiguration.xml",
+          "BaselineSHA256": "A3B21234CB726166D33141F559B20BFDADEA14B5F752E547B07E6EE8A8230FE5",
+          "CandidateSHA256": "A3B21234CB726166D33141F559B20BFDADEA14B5F752E547B07E6EE8A8230FE5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/ph1p_ddrmc_wrapper_63f4ac254419.v",
+          "BaselineSHA256": "A206D148022C1A5BB46C37932714DC9D57FEA32F39FDB344E060E9FC9C6FF1CE",
+          "CandidateSHA256": "A206D148022C1A5BB46C37932714DC9D57FEA32F39FDB344E060E9FC9C6FF1CE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/sim/fileset/fileset_mis.f",
+          "BaselineSHA256": "ED60CFA5D7EC730EE1114414CD7C74DF3A6B5710E9FE38689710CEEC59761E7F",
+          "CandidateSHA256": "ED60CFA5D7EC730EE1114414CD7C74DF3A6B5710E9FE38689710CEEC59761E7F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/adc/ddr2.adc",
+          "BaselineSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+          "CandidateSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_clk_top.v",
+          "BaselineSHA256": "372CAF69CB0A79E1385BE521E5E0DDADD3FF423DBC294D0FE9E89171C73C4B81",
+          "CandidateSHA256": "372CAF69CB0A79E1385BE521E5E0DDADD3FF423DBC294D0FE9E89171C73C4B81",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll0.v",
+          "BaselineSHA256": "A813B819285CA8BF9DA9661F6F4BB45A677AFB96B66B15415EE842581102512B",
+          "CandidateSHA256": "A813B819285CA8BF9DA9661F6F4BB45A677AFB96B66B15415EE842581102512B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v",
+          "BaselineSHA256": "34F8D8349CF37C4BD0367458E9773B53833DBF0C66D47FC9FE41A0335481D5DF",
+          "CandidateSHA256": "34F8D8349CF37C4BD0367458E9773B53833DBF0C66D47FC9FE41A0335481D5DF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/include/ph1p_mis_define.vh",
+          "BaselineSHA256": "A0E0BC78EAB01CD1815A04F246420B68B4A5A616C43C2F36988C4DF94FC1B471",
+          "CandidateSHA256": "A0E0BC78EAB01CD1815A04F246420B68B4A5A616C43C2F36988C4DF94FC1B471",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/init/ph1p_ddrphy_dram_init_ddr2.v",
+          "BaselineSHA256": "43F7B13E3C36CD3FA045E60546C272B0CE34CB8B28949B3FC8F946BA6EDC38F1",
+          "CandidateSHA256": "43F7B13E3C36CD3FA045E60546C272B0CE34CB8B28949B3FC8F946BA6EDC38F1",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/mc/alc_mc_top_all.enc.sv",
+          "BaselineSHA256": "C27828AFC436F9545981392AC84E5B710801522CDB55F7DEE26174E9A92F0D0A",
+          "CandidateSHA256": "C27828AFC436F9545981392AC84E5B710801522CDB55F7DEE26174E9A92F0D0A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/mc/alc_phy2mc_fifo_ctrl.v",
+          "BaselineSHA256": "413651B98967CD55A85FDAA1BEC8BD732534ADD2E5E649DA56C409E4C2BB3840",
+          "CandidateSHA256": "413651B98967CD55A85FDAA1BEC8BD732534ADD2E5E649DA56C409E4C2BB3840",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v",
+          "BaselineSHA256": "C78340C7D69AA202136DA2FB85F02E1B3DFD61A770ED49FFCC634CA8597E8DC8",
+          "CandidateSHA256": "C78340C7D69AA202136DA2FB85F02E1B3DFD61A770ED49FFCC634CA8597E8DC8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddrphy_sync_rst_gen.v",
+          "BaselineSHA256": "2679B2593FBF1200FD431A31B1F6925968307C084F61C65DF16B4008DE9145F2",
+          "CandidateSHA256": "2679B2593FBF1200FD431A31B1F6925968307C084F61C65DF16B4008DE9145F2",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ddrphy_cfg_rom.txt",
+          "BaselineSHA256": "91AB9C4A1AF350441D53BB2043069C0DBD024431A2DD3D29F45282F0ECBBCAB3",
+          "CandidateSHA256": "91AB9C4A1AF350441D53BB2043069C0DBD024431A2DD3D29F45282F0ECBBCAB3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_apb_bridge.v",
+          "BaselineSHA256": "8AEAD394B9FC579F7A5FE3F9D20DA9E9427A370E225AC498478C3C3332E29DE2",
+          "CandidateSHA256": "8AEAD394B9FC579F7A5FE3F9D20DA9E9427A370E225AC498478C3C3332E29DE2",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_bankref_cfg.v",
+          "BaselineSHA256": "580AE7E513ED97B2064CFD0ED66369AD531616DD0CF2EB33E3F02DD4DC9E335E",
+          "CandidateSHA256": "580AE7E513ED97B2064CFD0ED66369AD531616DD0CF2EB33E3F02DD4DC9E335E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v",
+          "BaselineSHA256": "6A7120C8AD617883CDDEB5064ACB460D7824A06CFCEC134D137FE2CDE01E1937",
+          "CandidateSHA256": "6A7120C8AD617883CDDEB5064ACB460D7824A06CFCEC134D137FE2CDE01E1937",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_cmd_decode.v",
+          "BaselineSHA256": "BFBCE70A971EAEFCC83D2FCFE342531929609CA2E93F902A4C2C0113EBA0E345",
+          "CandidateSHA256": "BFBCE70A971EAEFCC83D2FCFE342531929609CA2E93F902A4C2C0113EBA0E345",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_cmd_execution.v",
+          "BaselineSHA256": "D7C04A9FB91DFB4758609C8AEFFEB85D2B7F60AA1C966DDEDA163D38D57B22CA",
+          "CandidateSHA256": "D7C04A9FB91DFB4758609C8AEFFEB85D2B7F60AA1C966DDEDA163D38D57B22CA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_cmd_wrapper.v",
+          "BaselineSHA256": "25318BA18BABA68C7DBBF8F1F57CA579D9F3D2D16E5C3EA0979D97317FB84BFA",
+          "CandidateSHA256": "25318BA18BABA68C7DBBF8F1F57CA579D9F3D2D16E5C3EA0979D97317FB84BFA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_dcu_wrapper.v",
+          "BaselineSHA256": "5A09F007371F049B5B8FCE463456B4E60D8F823E2CB3890750890B52EBF114D6",
+          "CandidateSHA256": "5A09F007371F049B5B8FCE463456B4E60D8F823E2CB3890750890B52EBF114D6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_dcu.v",
+          "BaselineSHA256": "DB0391C50328C302BE748F65FBE074DD2C68041806B72EFCBAE2E3FE8A5FC222",
+          "CandidateSHA256": "DB0391C50328C302BE748F65FBE074DD2C68041806B72EFCBAE2E3FE8A5FC222",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v",
+          "BaselineSHA256": "A553B8C0BB15C1A320D3FE8CB8DC42740A9A2FDE82C3FAE044B3007AAC2A1394",
+          "CandidateSHA256": "A553B8C0BB15C1A320D3FE8CB8DC42740A9A2FDE82C3FAE044B3007AAC2A1394",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init.v",
+          "BaselineSHA256": "725E14C8013684352DC62F73B2FE386A4B47EFBB2A366F9B92FFD152B6FFABE6",
+          "CandidateSHA256": "725E14C8013684352DC62F73B2FE386A4B47EFBB2A366F9B92FFD152B6FFABE6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v",
+          "BaselineSHA256": "ADAEFE20C15215AEB3FBF44640954C7EF028DEDE189695CF5DBA8FA1C87AF121",
+          "CandidateSHA256": "ADAEFE20C15215AEB3FBF44640954C7EF028DEDE189695CF5DBA8FA1C87AF121",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_mdl_cal_wrapper.v",
+          "BaselineSHA256": "8335A6817CFE0BEEE50E14FF8E86F076556D690B0F33BC3A8A776738EDAE413B",
+          "CandidateSHA256": "8335A6817CFE0BEEE50E14FF8E86F076556D690B0F33BC3A8A776738EDAE413B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_mdl_cal.v",
+          "BaselineSHA256": "9A9F1F84E3DDCA138CC10EF8BAE8197D189EC2A6277ADF26F6A6FE19131C4F13",
+          "CandidateSHA256": "9A9F1F84E3DDCA138CC10EF8BAE8197D189EC2A6277ADF26F6A6FE19131C4F13",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_rphase_ctl.v",
+          "BaselineSHA256": "081AED46C855189FF8D558929E6D5DE931A2AEEACA7246D5339E7958AE39389B",
+          "CandidateSHA256": "081AED46C855189FF8D558929E6D5DE931A2AEEACA7246D5339E7958AE39389B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_top.v",
+          "BaselineSHA256": "F2D8FFC4EC8E693858A9EBF90544531F24B64FB46F75CC6910AF9EDE0EE14DE5",
+          "CandidateSHA256": "F2D8FFC4EC8E693858A9EBF90544531F24B64FB46F75CC6910AF9EDE0EE14DE5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_wphase_ctl.v",
+          "BaselineSHA256": "5D7B769335D1E7038B9DA62717528414A34C74432F28C023F7469A05B8603305",
+          "CandidateSHA256": "5D7B769335D1E7038B9DA62717528414A34C74432F28C023F7469A05B8603305",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_wrapper.v",
+          "BaselineSHA256": "192D448BD15EDD9FF1C8067EAC240839B1C248933ECFA2735CE871771A14FDB8",
+          "CandidateSHA256": "192D448BD15EDD9FF1C8067EAC240839B1C248933ECFA2735CE871771A14FDB8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy.v",
+          "BaselineSHA256": "6BA7055983007DA7C51BDAC6B1A188564F8F296526930275BAD0AB1BFA1AD198",
+          "CandidateSHA256": "6BA7055983007DA7C51BDAC6B1A188564F8F296526930275BAD0AB1BFA1AD198",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/include/ph1p_ddrphy_board_delay.vh",
+          "BaselineSHA256": "FBB70F7D53984AC052B29DED89FEFDE7C82A003484FC7FC60E0A816372C0DE89",
+          "CandidateSHA256": "FBB70F7D53984AC052B29DED89FEFDE7C82A003484FC7FC60E0A816372C0DE89",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/include/ph1p_ddrphy_bus_matrix.vh",
+          "BaselineSHA256": "615567A0A3A09A6D4F4C3D607D6286E5EC7BDAD0EE8C8381E74754720CAE64FB",
+          "CandidateSHA256": "615567A0A3A09A6D4F4C3D607D6286E5EC7BDAD0EE8C8381E74754720CAE64FB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/include/ph1p_ddrphy_ddrio.vh",
+          "BaselineSHA256": "B8D067A433EE87103A9D360E760C20817F7C603EF72CB1868D4E63851FF12EAA",
+          "CandidateSHA256": "B8D067A433EE87103A9D360E760C20817F7C603EF72CB1868D4E63851FF12EAA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/include/ph1p_ddrphy_pad_type.vh",
+          "BaselineSHA256": "42B8286862CC6D30FF53EEA0A07AC42B3D75A1441CC22D7596EE10D4F0169CBC",
+          "CandidateSHA256": "42B8286862CC6D30FF53EEA0A07AC42B3D75A1441CC22D7596EE10D4F0169CBC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_1066.vh",
+          "BaselineSHA256": "E0E8D53141876851495B7A108AE94E7DFFAE21D8662F127C9B14482F6CF01EAD",
+          "CandidateSHA256": "E0E8D53141876851495B7A108AE94E7DFFAE21D8662F127C9B14482F6CF01EAD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_1333.vh",
+          "BaselineSHA256": "067057735AD1F85BB798F28F187C0CA94EDCA33EBE9F22F6AE405DE9803AF18C",
+          "CandidateSHA256": "067057735AD1F85BB798F28F187C0CA94EDCA33EBE9F22F6AE405DE9803AF18C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_400.vh",
+          "BaselineSHA256": "7818D324519DCA5981678D3B66AC3ABF615DA713A1621B021FF16AF7A7C4DD58",
+          "CandidateSHA256": "7818D324519DCA5981678D3B66AC3ABF615DA713A1621B021FF16AF7A7C4DD58",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_533.vh",
+          "BaselineSHA256": "A3A12307EFAAD5E8E10EB706C0700A64238242660556DE78B8B8804F53A4FD2E",
+          "CandidateSHA256": "A3A12307EFAAD5E8E10EB706C0700A64238242660556DE78B8B8804F53A4FD2E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_667.vh",
+          "BaselineSHA256": "6145DFB9997F67ECF63190FA3A2ADF81A764826061793A864CDFC3914940268F",
+          "CandidateSHA256": "6145DFB9997F67ECF63190FA3A2ADF81A764826061793A864CDFC3914940268F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_800.vh",
+          "BaselineSHA256": "DCD56721D9234DCAAC2620118AC51DC0EAFAF6B603E2880B5A06F3AAB3D55D7F",
+          "CandidateSHA256": "DCD56721D9234DCAAC2620118AC51DC0EAFAF6B603E2880B5A06F3AAB3D55D7F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_parameter.vh",
+          "BaselineSHA256": "DCBC3E2315CF9C7A476411F5E2ADDC6EE8DFF38CEFB7637DBAEE6236A9395EEB",
+          "CandidateSHA256": "DCBC3E2315CF9C7A476411F5E2ADDC6EE8DFF38CEFB7637DBAEE6236A9395EEB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/top/ph1p_ddrmc_top.v",
+          "BaselineSHA256": "3DFF25AA4818321E8BCD5F0A4BDD2EEE4F45A00922C1ACF7117439C1F264655A",
+          "CandidateSHA256": "3DFF25AA4818321E8BCD5F0A4BDD2EEE4F45A00922C1ACF7117439C1F264655A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/sdc/ddr2.sdc",
+          "BaselineSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+          "CandidateSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uial2axis/uial2axis.v",
+          "BaselineSHA256": "84A820E3643555443AAAADE01E0BDF0BF2112AD757F4AF37DFA9007D9846068B",
+          "CandidateSHA256": "84A820E3643555443AAAADE01E0BDF0BF2112AD757F4AF37DFA9007D9846068B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/SC500GainTbl.v",
+          "BaselineSHA256": "574A37980C5353C8079AE870B0B60DF3429B78B301DC58FC97954B9FB79FBFD3",
+          "CandidateSHA256": "574A37980C5353C8079AE870B0B60DF3429B78B301DC58FC97954B9FB79FBFD3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uicfgcs500_720p.v",
+          "BaselineSHA256": "87BDAA1F29750817210B5DC0851B01F2196B39868A94EEFE08BA6F7BC0D392CF",
+          "CandidateSHA256": "87BDAA1F29750817210B5DC0851B01F2196B39868A94EEFE08BA6F7BC0D392CF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uicfgcs500.v",
+          "BaselineSHA256": "E41DA183EBA57AF58FDEB0152AD5AC7A5DB7C45332C7B194EC2821D4BC121E52",
+          "CandidateSHA256": "E41DA183EBA57AF58FDEB0152AD5AC7A5DB7C45332C7B194EC2821D4BC121E52",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500reg_720p60.v",
+          "BaselineSHA256": "B5BA27011B9B590D2B2E4A4A033C8F7549A63DAD78E295373E88E66891422C55",
+          "CandidateSHA256": "B5BA27011B9B590D2B2E4A4A033C8F7549A63DAD78E295373E88E66891422C55",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500reg.v",
+          "BaselineSHA256": "CEDAB84DCB0E8944EA3F01492B7192EA943C8C50D35DCFBCA0BC438DC25AAAF5",
+          "CandidateSHA256": "CEDAB84DCB0E8944EA3F01492B7192EA943C8C50D35DCFBCA0BC438DC25AAAF5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500regAE.v",
+          "BaselineSHA256": "F37E71B95B8AAA8F1A4C3BC7A38492D15C5FBEA076D8564C3498F54FACB8996F",
+          "CandidateSHA256": "F37E71B95B8AAA8F1A4C3BC7A38492D15C5FBEA076D8564C3498F54FACB8996F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uii2c.v",
+          "BaselineSHA256": "032DF05881F9BD7C7CF86CC1381ADCB739A18F8A8744ED06B1160AC294A6DC0D",
+          "CandidateSHA256": "032DF05881F9BD7C7CF86CC1381ADCB739A18F8A8744ED06B1160AC294A6DC0D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uiisp_beta/ae_set.v",
+          "BaselineSHA256": "8C845D57D2B2BF215CAA4ED381F0A238510BE1E9B2694E7A84DCBA84A3E9085E",
+          "CandidateSHA256": "8C845D57D2B2BF215CAA4ED381F0A238510BE1E9B2694E7A84DCBA84A3E9085E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uiisp_beta/csi_unpacket_2lane.v",
+          "BaselineSHA256": "B7E093E1E377F5A61A22216E9A4EC404068A3346923758297867B465679DACDD",
+          "CandidateSHA256": "B7E093E1E377F5A61A22216E9A4EC404068A3346923758297867B465679DACDD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uiisp_beta/raw10_unpacket_2lane.v",
+          "BaselineSHA256": "FF8CEFB3F6001339D16A34863151C67DACE3EC04D375B2FA16844911BB1DFB10",
+          "CandidateSHA256": "FF8CEFB3F6001339D16A34863151C67DACE3EC04D375B2FA16844911BB1DFB10",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/vtc/uivtc.v",
+          "BaselineSHA256": "C7DEAEA83EA04FAE9CAAF34644FE089AEBA6DC54DEE26C377AEF1DF44648E4DB",
+          "CandidateSHA256": "C7DEAEA83EA04FAE9CAAF34644FE089AEBA6DC54DEE26C377AEF1DF44648E4DB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/.m_params_blk_mem_gen_awb_delay_signal.txt",
+          "BaselineSHA256": "C712F469BF120EA38E3D1C91D2D6AAE1DD5CA658B26A5CE5DBDB9CC7370EB8DD",
+          "CandidateSHA256": "C712F469BF120EA38E3D1C91D2D6AAE1DD5CA658B26A5CE5DBDB9CC7370EB8DD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/.params_blk_mem_gen_awb_delay_signal.txt",
+          "BaselineSHA256": "E9157F46121A253584F414D5A95B56A1BDBC958EE45C6CC053CD195AD021D7EA",
+          "CandidateSHA256": "E9157F46121A253584F414D5A95B56A1BDBC958EE45C6CC053CD195AD021D7EA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/.ports_blk_mem_gen_awb_delay_signal.txt",
+          "BaselineSHA256": "ED060B0A8F1216F9389653E982879185B21022C48DD226DA197A76315F1A2A46",
+          "CandidateSHA256": "ED060B0A8F1216F9389653E982879185B21022C48DD226DA197A76315F1A2A46",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/blk_mem_gen_awb_delay_signal.v",
+          "BaselineSHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E",
+          "CandidateSHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/blk_mem_gen_awb_delay_signal.xml",
+          "BaselineSHA256": "34A95A66A6755D5FEF9373CE20BD48A0021446D0A1D630F6265FDFA045C7FF66",
+          "CandidateSHA256": "34A95A66A6755D5FEF9373CE20BD48A0021446D0A1D630F6265FDFA045C7FF66",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/Design.xml",
+          "BaselineSHA256": "E436F92F4C57A127CFF592927C58DCEC6901816CCD324D6A394DEC3CDD1EF527",
+          "CandidateSHA256": "E436F92F4C57A127CFF592927C58DCEC6901816CCD324D6A394DEC3CDD1EF527",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/DesignConfiguration.xml",
+          "BaselineSHA256": "FBD224D860D857522661F5DDE1710438D95FF685832A1D61F39B8B77BD005F0B",
+          "CandidateSHA256": "FBD224D860D857522661F5DDE1710438D95FF685832A1D61F39B8B77BD005F0B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/ram_f84573da5ab5.v",
+          "BaselineSHA256": "C657A9E4911B370716A21038BD5BCEEB5058111F321F20C6E01F97D5CFA31785",
+          "CandidateSHA256": "C657A9E4911B370716A21038BD5BCEEB5058111F321F20C6E01F97D5CFA31785",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/divider/divider_gate.v",
+          "BaselineSHA256": "9F7DDAB1D4AA3419C81061C3F14448B1475D22AAB02492B9BB67CA6A5842EE7D",
+          "CandidateSHA256": "9F7DDAB1D4AA3419C81061C3F14448B1475D22AAB02492B9BB67CA6A5842EE7D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/divider/divider.ipc",
+          "BaselineSHA256": "FAD92838FE3D85951072B68A1B0D1161328D7765E6E7E84B71A8F1AB46A1F669",
+          "CandidateSHA256": "FAD92838FE3D85951072B68A1B0D1161328D7765E6E7E84B71A8F1AB46A1F669",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/.m_params_MCU.txt",
+          "BaselineSHA256": "1F489B88483DBD05335A545649F8EA6105A7EC048BB44F3108C936A00428FA8A",
+          "CandidateSHA256": "1F489B88483DBD05335A545649F8EA6105A7EC048BB44F3108C936A00428FA8A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/.params_MCU.txt",
+          "BaselineSHA256": "31F6DC0B6F4E33B05D1897E7B4DC6E61BF48FA2E2B2418D0077174BBAD9191FC",
+          "CandidateSHA256": "31F6DC0B6F4E33B05D1897E7B4DC6E61BF48FA2E2B2418D0077174BBAD9191FC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/.ports_MCU.txt",
+          "BaselineSHA256": "D52DC281A150540FD52E7B745B246D30E0D3558FC6D06F5C02492F8FF95248D3",
+          "CandidateSHA256": "D52DC281A150540FD52E7B745B246D30E0D3558FC6D06F5C02492F8FF95248D3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/Design.xml",
+          "BaselineSHA256": "E3574642F03452E16E4EB4426E984BEEA0D9135BB55FE8B3A9557DF7F927BCC8",
+          "CandidateSHA256": "E3574642F03452E16E4EB4426E984BEEA0D9135BB55FE8B3A9557DF7F927BCC8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/DesignConfiguration.xml",
+          "BaselineSHA256": "FECC5E476C99B2064985A8FECAE0F597DD770585261B9DF48F93A770EC79F7C5",
+          "CandidateSHA256": "FECC5E476C99B2064985A8FECAE0F597DD770585261B9DF48F93A770EC79F7C5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/MCU_f9f874759a41.v",
+          "BaselineSHA256": "CD64E0B8BD05689B3F2BEAE2214C2F35017D60CB2F96E01C4DB6312D90581771",
+          "CandidateSHA256": "CD64E0B8BD05689B3F2BEAE2214C2F35017D60CB2F96E01C4DB6312D90581771",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/MCU.v",
+          "BaselineSHA256": "C21CD2FCF06734642BFDBF2F1CCE97BCC40E4A4D1A9351B179AE48302FDB2F97",
+          "CandidateSHA256": "C21CD2FCF06734642BFDBF2F1CCE97BCC40E4A4D1A9351B179AE48302FDB2F97",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/MCU.xml",
+          "BaselineSHA256": "CD09D64B5E6179C2D0A2A49D2A1AD7A42A7CB0448B5B4D7397A2320705075B70",
+          "CandidateSHA256": "CD09D64B5E6179C2D0A2A49D2A1AD7A42A7CB0448B5B4D7397A2320705075B70",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.m_params_PLL.txt",
+          "BaselineSHA256": "2A9AEC5BC56EAF55D21BDF04D909DBA9F821359EDA82395E7A170508ECF0A819",
+          "CandidateSHA256": "2A9AEC5BC56EAF55D21BDF04D909DBA9F821359EDA82395E7A170508ECF0A819",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.params_PLL.txt",
+          "BaselineSHA256": "E73AFC6DB374FD675872530F5D57C162C75F708898C0C7493B61C499CA2D00EC",
+          "CandidateSHA256": "E73AFC6DB374FD675872530F5D57C162C75F708898C0C7493B61C499CA2D00EC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.ports_PLL.txt",
+          "BaselineSHA256": "BD8D1143B3926737D797E55F079433D4881E2029314EE46C4EA36802EEB246B4",
+          "CandidateSHA256": "BD8D1143B3926737D797E55F079433D4881E2029314EE46C4EA36802EEB246B4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/Design.xml",
+          "BaselineSHA256": "D72D72C78CA050DE67B898426664373E915A67EFFED434D44ABA3FF1FE30624F",
+          "CandidateSHA256": "D72D72C78CA050DE67B898426664373E915A67EFFED434D44ABA3FF1FE30624F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/DesignConfiguration.xml",
+          "BaselineSHA256": "890CCD3B2FAF9F3A2B0D36BD26FE5BFC81CC3A6C8BA9B8110311B97F43D55F65",
+          "CandidateSHA256": "890CCD3B2FAF9F3A2B0D36BD26FE5BFC81CC3A6C8BA9B8110311B97F43D55F65",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/PLL.v",
+          "BaselineSHA256": "1137946F04514E440B6C6CFD6695715DD6AE48D213AF0C7314932B9F5E671037",
+          "CandidateSHA256": "1137946F04514E440B6C6CFD6695715DD6AE48D213AF0C7314932B9F5E671037",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/PLL.xml",
+          "BaselineSHA256": "CDD3123C372C914EE1F71C7EDE955DC572EBA871EBB5752D0FF3220D16B89707",
+          "CandidateSHA256": "CDD3123C372C914EE1F71C7EDE955DC572EBA871EBB5752D0FF3220D16B89707",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/RTL/ph1p_phy_pll_wrapper_25a56e5ce2f9.v",
+          "BaselineSHA256": "2F6F2560129B950C9F5A36136F128A9304FF858BF1BAE0F2129EA0145D941A1E",
+          "CandidateSHA256": "2F6F2560129B950C9F5A36136F128A9304FF858BF1BAE0F2129EA0145D941A1E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/RTL/include/define.v",
+          "BaselineSHA256": "6C747D798A21ADD4498D24776CAAA1318E0A20F0B04BC5E6F759ECE127B53997",
+          "CandidateSHA256": "6C747D798A21ADD4498D24776CAAA1318E0A20F0B04BC5E6F759ECE127B53997",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/.m_params_w128_d512_fifo.txt",
+          "BaselineSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "CandidateSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/.params_w128_d512_fifo.txt",
+          "BaselineSHA256": "9084C1D68AF266A4109D691BB7DAFA79249D7E4574E66537C55C96469C277602",
+          "CandidateSHA256": "9084C1D68AF266A4109D691BB7DAFA79249D7E4574E66537C55C96469C277602",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/.ports_w128_d512_fifo.txt",
+          "BaselineSHA256": "572011B96130D64D6F8CA9CDD691E3D159E01CF3C646A18B6E04E74EC3EE926E",
+          "CandidateSHA256": "572011B96130D64D6F8CA9CDD691E3D159E01CF3C646A18B6E04E74EC3EE926E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/Design.xml",
+          "BaselineSHA256": "73FB27576629BEFAFB79A6FC5F7319186FD3730AB02B64230D39396B2EEF8518",
+          "CandidateSHA256": "73FB27576629BEFAFB79A6FC5F7319186FD3730AB02B64230D39396B2EEF8518",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/DesignConfiguration.xml",
+          "BaselineSHA256": "AA7E1A92676245A06F76BE11C89D1E6448350746169B2759F2048F2D5FFD43C6",
+          "CandidateSHA256": "AA7E1A92676245A06F76BE11C89D1E6448350746169B2759F2048F2D5FFD43C6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/soft_fifo_al_4057d6b76aa6.v",
+          "BaselineSHA256": "8218D772FBA069F8C0C6333712C990B8417A447DE7F3E73AFF7CD342200BA751",
+          "CandidateSHA256": "8218D772FBA069F8C0C6333712C990B8417A447DE7F3E73AFF7CD342200BA751",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/w128_d512_fifo.tcl",
+          "BaselineSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+          "CandidateSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/w128_d512_fifo.v",
+          "BaselineSHA256": "5CD5F8E2216DD8989DC1E54D42B4DA348DBB09F130BBE92DEAA205DB53A96BB4",
+          "CandidateSHA256": "5CD5F8E2216DD8989DC1E54D42B4DA348DBB09F130BBE92DEAA205DB53A96BB4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/w128_d512_fifo.xml",
+          "BaselineSHA256": "274CBD9B09A931859279682D43E97FABB160496F73CA52D731AE2291115015CD",
+          "CandidateSHA256": "274CBD9B09A931859279682D43E97FABB160496F73CA52D731AE2291115015CD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/.m_params_w155_d512_fifo.txt",
+          "BaselineSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "CandidateSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/.params_w155_d512_fifo.txt",
+          "BaselineSHA256": "0827A0ECC7EDA30611D9426412018D4200DDD71BFC48137BF8AEA0686815E880",
+          "CandidateSHA256": "0827A0ECC7EDA30611D9426412018D4200DDD71BFC48137BF8AEA0686815E880",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/.ports_w155_d512_fifo.txt",
+          "BaselineSHA256": "1B00BEACFFF42ED042379FBB7C7EEB7D74543DF3C116CC98F60A194087E5E3AD",
+          "CandidateSHA256": "1B00BEACFFF42ED042379FBB7C7EEB7D74543DF3C116CC98F60A194087E5E3AD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/Design.xml",
+          "BaselineSHA256": "9D55317FCAFC1F7770A913DEF7546A9CF6D528E2E1F5D3053475FBF41E8E3D27",
+          "CandidateSHA256": "9D55317FCAFC1F7770A913DEF7546A9CF6D528E2E1F5D3053475FBF41E8E3D27",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/DesignConfiguration.xml",
+          "BaselineSHA256": "FD3AC947078686AF5AC2D07AE9E64B5CDDAEA3F796163A10C5C1079E47CCCDEE",
+          "CandidateSHA256": "FD3AC947078686AF5AC2D07AE9E64B5CDDAEA3F796163A10C5C1079E47CCCDEE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/soft_fifo_al_f58e8b3e1f3d.v",
+          "BaselineSHA256": "198CA29ADA4051F0037AF040848E416F2B2BE6B40E513DD65C531EC557FEF424",
+          "CandidateSHA256": "198CA29ADA4051F0037AF040848E416F2B2BE6B40E513DD65C531EC557FEF424",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/w155_d512_fifo.v",
+          "BaselineSHA256": "D600BCD8E876691D6CF3A512650E7E69118FC8016E9FDF892AC85E4C63851E37",
+          "CandidateSHA256": "D600BCD8E876691D6CF3A512650E7E69118FC8016E9FDF892AC85E4C63851E37",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/w155_d512_fifo.xml",
+          "BaselineSHA256": "E8266904B18009B50BAA521FE8235331A4D94C91278C5E8EC9F90642BCEA473B",
+          "CandidateSHA256": "E8266904B18009B50BAA521FE8235331A4D94C91278C5E8EC9F90642BCEA473B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/.m_params_w40_d512_fifo.txt",
+          "BaselineSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "CandidateSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/.params_w40_d512_fifo.txt",
+          "BaselineSHA256": "10ADDE761500631C1A1A1FB136A7CB244AD87F31A7558CE604A2808A47F648B3",
+          "CandidateSHA256": "10ADDE761500631C1A1A1FB136A7CB244AD87F31A7558CE604A2808A47F648B3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/.ports_w40_d512_fifo.txt",
+          "BaselineSHA256": "1B00BEACFFF42ED042379FBB7C7EEB7D74543DF3C116CC98F60A194087E5E3AD",
+          "CandidateSHA256": "1B00BEACFFF42ED042379FBB7C7EEB7D74543DF3C116CC98F60A194087E5E3AD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/Design.xml",
+          "BaselineSHA256": "311A0D9843760FE0C341A191AE2DA5061F40E027FF675887258723AFE1F80C0D",
+          "CandidateSHA256": "311A0D9843760FE0C341A191AE2DA5061F40E027FF675887258723AFE1F80C0D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/DesignConfiguration.xml",
+          "BaselineSHA256": "B29C9E3C6965C746A65717DB143DFC4EC15E6F739768AC2A504ECAAAC85F07A3",
+          "CandidateSHA256": "B29C9E3C6965C746A65717DB143DFC4EC15E6F739768AC2A504ECAAAC85F07A3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/soft_fifo_al_2758cdf81c93.v",
+          "BaselineSHA256": "505C394E0415942957DA0AC0A0F57E329098804CAA5E386D4E0EADE5266191DE",
+          "CandidateSHA256": "505C394E0415942957DA0AC0A0F57E329098804CAA5E386D4E0EADE5266191DE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/w40_d512_fifo.tcl",
+          "BaselineSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+          "CandidateSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/w40_d512_fifo.v",
+          "BaselineSHA256": "F5EA0F964E59AF51BB1FC301570766340E9F4DB3FCEB4EE635D3024172732AF8",
+          "CandidateSHA256": "F5EA0F964E59AF51BB1FC301570766340E9F4DB3FCEB4EE635D3024172732AF8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/w40_d512_fifo.xml",
+          "BaselineSHA256": "2DBC6E71F314D926009B693A3AB14C36A42ED40AF5984C202EC8449439E6291D",
+          "CandidateSHA256": "2DBC6E71F314D926009B693A3AB14C36A42ED40AF5984C202EC8449439E6291D",
+          "Unchanged": true
+        }
+      ]
+    },
+    {
+      "Name": "denoise20",
+      "BaselineProductionFilesChecked": 219,
+      "UnchangedBaselineFiles": 215,
+      "ChangedBaselineFiles": [
+        {
+          "Path": "rtl/app/xt_raw_blacklevel_tone.v",
+          "BaselineSHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0",
+          "CandidateSHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/td_project/camera_to_dsi_display.al",
+          "BaselineSHA256": "10D84528EAC49C24EA6DE927DDA9F0B6DE76197A4DBE4A5D963688C6A4E52010",
+          "CandidateSHA256": "64B0DE65C13D505AF78D9520493573A3B9DA096149A601D62004FCA7F9D61854",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/design_top_wrapper.v",
+          "BaselineSHA256": "DE7AAFDFE7FBB63DDFE2FDD2B47D7F60B96EF47E39A94E1D6D943EF6DB076D5D",
+          "CandidateSHA256": "D6464EF49C0A2567FB240D35CE3A2CE17901A90A1BE290A8389828D7CAC6193F",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/isp_top.v",
+          "BaselineSHA256": "3B679B007CFA27FCABA5BF2E9E9E7A72F1C3C5622C7C164A17D37B654136273E",
+          "CandidateSHA256": "DECB1AAA2304D162EC4DC6B7DA03C2C218792C8E18D3A699B8D0F7D352BF635E",
+          "Unchanged": false
+        }
+      ],
+      "AddedProductionFiles": [
+        {
+          "Path": "rtl/app/xt_raw_horizontal_denoise_4.v",
+          "SHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413"
+        }
+      ],
+      "TotalChangedOrAddedProductionFiles": 5,
+      "HUDVersion": "20",
+      "FilterBypass": 0,
+      "VerilogFileCount": 61,
+      "NewCoreCompileOrder": 76,
+      "CompileOrderUnique": true,
+      "WrapperOnlyHUDChanged": true,
+      "ExposureAWBClockConstraintUnchangedProof": [
+        {
+          "Path": "rtl/app/awb_gain_pipe.v",
+          "BaselineSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+          "CandidateSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/td_project/camera_to_dsi_display.sdc",
+          "BaselineSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+          "CandidateSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/constraints_source/pin.adc",
+          "BaselineSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+          "CandidateSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/constraints_source/timing.sdc",
+          "BaselineSHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "CandidateSHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/awb.v",
+          "BaselineSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+          "CandidateSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/pll_hdmi.v",
+          "BaselineSHA256": "48FFD2505FBCD51ADE9F136906F1014726C75A667D3A57899145E976CD625C81",
+          "CandidateSHA256": "48FFD2505FBCD51ADE9F136906F1014726C75A667D3A57899145E976CD625C81",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/awb.v",
+          "BaselineSHA256": "BD7F8178ECDC372DCAAC28195F97CC52E23A8DB9824854A10376002B244E428C",
+          "CandidateSHA256": "BD7F8178ECDC372DCAAC28195F97CC52E23A8DB9824854A10376002B244E428C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/adc/ddr2.adc",
+          "BaselineSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+          "CandidateSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll0.v",
+          "BaselineSHA256": "A813B819285CA8BF9DA9661F6F4BB45A677AFB96B66B15415EE842581102512B",
+          "CandidateSHA256": "A813B819285CA8BF9DA9661F6F4BB45A677AFB96B66B15415EE842581102512B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v",
+          "BaselineSHA256": "34F8D8349CF37C4BD0367458E9773B53833DBF0C66D47FC9FE41A0335481D5DF",
+          "CandidateSHA256": "34F8D8349CF37C4BD0367458E9773B53833DBF0C66D47FC9FE41A0335481D5DF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/sdc/ddr2.sdc",
+          "BaselineSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+          "CandidateSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/SC500GainTbl.v",
+          "BaselineSHA256": "574A37980C5353C8079AE870B0B60DF3429B78B301DC58FC97954B9FB79FBFD3",
+          "CandidateSHA256": "574A37980C5353C8079AE870B0B60DF3429B78B301DC58FC97954B9FB79FBFD3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uicfgcs500_720p.v",
+          "BaselineSHA256": "87BDAA1F29750817210B5DC0851B01F2196B39868A94EEFE08BA6F7BC0D392CF",
+          "CandidateSHA256": "87BDAA1F29750817210B5DC0851B01F2196B39868A94EEFE08BA6F7BC0D392CF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uicfgcs500.v",
+          "BaselineSHA256": "E41DA183EBA57AF58FDEB0152AD5AC7A5DB7C45332C7B194EC2821D4BC121E52",
+          "CandidateSHA256": "E41DA183EBA57AF58FDEB0152AD5AC7A5DB7C45332C7B194EC2821D4BC121E52",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500reg_720p60.v",
+          "BaselineSHA256": "B5BA27011B9B590D2B2E4A4A033C8F7549A63DAD78E295373E88E66891422C55",
+          "CandidateSHA256": "B5BA27011B9B590D2B2E4A4A033C8F7549A63DAD78E295373E88E66891422C55",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500reg.v",
+          "BaselineSHA256": "CEDAB84DCB0E8944EA3F01492B7192EA943C8C50D35DCFBCA0BC438DC25AAAF5",
+          "CandidateSHA256": "CEDAB84DCB0E8944EA3F01492B7192EA943C8C50D35DCFBCA0BC438DC25AAAF5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500regAE.v",
+          "BaselineSHA256": "F37E71B95B8AAA8F1A4C3BC7A38492D15C5FBEA076D8564C3498F54FACB8996F",
+          "CandidateSHA256": "F37E71B95B8AAA8F1A4C3BC7A38492D15C5FBEA076D8564C3498F54FACB8996F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uii2c.v",
+          "BaselineSHA256": "032DF05881F9BD7C7CF86CC1381ADCB739A18F8A8744ED06B1160AC294A6DC0D",
+          "CandidateSHA256": "032DF05881F9BD7C7CF86CC1381ADCB739A18F8A8744ED06B1160AC294A6DC0D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.m_params_PLL.txt",
+          "BaselineSHA256": "2A9AEC5BC56EAF55D21BDF04D909DBA9F821359EDA82395E7A170508ECF0A819",
+          "CandidateSHA256": "2A9AEC5BC56EAF55D21BDF04D909DBA9F821359EDA82395E7A170508ECF0A819",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.params_PLL.txt",
+          "BaselineSHA256": "E73AFC6DB374FD675872530F5D57C162C75F708898C0C7493B61C499CA2D00EC",
+          "CandidateSHA256": "E73AFC6DB374FD675872530F5D57C162C75F708898C0C7493B61C499CA2D00EC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.ports_PLL.txt",
+          "BaselineSHA256": "BD8D1143B3926737D797E55F079433D4881E2029314EE46C4EA36802EEB246B4",
+          "CandidateSHA256": "BD8D1143B3926737D797E55F079433D4881E2029314EE46C4EA36802EEB246B4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/Design.xml",
+          "BaselineSHA256": "D72D72C78CA050DE67B898426664373E915A67EFFED434D44ABA3FF1FE30624F",
+          "CandidateSHA256": "D72D72C78CA050DE67B898426664373E915A67EFFED434D44ABA3FF1FE30624F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/DesignConfiguration.xml",
+          "BaselineSHA256": "890CCD3B2FAF9F3A2B0D36BD26FE5BFC81CC3A6C8BA9B8110311B97F43D55F65",
+          "CandidateSHA256": "890CCD3B2FAF9F3A2B0D36BD26FE5BFC81CC3A6C8BA9B8110311B97F43D55F65",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/PLL.v",
+          "BaselineSHA256": "1137946F04514E440B6C6CFD6695715DD6AE48D213AF0C7314932B9F5E671037",
+          "CandidateSHA256": "1137946F04514E440B6C6CFD6695715DD6AE48D213AF0C7314932B9F5E671037",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/PLL.xml",
+          "BaselineSHA256": "CDD3123C372C914EE1F71C7EDE955DC572EBA871EBB5752D0FF3220D16B89707",
+          "CandidateSHA256": "CDD3123C372C914EE1F71C7EDE955DC572EBA871EBB5752D0FF3220D16B89707",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/RTL/ph1p_phy_pll_wrapper_25a56e5ce2f9.v",
+          "BaselineSHA256": "2F6F2560129B950C9F5A36136F128A9304FF858BF1BAE0F2129EA0145D941A1E",
+          "CandidateSHA256": "2F6F2560129B950C9F5A36136F128A9304FF858BF1BAE0F2129EA0145D941A1E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/RTL/include/define.v",
+          "BaselineSHA256": "6C747D798A21ADD4498D24776CAAA1318E0A20F0B04BC5E6F759ECE127B53997",
+          "CandidateSHA256": "6C747D798A21ADD4498D24776CAAA1318E0A20F0B04BC5E6F759ECE127B53997",
+          "Unchanged": true
+        }
+      ],
+      "AllBaselineProductionSourceHashProof": [
+        {
+          "Path": "rtl/app/alert_control.v",
+          "BaselineSHA256": "2763D9A5F2D2728CF4A2AF3F86DC3CDA4A4A3D4502A52A4F7E0A9246C6F6A6B3",
+          "CandidateSHA256": "2763D9A5F2D2728CF4A2AF3F86DC3CDA4A4A3D4502A52A4F7E0A9246C6F6A6B3",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/awb_gain_pipe.v",
+          "BaselineSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+          "CandidateSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/contrast_enhance_96.v",
+          "BaselineSHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39",
+          "CandidateSHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/frame_metadata_cdc.v",
+          "BaselineSHA256": "6B4BA79513D8935F1DE2158F931C936205C37E80FB420681085D874563E59A91",
+          "CandidateSHA256": "6B4BA79513D8935F1DE2158F931C936205C37E80FB420681085D874563E59A91",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/gray_96.v",
+          "BaselineSHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1",
+          "CandidateSHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/key_bank_router.v",
+          "BaselineSHA256": "F32D4DF35E0C4FC8827BB410914650E48C9CEE613BFD29E9826BC0F841309610",
+          "CandidateSHA256": "F32D4DF35E0C4FC8827BB410914650E48C9CEE613BFD29E9826BC0F841309610",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/key_control.v",
+          "BaselineSHA256": "3D83FBFF592620DDBCB47B87B8B4A0096FC34DC19B6B2419E77C2F74E731AA05",
+          "CandidateSHA256": "3D83FBFF592620DDBCB47B87B8B4A0096FC34DC19B6B2419E77C2F74E731AA05",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/mode_control.v",
+          "BaselineSHA256": "57C7970B97784530C881E3069457E180820EEFF05450AFBF2D5B42911863566A",
+          "CandidateSHA256": "57C7970B97784530C881E3069457E180820EEFF05450AFBF2D5B42911863566A",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/motion_intrusion.v",
+          "BaselineSHA256": "F32E00F908280697464391665CF1876584A5B55F77C55E5F9BA40B483DC71BBC",
+          "CandidateSHA256": "F32E00F908280697464391665CF1876584A5B55F77C55E5F9BA40B483DC71BBC",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/red_highlight_96.v",
+          "BaselineSHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB",
+          "CandidateSHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/red_mask_96.v",
+          "BaselineSHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5",
+          "CandidateSHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/style_map_96.v",
+          "BaselineSHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99",
+          "CandidateSHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/switch_control.v",
+          "BaselineSHA256": "F52708CD97FFF09D2A0D43DE18A7A8A723DC35E97AA712DCD502B3E69109EB7F",
+          "CandidateSHA256": "F52708CD97FFF09D2A0D43DE18A7A8A723DC35E97AA712DCD502B3E69109EB7F",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/target_stats_96.v",
+          "BaselineSHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21",
+          "CandidateSHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/video_mode_mux_96.v",
+          "BaselineSHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA",
+          "CandidateSHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/vision_app_top.v",
+          "BaselineSHA256": "55A337A3C9420ADE6E5C70247835D47D6BE07AA5FAFC23C2D8CF7FD89297E079",
+          "CandidateSHA256": "55A337A3C9420ADE6E5C70247835D47D6BE07AA5FAFC23C2D8CF7FD89297E079",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_chroma_denoise_hdmi.v",
+          "BaselineSHA256": "1FC462ADB92417ACE9D3C44DF40CA982D8596B350851C2C9AFA7E07A26E1B64D",
+          "CandidateSHA256": "1FC462ADB92417ACE9D3C44DF40CA982D8596B350851C2C9AFA7E07A26E1B64D",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_detail_enhance_hdmi.v",
+          "BaselineSHA256": "96365DC3F623AFCDD69455604512D98BEB4EDECBD79EF88F180E10BEF54DEFAC",
+          "CandidateSHA256": "96365DC3F623AFCDD69455604512D98BEB4EDECBD79EF88F180E10BEF54DEFAC",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_osd_overlay.v",
+          "BaselineSHA256": "5044FAA17E1AFB76FC9107C30141229AAAAC65A31B98B55AE49DE89FAD009C88",
+          "CandidateSHA256": "5044FAA17E1AFB76FC9107C30141229AAAAC65A31B98B55AE49DE89FAD009C88",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_params.vh",
+          "BaselineSHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C",
+          "CandidateSHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_raw_blacklevel_tone.v",
+          "BaselineSHA256": "40928AE7D8BFEFEC6486463070A6F3BE939BE7545A24DE2ABDD84F300139B0F0",
+          "CandidateSHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53",
+          "Unchanged": false
+        },
+        {
+          "Path": "rtl/app/xt_rgb_diagnostic_hdmi.v",
+          "BaselineSHA256": "7455FF2CDFCCB85BCE85AB334CCC76FA0F2934AC7F860AE09C3AB6D1B36BFF2E",
+          "CandidateSHA256": "7455FF2CDFCCB85BCE85AB334CCC76FA0F2934AC7F860AE09C3AB6D1B36BFF2E",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_status_formatter.v",
+          "BaselineSHA256": "4241CD7D354DA0D4F3CD49C338D63DCD7E3337B816A74EEF0635D8D4964F3DB1",
+          "CandidateSHA256": "4241CD7D354DA0D4F3CD49C338D63DCD7E3337B816A74EEF0635D8D4964F3DB1",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/app/xt_video_pipeline_96.v",
+          "BaselineSHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF",
+          "CandidateSHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF",
+          "Unchanged": true
+        },
+        {
+          "Path": "rtl/reference/edge_detect_96.v",
+          "BaselineSHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B",
+          "CandidateSHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/td_project/camera_to_dsi_display.al",
+          "BaselineSHA256": "10D84528EAC49C24EA6DE927DDA9F0B6DE76197A4DBE4A5D963688C6A4E52010",
+          "CandidateSHA256": "64B0DE65C13D505AF78D9520493573A3B9DA096149A601D62004FCA7F9D61854",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/td_project/camera_to_dsi_display.sdc",
+          "BaselineSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+          "CandidateSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/constraints_source/pin.adc",
+          "BaselineSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+          "CandidateSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/constraints_source/timing.sdc",
+          "BaselineSHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "CandidateSHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/anlogic_logo_rom.v",
+          "BaselineSHA256": "37C76680345F17A85632B7835E46A3A197CF75FDD91CA6A970B75F5346E7A9F8",
+          "CandidateSHA256": "37C76680345F17A85632B7835E46A3A197CF75FDD91CA6A970B75F5346E7A9F8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/audio_arc_calculate.v",
+          "BaselineSHA256": "552D8D86AFD237666B30AE08F31247808E89EB024EFDE5EFC670B82EB617A7DC",
+          "CandidateSHA256": "552D8D86AFD237666B30AE08F31247808E89EB024EFDE5EFC670B82EB617A7DC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/auto_white_balance.v",
+          "BaselineSHA256": "248B841FDC7640D07768B0E6E086704A862DA24047DE40C80BEB8CC201180E0F",
+          "CandidateSHA256": "248B841FDC7640D07768B0E6E086704A862DA24047DE40C80BEB8CC201180E0F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/awb.v",
+          "BaselineSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+          "CandidateSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/csi_unpacket.v",
+          "BaselineSHA256": "CC66FEC1EE55FFF7E8A31964E6C27670006CAF294D153FEA8823C83FA9890233",
+          "CandidateSHA256": "CC66FEC1EE55FFF7E8A31964E6C27670006CAF294D153FEA8823C83FA9890233",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/data_96bit_to_128bit.v",
+          "BaselineSHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924",
+          "CandidateSHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/design_top_wrapper.v",
+          "BaselineSHA256": "DE7AAFDFE7FBB63DDFE2FDD2B47D7F60B96EF47E39A94E1D6D943EF6DB076D5D",
+          "CandidateSHA256": "D6464EF49C0A2567FB240D35CE3A2CE17901A90A1BE290A8389828D7CAC6193F",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/hdmi_1_4b_transmitter_core_wrapper.enc.v",
+          "BaselineSHA256": "867E0B0BDD874BC383D00918C9E1BE3FE01EDF41F343B6A0D73E262776596A63",
+          "CandidateSHA256": "867E0B0BDD874BC383D00918C9E1BE3FE01EDF41F343B6A0D73E262776596A63",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/hdmi_mixer.v",
+          "BaselineSHA256": "E91A1863C3212C3EBA7E099FD07CBB3BD1B9B2B9420F60BCAA31068702F15B10",
+          "CandidateSHA256": "E91A1863C3212C3EBA7E099FD07CBB3BD1B9B2B9420F60BCAA31068702F15B10",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/hdmi_phy_warpper.v",
+          "BaselineSHA256": "416B082B0987001BDBC0A7E20A557CB8FB1DCA34E25DC881E6D28A8CB3CF4300",
+          "CandidateSHA256": "416B082B0987001BDBC0A7E20A557CB8FB1DCA34E25DC881E6D28A8CB3CF4300",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/hdmi_tx.v",
+          "BaselineSHA256": "CABDAD144F343C3EC18D37FE5B4D6CE0B0C5875919CFB55681CC2D9CB8D41F6D",
+          "CandidateSHA256": "CABDAD144F343C3EC18D37FE5B4D6CE0B0C5875919CFB55681CC2D9CB8D41F6D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/I2S_receiver.v",
+          "BaselineSHA256": "08904598B42C2E1A4836CD9FB3293BC6C791EA2F79E35C7663A33127DC97F47B",
+          "CandidateSHA256": "08904598B42C2E1A4836CD9FB3293BC6C791EA2F79E35C7663A33127DC97F47B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/image_correction.v",
+          "BaselineSHA256": "6BF43322799BD1B4A727F0571EAE2224FCB4C1F8C72575CF005F0B3E56BD2DF8",
+          "CandidateSHA256": "6BF43322799BD1B4A727F0571EAE2224FCB4C1F8C72575CF005F0B3E56BD2DF8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/key_remove_shakes.v",
+          "BaselineSHA256": "8832F59E7BA94BFB8CF31E4F5A772EF7177D5257A5A2532D53CBFA1D9B7F5CD9",
+          "CandidateSHA256": "8832F59E7BA94BFB8CF31E4F5A772EF7177D5257A5A2532D53CBFA1D9B7F5CD9",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/lane_lvds_10_1.v",
+          "BaselineSHA256": "DE9529321354F04837E051D0EC1681CF44783D4BE3284703A788E081147500BC",
+          "CandidateSHA256": "DE9529321354F04837E051D0EC1681CF44783D4BE3284703A788E081147500BC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mc_to_user_interface.v",
+          "BaselineSHA256": "7D00F0058467A0F99E0E2D36FA360D59579B4B73BE7FB33B16274FC6B422F438",
+          "CandidateSHA256": "7D00F0058467A0F99E0E2D36FA360D59579B4B73BE7FB33B16274FC6B422F438",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_rx_error_detect.v",
+          "BaselineSHA256": "7AB5204D168148EC095B7DDC9E8156679D06A428D168CDC88BE47E82AFA5628E",
+          "CandidateSHA256": "7AB5204D168148EC095B7DDC9E8156679D06A428D168CDC88BE47E82AFA5628E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/osd_char_lib.v",
+          "BaselineSHA256": "80269DEE8AF301D175A0B8BA0B0305149852916A3ED81082349BEBC27FEAC311",
+          "CandidateSHA256": "80269DEE8AF301D175A0B8BA0B0305149852916A3ED81082349BEBC27FEAC311",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/pll_hdmi.v",
+          "BaselineSHA256": "48FFD2505FBCD51ADE9F136906F1014726C75A667D3A57899145E976CD625C81",
+          "CandidateSHA256": "48FFD2505FBCD51ADE9F136906F1014726C75A667D3A57899145E976CD625C81",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ps_wrapper.v",
+          "BaselineSHA256": "46D6F2C8E42724E28FFCD8516BC4F2A2D12E36F920E1F20CD42FE722BE461AFE",
+          "CandidateSHA256": "46D6F2C8E42724E28FFCD8516BC4F2A2D12E36F920E1F20CD42FE722BE461AFE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/raw10_unpacket.v",
+          "BaselineSHA256": "840C54C3EA5C025BEA90A751656DB98079E773FF7535B27F4AC11E8837D46798",
+          "CandidateSHA256": "840C54C3EA5C025BEA90A751656DB98079E773FF7535B27F4AC11E8837D46798",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/raw8_to_rgb888.v",
+          "BaselineSHA256": "FCC29DDD6942015D5E5FD43D148A9487CF3689C7C70C896A654A4E934FCADE2C",
+          "CandidateSHA256": "FCC29DDD6942015D5E5FD43D148A9487CF3689C7C70C896A654A4E934FCADE2C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/signal_delay.v",
+          "BaselineSHA256": "D733D724D718CC74B0B3A3C5D122B8D17E58CB3C7BB937D7AEF889B9DC143BBD",
+          "CandidateSHA256": "D733D724D718CC74B0B3A3C5D122B8D17E58CB3C7BB937D7AEF889B9DC143BBD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/video_cuttting.v",
+          "BaselineSHA256": "C1131787DA9C80029759EE2821C9C042A850CB459B812676D1CC6A144FF14480",
+          "CandidateSHA256": "C1131787DA9C80029759EE2821C9C042A850CB459B812676D1CC6A144FF14480",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/video_in.v",
+          "BaselineSHA256": "DAFCEAC2775D6A8C129B4C0A0EF71C4C9353F556EFC5DE8859BBA4C62E5E49BE",
+          "CandidateSHA256": "DAFCEAC2775D6A8C129B4C0A0EF71C4C9353F556EFC5DE8859BBA4C62E5E49BE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/video_out.v",
+          "BaselineSHA256": "1BD84F808D9A9D67909D6AA2B4AB99680061C704D485F84A41401F5E19C30617",
+          "CandidateSHA256": "1BD84F808D9A9D67909D6AA2B4AB99680061C704D485F84A41401F5E19C30617",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/dsi_tx_packet/config_data.mif",
+          "BaselineSHA256": "0F5842F2CA3E46634E0215CC55CF2C9B5AFAB16517E96D9E5DDE6BF3845813AD",
+          "CandidateSHA256": "0F5842F2CA3E46634E0215CC55CF2C9B5AFAB16517E96D9E5DDE6BF3845813AD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/dsi_tx_packet/config_data.mif.dat",
+          "BaselineSHA256": "4E05846962E371E436714AC3268109D6322E333620AD4E95E3391C6DA9F432E2",
+          "CandidateSHA256": "4E05846962E371E436714AC3268109D6322E333620AD4E95E3391C6DA9F432E2",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/csi_unpacket_2lane.v",
+          "BaselineSHA256": "B7E093E1E377F5A61A22216E9A4EC404068A3346923758297867B465679DACDD",
+          "CandidateSHA256": "B7E093E1E377F5A61A22216E9A4EC404068A3346923758297867B465679DACDD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/isp_top.v",
+          "BaselineSHA256": "3B679B007CFA27FCABA5BF2E9E9E7A72F1C3C5622C7C164A17D37B654136273E",
+          "CandidateSHA256": "DECB1AAA2304D162EC4DC6B7DA03C2C218792C8E18D3A699B8D0F7D352BF635E",
+          "Unchanged": false
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/raw10_unpacket_2lane.v",
+          "BaselineSHA256": "83F89D7F8E2B19322A7F6A8DDC0CAE64FCBD83FED6B742C10F5D2339F59D30FD",
+          "CandidateSHA256": "83F89D7F8E2B19322A7F6A8DDC0CAE64FCBD83FED6B742C10F5D2339F59D30FD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/uial2axis.v",
+          "BaselineSHA256": "8CD4D98799DA50285BC381C16405AEB55EB4D28363E20B33836542A32539610E",
+          "CandidateSHA256": "8CD4D98799DA50285BC381C16405AEB55EB4D28363E20B33836542A32539610E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/awb.v",
+          "BaselineSHA256": "BD7F8178ECDC372DCAAC28195F97CC52E23A8DB9824854A10376002B244E428C",
+          "CandidateSHA256": "BD7F8178ECDC372DCAAC28195F97CC52E23A8DB9824854A10376002B244E428C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/signal_delay.v",
+          "BaselineSHA256": "C195CEFB01385F8436C019940120B8BC4BD4B4CA18D8FF1402600249B3BD23AF",
+          "CandidateSHA256": "C195CEFB01385F8436C019940120B8BC4BD4B4CA18D8FF1402600249B3BD23AF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/divider/divider_gate.v",
+          "BaselineSHA256": "FC1AC2635A0CF09C98BBC48CEA52E0640904A3505EB46B59F0B944935C491C53",
+          "CandidateSHA256": "FC1AC2635A0CF09C98BBC48CEA52E0640904A3505EB46B59F0B944935C491C53",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/divider/divider.ipc",
+          "BaselineSHA256": "DC1EB3E758ACC300E46284DED33F35E73B70C2FBE8884C82E8C38358FE92F15F",
+          "CandidateSHA256": "DC1EB3E758ACC300E46284DED33F35E73B70C2FBE8884C82E8C38358FE92F15F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/ram/blk_mem_gen_awb_delay_signal.ipc",
+          "BaselineSHA256": "C35A61AE1D2F1D5CAF95CD9165F441771DFEDF44A87A5BAABAE4C97FE460BCF7",
+          "CandidateSHA256": "C35A61AE1D2F1D5CAF95CD9165F441771DFEDF44A87A5BAABAE4C97FE460BCF7",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/ram/blk_mem_gen_awb_delay_signal.v",
+          "BaselineSHA256": "9110444F36261B8A4661056BAF88262A648503182467FC5CB1FC0C212CEEF44D",
+          "CandidateSHA256": "9110444F36261B8A4661056BAF88262A648503182467FC5CB1FC0C212CEEF44D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/awb/ram/blk_mem_gen_awb_delay_signal.vhd",
+          "BaselineSHA256": "3C63595F98A7A38371F5935678A16DC80275BDEAFD273FABC17357F422AA398F",
+          "CandidateSHA256": "3C63595F98A7A38371F5935678A16DC80275BDEAFD273FABC17357F422AA398F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/BLC/BLC.v",
+          "BaselineSHA256": "011D09B3E1DE47B9E444945C257426836F4947E8DD9B3CD2E9C1539B44129221",
+          "CandidateSHA256": "011D09B3E1DE47B9E444945C257426836F4947E8DD9B3CD2E9C1539B44129221",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/data128_96/data128_96.v",
+          "BaselineSHA256": "B6ACCEB73CC76058D4AFE6EC593360BAE6701646FDDA780A9264ADA3BEFD5318",
+          "CandidateSHA256": "B6ACCEB73CC76058D4AFE6EC593360BAE6701646FDDA780A9264ADA3BEFD5318",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/data96_128/data96_128.v",
+          "BaselineSHA256": "C79A102378C70CE5FAACBC46A62B5AE6EAAC151B93891379EDA2880A7D68FE30",
+          "CandidateSHA256": "C79A102378C70CE5FAACBC46A62B5AE6EAAC151B93891379EDA2880A7D68FE30",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/bilinear_interpolation.v",
+          "BaselineSHA256": "53A4FC3DEA805D59CEE9BDAB1A090C26C03EB555AB612A1A4698D810C1991BAF",
+          "CandidateSHA256": "53A4FC3DEA805D59CEE9BDAB1A090C26C03EB555AB612A1A4698D810C1991BAF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/demosaic.v",
+          "BaselineSHA256": "95FF3EAA0E99FD1DBE63C153164E36FAA1A97B19D071E4A0B0BB3936287F22D4",
+          "CandidateSHA256": "95FF3EAA0E99FD1DBE63C153164E36FAA1A97B19D071E4A0B0BB3936287F22D4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/line_buffer_demosaic.v",
+          "BaselineSHA256": "1DAB4BE1CDB07F4AF65E7ADB9FE76742393F1502401D62DF3B37715CC7816772",
+          "CandidateSHA256": "1DAB4BE1CDB07F4AF65E7ADB9FE76742393F1502401D62DF3B37715CC7816772",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/mipi_to_raw_converter.v",
+          "BaselineSHA256": "B77E678034AF9968D0969655F403CAC3B992412B109DBA889E8CCB3F6F224975",
+          "CandidateSHA256": "B77E678034AF9968D0969655F403CAC3B992412B109DBA889E8CCB3F6F224975",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/raw_matrix_3x3_buffer.v",
+          "BaselineSHA256": "28F19502F5A70B48E9BDEEADDCB84500052B7BD0C6E15B4DA1EA9899265577C3",
+          "CandidateSHA256": "28F19502F5A70B48E9BDEEADDCB84500052B7BD0C6E15B4DA1EA9899265577C3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/zhenghe.v",
+          "BaselineSHA256": "ABCC6447EA9C47185B0E93B5ACAEF001F19E5FF99D0F80CC6E4CB4BB852A4BDD",
+          "CandidateSHA256": "ABCC6447EA9C47185B0E93B5ACAEF001F19E5FF99D0F80CC6E4CB4BB852A4BDD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/.m_params_blk_mem_gen_demosaic.txt",
+          "BaselineSHA256": "5E26EA4E1476686542CD496C81A4557AA1B674149BA313B3FD625AF5C9FD1A2C",
+          "CandidateSHA256": "5E26EA4E1476686542CD496C81A4557AA1B674149BA313B3FD625AF5C9FD1A2C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/.params_blk_mem_gen_demosaic.txt",
+          "BaselineSHA256": "FD29C924B47D1E48BDC3A2EAB4F7ABB679FB23AAB23B3C40E29372F0F2C8F1B1",
+          "CandidateSHA256": "FD29C924B47D1E48BDC3A2EAB4F7ABB679FB23AAB23B3C40E29372F0F2C8F1B1",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/.ports_blk_mem_gen_demosaic.txt",
+          "BaselineSHA256": "F9882B0975A77F758BAA98B74649159C7F4C6590A259591941C039BF1EF8EAB9",
+          "CandidateSHA256": "F9882B0975A77F758BAA98B74649159C7F4C6590A259591941C039BF1EF8EAB9",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/blk_mem_gen_demosaic.v",
+          "BaselineSHA256": "F52E1A6EF3DA30B6B5342ED21FFFC1651B9D0574FD3331215DBC0FB21476B83F",
+          "CandidateSHA256": "F52E1A6EF3DA30B6B5342ED21FFFC1651B9D0574FD3331215DBC0FB21476B83F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/blk_mem_gen_demosaic.xml",
+          "BaselineSHA256": "CA20F6D2A4EEE50DF848F510684AD5E96244B6725BBA4E755A4FE01E92122EFA",
+          "CandidateSHA256": "CA20F6D2A4EEE50DF848F510684AD5E96244B6725BBA4E755A4FE01E92122EFA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/Design.xml",
+          "BaselineSHA256": "15D9B59FEAC472CFDC73A0AB4BC78C76C8AF7CC9BBD3F1B09B3C10623770A559",
+          "CandidateSHA256": "15D9B59FEAC472CFDC73A0AB4BC78C76C8AF7CC9BBD3F1B09B3C10623770A559",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/DesignConfiguration.xml",
+          "BaselineSHA256": "B4B0392BA552C1631343AC2C7732075D9AA95460715723994AECABF399DA8868",
+          "CandidateSHA256": "B4B0392BA552C1631343AC2C7732075D9AA95460715723994AECABF399DA8868",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/ram_c36c2ca3b3a7.v",
+          "BaselineSHA256": "4C007B82769A2AF9474683EC27711133C735AC776FD1F3D037D4EB00CC20A832",
+          "CandidateSHA256": "4C007B82769A2AF9474683EC27711133C735AC776FD1F3D037D4EB00CC20A832",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_demosaic/RTL/include/define.v",
+          "BaselineSHA256": "CE22C429ACD5D725B986015DB98A3A86609204620DC1BA9158123F1E335B6AC5",
+          "CandidateSHA256": "CE22C429ACD5D725B986015DB98A3A86609204620DC1BA9158123F1E335B6AC5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/.m_params_blk_mem_gen_zhenghe.txt",
+          "BaselineSHA256": "97A9F87B1F5AC927934D32BEBC00206A13B23830FACC6B2A2298CCF7924903FC",
+          "CandidateSHA256": "97A9F87B1F5AC927934D32BEBC00206A13B23830FACC6B2A2298CCF7924903FC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/.params_blk_mem_gen_zhenghe.txt",
+          "BaselineSHA256": "902190F496EEDD54C33824555EF6AF4E5553329C256CC046074F7B8F4468693B",
+          "CandidateSHA256": "902190F496EEDD54C33824555EF6AF4E5553329C256CC046074F7B8F4468693B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/.ports_blk_mem_gen_zhenghe.txt",
+          "BaselineSHA256": "F9882B0975A77F758BAA98B74649159C7F4C6590A259591941C039BF1EF8EAB9",
+          "CandidateSHA256": "F9882B0975A77F758BAA98B74649159C7F4C6590A259591941C039BF1EF8EAB9",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/blk_mem_gen_zhenghe.v",
+          "BaselineSHA256": "C6B2064638CF7217B792E8F880840F46151A1C83158DD6E96D8D4C63631432BD",
+          "CandidateSHA256": "C6B2064638CF7217B792E8F880840F46151A1C83158DD6E96D8D4C63631432BD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/blk_mem_gen_zhenghe.xml",
+          "BaselineSHA256": "DA1A6245B690F6E1943D391CA34DE46F6801FF381B88C0CC45387CB2338B3D96",
+          "CandidateSHA256": "DA1A6245B690F6E1943D391CA34DE46F6801FF381B88C0CC45387CB2338B3D96",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/Design.xml",
+          "BaselineSHA256": "DEE91DFD99DEE99429C37B0E7D57888C3AFF5473464176C1D848573F08143BA4",
+          "CandidateSHA256": "DEE91DFD99DEE99429C37B0E7D57888C3AFF5473464176C1D848573F08143BA4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/DesignConfiguration.xml",
+          "BaselineSHA256": "ABF427DEB516260163DBFE3677440C5BA3B75ADE76DE7BE5E13B9F02F65B2D33",
+          "CandidateSHA256": "ABF427DEB516260163DBFE3677440C5BA3B75ADE76DE7BE5E13B9F02F65B2D33",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/RTL/ram_d32970204f32.v",
+          "BaselineSHA256": "FACBB17D5CF7AA37E7CB63764780C2C7ACC655FF421A766701C656ADBB9F8C26",
+          "CandidateSHA256": "FACBB17D5CF7AA37E7CB63764780C2C7ACC655FF421A766701C656ADBB9F8C26",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/isp/demosaic_4x_2_0/blk_mem_gen_zhenghe/RTL/include/define.v",
+          "BaselineSHA256": "104EB8D9B626B944B1E2D3B8070F51C636AF132BC00B32EBED0236BBB2C144C0",
+          "CandidateSHA256": "104EB8D9B626B944B1E2D3B8070F51C636AF132BC00B32EBED0236BBB2C144C0",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/byte_aligner_wrapper.enc.sv",
+          "BaselineSHA256": "D98AE007D77AE262C0C34B53586A5AA8A840EDC7DCDBFCC9091EB89CC68A6776",
+          "CandidateSHA256": "D98AE007D77AE262C0C34B53586A5AA8A840EDC7DCDBFCC9091EB89CC68A6776",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/byte_aligner.enc.v",
+          "BaselineSHA256": "25A3581A512AD89BB43FED2758E32CE089CCCA29DEC445EF9B71DA36423F217C",
+          "CandidateSHA256": "25A3581A512AD89BB43FED2758E32CE089CCCA29DEC445EF9B71DA36423F217C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/channel_aligner_wrapper.enc.sv",
+          "BaselineSHA256": "C26AEF5AEB40A767633EFA21BE4E5E59C25B91E79D0EA1F7C05D70A958771846",
+          "CandidateSHA256": "C26AEF5AEB40A767633EFA21BE4E5E59C25B91E79D0EA1F7C05D70A958771846",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/channel_aligner.enc.v",
+          "BaselineSHA256": "3824E224A0B0B4E2B37CA4AC5533002221BCAEC2694EE86DE5C0F1A104DFFEBB",
+          "CandidateSHA256": "3824E224A0B0B4E2B37CA4AC5533002221BCAEC2694EE86DE5C0F1A104DFFEBB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/hs_detect.enc.v",
+          "BaselineSHA256": "BBF7A362273291A874793ABBBD027A8D668C6281A4DD81240EAE45572D5E5C92",
+          "CandidateSHA256": "BBF7A362273291A874793ABBBD027A8D668C6281A4DD81240EAE45572D5E5C92",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/mipi_dphy_rx_ph1p_mipiio_wrapper.sv",
+          "BaselineSHA256": "86B796060B0A133D1D10FC659B85C73EBFC98EBFA51904860A89AD5BDB68FE5A",
+          "CandidateSHA256": "86B796060B0A133D1D10FC659B85C73EBFC98EBFA51904860A89AD5BDB68FE5A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/mipi_dphy_rx/ph1p_mipiio_rx_wrapper.v",
+          "BaselineSHA256": "F957019576D22A8322889AF73F8BFEE07F46006959F9EFCCA0595BC8FA3234AE",
+          "CandidateSHA256": "F957019576D22A8322889AF73F8BFEE07F46006959F9EFCCA0595BC8FA3234AE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ph1p35_324_ddr_wrapper.v",
+          "BaselineSHA256": "CDA144DA5E22B0593EC5EE4783B1C3CA2621FD53B62FCBEEF5A65651B1203925",
+          "CandidateSHA256": "CDA144DA5E22B0593EC5EE4783B1C3CA2621FD53B62FCBEEF5A65651B1203925",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/.m_params_ddr2.txt",
+          "BaselineSHA256": "2E7E92F7421EA8CDE90C09D90FC68472E2043801F5AB8115518B347E4617546A",
+          "CandidateSHA256": "2E7E92F7421EA8CDE90C09D90FC68472E2043801F5AB8115518B347E4617546A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/.params_ddr2.txt",
+          "BaselineSHA256": "05C307685A34E4E3FAFF48B3F67BCA22B992AD3A2CA39D67112347CA307D3CFB",
+          "CandidateSHA256": "05C307685A34E4E3FAFF48B3F67BCA22B992AD3A2CA39D67112347CA307D3CFB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/.ports_ddr2.txt",
+          "BaselineSHA256": "8C870855F11B7288369350FB8CAE50196DDAD60B7DF9108780ACA164825EE88F",
+          "CandidateSHA256": "8C870855F11B7288369350FB8CAE50196DDAD60B7DF9108780ACA164825EE88F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/ddr2.v",
+          "BaselineSHA256": "99910FCD06D61B728C4333F8EB15DD07B61DB32AF197AD3871995283461FE29E",
+          "CandidateSHA256": "99910FCD06D61B728C4333F8EB15DD07B61DB32AF197AD3871995283461FE29E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/ddr2.xml",
+          "BaselineSHA256": "1C0928264DCBC2217F7C1015042FC61E02BD444B727EAC8B2E8F9BC4B89FC720",
+          "CandidateSHA256": "1C0928264DCBC2217F7C1015042FC61E02BD444B727EAC8B2E8F9BC4B89FC720",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/Design.xml",
+          "BaselineSHA256": "05F2DF14236DAE523772394418C4BFC68949FD9BC0C5A25FE9A5C82B815B3538",
+          "CandidateSHA256": "05F2DF14236DAE523772394418C4BFC68949FD9BC0C5A25FE9A5C82B815B3538",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/DesignConfiguration.xml",
+          "BaselineSHA256": "A3B21234CB726166D33141F559B20BFDADEA14B5F752E547B07E6EE8A8230FE5",
+          "CandidateSHA256": "A3B21234CB726166D33141F559B20BFDADEA14B5F752E547B07E6EE8A8230FE5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/ph1p_ddrmc_wrapper_63f4ac254419.v",
+          "BaselineSHA256": "A206D148022C1A5BB46C37932714DC9D57FEA32F39FDB344E060E9FC9C6FF1CE",
+          "CandidateSHA256": "A206D148022C1A5BB46C37932714DC9D57FEA32F39FDB344E060E9FC9C6FF1CE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/sim/fileset/fileset_mis.f",
+          "BaselineSHA256": "ED60CFA5D7EC730EE1114414CD7C74DF3A6B5710E9FE38689710CEEC59761E7F",
+          "CandidateSHA256": "ED60CFA5D7EC730EE1114414CD7C74DF3A6B5710E9FE38689710CEEC59761E7F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/adc/ddr2.adc",
+          "BaselineSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+          "CandidateSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_clk_top.v",
+          "BaselineSHA256": "372CAF69CB0A79E1385BE521E5E0DDADD3FF423DBC294D0FE9E89171C73C4B81",
+          "CandidateSHA256": "372CAF69CB0A79E1385BE521E5E0DDADD3FF423DBC294D0FE9E89171C73C4B81",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll0.v",
+          "BaselineSHA256": "A813B819285CA8BF9DA9661F6F4BB45A677AFB96B66B15415EE842581102512B",
+          "CandidateSHA256": "A813B819285CA8BF9DA9661F6F4BB45A677AFB96B66B15415EE842581102512B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v",
+          "BaselineSHA256": "34F8D8349CF37C4BD0367458E9773B53833DBF0C66D47FC9FE41A0335481D5DF",
+          "CandidateSHA256": "34F8D8349CF37C4BD0367458E9773B53833DBF0C66D47FC9FE41A0335481D5DF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/include/ph1p_mis_define.vh",
+          "BaselineSHA256": "A0E0BC78EAB01CD1815A04F246420B68B4A5A616C43C2F36988C4DF94FC1B471",
+          "CandidateSHA256": "A0E0BC78EAB01CD1815A04F246420B68B4A5A616C43C2F36988C4DF94FC1B471",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/init/ph1p_ddrphy_dram_init_ddr2.v",
+          "BaselineSHA256": "43F7B13E3C36CD3FA045E60546C272B0CE34CB8B28949B3FC8F946BA6EDC38F1",
+          "CandidateSHA256": "43F7B13E3C36CD3FA045E60546C272B0CE34CB8B28949B3FC8F946BA6EDC38F1",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/mc/alc_mc_top_all.enc.sv",
+          "BaselineSHA256": "C27828AFC436F9545981392AC84E5B710801522CDB55F7DEE26174E9A92F0D0A",
+          "CandidateSHA256": "C27828AFC436F9545981392AC84E5B710801522CDB55F7DEE26174E9A92F0D0A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/mc/alc_phy2mc_fifo_ctrl.v",
+          "BaselineSHA256": "413651B98967CD55A85FDAA1BEC8BD732534ADD2E5E649DA56C409E4C2BB3840",
+          "CandidateSHA256": "413651B98967CD55A85FDAA1BEC8BD732534ADD2E5E649DA56C409E4C2BB3840",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddr_fifo_dram_sync.v",
+          "BaselineSHA256": "C78340C7D69AA202136DA2FB85F02E1B3DFD61A770ED49FFCC634CA8597E8DC8",
+          "CandidateSHA256": "C78340C7D69AA202136DA2FB85F02E1B3DFD61A770ED49FFCC634CA8597E8DC8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/misc/ph1p_ddrphy_sync_rst_gen.v",
+          "BaselineSHA256": "2679B2593FBF1200FD431A31B1F6925968307C084F61C65DF16B4008DE9145F2",
+          "CandidateSHA256": "2679B2593FBF1200FD431A31B1F6925968307C084F61C65DF16B4008DE9145F2",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ddrphy_cfg_rom.txt",
+          "BaselineSHA256": "91AB9C4A1AF350441D53BB2043069C0DBD024431A2DD3D29F45282F0ECBBCAB3",
+          "CandidateSHA256": "91AB9C4A1AF350441D53BB2043069C0DBD024431A2DD3D29F45282F0ECBBCAB3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_apb_bridge.v",
+          "BaselineSHA256": "8AEAD394B9FC579F7A5FE3F9D20DA9E9427A370E225AC498478C3C3332E29DE2",
+          "CandidateSHA256": "8AEAD394B9FC579F7A5FE3F9D20DA9E9427A370E225AC498478C3C3332E29DE2",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_bankref_cfg.v",
+          "BaselineSHA256": "580AE7E513ED97B2064CFD0ED66369AD531616DD0CF2EB33E3F02DD4DC9E335E",
+          "CandidateSHA256": "580AE7E513ED97B2064CFD0ED66369AD531616DD0CF2EB33E3F02DD4DC9E335E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_byte_wrapper.v",
+          "BaselineSHA256": "6A7120C8AD617883CDDEB5064ACB460D7824A06CFCEC134D137FE2CDE01E1937",
+          "CandidateSHA256": "6A7120C8AD617883CDDEB5064ACB460D7824A06CFCEC134D137FE2CDE01E1937",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_cmd_decode.v",
+          "BaselineSHA256": "BFBCE70A971EAEFCC83D2FCFE342531929609CA2E93F902A4C2C0113EBA0E345",
+          "CandidateSHA256": "BFBCE70A971EAEFCC83D2FCFE342531929609CA2E93F902A4C2C0113EBA0E345",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_cmd_execution.v",
+          "BaselineSHA256": "D7C04A9FB91DFB4758609C8AEFFEB85D2B7F60AA1C966DDEDA163D38D57B22CA",
+          "CandidateSHA256": "D7C04A9FB91DFB4758609C8AEFFEB85D2B7F60AA1C966DDEDA163D38D57B22CA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_cmd_wrapper.v",
+          "BaselineSHA256": "25318BA18BABA68C7DBBF8F1F57CA579D9F3D2D16E5C3EA0979D97317FB84BFA",
+          "CandidateSHA256": "25318BA18BABA68C7DBBF8F1F57CA579D9F3D2D16E5C3EA0979D97317FB84BFA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_dcu_wrapper.v",
+          "BaselineSHA256": "5A09F007371F049B5B8FCE463456B4E60D8F823E2CB3890750890B52EBF114D6",
+          "CandidateSHA256": "5A09F007371F049B5B8FCE463456B4E60D8F823E2CB3890750890B52EBF114D6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_dcu.v",
+          "BaselineSHA256": "DB0391C50328C302BE748F65FBE074DD2C68041806B72EFCBAE2E3FE8A5FC222",
+          "CandidateSHA256": "DB0391C50328C302BE748F65FBE074DD2C68041806B72EFCBAE2E3FE8A5FC222",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init_wrapper.v",
+          "BaselineSHA256": "A553B8C0BB15C1A320D3FE8CB8DC42740A9A2FDE82C3FAE044B3007AAC2A1394",
+          "CandidateSHA256": "A553B8C0BB15C1A320D3FE8CB8DC42740A9A2FDE82C3FAE044B3007AAC2A1394",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_fast_init.v",
+          "BaselineSHA256": "725E14C8013684352DC62F73B2FE386A4B47EFBB2A366F9B92FFD152B6FFABE6",
+          "CandidateSHA256": "725E14C8013684352DC62F73B2FE386A4B47EFBB2A366F9B92FFD152B6FFABE6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_init.v",
+          "BaselineSHA256": "ADAEFE20C15215AEB3FBF44640954C7EF028DEDE189695CF5DBA8FA1C87AF121",
+          "CandidateSHA256": "ADAEFE20C15215AEB3FBF44640954C7EF028DEDE189695CF5DBA8FA1C87AF121",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_mdl_cal_wrapper.v",
+          "BaselineSHA256": "8335A6817CFE0BEEE50E14FF8E86F076556D690B0F33BC3A8A776738EDAE413B",
+          "CandidateSHA256": "8335A6817CFE0BEEE50E14FF8E86F076556D690B0F33BC3A8A776738EDAE413B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_mdl_cal.v",
+          "BaselineSHA256": "9A9F1F84E3DDCA138CC10EF8BAE8197D189EC2A6277ADF26F6A6FE19131C4F13",
+          "CandidateSHA256": "9A9F1F84E3DDCA138CC10EF8BAE8197D189EC2A6277ADF26F6A6FE19131C4F13",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_rphase_ctl.v",
+          "BaselineSHA256": "081AED46C855189FF8D558929E6D5DE931A2AEEACA7246D5339E7958AE39389B",
+          "CandidateSHA256": "081AED46C855189FF8D558929E6D5DE931A2AEEACA7246D5339E7958AE39389B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_top.v",
+          "BaselineSHA256": "F2D8FFC4EC8E693858A9EBF90544531F24B64FB46F75CC6910AF9EDE0EE14DE5",
+          "CandidateSHA256": "F2D8FFC4EC8E693858A9EBF90544531F24B64FB46F75CC6910AF9EDE0EE14DE5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_wphase_ctl.v",
+          "BaselineSHA256": "5D7B769335D1E7038B9DA62717528414A34C74432F28C023F7469A05B8603305",
+          "CandidateSHA256": "5D7B769335D1E7038B9DA62717528414A34C74432F28C023F7469A05B8603305",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy_wrapper.v",
+          "BaselineSHA256": "192D448BD15EDD9FF1C8067EAC240839B1C248933ECFA2735CE871771A14FDB8",
+          "CandidateSHA256": "192D448BD15EDD9FF1C8067EAC240839B1C248933ECFA2735CE871771A14FDB8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/ph1p_ddrphy.v",
+          "BaselineSHA256": "6BA7055983007DA7C51BDAC6B1A188564F8F296526930275BAD0AB1BFA1AD198",
+          "CandidateSHA256": "6BA7055983007DA7C51BDAC6B1A188564F8F296526930275BAD0AB1BFA1AD198",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/include/ph1p_ddrphy_board_delay.vh",
+          "BaselineSHA256": "FBB70F7D53984AC052B29DED89FEFDE7C82A003484FC7FC60E0A816372C0DE89",
+          "CandidateSHA256": "FBB70F7D53984AC052B29DED89FEFDE7C82A003484FC7FC60E0A816372C0DE89",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/include/ph1p_ddrphy_bus_matrix.vh",
+          "BaselineSHA256": "615567A0A3A09A6D4F4C3D607D6286E5EC7BDAD0EE8C8381E74754720CAE64FB",
+          "CandidateSHA256": "615567A0A3A09A6D4F4C3D607D6286E5EC7BDAD0EE8C8381E74754720CAE64FB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/include/ph1p_ddrphy_ddrio.vh",
+          "BaselineSHA256": "B8D067A433EE87103A9D360E760C20817F7C603EF72CB1868D4E63851FF12EAA",
+          "CandidateSHA256": "B8D067A433EE87103A9D360E760C20817F7C603EF72CB1868D4E63851FF12EAA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/phy/include/ph1p_ddrphy_pad_type.vh",
+          "BaselineSHA256": "42B8286862CC6D30FF53EEA0A07AC42B3D75A1441CC22D7596EE10D4F0169CBC",
+          "CandidateSHA256": "42B8286862CC6D30FF53EEA0A07AC42B3D75A1441CC22D7596EE10D4F0169CBC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_1066.vh",
+          "BaselineSHA256": "E0E8D53141876851495B7A108AE94E7DFFAE21D8662F127C9B14482F6CF01EAD",
+          "CandidateSHA256": "E0E8D53141876851495B7A108AE94E7DFFAE21D8662F127C9B14482F6CF01EAD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_1333.vh",
+          "BaselineSHA256": "067057735AD1F85BB798F28F187C0CA94EDCA33EBE9F22F6AE405DE9803AF18C",
+          "CandidateSHA256": "067057735AD1F85BB798F28F187C0CA94EDCA33EBE9F22F6AE405DE9803AF18C",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_400.vh",
+          "BaselineSHA256": "7818D324519DCA5981678D3B66AC3ABF615DA713A1621B021FF16AF7A7C4DD58",
+          "CandidateSHA256": "7818D324519DCA5981678D3B66AC3ABF615DA713A1621B021FF16AF7A7C4DD58",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_533.vh",
+          "BaselineSHA256": "A3A12307EFAAD5E8E10EB706C0700A64238242660556DE78B8B8804F53A4FD2E",
+          "CandidateSHA256": "A3A12307EFAAD5E8E10EB706C0700A64238242660556DE78B8B8804F53A4FD2E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_667.vh",
+          "BaselineSHA256": "6145DFB9997F67ECF63190FA3A2ADF81A764826061793A864CDFC3914940268F",
+          "CandidateSHA256": "6145DFB9997F67ECF63190FA3A2ADF81A764826061793A864CDFC3914940268F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_800.vh",
+          "BaselineSHA256": "DCD56721D9234DCAAC2620118AC51DC0EAFAF6B603E2880B5A06F3AAB3D55D7F",
+          "CandidateSHA256": "DCD56721D9234DCAAC2620118AC51DC0EAFAF6B603E2880B5A06F3AAB3D55D7F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/timing/ddr2/ddr2_parameter.vh",
+          "BaselineSHA256": "DCBC3E2315CF9C7A476411F5E2ADDC6EE8DFF38CEFB7637DBAEE6236A9395EEB",
+          "CandidateSHA256": "DCBC3E2315CF9C7A476411F5E2ADDC6EE8DFF38CEFB7637DBAEE6236A9395EEB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/top/ph1p_ddrmc_top.v",
+          "BaselineSHA256": "3DFF25AA4818321E8BCD5F0A4BDD2EEE4F45A00922C1ACF7117439C1F264655A",
+          "CandidateSHA256": "3DFF25AA4818321E8BCD5F0A4BDD2EEE4F45A00922C1ACF7117439C1F264655A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/sdc/ddr2.sdc",
+          "BaselineSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+          "CandidateSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uial2axis/uial2axis.v",
+          "BaselineSHA256": "84A820E3643555443AAAADE01E0BDF0BF2112AD757F4AF37DFA9007D9846068B",
+          "CandidateSHA256": "84A820E3643555443AAAADE01E0BDF0BF2112AD757F4AF37DFA9007D9846068B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/SC500GainTbl.v",
+          "BaselineSHA256": "574A37980C5353C8079AE870B0B60DF3429B78B301DC58FC97954B9FB79FBFD3",
+          "CandidateSHA256": "574A37980C5353C8079AE870B0B60DF3429B78B301DC58FC97954B9FB79FBFD3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uicfgcs500_720p.v",
+          "BaselineSHA256": "87BDAA1F29750817210B5DC0851B01F2196B39868A94EEFE08BA6F7BC0D392CF",
+          "CandidateSHA256": "87BDAA1F29750817210B5DC0851B01F2196B39868A94EEFE08BA6F7BC0D392CF",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uicfgcs500.v",
+          "BaselineSHA256": "E41DA183EBA57AF58FDEB0152AD5AC7A5DB7C45332C7B194EC2821D4BC121E52",
+          "CandidateSHA256": "E41DA183EBA57AF58FDEB0152AD5AC7A5DB7C45332C7B194EC2821D4BC121E52",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500reg_720p60.v",
+          "BaselineSHA256": "B5BA27011B9B590D2B2E4A4A033C8F7549A63DAD78E295373E88E66891422C55",
+          "CandidateSHA256": "B5BA27011B9B590D2B2E4A4A033C8F7549A63DAD78E295373E88E66891422C55",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500reg.v",
+          "BaselineSHA256": "CEDAB84DCB0E8944EA3F01492B7192EA943C8C50D35DCFBCA0BC438DC25AAAF5",
+          "CandidateSHA256": "CEDAB84DCB0E8944EA3F01492B7192EA943C8C50D35DCFBCA0BC438DC25AAAF5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uics500regAE.v",
+          "BaselineSHA256": "F37E71B95B8AAA8F1A4C3BC7A38492D15C5FBEA076D8564C3498F54FACB8996F",
+          "CandidateSHA256": "F37E71B95B8AAA8F1A4C3BC7A38492D15C5FBEA076D8564C3498F54FACB8996F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uics500_cfg/uii2c.v",
+          "BaselineSHA256": "032DF05881F9BD7C7CF86CC1381ADCB739A18F8A8744ED06B1160AC294A6DC0D",
+          "CandidateSHA256": "032DF05881F9BD7C7CF86CC1381ADCB739A18F8A8744ED06B1160AC294A6DC0D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uiisp_beta/ae_set.v",
+          "BaselineSHA256": "8C845D57D2B2BF215CAA4ED381F0A238510BE1E9B2694E7A84DCBA84A3E9085E",
+          "CandidateSHA256": "8C845D57D2B2BF215CAA4ED381F0A238510BE1E9B2694E7A84DCBA84A3E9085E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uiisp_beta/csi_unpacket_2lane.v",
+          "BaselineSHA256": "B7E093E1E377F5A61A22216E9A4EC404068A3346923758297867B465679DACDD",
+          "CandidateSHA256": "B7E093E1E377F5A61A22216E9A4EC404068A3346923758297867B465679DACDD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/uiisp_beta/raw10_unpacket_2lane.v",
+          "BaselineSHA256": "FF8CEFB3F6001339D16A34863151C67DACE3EC04D375B2FA16844911BB1DFB10",
+          "CandidateSHA256": "FF8CEFB3F6001339D16A34863151C67DACE3EC04D375B2FA16844911BB1DFB10",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/hdl_source/vtc/uivtc.v",
+          "BaselineSHA256": "C7DEAEA83EA04FAE9CAAF34644FE089AEBA6DC54DEE26C377AEF1DF44648E4DB",
+          "CandidateSHA256": "C7DEAEA83EA04FAE9CAAF34644FE089AEBA6DC54DEE26C377AEF1DF44648E4DB",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/.m_params_blk_mem_gen_awb_delay_signal.txt",
+          "BaselineSHA256": "C712F469BF120EA38E3D1C91D2D6AAE1DD5CA658B26A5CE5DBDB9CC7370EB8DD",
+          "CandidateSHA256": "C712F469BF120EA38E3D1C91D2D6AAE1DD5CA658B26A5CE5DBDB9CC7370EB8DD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/.params_blk_mem_gen_awb_delay_signal.txt",
+          "BaselineSHA256": "E9157F46121A253584F414D5A95B56A1BDBC958EE45C6CC053CD195AD021D7EA",
+          "CandidateSHA256": "E9157F46121A253584F414D5A95B56A1BDBC958EE45C6CC053CD195AD021D7EA",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/.ports_blk_mem_gen_awb_delay_signal.txt",
+          "BaselineSHA256": "ED060B0A8F1216F9389653E982879185B21022C48DD226DA197A76315F1A2A46",
+          "CandidateSHA256": "ED060B0A8F1216F9389653E982879185B21022C48DD226DA197A76315F1A2A46",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/blk_mem_gen_awb_delay_signal.v",
+          "BaselineSHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E",
+          "CandidateSHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/blk_mem_gen_awb_delay_signal.xml",
+          "BaselineSHA256": "34A95A66A6755D5FEF9373CE20BD48A0021446D0A1D630F6265FDFA045C7FF66",
+          "CandidateSHA256": "34A95A66A6755D5FEF9373CE20BD48A0021446D0A1D630F6265FDFA045C7FF66",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/Design.xml",
+          "BaselineSHA256": "E436F92F4C57A127CFF592927C58DCEC6901816CCD324D6A394DEC3CDD1EF527",
+          "CandidateSHA256": "E436F92F4C57A127CFF592927C58DCEC6901816CCD324D6A394DEC3CDD1EF527",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/DesignConfiguration.xml",
+          "BaselineSHA256": "FBD224D860D857522661F5DDE1710438D95FF685832A1D61F39B8B77BD005F0B",
+          "CandidateSHA256": "FBD224D860D857522661F5DDE1710438D95FF685832A1D61F39B8B77BD005F0B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/blk_mem_gen_awb_delay_signal/ram_f84573da5ab5.v",
+          "BaselineSHA256": "C657A9E4911B370716A21038BD5BCEEB5058111F321F20C6E01F97D5CFA31785",
+          "CandidateSHA256": "C657A9E4911B370716A21038BD5BCEEB5058111F321F20C6E01F97D5CFA31785",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/divider/divider_gate.v",
+          "BaselineSHA256": "9F7DDAB1D4AA3419C81061C3F14448B1475D22AAB02492B9BB67CA6A5842EE7D",
+          "CandidateSHA256": "9F7DDAB1D4AA3419C81061C3F14448B1475D22AAB02492B9BB67CA6A5842EE7D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/divider/divider.ipc",
+          "BaselineSHA256": "FAD92838FE3D85951072B68A1B0D1161328D7765E6E7E84B71A8F1AB46A1F669",
+          "CandidateSHA256": "FAD92838FE3D85951072B68A1B0D1161328D7765E6E7E84B71A8F1AB46A1F669",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/.m_params_MCU.txt",
+          "BaselineSHA256": "1F489B88483DBD05335A545649F8EA6105A7EC048BB44F3108C936A00428FA8A",
+          "CandidateSHA256": "1F489B88483DBD05335A545649F8EA6105A7EC048BB44F3108C936A00428FA8A",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/.params_MCU.txt",
+          "BaselineSHA256": "31F6DC0B6F4E33B05D1897E7B4DC6E61BF48FA2E2B2418D0077174BBAD9191FC",
+          "CandidateSHA256": "31F6DC0B6F4E33B05D1897E7B4DC6E61BF48FA2E2B2418D0077174BBAD9191FC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/.ports_MCU.txt",
+          "BaselineSHA256": "D52DC281A150540FD52E7B745B246D30E0D3558FC6D06F5C02492F8FF95248D3",
+          "CandidateSHA256": "D52DC281A150540FD52E7B745B246D30E0D3558FC6D06F5C02492F8FF95248D3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/Design.xml",
+          "BaselineSHA256": "E3574642F03452E16E4EB4426E984BEEA0D9135BB55FE8B3A9557DF7F927BCC8",
+          "CandidateSHA256": "E3574642F03452E16E4EB4426E984BEEA0D9135BB55FE8B3A9557DF7F927BCC8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/DesignConfiguration.xml",
+          "BaselineSHA256": "FECC5E476C99B2064985A8FECAE0F597DD770585261B9DF48F93A770EC79F7C5",
+          "CandidateSHA256": "FECC5E476C99B2064985A8FECAE0F597DD770585261B9DF48F93A770EC79F7C5",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/MCU_f9f874759a41.v",
+          "BaselineSHA256": "CD64E0B8BD05689B3F2BEAE2214C2F35017D60CB2F96E01C4DB6312D90581771",
+          "CandidateSHA256": "CD64E0B8BD05689B3F2BEAE2214C2F35017D60CB2F96E01C4DB6312D90581771",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/MCU.v",
+          "BaselineSHA256": "C21CD2FCF06734642BFDBF2F1CCE97BCC40E4A4D1A9351B179AE48302FDB2F97",
+          "CandidateSHA256": "C21CD2FCF06734642BFDBF2F1CCE97BCC40E4A4D1A9351B179AE48302FDB2F97",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/MCU/MCU.xml",
+          "BaselineSHA256": "CD09D64B5E6179C2D0A2A49D2A1AD7A42A7CB0448B5B4D7397A2320705075B70",
+          "CandidateSHA256": "CD09D64B5E6179C2D0A2A49D2A1AD7A42A7CB0448B5B4D7397A2320705075B70",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.m_params_PLL.txt",
+          "BaselineSHA256": "2A9AEC5BC56EAF55D21BDF04D909DBA9F821359EDA82395E7A170508ECF0A819",
+          "CandidateSHA256": "2A9AEC5BC56EAF55D21BDF04D909DBA9F821359EDA82395E7A170508ECF0A819",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.params_PLL.txt",
+          "BaselineSHA256": "E73AFC6DB374FD675872530F5D57C162C75F708898C0C7493B61C499CA2D00EC",
+          "CandidateSHA256": "E73AFC6DB374FD675872530F5D57C162C75F708898C0C7493B61C499CA2D00EC",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/.ports_PLL.txt",
+          "BaselineSHA256": "BD8D1143B3926737D797E55F079433D4881E2029314EE46C4EA36802EEB246B4",
+          "CandidateSHA256": "BD8D1143B3926737D797E55F079433D4881E2029314EE46C4EA36802EEB246B4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/Design.xml",
+          "BaselineSHA256": "D72D72C78CA050DE67B898426664373E915A67EFFED434D44ABA3FF1FE30624F",
+          "CandidateSHA256": "D72D72C78CA050DE67B898426664373E915A67EFFED434D44ABA3FF1FE30624F",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/DesignConfiguration.xml",
+          "BaselineSHA256": "890CCD3B2FAF9F3A2B0D36BD26FE5BFC81CC3A6C8BA9B8110311B97F43D55F65",
+          "CandidateSHA256": "890CCD3B2FAF9F3A2B0D36BD26FE5BFC81CC3A6C8BA9B8110311B97F43D55F65",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/PLL.v",
+          "BaselineSHA256": "1137946F04514E440B6C6CFD6695715DD6AE48D213AF0C7314932B9F5E671037",
+          "CandidateSHA256": "1137946F04514E440B6C6CFD6695715DD6AE48D213AF0C7314932B9F5E671037",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/PLL.xml",
+          "BaselineSHA256": "CDD3123C372C914EE1F71C7EDE955DC572EBA871EBB5752D0FF3220D16B89707",
+          "CandidateSHA256": "CDD3123C372C914EE1F71C7EDE955DC572EBA871EBB5752D0FF3220D16B89707",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/RTL/ph1p_phy_pll_wrapper_25a56e5ce2f9.v",
+          "BaselineSHA256": "2F6F2560129B950C9F5A36136F128A9304FF858BF1BAE0F2129EA0145D941A1E",
+          "CandidateSHA256": "2F6F2560129B950C9F5A36136F128A9304FF858BF1BAE0F2129EA0145D941A1E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/PLL/RTL/include/define.v",
+          "BaselineSHA256": "6C747D798A21ADD4498D24776CAAA1318E0A20F0B04BC5E6F759ECE127B53997",
+          "CandidateSHA256": "6C747D798A21ADD4498D24776CAAA1318E0A20F0B04BC5E6F759ECE127B53997",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/.m_params_w128_d512_fifo.txt",
+          "BaselineSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "CandidateSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/.params_w128_d512_fifo.txt",
+          "BaselineSHA256": "9084C1D68AF266A4109D691BB7DAFA79249D7E4574E66537C55C96469C277602",
+          "CandidateSHA256": "9084C1D68AF266A4109D691BB7DAFA79249D7E4574E66537C55C96469C277602",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/.ports_w128_d512_fifo.txt",
+          "BaselineSHA256": "572011B96130D64D6F8CA9CDD691E3D159E01CF3C646A18B6E04E74EC3EE926E",
+          "CandidateSHA256": "572011B96130D64D6F8CA9CDD691E3D159E01CF3C646A18B6E04E74EC3EE926E",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/Design.xml",
+          "BaselineSHA256": "73FB27576629BEFAFB79A6FC5F7319186FD3730AB02B64230D39396B2EEF8518",
+          "CandidateSHA256": "73FB27576629BEFAFB79A6FC5F7319186FD3730AB02B64230D39396B2EEF8518",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/DesignConfiguration.xml",
+          "BaselineSHA256": "AA7E1A92676245A06F76BE11C89D1E6448350746169B2759F2048F2D5FFD43C6",
+          "CandidateSHA256": "AA7E1A92676245A06F76BE11C89D1E6448350746169B2759F2048F2D5FFD43C6",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/soft_fifo_al_4057d6b76aa6.v",
+          "BaselineSHA256": "8218D772FBA069F8C0C6333712C990B8417A447DE7F3E73AFF7CD342200BA751",
+          "CandidateSHA256": "8218D772FBA069F8C0C6333712C990B8417A447DE7F3E73AFF7CD342200BA751",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/w128_d512_fifo.tcl",
+          "BaselineSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+          "CandidateSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/w128_d512_fifo.v",
+          "BaselineSHA256": "5CD5F8E2216DD8989DC1E54D42B4DA348DBB09F130BBE92DEAA205DB53A96BB4",
+          "CandidateSHA256": "5CD5F8E2216DD8989DC1E54D42B4DA348DBB09F130BBE92DEAA205DB53A96BB4",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w128_d512_fifo/w128_d512_fifo.xml",
+          "BaselineSHA256": "274CBD9B09A931859279682D43E97FABB160496F73CA52D731AE2291115015CD",
+          "CandidateSHA256": "274CBD9B09A931859279682D43E97FABB160496F73CA52D731AE2291115015CD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/.m_params_w155_d512_fifo.txt",
+          "BaselineSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "CandidateSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/.params_w155_d512_fifo.txt",
+          "BaselineSHA256": "0827A0ECC7EDA30611D9426412018D4200DDD71BFC48137BF8AEA0686815E880",
+          "CandidateSHA256": "0827A0ECC7EDA30611D9426412018D4200DDD71BFC48137BF8AEA0686815E880",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/.ports_w155_d512_fifo.txt",
+          "BaselineSHA256": "1B00BEACFFF42ED042379FBB7C7EEB7D74543DF3C116CC98F60A194087E5E3AD",
+          "CandidateSHA256": "1B00BEACFFF42ED042379FBB7C7EEB7D74543DF3C116CC98F60A194087E5E3AD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/Design.xml",
+          "BaselineSHA256": "9D55317FCAFC1F7770A913DEF7546A9CF6D528E2E1F5D3053475FBF41E8E3D27",
+          "CandidateSHA256": "9D55317FCAFC1F7770A913DEF7546A9CF6D528E2E1F5D3053475FBF41E8E3D27",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/DesignConfiguration.xml",
+          "BaselineSHA256": "FD3AC947078686AF5AC2D07AE9E64B5CDDAEA3F796163A10C5C1079E47CCCDEE",
+          "CandidateSHA256": "FD3AC947078686AF5AC2D07AE9E64B5CDDAEA3F796163A10C5C1079E47CCCDEE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/soft_fifo_al_f58e8b3e1f3d.v",
+          "BaselineSHA256": "198CA29ADA4051F0037AF040848E416F2B2BE6B40E513DD65C531EC557FEF424",
+          "CandidateSHA256": "198CA29ADA4051F0037AF040848E416F2B2BE6B40E513DD65C531EC557FEF424",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/w155_d512_fifo.v",
+          "BaselineSHA256": "D600BCD8E876691D6CF3A512650E7E69118FC8016E9FDF892AC85E4C63851E37",
+          "CandidateSHA256": "D600BCD8E876691D6CF3A512650E7E69118FC8016E9FDF892AC85E4C63851E37",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w155_d512_fifo/w155_d512_fifo.xml",
+          "BaselineSHA256": "E8266904B18009B50BAA521FE8235331A4D94C91278C5E8EC9F90642BCEA473B",
+          "CandidateSHA256": "E8266904B18009B50BAA521FE8235331A4D94C91278C5E8EC9F90642BCEA473B",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/.m_params_w40_d512_fifo.txt",
+          "BaselineSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "CandidateSHA256": "1A8581B6E24056EA3B566874C652189C227F2B7018E8D15109277A9DDD7F8875",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/.params_w40_d512_fifo.txt",
+          "BaselineSHA256": "10ADDE761500631C1A1A1FB136A7CB244AD87F31A7558CE604A2808A47F648B3",
+          "CandidateSHA256": "10ADDE761500631C1A1A1FB136A7CB244AD87F31A7558CE604A2808A47F648B3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/.ports_w40_d512_fifo.txt",
+          "BaselineSHA256": "1B00BEACFFF42ED042379FBB7C7EEB7D74543DF3C116CC98F60A194087E5E3AD",
+          "CandidateSHA256": "1B00BEACFFF42ED042379FBB7C7EEB7D74543DF3C116CC98F60A194087E5E3AD",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/Design.xml",
+          "BaselineSHA256": "311A0D9843760FE0C341A191AE2DA5061F40E027FF675887258723AFE1F80C0D",
+          "CandidateSHA256": "311A0D9843760FE0C341A191AE2DA5061F40E027FF675887258723AFE1F80C0D",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/DesignConfiguration.xml",
+          "BaselineSHA256": "B29C9E3C6965C746A65717DB143DFC4EC15E6F739768AC2A504ECAAAC85F07A3",
+          "CandidateSHA256": "B29C9E3C6965C746A65717DB143DFC4EC15E6F739768AC2A504ECAAAC85F07A3",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/soft_fifo_al_2758cdf81c93.v",
+          "BaselineSHA256": "505C394E0415942957DA0AC0A0F57E329098804CAA5E386D4E0EADE5266191DE",
+          "CandidateSHA256": "505C394E0415942957DA0AC0A0F57E329098804CAA5E386D4E0EADE5266191DE",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/w40_d512_fifo.tcl",
+          "BaselineSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+          "CandidateSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/w40_d512_fifo.v",
+          "BaselineSHA256": "F5EA0F964E59AF51BB1FC301570766340E9F4DB3FCEB4EE635D3024172732AF8",
+          "CandidateSHA256": "F5EA0F964E59AF51BB1FC301570766340E9F4DB3FCEB4EE635D3024172732AF8",
+          "Unchanged": true
+        },
+        {
+          "Path": "xt_vision/user_source/ip_source/w40_d512_fifo/w40_d512_fifo.xml",
+          "BaselineSHA256": "2DBC6E71F314D926009B693A3AB14C36A42ED40AF5984C202EC8449439E6291D",
+          "CandidateSHA256": "2DBC6E71F314D926009B693A3AB14C36A42ED40AF5984C202EC8449439E6291D",
+          "Unchanged": true
+        }
+      ]
+    }
+  ],
+  "KernelReview": {
+    "Interface": "40-bit four RAW10 lanes; tvalid/tuser/tlast/tdest; no external interface added",
+    "Latency": "two filter registers plus two existing tone registers, four clocks for19/20",
+    "LaneMapping": "L4 previous word same lane; L2 previous word lane+2 for0/1 and current word lane-2 for2/3",
+    "Arithmetic": "Unsigned11-bit range,12-bit weighted sum max4094,10-bit rounded output; max span1023; all low/high comparisons unsigned",
+    "Gate": "Filter only when same-CFA three-sample max-min<=8; otherwise center",
+    "History": "Only valid updates previous_word; valid holes preserve history; every valid last clears qualification; invalid last does not change history; independent SOF clears qualification; first word all four lanes bypass",
+    "Metadata": "All metadata advances every cycle independently of valid; invalid data set0; synchronous active-low reset clears all registers",
+    "Storage": "40-bit previous word plus40-bit first stage and40-bit output and metadata registers; no arrays or line/frame memory",
+    "ResourceExpectation": "No new ERAM or DSP inferred from this source: registers, add/compare and constant shift slicing only. Confirm actual mapping using TD reports; static expectation is not synthesis proof."
+  },
+  "ToneReview": {
+    "BlackLevel": 64,
+    "MODE0": "Original raw bypass semantic and two-register latency retained",
+    "MODE1": "Original saturating black-level subtraction and latency retained",
+    "MODE2": "Approved mild piecewise shadow curve",
+    "Anchors": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        32,
+        240
+      ],
+      [
+        64,
+        368
+      ],
+      [
+        128,
+        624
+      ],
+      [
+        256,
+        816
+      ],
+      [
+        512,
+        960
+      ]
+    ],
+    "Above512": "Original17 high-end segment preserved, including959 saturation",
+    "Enumeration": "All1024 inputs checked in pure memory; nondecreasing, range0..1023, maximum adjacent step8",
+    "PrimaryNoiseSlope": "Old12 reduced to8 in deductedRAW5..32",
+    "CurveCandidateSHAEqual": true
+  },
+  "Compatibility": {
+    "Preserved": "Sensor exposure/config, actual AWB RTL, pll/clocks and pin/timing constraints all hash-identical; wrapper only HUD literal changes",
+    "Changed": "Front tone and optional horizontal smoothing can alter target mask counts and AWB input statistics despite preserved AWB implementation; runtime color/detection equivalence to17 is not claimed",
+    "ImageRisk": "Slightly darker shadows; low-contrast small text or vertical edges may soften; causal kernel can bias low-contrast transitions; range gate protects larger edges",
+    "BoardStatus": "No hardware image quality or sensor data result asserted by this review"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "Result": "PASS",
+  "AttributionScope": "raw_warning_probe/u_filter: xt_raw_horizontal_denoise_4 enabled filter arithmetic",
+  "SingleObjectNameAvailable": false,
+  "Diagnostic": "TD HDL-5001 reports the scope globally without an individual object identifier; emitted Verilog names internal expression nets data_stage1_b*",
+  "CorePath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v",
+  "CoreSHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413",
+  "CoreBytesUnchanged": true,
+  "ControlledDifference": "Same core bytes, same input/output interface, only wrapper BYPASS=0 versus BYPASS=1",
+  "Bypass0": {
+    "Bypass": 0,
+    "Result": "PASS",
+    "ProductionCoreSHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413",
+    "OnlyTwoFilesAnalyzed": true,
+    "WarningCount": 1,
+    "Warnings": [
+      "HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed\r"
+    ],
+    "ClockPins": [
+      "I_clk"
+    ],
+    "LatchPrimitiveCount": 0,
+    "InternalTemporaryNetFamily": "data_stage1_b*",
+    "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\resume_warning_probe_r1\\bypass0\\console_r4.log",
+    "NetlistPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\resume_warning_probe_r1\\bypass0\\elaborated_r4.v"
+  },
+  "Bypass1": {
+    "Bypass": 1,
+    "Result": "PASS",
+    "ProductionCoreSHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413",
+    "OnlyTwoFilesAnalyzed": true,
+    "WarningCount": 0,
+    "Warnings": [],
+    "ClockPins": [
+      "I_clk"
+    ],
+    "LatchPrimitiveCount": 0,
+    "InternalTemporaryNetFamily": "data_stage1_b*",
+    "LogPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\resume_warning_probe_r1\\bypass1\\console_r4.log",
+    "NetlistPath": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\validation\\resume_warning_probe_r1\\bypass1\\elaborated_r4.v"
+  },
+  "Reason": "One extra anonymous-name diagnostic is caused by elaborating the enabled filter data expressions. It adds no separate clock, port, latch, reset policy or pipeline latency. Enabling the intended filtering changes arithmetic by design; functional correctness is established separately by independent RTL/ISP tests, not inferred from this warning.",
+  "FailedAttemptsPreserved": "console.log, console_r2.log and console_r3.log record setup-only failures; only console_r4.log is authoritative successful evidence",
+  "CheckedUtc": "2026-10-19T09:11:38.0308192Z"
+}

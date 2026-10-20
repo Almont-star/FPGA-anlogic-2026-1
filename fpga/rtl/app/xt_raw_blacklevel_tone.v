@@ -1,4 +1,4 @@
-// RAW10 experiment: common two-register latency for bypass and both trials.
+// SC500 mild shadow lift; all modes retain the original two-register latency.
 module xt_raw_blacklevel_tone #(
     parameter integer MODE = 0,
     parameter [9:0] BLACK_LEVEL = 10'd64
@@ -32,18 +32,16 @@ module xt_raw_blacklevel_tone #(
                 mapped = z << 2;
             else if (z <= 14'd32) begin
                 delta = z - 14'd4;
-                mapped = 14'd16 + (delta << 3) + (delta << 2);
-            end else if (z <= 14'd64) begin
-                delta = z - 14'd32;
-                mapped = 14'd352 + (delta << 2) + delta;
+                mapped = 14'd16 + (delta << 3);
             end else if (z <= 14'd128) begin
-                delta = z - 14'd64;
-                mapped = 14'd512 + (delta << 1) + delta;
-            end else if (z <= 14'd256)
-                mapped = 14'd704 + z - 14'd128;
-            else if (z <= 14'd512) begin
+                delta = z - 14'd32;
+                mapped = 14'd240 + (delta << 2);
+            end else if (z <= 14'd256) begin
+                delta = z - 14'd128;
+                mapped = 14'd624 + delta + (delta >> 1);
+            end else if (z <= 14'd512) begin
                 delta = z - 14'd256;
-                mapped = 14'd832 + (delta >> 1);
+                mapped = 14'd816 + (delta >> 1) + (delta >> 4);
             end else if (z < 14'd959) begin
                 delta = z - 14'd512;
                 mapped = 14'd960 + (delta >> 3) + (delta >> 6);

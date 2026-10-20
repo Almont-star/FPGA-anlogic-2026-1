@@ -1,0 +1,13 @@
+{
+  "Candidate": "denoise20",
+  "Test": "stats",
+  "RunTag": "r1",
+  "Result": "PASS",
+  "StartedUtc": "2026-10-19T01:23:47.5806009Z",
+  "Scope": "actual wrapper/core/diagnostic/OSD with ideal clocks and controlled upstream image; not MIPI/DDR/electrical or physical CDC signoff",
+  "CompileExit": 0,
+  "RunExit": 0,
+  "Marker": "WRAPPER_CHROMA_STATS_PASS",
+  "InputCount": 31,
+  "EndedUtc": "2026-10-19T01:27:49.8860072Z"
+}

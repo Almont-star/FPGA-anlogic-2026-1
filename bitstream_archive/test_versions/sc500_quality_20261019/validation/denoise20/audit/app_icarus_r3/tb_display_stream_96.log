@@ -1,0 +1,2 @@
+tb_display_stream_96 PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\sim\tb_display_stream_96.v:52: $finish called at 346000 (1ps)

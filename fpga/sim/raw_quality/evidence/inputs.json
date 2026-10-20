@@ -1,0 +1,22 @@
+[
+  {
+    "SHA256": "42C928D42E866F2B823B63DF2B983CDFE4FDBF6F9564FAB1406F114B42592C87",
+    "Path": "C:\\Users\\35087\\.codex\\worktrees\\sc500-20-main\\FPGA-anlogic-2026-1\\bitstream_archive\\test_versions\\sc500_quality_20261019\\validation\\raw_vectors.zip"
+  },
+  {
+    "SHA256": "62347CF0E7311335D59A08C05535FDA80B590ADD0227BFDA3A2C728C3BD7A26C",
+    "Path": "C:\\Users\\35087\\.codex\\worktrees\\sc500-20-main\\FPGA-anlogic-2026-1\\fpga\\sim\\raw_quality\\tb_raw_quality.v"
+  },
+  {
+    "SHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413",
+    "Path": "C:\\Users\\35087\\.codex\\worktrees\\sc500-20-main\\FPGA-anlogic-2026-1\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v"
+  },
+  {
+    "SHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53",
+    "Path": "C:\\Users\\35087\\.codex\\worktrees\\sc500-20-main\\FPGA-anlogic-2026-1\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v"
+  },
+  {
+    "SHA256": "C9BB72C206C8DF68273329622366E1D8E160932C06C8761875BD1CC99835A633",
+    "Path": "C:\\Users\\35087\\.codex\\worktrees\\sc500-20-main\\FPGA-anlogic-2026-1\\fpga\\sim\\raw_quality\\run_raw_quality.ps1"
+  }
+]

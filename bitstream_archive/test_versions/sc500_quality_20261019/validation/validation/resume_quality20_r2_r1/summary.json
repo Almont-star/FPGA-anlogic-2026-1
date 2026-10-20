@@ -1,0 +1,14 @@
+{
+  "Result": "PASS",
+  "Candidate": "denoise20",
+  "SourceBuild": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\td_project\\quality20_r1",
+  "TargetBuild": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20\\fpga\\xt_vision\\td_project\\quality20_r2",
+  "Reuse": "Byte-identical completed synthesis; new physical implementation only",
+  "StartedUtc": "2026-10-19T08:57:47.4327028Z",
+  "FrozenInputs": 220,
+  "CopiedSynthesisVerified": true,
+  "PhysicalExitCode": 0,
+  "OriginalBuildBytesUnchanged": true,
+  "ReusedSynthesisBytesUnchanged": true,
+  "CompletedUtc": "2026-10-19T09:05:49.4470819Z"
+}

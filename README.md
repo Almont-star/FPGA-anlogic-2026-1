@@ -1,6 +1,19 @@
+# 星瞳实时视觉系统：SC500 20
+
+main当前为 **20：温和RAW提亮＋同色RAW降噪**。2026-10-20用户上板确认“20有很大进步”，以此作为下一阶段AI讨论的视频基线。
+
+- [当前20 bit](bitstream_archive/test_versions/sc500_quality_20261019/20_sc500_mild_raw_denoise.bit)（HUD F20，仅PROGRAM_SRAM）
+- [版本差异、板测反馈与复现](md/26_sc500_20_board_checkpoint.md)
+- [SHA256与19/20源码快照](bitstream_archive/test_versions/sc500_quality_20261019/)
+- [17回退与历史报告](bitstream_archive/releases/optimized_20261007/)
+
+正式工程仍为`fpga/xt_vision/td_project/camera_to_dsi_display.al`。保留17的曝光、增益、AWB、模式、按键和末级色度滤波。Icarus/Questa和原生720p流验证通过；20布线setup +0.330ns、hold +0.020ns、TNS/违例0、STA覆盖96.27%。全部模式与长时板级稳定性尚未完整验收，AI逻辑尚未加入。
+
+## 以下为17及更早的历史记录
+
 # 星瞳实时视觉系统：优化版
 
-main 现为 **17 全模式色度降噪整合版**，以用户已上板认可的16为画质基线，将同一算法扩展到全部M/S显示组合。按键、目标检测、RAW提亮、曝光和AWB保持原有功能，对焦暂缓。
+2026-10-07的main为 **17 全模式色度降噪整合版**，以用户已上板认可的16为画质基线，将同一算法扩展到全部M/S显示组合。按键、目标检测、RAW提亮、曝光和AWB保持原有功能，对焦暂缓。
 
 - [优化版说明](OPTIMIZED_VERSION.md)
 - [17 bit、SHA与源码快照](bitstream_archive/releases/optimized_20261007/)

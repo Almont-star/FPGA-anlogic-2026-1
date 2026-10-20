@@ -1,0 +1,41 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 09:23:55 on Oct 19,2026
+vlog -sv -work work "+incdir+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app" "+define+SCENARIO=2" "+define+FILTER_ENABLED=1" C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\isp_top.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\isp_tests\results\denoise20\native_e0_r1\Questa\scenario2\isp_top_reference.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_raw_blacklevel_tone.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_raw_horizontal_denoise_4.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\isp_tests\results\denoise20\native_e0_r1\Questa\scenario2\demosaic_comment_normalized.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\raw_matrix_3x3_buffer.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\mipi_to_raw_converter.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\zhenghe.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\line_buffer_demosaic.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\bilinear_interpolation.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\blk_mem_gen_zhenghe\blk_mem_gen_zhenghe.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\blk_mem_gen_zhenghe\RTL\ram_d32970204f32.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\blk_mem_gen_demosaic\blk_mem_gen_demosaic.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\demosaic_4x_2_0\blk_mem_gen_demosaic\RTL\ram_c36c2ca3b3a7.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\isp\data128_96\data128_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\awb.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\signal_delay.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\hdl_source\data_96bit_to_128bit.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\ip_source\blk_mem_gen_awb_delay_signal\blk_mem_gen_awb_delay_signal.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\xt_vision\user_source\ip_source\blk_mem_gen_awb_delay_signal\ram_f84573da5ab5.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\isp_tests\models\ph1p_logic_eram_behavior.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\awb_gain_pipe.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\xt_video_pipeline_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\gray_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\red_mask_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\target_stats_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\contrast_enhance_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\video_mode_mux_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\red_highlight_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\app\style_map_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\denoise20\fpga\rtl\reference\edge_detect_96.v C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261019_sc500_quality\isp_tests\tb_actual_isp_tone_e0.v 
+-- Compiling module isp_top
+-- Compiling module isp_top_reference
+-- Compiling module xt_raw_blacklevel_tone
+-- Compiling module xt_raw_horizontal_denoise_4
+-- Compiling module demosaic
+-- Compiling module raw_matrix_3x3_buffer
+-- Compiling module mipi_to_raw_converter
+-- Compiling module zhenghe
+-- Compiling module line_buffer_demosaic
+-- Compiling module bilinear_interpolation
+-- Compiling module blk_mem_gen_zhenghe
+-- Compiling module ram_d32970204f32
+-- Compiling module blk_mem_gen_demosaic
+-- Compiling module ram_c36c2ca3b3a7
+-- Compiling module data128_96
+-- Compiling module awb
+-- Compiling module signal_delay
+-- Compiling module data_96bit_to_128bit
+-- Compiling module blk_mem_gen_awb_delay_signal
+-- Compiling module ram_f84573da5ab5
+-- Compiling module PH1P_LOGIC_ERAM
+-- Compiling module awb_gain_pipe
+-- Compiling module xt_video_pipeline_96
+-- Compiling module gray_96
+-- Compiling module red_mask_96
+-- Compiling module target_stats_96
+-- Compiling module contrast_enhance_96
+-- Compiling module video_mode_mux_96
+-- Compiling module red_highlight_96
+-- Compiling module style_map_96
+-- Compiling module edge_detect_96
+-- Compiling module tb_actual_isp_tone
+
+Top level modules:
+	blk_mem_gen_awb_delay_signal
+	tb_actual_isp_tone
+End time: 09:23:55 on Oct 19,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

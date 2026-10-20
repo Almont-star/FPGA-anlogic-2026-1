@@ -1,0 +1,125 @@
+{
+  "Result": "PASS",
+  "Candidate": "denoise20",
+  "RunTag": "r1",
+  "PlannedTests": 20,
+  "Tests": [
+    {
+      "Name": "tb_alert_control",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_brightness_compare",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_contrast_enhance_96",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_display_stream_96",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_frame_metadata_cdc",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_gray_96",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_key_bank_router",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_key_control",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_mode_control",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_motion_intrusion",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_red_mask",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_style_map_96",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_switch_control",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_target_stats_96",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_video_mode_mux_96",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_vision_app_top",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_xt_detail_enhance_hdmi",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_xt_osd_overlay",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_xt_rgb_diagnostic_hdmi",
+      "ExitCode": 0,
+      "Result": "PASS"
+    },
+    {
+      "Name": "tb_xt_video_pipeline_96",
+      "ExitCode": 0,
+      "Result": "PASS"
+    }
+  ],
+  "ExcludedVendorHarnesses": [
+    "tb_design_top_wrapper_controls",
+    "tb_hdmi_mixer_equivalence",
+    "tb_divider_reference",
+    "tb_awb_gain_equivalence",
+    "tb_awb_equivalence",
+    "tb_signal_delay_equivalence",
+    "tb_target_stats_equivalence"
+  ],
+  "Scope": "Same 20 application tests as frozen17; vendor harnesses and actual ISP covered separately",
+  "StartedUtc": "2026-10-19T01:14:55.8300132Z",
+  "LibraryExitCode": 0,
+  "CompileExitCode": 0,
+  "InputsUnchanged": true,
+  "ChangedInputs": [],
+  "TestCount": 20,
+  "CompletedUtc": "2026-10-19T01:20:43.5984754Z"
+}

@@ -1,5 +1,9 @@
 # 01 Architecture — 系统架构真源
 
+## 2026-10-20：20视频基线
+
+SC500 RAW10四像素流先经过`xt_raw_horizontal_denoise_4`两拍，再经`xt_raw_blacklevel_tone`两拍，之后进入原demosaic/AWB/显示处理。20启用RAW同色降噪，17末级色度滤波保持。正式wrapper显示F20；其余控制、统计和CDC连接保持17。AI路径尚未接入。详细接口见`02_interfaces.md`和[26号检查点](26_sc500_20_board_checkpoint.md)。
+
 ## 工程分层
 
 ```text

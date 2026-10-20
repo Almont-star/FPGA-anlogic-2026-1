@@ -65,15 +65,25 @@ wire         m_aixs_tvalid;  //synthesis keep
   //assign O_tvalid = m_aixs_tvalid   ;
  
  
-// Same RAW correction as the board-verified C8 checkpoint. All stream
-// qualifiers, including destination, pass through its two registered stages.
+// Candidates share the same two-clock front filter, then two-clock mild tone.
+wire [39:0] S_denoise_tdata;
+wire S_denoise_tvalid, S_denoise_tuser, S_denoise_tlast;
+wire [9:0] S_denoise_tdest;
+xt_raw_horizontal_denoise_4 #(.BYPASS(0), .RANGE(8)) u_raw_horizontal_denoise (
+    .I_clk(axi4s_video_aclk), .I_rst_n(I_rst_n),
+    .I_tdata(I_tdata), .I_tvalid(I_tvalid), .I_tuser(I_tuser),
+    .I_tlast(I_tlast), .I_tdest(I_tdest),
+    .O_tdata(S_denoise_tdata), .O_tvalid(S_denoise_tvalid), .O_tuser(S_denoise_tuser),
+    .O_tlast(S_denoise_tlast), .O_tdest(S_denoise_tdest)
+);
+
 wire [39:0] S_black_tdata;
 wire S_black_tvalid, S_black_tuser, S_black_tlast;
 wire [9:0] S_black_tdest;
 xt_raw_blacklevel_tone #(.MODE(2), .BLACK_LEVEL(10'd64)) u_raw_blacklevel_tone (
     .I_clk(axi4s_video_aclk), .I_rst_n(I_rst_n),
-    .I_tdata(I_tdata), .I_tvalid(I_tvalid), .I_tuser(I_tuser),
-    .I_tlast(I_tlast), .I_tdest(I_tdest),
+    .I_tdata(S_denoise_tdata), .I_tvalid(S_denoise_tvalid), .I_tuser(S_denoise_tuser),
+    .I_tlast(S_denoise_tlast), .I_tdest(S_denoise_tdest),
     .O_tdata(S_black_tdata), .O_tvalid(S_black_tvalid), .O_tuser(S_black_tuser),
     .O_tlast(S_black_tlast), .O_tdest(S_black_tdest)
 );

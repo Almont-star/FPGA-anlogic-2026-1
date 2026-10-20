@@ -1,0 +1,303 @@
+{
+  "ReviewType": "Read-only source and input analysis; this file does not declare running simulation PASS",
+  "CreatedUtc": "2026-10-19T01:10:44.1894085Z",
+  "BlockingFindings": [],
+  "ReviewedInputs": [
+    {
+      "Path": "isp_tests/tb_actual_isp_tone.v",
+      "SHA256": "B0126AF7EFAB1BE6F0D94EB2FEA1E958D6988A7601D41C43C940E65E7F0163B5"
+    },
+    {
+      "Path": "isp_tests/run_full_isp.ps1",
+      "SHA256": "58808311FACA60632B54931550CF07B11C8BD4005FF18DC4CE8682C2FE511F6F"
+    },
+    {
+      "Path": "isp_tests/isp_top_before.v",
+      "SHA256": "C1BD9FDF1719516929007308121F46F5B39BF84628E06FA3127B1E90048F5884"
+    },
+    {
+      "Path": "isp_tests/models/ph1p_logic_eram_behavior.v",
+      "SHA256": "64CF5584CD0EAE9817F3520EAE8D378B18E962BE22C1F2F3CFE5180C4745BE7D"
+    },
+    {
+      "Path": "mild19/fpga/xt_vision/td_project/camera_to_dsi_display.al",
+      "SHA256": "64B0DE65C13D505AF78D9520493573A3B9DA096149A601D62004FCA7F9D61854"
+    },
+    {
+      "Path": "mild19/fpga/rtl/app/xt_raw_horizontal_denoise_4.v",
+      "SHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413"
+    },
+    {
+      "Path": "mild19/fpga/rtl/app/xt_raw_blacklevel_tone.v",
+      "SHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53"
+    },
+    {
+      "Path": "mild19/fpga/xt_vision/user_source/hdl_source/awb.v",
+      "SHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E"
+    },
+    {
+      "Path": "mild19/fpga/rtl/app/awb_gain_pipe.v",
+      "SHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A"
+    }
+  ],
+  "ExactRunSourceManifestSHA256": "05772B8A795DED0DF26149170E8E20032101C54E917D7CC6109FC0CBA40264EA",
+  "RunSourceChecks": [
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+      "RunInputSHA256": "4836AF4C599265BE7A29A9B7834DFD45B53AC82E4D9AAE959AE5978AAB402214",
+      "CurrentSHA256": "4836AF4C599265BE7A29A9B7834DFD45B53AC82E4D9AAE959AE5978AAB402214",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\isp_tests\\results\\mild19\\native_r2\\Icarus\\scenario2\\isp_top_reference.v",
+      "RunInputSHA256": "D3B24BE04AD408469C31C33B472A282C267965336B11EE6857D8BF2F01956FE3",
+      "CurrentSHA256": "D3B24BE04AD408469C31C33B472A282C267965336B11EE6857D8BF2F01956FE3",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+      "RunInputSHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53",
+      "CurrentSHA256": "2EA78DE87B890C7EDAF441C025CE0B6F5B0AA6A8243DD15C8E0DF25DF9F56D53",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v",
+      "RunInputSHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413",
+      "CurrentSHA256": "5CD8A4C09035134B8E35DA7719F70F1BCF3D09E9E647B1C986E8C83A61637413",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\isp_tests\\results\\mild19\\native_r2\\Icarus\\scenario2\\demosaic_comment_normalized.v",
+      "RunInputSHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96",
+      "CurrentSHA256": "4FBFD1FE88913A70CA97922CDEAC7F72E67A5639B25C0B19AB1C4DEF5A0E7B96",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\raw_matrix_3x3_buffer.v",
+      "RunInputSHA256": "28F19502F5A70B48E9BDEEADDCB84500052B7BD0C6E15B4DA1EA9899265577C3",
+      "CurrentSHA256": "28F19502F5A70B48E9BDEEADDCB84500052B7BD0C6E15B4DA1EA9899265577C3",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\mipi_to_raw_converter.v",
+      "RunInputSHA256": "B77E678034AF9968D0969655F403CAC3B992412B109DBA889E8CCB3F6F224975",
+      "CurrentSHA256": "B77E678034AF9968D0969655F403CAC3B992412B109DBA889E8CCB3F6F224975",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\zhenghe.v",
+      "RunInputSHA256": "ABCC6447EA9C47185B0E93B5ACAEF001F19E5FF99D0F80CC6E4CB4BB852A4BDD",
+      "CurrentSHA256": "ABCC6447EA9C47185B0E93B5ACAEF001F19E5FF99D0F80CC6E4CB4BB852A4BDD",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\line_buffer_demosaic.v",
+      "RunInputSHA256": "1DAB4BE1CDB07F4AF65E7ADB9FE76742393F1502401D62DF3B37715CC7816772",
+      "CurrentSHA256": "1DAB4BE1CDB07F4AF65E7ADB9FE76742393F1502401D62DF3B37715CC7816772",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\bilinear_interpolation.v",
+      "RunInputSHA256": "53A4FC3DEA805D59CEE9BDAB1A090C26C03EB555AB612A1A4698D810C1991BAF",
+      "CurrentSHA256": "53A4FC3DEA805D59CEE9BDAB1A090C26C03EB555AB612A1A4698D810C1991BAF",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_zhenghe\\blk_mem_gen_zhenghe.v",
+      "RunInputSHA256": "C6B2064638CF7217B792E8F880840F46151A1C83158DD6E96D8D4C63631432BD",
+      "CurrentSHA256": "C6B2064638CF7217B792E8F880840F46151A1C83158DD6E96D8D4C63631432BD",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_zhenghe\\RTL\\ram_d32970204f32.v",
+      "RunInputSHA256": "FACBB17D5CF7AA37E7CB63764780C2C7ACC655FF421A766701C656ADBB9F8C26",
+      "CurrentSHA256": "FACBB17D5CF7AA37E7CB63764780C2C7ACC655FF421A766701C656ADBB9F8C26",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_demosaic\\blk_mem_gen_demosaic.v",
+      "RunInputSHA256": "F52E1A6EF3DA30B6B5342ED21FFFC1651B9D0574FD3331215DBC0FB21476B83F",
+      "CurrentSHA256": "F52E1A6EF3DA30B6B5342ED21FFFC1651B9D0574FD3331215DBC0FB21476B83F",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\blk_mem_gen_demosaic\\RTL\\ram_c36c2ca3b3a7.v",
+      "RunInputSHA256": "4C007B82769A2AF9474683EC27711133C735AC776FD1F3D037D4EB00CC20A832",
+      "CurrentSHA256": "4C007B82769A2AF9474683EC27711133C735AC776FD1F3D037D4EB00CC20A832",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\data128_96\\data128_96.v",
+      "RunInputSHA256": "B6ACCEB73CC76058D4AFE6EC593360BAE6701646FDDA780A9264ADA3BEFD5318",
+      "CurrentSHA256": "B6ACCEB73CC76058D4AFE6EC593360BAE6701646FDDA780A9264ADA3BEFD5318",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\awb.v",
+      "RunInputSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+      "CurrentSHA256": "69336919FF35FC4BBFE14E000BBE1934DF2590FD9DE35840A9BE75133ED54C4E",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\signal_delay.v",
+      "RunInputSHA256": "D733D724D718CC74B0B3A3C5D122B8D17E58CB3C7BB937D7AEF889B9DC143BBD",
+      "CurrentSHA256": "D733D724D718CC74B0B3A3C5D122B8D17E58CB3C7BB937D7AEF889B9DC143BBD",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\data_96bit_to_128bit.v",
+      "RunInputSHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924",
+      "CurrentSHA256": "6861038B75F2F7010BFF99742E4DB9470643716C7E6B9B615A27DA60D4542924",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\blk_mem_gen_awb_delay_signal.v",
+      "RunInputSHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E",
+      "CurrentSHA256": "7CAB7914392384BCC93A3DAEFE1DC038FC5CD88AC8F4306532FABB71740DA93E",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\ip_source\\blk_mem_gen_awb_delay_signal\\ram_f84573da5ab5.v",
+      "RunInputSHA256": "C657A9E4911B370716A21038BD5BCEEB5058111F321F20C6E01F97D5CFA31785",
+      "CurrentSHA256": "C657A9E4911B370716A21038BD5BCEEB5058111F321F20C6E01F97D5CFA31785",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\isp_tests\\models\\ph1p_logic_eram_behavior.v",
+      "RunInputSHA256": "64CF5584CD0EAE9817F3520EAE8D378B18E962BE22C1F2F3CFE5180C4745BE7D",
+      "CurrentSHA256": "64CF5584CD0EAE9817F3520EAE8D378B18E962BE22C1F2F3CFE5180C4745BE7D",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\awb_gain_pipe.v",
+      "RunInputSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+      "CurrentSHA256": "450C6BDAE20F4A27E5C54A7AD7FC2C801D04C97A699E993722ED4A86A649B94A",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_video_pipeline_96.v",
+      "RunInputSHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF",
+      "CurrentSHA256": "FED1520780EE9F3882EE05E01AFD83D52B7A4CE90799618887141BFC3936C4BF",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\gray_96.v",
+      "RunInputSHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1",
+      "CurrentSHA256": "4AFED0C14252D5FB4AEE1A5D8BBACDF4BFC6AACB043C17FC64CE03A6365D64F1",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\red_mask_96.v",
+      "RunInputSHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5",
+      "CurrentSHA256": "B9D1989958A3B6A1F7FFD9FB41BD40143554B03FEC70C9E9527675F57B612BE5",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\target_stats_96.v",
+      "RunInputSHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21",
+      "CurrentSHA256": "CA9CA6EA28DE20CBCAFA3A478A8ACFA0DC1DF7B9F46F0C9BFDE843BF304E6E21",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\contrast_enhance_96.v",
+      "RunInputSHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39",
+      "CurrentSHA256": "700BD41E7E6A6EAB178A68D0F70B3A5A61689DF678651DFDC7D613D952202A39",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\video_mode_mux_96.v",
+      "RunInputSHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA",
+      "CurrentSHA256": "CAA184C304970F139A3A14CB232C2DF3F3EC0275E58A6D7ECE6EC23C2523DBBA",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\red_highlight_96.v",
+      "RunInputSHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB",
+      "CurrentSHA256": "D8AA9604FBC21C6B46FDAA387806D5A7518A0A81A98EB5AEA22345F01DF779CB",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\style_map_96.v",
+      "RunInputSHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99",
+      "CurrentSHA256": "6D01FFDD3AFBD807AD38971CDA4DDB1820DC59A4129AC435F27508D22F151C99",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\reference\\edge_detect_96.v",
+      "RunInputSHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B",
+      "CurrentSHA256": "33F3C858A6957DA2FB783432EA011B5674853998E307AFF19F4D5FB1162E928B",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\isp_tests\\tb_actual_isp_tone.v",
+      "RunInputSHA256": "B0126AF7EFAB1BE6F0D94EB2FEA1E958D6988A7601D41C43C940E65E7F0163B5",
+      "CurrentSHA256": "B0126AF7EFAB1BE6F0D94EB2FEA1E958D6988A7601D41C43C940E65E7F0163B5",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\isp_tests\\isp_top_before.v",
+      "RunInputSHA256": "C1BD9FDF1719516929007308121F46F5B39BF84628E06FA3127B1E90048F5884",
+      "CurrentSHA256": "C1BD9FDF1719516929007308121F46F5B39BF84628E06FA3127B1E90048F5884",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\demosaic_4x_2_0\\demosaic.v",
+      "RunInputSHA256": "95FF3EAA0E99FD1DBE63C153164E36FAA1A97B19D071E4A0B0BB3936287F22D4",
+      "CurrentSHA256": "95FF3EAA0E99FD1DBE63C153164E36FAA1A97B19D071E4A0B0BB3936287F22D4",
+      "Unchanged": true
+    },
+    {
+      "Path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\mild19\\fpga\\rtl\\app\\xt_params.vh",
+      "RunInputSHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C",
+      "CurrentSHA256": "A1D039D00C7575D56445B97090A01AA2701530C9056A27F90D733CAEDBF18C2C",
+      "Unchanged": true
+    }
+  ],
+  "Reference": {
+    "OriginalExactMatch": "bitstream_archive/test_versions/full_feature_clarity_20261006/evidence/audit/isp_top_before.v",
+    "OriginalSHA256": "C1BD9FDF1719516929007308121F46F5B39BF84628E06FA3127B1E90048F5884",
+    "Old09ExactHashMatch": true,
+    "GeneratedCopyChange": "module isp_top renamed to isp_top_reference only; checked exact text for native_r1 and native_r2",
+    "DemosaicChange": "Only /*//input and /*//output annotation prefixes normalized in simulation-only copies; exact text verified",
+    "DownstreamBoundary": "Candidate and golden share actual downstream production RTL. This checks integration against independently transformed RAW, not independent correctness of all ISP algorithms."
+  },
+  "Oracle": {
+    "Filter": "Independent scalar line_samples array indexed by pixel; center/left2/left4 min-max gate <=8; arithmetic (2*C+L2+L4+2)/4; no production function calls",
+    "Tone": "Independent scalar integer piecewise map using multiply/divide; black level64",
+    "Latency": "filtered0 -> filtered1 -> mapped0 -> mapped1, four registers",
+    "Metadata": "user,last,valid,dest pipelined every cycle including invalid cycles; SOF resets position without requiring valid; valid last resets position",
+    "Assertions": "Every cycle RAW4 data/metadata; high8 packing; actual-vs-golden ISP bytes/control/modes/stats; DDR128 packing; final total pixel/line/SOF/stat frame counts",
+    "CoverageGaps": "Scenario2 no deliberate mid-frame reset or invalid last; separate RAW tests cover kernel corner cases."
+  },
+  "ActualAWB": {
+    "Source": "xt_vision/user_source/hdl_source/awb.v",
+    "ProjectLine": 54,
+    "RunnerLine": 34,
+    "State": "lane0 sums seeded1, rgb_sum<720 accumulation gate, shared gain for four output pixels",
+    "Gain": "actual app/awb_gain_pipe.v RTL, fifty-stage Q16 pipeline"
+  },
+  "Scenario2": {
+    "WarmupFrames": 1,
+    "MeasuredFrames": 2,
+    "Dimensions": "1280x720",
+    "TotalInputFrames": 3,
+    "MeasuredFrame1": "uniform RAW64 black; M0/S0/E0",
+    "MeasuredFrame2": "low-noise Bayer color blocks; M0/S0/E1",
+    "MeasuredColorFrameInputPixels": 921600,
+    "ColorRAWMinimum": 78,
+    "ColorRAWMaximum": 202,
+    "ColorFilterEligiblePixels": 907200,
+    "ColorActualRawChangedPixels": 544320,
+    "ColorHighRangeBypassPixels": 11520,
+    "ColorFirstWordBypassPixels": 2880,
+    "CountMethod": "Read-only full enumeration of the exact tb line232 formula; scalar same-CFA neighbor arithmetic; counts are static stimulus audit, not runtime assertions or board measurements",
+    "ActualColorInputCoverage": "Nonzero noise and filter effects, flat regions, four horizontal intensity boundaries per line, CFA color channels, vertical intensity blocks, RAW valid holes, independent SOF",
+    "EnhancementCoverage": "E0 on black, E1 on color; no nonzero-color E0 frame in Scenario2",
+    "ModeCoverage": "Only M0/S0 native. Module-level 24 M/S unit regression must be reported separately; not 24 native full ISP modes."
+  },
+  "Limitations": [
+    "PH1P equal-width ERAM behavioral stand-in, not silicon/timing model",
+    "No sensor, PHY, real DDR/controller, monitor, HDMI physical output, or board image quality validation",
+    "Input checks prove oracle/integration and stimulus coverage, not visual improvement"
+  ]
+}
