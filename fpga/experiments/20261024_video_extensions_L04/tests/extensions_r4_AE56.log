@@ -1,0 +1,20 @@
+tb_ext_ae PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_ae.v:52: $finish called at 68820000 (1ps)
+tb_ext_ae_limits PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_ae_limits.v:28: $finish called at 8450000 (1ps)
+ROOM_AE_DEFAULT target=56 band=50..62: Y54 HOLD; Y63 gain 80->76; fixed restore PASS
+tb_ext_ae_room PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_ae_room.v:49: $finish called at 3190000 (1ps)
+tb_ext_controls_mailbox PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_controls_mailbox.v:24: $finish called at 550000 (1ps)
+tb_ext_fill_osd PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_fill_osd.v:27: $finish called at 2630000 (1ps)
+tb_ext_hud PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_hud.v:25: $finish called at 382090000 (1ps)
+tb_ext_latency PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_latency.v:62: $finish called at 1052142000 (1ps)
+tb_ext_luma PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_luma.v:26: $finish called at 2430000 (1ps)
+tb_ext_sensor_i2c PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_sensor_i2c.v:46: $finish called at 3406160000 (1ps)
+L04 extension regression: 9/9 PASS

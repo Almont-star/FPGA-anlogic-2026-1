@@ -1,0 +1,57 @@
+{
+  "build_tag": "L04_r1",
+  "audited_utc": "2026-10-24T03:11:14.882853+00:00",
+  "checks": {
+    "manifest_matches_current_inputs": false,
+    "build_reported_unchanged_inputs": true,
+    "two_completed_stages": true,
+    "syn_1_174_exact_cdc_objects": false,
+    "syn_1_cdc_audit_completed": true,
+    "syn_1_no_errors": true,
+    "phy_1_174_exact_cdc_objects": false,
+    "phy_1_cdc_audit_completed": true,
+    "phy_1_no_errors": true,
+    "five_original_constraints_unchanged": true,
+    "routed_setup_hold_pass": false,
+    "extension_regression_8_pass": true,
+    "extension_test_sources_match": true,
+    "legacy_regression_27_pass": true,
+    "final_wrapper_retest_pass": false,
+    "both_bitstreams_present": true
+  },
+  "passed": false,
+  "timing": {
+    "SWNS_ns": -0.207,
+    "STNS_ns": -2.89,
+    "HWNS_ns": 0.02,
+    "HTNS_ns": 0.0,
+    "sta_coverage_percent": 96.26
+  },
+  "changed_inputs": [
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261024_video_extensions_L04\\integration\\build_video.ps1",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261024_video_extensions_L04\\integration\\video_source\\fpga\\rtl\\app\\xt_auto_exposure.v",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261024_video_extensions_L04\\integration\\video_source\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261024_video_extensions_L04\\integration\\video_source\\fpga\\xt_vision\\user_source\\hdl_source\\uics500_cfg\\uicfgcs500_720p.v"
+  ],
+  "bits": [
+    {
+      "path": "builds\\video_L04_r1\\phy_1\\camera_to_dsi_display.bit",
+      "bytes": 1789539,
+      "sha256": "0DD9F36E12DD42550E301E3AF94DF385679531F644C5E9B6312F0F0624786BD8"
+    },
+    {
+      "path": "builds\\video_L04_r1\\phy_1\\camera_to_dsi_display_compress.bit",
+      "bytes": 1450481,
+      "sha256": "A5DCAD0EB2ED08C73FC09BBBC015DD6E20E4DE6DABE64C06721179DF0970FF70"
+    }
+  ],
+  "board_verified": false,
+  "full_cdc_signoff": false,
+  "status": "NOT_QUALIFIED",
+  "limitations": [
+    "Vendor PHY/DDR black boxes in wrapper regression",
+    "STA coverage is not 100%; frozen baseline async clock groups retained",
+    "Exact register existence is not physical synchronizer/MTBF signoff",
+    "Sensor/HDMI/AI link, latency and AE convergence require board acceptance"
+  ]
+}

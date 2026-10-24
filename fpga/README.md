@@ -1,3 +1,7 @@
+# 当前工程入口（2026-10-24）
+
+本次 main 检查点：**除ai内容均已完成**。最新工程见 [L04 AE56](experiments/20261024_video_extensions_L04/README.md)，正式构建入口为该目录 integration/build_video.ps1，已板测 bit 位于 delivery/L04_r4_AE56/。AI 板程序不替换。下方旧工程介绍作为历史资料保留，不代表当前入口。
+
 # FPGA 工程入口
 
 2026-10-20当前正式源码已迁入用户确认画质改善的SC500 20。TD入口仍为`xt_vision/td_project/camera_to_dsi_display.al`，上板使用[20 bit](../bitstream_archive/test_versions/sc500_quality_20261019/20_sc500_mild_raw_denoise.bit)。版本、验证和回退以[26号检查点](../md/26_sc500_20_board_checkpoint.md)为准；下方旧基础版表格是历史参考。

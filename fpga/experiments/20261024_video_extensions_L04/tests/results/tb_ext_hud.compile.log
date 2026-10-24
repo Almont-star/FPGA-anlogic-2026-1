@@ -1,0 +1,16 @@
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:76: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:77: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:78: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:79: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:86: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:86: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:86: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:88: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:88: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:88: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:88: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:90: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:90: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:90: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:95: warning: @* is sensitive to all 6 words in array 'digits'.
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\rtl\app\xt_ext_hud.v:95: warning: @* is sensitive to all 6 words in array 'digits'.

@@ -1,0 +1,2 @@
+tb_alert_control PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\sim\tb_alert_control.v:20: $finish called at 96000 (1ps)

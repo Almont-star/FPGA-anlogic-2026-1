@@ -79,3 +79,8 @@
 - 测试平台时序复核：对同步 RTL 统一在下降沿施加激励，并在上升沿非阻塞赋值稳定后检查；帧完成信号按单周期脉冲验证。该修复只改变 testbench，未修改应用 RTL。
 - 2026-09-23 当时已完成 TD 综合、布局布线与正裕量时序检查；当时 JTAG `PROGRAM_SRAM` 因下载器 USB 打开失败而未完成。之后用户已报告 K1-only bit 短时上板符合模式与按键预期，详见本节首条；BitWriter 成功日志和完整板级签核仍未收到，严禁 Flash 写入。
 - 下一版：2026-09-23 Questa Starter 2024.3 全量 12/12 通过，vlog 0 errors、0 warnings；TD 6.2.178840 重新完成综合、布局、路由和 bitgen，setup +5 ps / hold +20 ps，TNS 0、0 FEP，STA coverage 96.13%。`xt_video_pipeline_96`、`target_stats_96`、`motion_intrusion`、`alert_control`、`frame_metadata_cdc` 和 `xt_osd_overlay` 均在正式工程 elaboration 中出现。`check_timing` 仍有原工程时钟/DDR IP 警告及被异步时钟组覆盖的 FIFO `set_max_delay`，保留风险记录。用户明确要求自己操作板级，本任务不下载 bit。
+
+
+## 2026-10-24：L04 AE56 结果与保留项
+
+新增 9/9、原有 27/27、独立顶层 1/1 仿真及 16/16 候选审计通过。TD 综合/布局布线/bitgen 完成，SWNS +0.123ns、HWNS +0.020ns、TNS 0、STA coverage 96.26%。用户确认普通室内 AE 效果，并对光照稳定、明暗切换和通信/显示使用检查反馈无问题。完整 CDC/MTBF、仪器延迟校准、异常注入与长期量化测试仍不作为已完成签核。见 [板测记录](../fpga/experiments/20261024_video_extensions_L04/BOARD_ACCEPTANCE_20261024.md)。

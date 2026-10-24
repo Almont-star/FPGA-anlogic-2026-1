@@ -1,0 +1,189 @@
+Created by          : Tang Dynasty v6.2.178840
+                    : Copyright (c) 2012-2025 Anlogic Inc.
+Generated           : Sat Oct 24 19:24:31 2026
+
+Top Model           : design_top_wrapper
+Device              : PH1P35MDG324
+Speed               : 3
+STA coverage        : 96.26%
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk -> u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk
+Type           :     Self
+From Clock     :     u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk
+To Clock       :     u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk
+Min Period     :     1.000ns
+Fmax           :     1000.000MHz
+
+Statistics:
+Max            : SWNS     14.388ns, STNS      0.000ns,         0 Viol Endpoints,         1 Total Endpoints,         1 Paths Analyzed
+Min            : HWNS      0.171ns, HTNS      0.000ns,         0 Viol Endpoints,         1 Total Endpoints,         1 Paths Analyzed
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 14.388ns
+Begin Point         : u_ext_latency/u_capture_meta/req_meta_reg_syn_6.clk (rising edge triggered by clock u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk  { rise@0.000000ns  fall@7.500000ns  period=15.000000 })
+End Point           : u_ext_latency/u_capture_meta/req_meta_reg_syn_6.imf (rising edge triggered by clock u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk  { rise@0.000000ns  fall@7.500000ns  period=15.000000 })
+Check Type          : setup
+Process             : slow_m40c
+Budget              : 15.000ns { u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk rising@15.000ns - u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk rising@0.000ns }
+Data Path Delay     : 0.548ns (cell 0.354ns (64%), net 0.194ns (36%))
+Clock Skew          : 0.000ns
+Logic Level         : 1 ( LUT2=1 )
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.000ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.810          0.810          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.684          1.494          pin: I_sys_clk_syn_7.di
+net (fo=3)          x000y040            0.115          1.609          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll0/u_pll_inst.refclk
+PLL                 x000y040            0.814          2.423          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll0/u_pll_inst.clkc[0]
+net (fo=1)          x000y079            0.061          2.484          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/refclk,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v(11)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_pll_inst.refclk
+PLL                 x000y079           -1.664          0.820          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_pll_inst.clkc[0]
+net (fo=1)                              0.840          1.660          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/clkc[0],  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v(52)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk.clkin[0]
+GCLK                x023y039z17         0.016          1.676          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk.clkout
+net (fo=2)                              0.388          2.064          net: u_ext_latency/I_ddr_clk,  ../../../integration/video_source/fpga/rtl/app/xt_video_latency.v(17)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1.clkin
+SCLK                x023y059z0          0.079          2.143          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1.clkout
+net (fo=1359)                           0.653          2.796          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_latency/u_capture_meta/req_meta_reg_syn_6.clk
+launch edge                             0.000    r     2.796               
+--------------------------------------------------------------------  ---------------
+clk2q               x009y040z3          0.137    r     2.933          pin: u_ext_latency/u_capture_meta/req_meta_reg_syn_6.oqb
+net (fo=1)                              0.194          3.127          net: u_ext_latency/u_capture_meta/req_meta,  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(9)
+                                                                      pin: u_ext_latency/u_capture_meta/req_meta_reg_syn_6.imf
+LUT2 (reg)          x009y040z3          0.217    f     3.344       1  net: u_ext_latency/u_capture_meta/req_sync,  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(9)
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.344               
+
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.745          0.745          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.629          1.374          pin: I_sys_clk_syn_7.di
+net (fo=3)          x000y040            0.099          1.473          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll0/u_pll_inst.refclk
+PLL                 x000y040            0.703          2.176          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll0/u_pll_inst.clkc[0]
+net (fo=1)          x000y079            0.053          2.229          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/refclk,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v(11)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_pll_inst.refclk
+PLL                 x000y079           -1.426          0.803          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_pll_inst.clkc[0]
+net (fo=1)                              0.720          1.523          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/clkc[0],  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v(52)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk.clkin[0]
+GCLK                x023y039z17         0.014          1.537          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk.clkout
+net (fo=2)                              0.333          1.870          net: u_ext_latency/I_ddr_clk,  ../../../integration/video_source/fpga/rtl/app/xt_video_latency.v(17)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1.clkin
+SCLK                x023y059z0          0.068          1.938          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1.clkout
+net (fo=1359)                           0.568          2.506          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_latency/u_capture_meta/req_meta_reg_syn_6.clk
+capture edge                           15.000    r    17.506               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.064         17.442               
+clock uncertainty                       0.000         17.442               
+clock pessimism                         0.290         17.732               
+--------------------------------------------------------------------  ---------------
+Required                                              17.732               
+--------------------------------------------------------------------  ---------------
+Slack                                                 14.388               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 0.171ns
+Begin Point         : u_ext_latency/u_capture_meta/req_meta_reg_syn_6.clk (rising edge triggered by clock u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk  { rise@0.000000ns  fall@7.500000ns  period=15.000000 })
+End Point           : u_ext_latency/u_capture_meta/req_meta_reg_syn_6.imf (rising edge triggered by clock u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk  { rise@0.000000ns  fall@7.500000ns  period=15.000000 })
+Check Type          : hold
+Process             : fast_m40c
+Budget              : 0.000ns { u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk rising@0.000ns - u_ph1p35_324_ddr_wrapper/u_ddr2/usr_clk rising@0.000ns }
+Data Path Delay     : 0.183ns (cell 0.128ns (69%), net 0.055ns (31%))
+Clock Skew          : 0.000ns
+Logic Level         : 1 ( LUT2=1 )
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.000ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.810          0.810          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.257          1.067          pin: I_sys_clk_syn_7.di
+net (fo=3)          x000y040            0.040          1.107          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll0/u_pll_inst.refclk
+PLL                 x000y040            0.367          1.474          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll0/u_pll_inst.clkc[0]
+net (fo=1)          x000y079            0.022          1.496          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/refclk,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v(11)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_pll_inst.refclk
+PLL                 x000y079           -0.630          0.866          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_pll_inst.clkc[0]
+net (fo=1)                              0.320          1.186          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/clkc[0],  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v(52)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk.clkin[0]
+GCLK                x023y039z17         0.006          1.192          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk.clkout
+net (fo=2)                              0.144          1.336          net: u_ext_latency/I_ddr_clk,  ../../../integration/video_source/fpga/rtl/app/xt_video_latency.v(17)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1.clkin
+SCLK                x023y059z0          0.025          1.361          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1.clkout
+net (fo=1359)                           0.229          1.590          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_latency/u_capture_meta/req_meta_reg_syn_6.clk
+launch edge                             0.000    r     1.590               
+--------------------------------------------------------------------  ---------------
+clk2q               x009y040z3          0.065    r     1.655          pin: u_ext_latency/u_capture_meta/req_meta_reg_syn_6.oqb
+net (fo=1)                              0.055          1.710          net: u_ext_latency/u_capture_meta/req_meta,  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(9)
+                                                                      pin: u_ext_latency/u_capture_meta/req_meta_reg_syn_6.imf
+LUT2 (reg)          x009y040z3          0.063    f     1.773       1  net: u_ext_latency/u_capture_meta/req_sync,  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(9)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.773               
+
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.915          0.915          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.290          1.205          pin: I_sys_clk_syn_7.di
+net (fo=3)          x000y040            0.043          1.248          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll0/u_pll_inst.refclk
+PLL                 x000y040            0.435          1.683          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll0/u_pll_inst.clkc[0]
+net (fo=1)          x000y079            0.023          1.706          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/refclk,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v(11)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_pll_inst.refclk
+PLL                 x000y079           -0.685          1.021          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_pll_inst.clkc[0]
+net (fo=1)                              0.347          1.368          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/clkc[0],  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/rtl/clk/ph1p_ddrphy_pll1.v(52)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk.clkin[0]
+GCLK                x023y039z17         0.007          1.375          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk.clkout
+net (fo=2)                              0.156          1.531          net: u_ext_latency/I_ddr_clk,  ../../../integration/video_source/fpga/rtl/app/xt_video_latency.v(17)
+                                                                      pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1.clkin
+SCLK                x023y059z0          0.030          1.561          pin: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1.clkout
+net (fo=1359)                           0.252          1.813          net: u_ph1p35_324_ddr_wrapper/u_ddr2/ph1p_ddrmc_wrapper/ph1p_ddrmc_top/u_ddr_phy/u_ddrphy_top/u_ddrphy_clk/u_pll1/u_bufg_fbclk_auto_created_sclk_s_1_l_bk1_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_latency/u_capture_meta/req_meta_reg_syn_6.clk
+capture edge                            0.000    r     1.813               
+--------------------------------------------------------------------  ---------------
+hold                                    0.012          1.825               
+clock uncertainty                       0.000          1.825               
+clock pessimism                        -0.223          1.602               
+--------------------------------------------------------------------  ---------------
+Required                                               1.602               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.171               
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

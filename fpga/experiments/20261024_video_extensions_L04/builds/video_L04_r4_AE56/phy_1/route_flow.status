@@ -1,0 +1,23 @@
+Location         : C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\builds\video_L04_r4_AE56\phy_1
+Running with     : Tang Dynasty v6.2.178840
+                   Copyright (c) 2012-2025 Anlogic Inc.
+Top Model        : design_top_wrapper
+Device           : PH1P35MDG324
+Speed            : 3
+
+Timing Mode      : final
+Setup            : WNS   123ps  TNS        0ps  NUM_FEPS     0
+Hold             : WNS    20ps  TNS        0ps  NUM_FEPS     0
+
+Flow Statistics  :
+---------------------------------------------------------------------------------------------------
+     command     |  #calls  |  wall time   |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
+---------------------------------------------------------------------------------------------------
+      place      |    1     |  3m53s(61%)  |   253(56%)    |       1691        |       1691        
+      route      |    1     |  2m13s(35%)  |   182(40%)    |       2487        |       2487        
+    fix_hold     |    1     |   11s(2%)    |    10(2%)     |       2487        |       2487        
+    import_db    |    1     |    1s(0%)    |     0(0%)     |        669        |        669        
+  import_device  |    1     |    1s(0%)    |     1(0%)     |        333        |        333        
+---------------------------------------------------------------------------------------------------
+      total      |    5     |    6m19s     |      446      |       2487        |       2487        
+---------------------------------------------------------------------------------------------------

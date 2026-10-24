@@ -1,0 +1,35 @@
+-----------------------------------------------------------
+| QoR metrics               |         value               |
+-----------------------------------------------------------
+| Timing                    |                             |
+|     Setup WNS             |         1361                |
+|     Setup TNS             |            0                |
+|     Num of violated S-EP  |            0                |
+|     FMAX                  |   766.284MHz                |
+|     SWNS path clock period |       2666ps                |
+|     Hold WNS              |         -273                |
+|     Hold TNS              |       -85134                |
+|     Num of violated H-EP  |          684                |
+-----------------------------------------------------------
+| Routing Resource          |                             |
+|     Wire length           |      1924803                |
+|     Route Net Num         |        32004                |
+|     DontRoute Net Num     |        11531                |
+|     RouteSinks Num        |       111815                |
+-----------------------------------------------------------
+| Utilization               |                             |
+|     #slices               |        17807                |
+|     slices percentage     |       83.93%                |
+|     #RAMs                 |           61                |
+|     #DSPs                 |           10                |
+|     #DRAMHARDCON          |           69                |
+-----------------------------------------------------------
+| Congestion                |                             |
+|     Top 1% tile util      |           78                |
+|     Top 1% tile avg util  |       82.87%                |
+|     Over 100% util #tile  |            0                |
+|     Max level             |            1                |
+|     Window                |  [ 28  46] - [ 30  48]      |
+-----------------------------------------------------------
+Report place stage QoR done.
+

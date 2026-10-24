@@ -1,0 +1,3 @@
+ROOM_AE_DEFAULT target=56 band=50..62: Y54 HOLD; Y63 gain 80->76; fixed restore PASS
+tb_ext_ae_room PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_ae_room.v:49: $finish called at 3190000 (1ps)

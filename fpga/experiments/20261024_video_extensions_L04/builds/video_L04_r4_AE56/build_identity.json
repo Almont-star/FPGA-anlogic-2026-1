@@ -1,0 +1,12 @@
+{
+  "Role": "video",
+  "BuildTag": "L04_r4_AE56",
+  "Top": "design_top_wrapper",
+  "Device": "PH1P35MDG324",
+  "Speed": 3,
+  "StartedUtc": "2026-10-24T11:08:29.9760984Z",
+  "ExpectedOriginalIO": 73,
+  "AddedLinkIO": 11,
+  "BoardVerified": false,
+  "OriginalConstraintFiles": 5
+}

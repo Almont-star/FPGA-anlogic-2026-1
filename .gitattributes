@@ -25,3 +25,7 @@
 /fpga/sim/models/** -text
 /bitstream_archive/test_versions/sc500_quality_20261019/** -text
 /fpga/sim/raw_quality/** -text
+
+# Preserve the exact inputs and evidence for the board-tested L04 AE56 release.
+/fpga/experiments/20261024_video_extensions_L04/** -text
+/fpga/experiments/20261019_sc500_quality/denoise20/** -text

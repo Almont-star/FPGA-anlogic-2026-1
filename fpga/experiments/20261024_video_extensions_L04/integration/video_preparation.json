@@ -1,0 +1,41 @@
+{
+  "Baseline": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261019_sc500_quality\\denoise20",
+  "BaselineManifestSHA256": "312EA514D1AB752FEFFD6F4BFC18BB976C450ECD746058209C6626D4CBAEAAD7",
+  "CopiedInputs": 220,
+  "Target": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261022_dual_board_cnn_L03\\integration\\video_source",
+  "OriginalConstraints": [
+    {
+      "Path": "fpga/xt_vision/user_source/constraints_source/pin.adc",
+      "SHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86",
+      "BaselineSHA256": "F15D04B5966FF7F57A28AA66019ADAB4351DCB15A138D489D08176A54F51FB86"
+    },
+    {
+      "Path": "fpga/xt_vision/td_project/camera_to_dsi_display.sdc",
+      "SHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A",
+      "BaselineSHA256": "6E6ADFD00162A2AFA5F91880BC6214485E8DB809EC7B8F9C72D7A89D28DB4C2A"
+    },
+    {
+      "Path": "fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/adc/ddr2.adc",
+      "SHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA",
+      "BaselineSHA256": "7A253FCE75DC7FEFEC5F77015042F28ACEE6B97BC1BBA9B6437435587F617DEA"
+    },
+    {
+      "Path": "fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/sdc/ddr2.sdc",
+      "SHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6",
+      "BaselineSHA256": "ADB6317927DFD09095073CAD40BE8E63D39EA3D941B4C790F2F483B1AED428D6"
+    },
+    {
+      "Path": "fpga/xt_vision/user_source/ip_source/w128_d512_fifo/w128_d512_fifo.tcl",
+      "SHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235",
+      "BaselineSHA256": "D8C23F200B61011541161D6F7A3AFC73958DEFA23B46D11039C66F2E0E555235"
+    }
+  ],
+  "ModifiedCopies": [
+    "fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+    "fpga\\xt_vision\\td_project\\camera_to_dsi_display.al"
+  ],
+  "VersionSubstitutions": 1,
+  "Status": "PREPARED_NOT_BUILT",
+  "L03Base": "20261022_dual_board_image/integration/video_source"
+}

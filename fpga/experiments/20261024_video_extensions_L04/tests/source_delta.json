@@ -1,0 +1,68 @@
+[
+  {
+    "path": "integration\\build_video.ps1",
+    "status": "modified",
+    "L03SHA256": "de61aba41056e7bddb6fd88ba271fd3772c3faa6d8727998bf07ebbc71bc69c3",
+    "L04SHA256": "9cb77ec517e04fa4fea36cbdd19df71fdd04b8305c2fc5f6e05c3924d6247447"
+  },
+  {
+    "path": "integration\\video_source\\fpga\\rtl\\app\\xt_osd_overlay.v",
+    "status": "modified",
+    "L03SHA256": "5044faa17e1afb76fc9107c30141229aaaac65a31b98b55ae49de89fad009c88",
+    "L04SHA256": "c8f13ea233d5e34b8badfab188c36586824b23a7f55d67ba21e577c935d69607"
+  },
+  {
+    "path": "integration\\video_source\\fpga\\rtl\\app\\xt_params.vh",
+    "status": "modified",
+    "L03SHA256": "a1d039d00c7575d56445b97090a01aa2701530c9056a27f90d733caedbf18c2c",
+    "L04SHA256": "ff680ce30559f2801fb0632dfae3ec17739e54cc1d51a922ef8f4ae69cf331a8"
+  },
+  {
+    "path": "integration\\video_source\\fpga\\sim\\run_iverilog.ps1",
+    "status": "modified",
+    "L03SHA256": "1b63566f1e82defc5440c2b9195a2f5fbec25557b04c34e2454af0b51d8ad9f7",
+    "L04SHA256": "d4b4e9363af2fd3eecad36bcf0850546b9dc6c360664d901507b276ce70df0b6"
+  },
+  {
+    "path": "integration\\video_source\\fpga\\xt_vision\\td_project\\camera_to_dsi_display.al",
+    "status": "modified",
+    "L03SHA256": "eb55e5544e21a33965d371b7841b86d18f65874933deee0c9fbe17717d385535",
+    "L04SHA256": "d5e46374978be4ab0a73482355d699f38f06ed4f68c1d3235c3e8863dadccc19"
+  },
+  {
+    "path": "integration\\video_source\\fpga\\xt_vision\\user_source\\hdl_source\\design_top_wrapper.v",
+    "status": "modified",
+    "L03SHA256": "0ca0b02e02fbe1fd7893c838bf142e5651a18187c6240cf63ec76992defa53da",
+    "L04SHA256": "9877d0a1c6217fb0df1f67310fe59f227ea7c38717f5f9d17a5c3ae675136239"
+  },
+  {
+    "path": "integration\\video_source\\fpga\\xt_vision\\user_source\\hdl_source\\isp\\isp_top.v",
+    "status": "modified",
+    "L03SHA256": "fb8e25072ca6d3583f4050db331bef204cf1f2b627f7a0e813648bb4205d7b72",
+    "L04SHA256": "504e670f7a703b778d9d3b88f383aebbbc868a4ea33344170b3c79a8ef77c208"
+  },
+  {
+    "path": "integration\\video_source\\fpga\\xt_vision\\user_source\\hdl_source\\uics500_cfg\\uicfgcs500_720p.v",
+    "status": "modified",
+    "L03SHA256": "87bdaa1f29750817210b5dc0851b01f2196b39868a94eefe08ba6f7bc0d392cf",
+    "L04SHA256": "cea30e8417d976f2d17a9473fdd6d5ced27d8017c644d8109ece464e49c0a22a"
+  },
+  {
+    "path": "integration\\video_source\\fpga\\xt_vision\\user_source\\hdl_source\\video_in.v",
+    "status": "modified",
+    "L03SHA256": "dafceac2775d6a8c129b4c0a0ef71c4c9353f556efc5de8859bba4c62e5e49be",
+    "L04SHA256": "2232f288df62b79e5de1aafb28413e4fc9d372942508a1108f952bdebee632d9"
+  },
+  {
+    "path": "integration\\video_source\\fpga\\xt_vision\\user_source\\hdl_source\\video_out.v",
+    "status": "modified",
+    "L03SHA256": "1bd84f808d9a9d67909d6aa2b4ab99680061c704d485f84a41401f5e19c30617",
+    "L04SHA256": "130dfc238d129edb6ee293b2af076a0c836438338c87f51277e925de9cf48e47"
+  },
+  {
+    "path": "scripts\\video_cdc_policy.json",
+    "status": "modified",
+    "L03SHA256": "3c481189eca53c2331cadf4d61b8b5b07a5afbc62e9581f95b4dc18bdea563ef",
+    "L04SHA256": "f04f34406029b5b63eab269f223ed1db9dd60a5dfe9058d134d95b3c861fde4d"
+  }
+]

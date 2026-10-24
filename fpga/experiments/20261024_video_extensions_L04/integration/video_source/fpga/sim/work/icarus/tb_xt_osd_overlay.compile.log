@@ -1,0 +1,1 @@
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\sim\tb_xt_osd_overlay.v:4: warning: Instantiating module xt_osd_overlay with dangling input port 21 (I_chroma_stats) floating.

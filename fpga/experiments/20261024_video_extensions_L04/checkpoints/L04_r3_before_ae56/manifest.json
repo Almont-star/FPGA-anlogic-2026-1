@@ -1,0 +1,8 @@
+{
+  "integration/video_source/fpga/rtl/app/xt_auto_exposure.v": "48753a1355e55f58b4c57ffef2536bb2582643ba3cb898e49c6035b62a3f4346",
+  "tests/tb_ext_ae.v": "9a577cee4161066f30432905436324efe5e851f248be66e17690eea41bbb2296",
+  "tests/tb_ext_ae_limits.v": "1ffd7b2f640446046608924204a8b655c51ae3be0ae6e342a927a29f778b2fdf",
+  "scripts/audit_candidate.py": "ecb0e1f49343095e36801b77566baba20988676b611ff4f3877b05280eb1b5d3",
+  "README.md": "8c0aa7988cb7227b80633dfc854525e3c5acec11c5f54f9ab1ac5d3ea1b951df",
+  "VERIFICATION.md": "fc2b973d62815d180ca13183c32d949f8d13e98f5273625f4735174529f0c4f9"
+}

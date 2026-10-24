@@ -1,0 +1,2 @@
+tb_brightness_compare PASS strong/mild curve256 pixels2560 full-frame/split/sync/bypass/channels ramp256
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\sim\tb_brightness_compare.v:101: $finish called at 28336000 (1ps)

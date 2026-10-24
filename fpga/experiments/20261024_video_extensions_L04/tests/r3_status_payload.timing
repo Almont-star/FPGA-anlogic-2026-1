@@ -1,0 +1,176 @@
+Created by          : Tang Dynasty v6.2.178840
+                    : Copyright (c) 2012-2025 Anlogic Inc.
+Generated           : Sat Oct 24 11:19:18 2026
+
+Top Model           : design_top_wrapper
+Device              : PH1P35MDG324
+Speed               : 3
+STA coverage        : 96.28%
+
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     
+set_max_delay -from [get_regs {u_ext_status/hold_data[0] u_ext_status/hold_data[1] u_ext_status/hold_data[2] u_ext_status/hold_data[3] u_ext_status/hold_data[4] u_ext_status/hold_data[5] u_ext_status/hold_data[6] u_ext_status/hold_data[7] u_ext_status/hold_data[8] u_ext_status/hold_data[9] u_ext_status/hold_data[10] u_ext_status/hold_data[11] u_ext_status/hold_data[12] u_ext_status/hold_data[13] u_ext_status/hold_data[14] u_ext_status/hold_data[15] u_ext_status/hold_data[16] u_ext_status/hold_data[17] u_ext_status/hold_data[18] u_ext_status/hold_data[19] u_ext_status/hold_data[20] u_ext_status/hold_data[21] u_ext_status/hold_data[22] u_ext_status/hold_data[23] u_ext_status/hold_data[24] u_ext_status/hold_data[25] u_ext_status/hold_data[26] u_ext_status/hold_data[27] u_ext_status/hold_data[28] u_ext_status/hold_data[29] u_ext_status/hold_data[30] u_ext_status/hold_data[31] u_ext_status/hold_data[32] u_ext_status/hold_data[33] u_ext_status/hold_data[34] u_ext_status/hold_data[35] u_ext_status/hold_data[36] u_ext_status/hold_data[37] u_ext_status/hold_data[38] u_ext_status/hold_data[39] u_ext_status/hold_data[40] u_ext_status/hold_data[41] u_ext_status/hold_data[42]}] -to [get_regs {u_ext_status/O_payload[0] u_ext_status/O_payload[1] u_ext_status/O_payload[2] u_ext_status/O_payload[3] u_ext_status/O_payload[4] u_ext_status/O_payload[5] u_ext_status/O_payload[6] u_ext_status/O_payload[7] u_ext_status/O_payload[8] u_ext_status/O_payload[9] u_ext_status/O_payload[10] u_ext_status/O_payload[11] u_ext_status/O_payload[12] u_ext_status/O_payload[13] u_ext_status/O_payload[14] u_ext_status/O_payload[15] u_ext_status/O_payload[16] u_ext_status/O_payload[17] u_ext_status/O_payload[18] u_ext_status/O_payload[19] u_ext_status/O_payload[20] u_ext_status/O_payload[21] u_ext_status/O_payload[22] u_ext_status/O_payload[23] u_ext_status/O_payload[24] u_ext_status/O_payload[25] u_ext_status/O_payload[26] u_ext_status/O_payload[27] u_ext_status/O_payload[28] u_ext_status/O_payload[29] u_ext_status/O_payload[30] u_ext_status/O_payload[31] u_ext_status/O_payload[32] u_ext_status/O_payload[33] u_ext_status/O_payload[34] u_ext_status/O_payload[35] u_ext_status/O_payload[36] u_ext_status/O_payload[37] u_ext_status/O_payload[38] u_ext_status/O_payload[39] u_ext_status/O_payload[40] u_ext_status/O_payload[41] u_ext_status/O_payload[42]}] -datapath_only 10.000
+set_min_delay -from [get_regs {u_ext_status/hold_data[0] u_ext_status/hold_data[1] u_ext_status/hold_data[2] u_ext_status/hold_data[3] u_ext_status/hold_data[4] u_ext_status/hold_data[5] u_ext_status/hold_data[6] u_ext_status/hold_data[7] u_ext_status/hold_data[8] u_ext_status/hold_data[9] u_ext_status/hold_data[10] u_ext_status/hold_data[11] u_ext_status/hold_data[12] u_ext_status/hold_data[13] u_ext_status/hold_data[14] u_ext_status/hold_data[15] u_ext_status/hold_data[16] u_ext_status/hold_data[17] u_ext_status/hold_data[18] u_ext_status/hold_data[19] u_ext_status/hold_data[20] u_ext_status/hold_data[21] u_ext_status/hold_data[22] u_ext_status/hold_data[23] u_ext_status/hold_data[24] u_ext_status/hold_data[25] u_ext_status/hold_data[26] u_ext_status/hold_data[27] u_ext_status/hold_data[28] u_ext_status/hold_data[29] u_ext_status/hold_data[30] u_ext_status/hold_data[31] u_ext_status/hold_data[32] u_ext_status/hold_data[33] u_ext_status/hold_data[34] u_ext_status/hold_data[35] u_ext_status/hold_data[36] u_ext_status/hold_data[37] u_ext_status/hold_data[38] u_ext_status/hold_data[39] u_ext_status/hold_data[40] u_ext_status/hold_data[41] u_ext_status/hold_data[42]}] -to [get_regs {u_ext_status/O_payload[0] u_ext_status/O_payload[1] u_ext_status/O_payload[2] u_ext_status/O_payload[3] u_ext_status/O_payload[4] u_ext_status/O_payload[5] u_ext_status/O_payload[6] u_ext_status/O_payload[7] u_ext_status/O_payload[8] u_ext_status/O_payload[9] u_ext_status/O_payload[10] u_ext_status/O_payload[11] u_ext_status/O_payload[12] u_ext_status/O_payload[13] u_ext_status/O_payload[14] u_ext_status/O_payload[15] u_ext_status/O_payload[16] u_ext_status/O_payload[17] u_ext_status/O_payload[18] u_ext_status/O_payload[19] u_ext_status/O_payload[20] u_ext_status/O_payload[21] u_ext_status/O_payload[22] u_ext_status/O_payload[23] u_ext_status/O_payload[24] u_ext_status/O_payload[25] u_ext_status/O_payload[26] u_ext_status/O_payload[27] u_ext_status/O_payload[28] u_ext_status/O_payload[29] u_ext_status/O_payload[30] u_ext_status/O_payload[31] u_ext_status/O_payload[32] u_ext_status/O_payload[33] u_ext_status/O_payload[34] u_ext_status/O_payload[35] u_ext_status/O_payload[36] u_ext_status/O_payload[37] u_ext_status/O_payload[38] u_ext_status/O_payload[39] u_ext_status/O_payload[40] u_ext_status/O_payload[41] u_ext_status/O_payload[42]}] 0.000
+
+Type           :     SMD
+
+Statistics:
+Max            : SWNS      8.825ns, STNS      0.000ns,         0 Viol Endpoints,         1 Total Endpoints,         1 Paths Analyzed
+Min            : HWNS      0.000ns, HTNS      0.000ns,         0 Viol Endpoints,         0 Total Endpoints,         0 Paths Analyzed
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 8.825ns
+Begin Point         : u_ext_status/hold_data_reg[23]_syn_2.clk (rising edge triggered by clock pll_clk_24m  { rise@0.000000ns  fall@21.000000ns  period=42.000000 })
+End Point           : u_ext_status/O_payload_reg[23]_syn_2.ima (rising edge triggered by clock HDMI_PIXEL_CLK  { rise@0.000000ns  fall@6.666000ns  period=13.333000 })
+Check Type          : setup
+Process             : slow_m40c
+Budget              : 10.000ns { HDMI_PIXEL_CLK rising@0.000ns - pll_clk_24m rising@0.000ns }
+Data Path Delay     : 1.111ns (cell 0.213ns (19%), net 0.898ns (81%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.163ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.000          0.000          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.000          0.000          pin: I_sys_clk_syn_7.di
+net (fo=3)          x043y079            0.000          0.000          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.refclk
+PLL                 x043y079            0.000          0.000          pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.clkc[1]
+net (fo=1)                              0.000          0.000          net: O_cam_24m_dup_1,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z18         0.000          0.000          pin: O_cam_24m_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.000          0.000          net: O_cam_24m_syn_3,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_r_bk4.clkin
+SCLK                x023y059z15         0.000          0.000          pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_r_bk4.clkout
+net (fo=149)                            0.000          0.000          net: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_r_bk4_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_status/hold_data_reg[23]_syn_2.clk
+--------------------------------------------------------------------  ---------------
+clk2q               x026y044z3          0.126    f     0.126          pin: u_ext_status/hold_data_reg[23]_syn_2.oqa
+net (fo=1)                              0.898          1.024          net: u_ext_status/hold_data[23],  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(7)
+                                                                      pin: u_ext_status/O_payload_reg[23]_syn_2.ima
+reg                 x026y037z7          0.087    r     1.111          net: u_ext_status/O_payload[23],  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(6)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.111               
+
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.000          0.000          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.000          0.000          pin: I_sys_clk_syn_7.di
+net (fo=3)          x043y079            0.000          0.000          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.refclk
+PLL                 x043y079            0.000          0.000          pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.clkc[4]
+net (fo=1)                              0.000          0.000          net: S_hdmi_pixel_clk,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(115)
+                                                                      pin: S_hdmi_pixel_clk_created_gclkinst.clkin[0]
+GCLK                x023y039z16         0.000          0.000          pin: S_hdmi_pixel_clk_created_gclkinst.clkout
+net (fo=4)                              0.000          0.000          net: S_hdmi_pixel_clk_syn_654,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(115)
+                                                                      pin: S_hdmi_pixel_clk_created_gclkinst_auto_created_sclk_s_0_r_bk2.clkin
+SCLK                x023y019z13         0.000          0.000          pin: S_hdmi_pixel_clk_created_gclkinst_auto_created_sclk_s_0_r_bk2.clkout
+net (fo=583)                            0.000          0.000          net: S_hdmi_pixel_clk_created_gclkinst_auto_created_sclk_s_0_r_bk2_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_status/O_payload_reg[23]_syn_2.clk
+constraint delay                       10.000         10.000               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.064          9.936               
+clock uncertainty                       0.000          9.936               
+clock pessimism                         0.000          9.936               
+--------------------------------------------------------------------  ---------------
+Required                                               9.936               
+--------------------------------------------------------------------  ---------------
+Slack                                                  8.825               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     Set Max/Min Delay (Ignored)
+Constr         :     set_max_delay -from [get_regs {u_ext_status/hold_data[0] u_ext_status/hold_data[1] u_ext_status/hold_data[2] u_ext_status/hold_data[3] u_ext_status/hold_data[4] u_ext_status/hold_data[5] u_ext_status/hold_data[6] u_ext_status/hold_data[7] u_ext_status/hold_data[8] u_ext_status/hold_data[9] u_ext_status/hold_data[10] u_ext_status/hold_data[11] u_ext_status/hold_data[12] u_ext_status/hold_data[13] u_ext_status/hold_data[14] u_ext_status/hold_data[15] u_ext_status/hold_data[16] u_ext_status/hold_data[17] u_ext_status/hold_data[18] u_ext_status/hold_data[19] u_ext_status/hold_data[20] u_ext_status/hold_data[21] u_ext_status/hold_data[22] u_ext_status/hold_data[23] u_ext_status/hold_data[24] u_ext_status/hold_data[25] u_ext_status/hold_data[26] u_ext_status/hold_data[27] u_ext_status/hold_data[28] u_ext_status/hold_data[29] u_ext_status/hold_data[30] u_ext_status/hold_data[31] u_ext_status/hold_data[32] u_ext_status/hold_data[33] u_ext_status/hold_data[34] u_ext_status/hold_data[35] u_ext_status/hold_data[36] u_ext_status/hold_data[37] u_ext_status/hold_data[38] u_ext_status/hold_data[39] u_ext_status/hold_data[40] u_ext_status/hold_data[41] u_ext_status/hold_data[42]}] -to [get_regs {u_ext_status/O_payload[0] u_ext_status/O_payload[1] u_ext_status/O_payload[2] u_ext_status/O_payload[3] u_ext_status/O_payload[4] u_ext_status/O_payload[5] u_ext_status/O_payload[6] u_ext_status/O_payload[7] u_ext_status/O_payload[8] u_ext_status/O_payload[9] u_ext_status/O_payload[10] u_ext_status/O_payload[11] u_ext_status/O_payload[12] u_ext_status/O_payload[13] u_ext_status/O_payload[14] u_ext_status/O_payload[15] u_ext_status/O_payload[16] u_ext_status/O_payload[17] u_ext_status/O_payload[18] u_ext_status/O_payload[19] u_ext_status/O_payload[20] u_ext_status/O_payload[21] u_ext_status/O_payload[22] u_ext_status/O_payload[23] u_ext_status/O_payload[24] u_ext_status/O_payload[25] u_ext_status/O_payload[26] u_ext_status/O_payload[27] u_ext_status/O_payload[28] u_ext_status/O_payload[29] u_ext_status/O_payload[30] u_ext_status/O_payload[31] u_ext_status/O_payload[32] u_ext_status/O_payload[33] u_ext_status/O_payload[34] u_ext_status/O_payload[35] u_ext_status/O_payload[36] u_ext_status/O_payload[37] u_ext_status/O_payload[38] u_ext_status/O_payload[39] u_ext_status/O_payload[40] u_ext_status/O_payload[41] u_ext_status/O_payload[42]}] -datapath_only 10.000
+               :     set_min_delay -from [get_regs {u_ext_status/hold_data[0] u_ext_status/hold_data[1] u_ext_status/hold_data[2] u_ext_status/hold_data[3] u_ext_status/hold_data[4] u_ext_status/hold_data[5] u_ext_status/hold_data[6] u_ext_status/hold_data[7] u_ext_status/hold_data[8] u_ext_status/hold_data[9] u_ext_status/hold_data[10] u_ext_status/hold_data[11] u_ext_status/hold_data[12] u_ext_status/hold_data[13] u_ext_status/hold_data[14] u_ext_status/hold_data[15] u_ext_status/hold_data[16] u_ext_status/hold_data[17] u_ext_status/hold_data[18] u_ext_status/hold_data[19] u_ext_status/hold_data[20] u_ext_status/hold_data[21] u_ext_status/hold_data[22] u_ext_status/hold_data[23] u_ext_status/hold_data[24] u_ext_status/hold_data[25] u_ext_status/hold_data[26] u_ext_status/hold_data[27] u_ext_status/hold_data[28] u_ext_status/hold_data[29] u_ext_status/hold_data[30] u_ext_status/hold_data[31] u_ext_status/hold_data[32] u_ext_status/hold_data[33] u_ext_status/hold_data[34] u_ext_status/hold_data[35] u_ext_status/hold_data[36] u_ext_status/hold_data[37] u_ext_status/hold_data[38] u_ext_status/hold_data[39] u_ext_status/hold_data[40] u_ext_status/hold_data[41] u_ext_status/hold_data[42]}] -to [get_regs {u_ext_status/O_payload[0] u_ext_status/O_payload[1] u_ext_status/O_payload[2] u_ext_status/O_payload[3] u_ext_status/O_payload[4] u_ext_status/O_payload[5] u_ext_status/O_payload[6] u_ext_status/O_payload[7] u_ext_status/O_payload[8] u_ext_status/O_payload[9] u_ext_status/O_payload[10] u_ext_status/O_payload[11] u_ext_status/O_payload[12] u_ext_status/O_payload[13] u_ext_status/O_payload[14] u_ext_status/O_payload[15] u_ext_status/O_payload[16] u_ext_status/O_payload[17] u_ext_status/O_payload[18] u_ext_status/O_payload[19] u_ext_status/O_payload[20] u_ext_status/O_payload[21] u_ext_status/O_payload[22] u_ext_status/O_payload[23] u_ext_status/O_payload[24] u_ext_status/O_payload[25] u_ext_status/O_payload[26] u_ext_status/O_payload[27] u_ext_status/O_payload[28] u_ext_status/O_payload[29] u_ext_status/O_payload[30] u_ext_status/O_payload[31] u_ext_status/O_payload[32] u_ext_status/O_payload[33] u_ext_status/O_payload[34] u_ext_status/O_payload[35] u_ext_status/O_payload[36] u_ext_status/O_payload[37] u_ext_status/O_payload[38] u_ext_status/O_payload[39] u_ext_status/O_payload[40] u_ext_status/O_payload[41] u_ext_status/O_payload[42]}] 0.000
+
+Statistics:
+	Setup Check    :              0   end points,               0   paths
+----------------------------------------------------------------------------------------------------
+
+
+Min Delay Paths
+----------------------------------------------------------------------------------------------------
+Begin Point         : u_ext_status/hold_data_reg[23]_syn_2.clk(triggered by clock pll_clk_24m)
+End Point           : u_ext_status/O_payload_reg[23]_syn_2.ima(triggered by clock HDMI_PIXEL_CLK)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x026y044z3                                        pin: u_ext_status/hold_data_reg[23]_syn_2.oqa
+net (fo=1)                                                            net: u_ext_status/hold_data[23],  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(7)
+                                                                      pin: u_ext_status/O_payload_reg[23]_syn_2.ima
+reg                 x026y037z7                                        net: u_ext_status/O_payload[23],  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(6)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exclusive Clock Groups
+--------------------
+
+Set False Path
+--------------------
+
+From flow sdc
+--------------------
+----------------------------------------------------------------------------------------------------
+Path Group     :     Set False Path
+Constr         :     set_false_path -from [get_regs {u_ext_status/hold_data[0] u_ext_status/hold_data[1] u_ext_status/hold_data[2] u_ext_status/hold_data[3] u_ext_status/hold_data[4] u_ext_status/hold_data[5] u_ext_status/hold_data[6] u_ext_status/hold_data[7] u_ext_status/hold_data[8] u_ext_status/hold_data[9] u_ext_status/hold_data[10] u_ext_status/hold_data[11] u_ext_status/hold_data[12] u_ext_status/hold_data[13] u_ext_status/hold_data[14] u_ext_status/hold_data[15] u_ext_status/hold_data[16] u_ext_status/hold_data[17] u_ext_status/hold_data[18] u_ext_status/hold_data[19] u_ext_status/hold_data[20] u_ext_status/hold_data[21] u_ext_status/hold_data[22] u_ext_status/hold_data[23] u_ext_status/hold_data[24] u_ext_status/hold_data[25] u_ext_status/hold_data[26] u_ext_status/hold_data[27] u_ext_status/hold_data[28] u_ext_status/hold_data[29] u_ext_status/hold_data[30] u_ext_status/hold_data[31] u_ext_status/hold_data[32] u_ext_status/hold_data[33] u_ext_status/hold_data[34] u_ext_status/hold_data[35] u_ext_status/hold_data[36] u_ext_status/hold_data[37] u_ext_status/hold_data[38] u_ext_status/hold_data[39] u_ext_status/hold_data[40] u_ext_status/hold_data[41] u_ext_status/hold_data[42]}] -to [get_regs {u_ext_status/O_payload[0] u_ext_status/O_payload[1] u_ext_status/O_payload[2] u_ext_status/O_payload[3] u_ext_status/O_payload[4] u_ext_status/O_payload[5] u_ext_status/O_payload[6] u_ext_status/O_payload[7] u_ext_status/O_payload[8] u_ext_status/O_payload[9] u_ext_status/O_payload[10] u_ext_status/O_payload[11] u_ext_status/O_payload[12] u_ext_status/O_payload[13] u_ext_status/O_payload[14] u_ext_status/O_payload[15] u_ext_status/O_payload[16] u_ext_status/O_payload[17] u_ext_status/O_payload[18] u_ext_status/O_payload[19] u_ext_status/O_payload[20] u_ext_status/O_payload[21] u_ext_status/O_payload[22] u_ext_status/O_payload[23] u_ext_status/O_payload[24] u_ext_status/O_payload[25] u_ext_status/O_payload[26] u_ext_status/O_payload[27] u_ext_status/O_payload[28] u_ext_status/O_payload[29] u_ext_status/O_payload[30] u_ext_status/O_payload[31] u_ext_status/O_payload[32] u_ext_status/O_payload[33] u_ext_status/O_payload[34] u_ext_status/O_payload[35] u_ext_status/O_payload[36] u_ext_status/O_payload[37] u_ext_status/O_payload[38] u_ext_status/O_payload[39] u_ext_status/O_payload[40] u_ext_status/O_payload[41] u_ext_status/O_payload[42]}] -hold 10.000
+
+Statistics:
+	Setup Check    :              0   end points,               0   paths
+----------------------------------------------------------------------------------------------------
+
+
+Min Delay Paths
+----------------------------------------------------------------------------------------------------
+Begin Point         : u_ext_status/hold_data_reg[23]_syn_2.clk(triggered by clock pll_clk_24m)
+End Point           : u_ext_status/O_payload_reg[23]_syn_2.ima(triggered by clock HDMI_PIXEL_CLK)
+Check Type          : hold
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+clk2q               x026y044z3                                        pin: u_ext_status/hold_data_reg[23]_syn_2.oqa
+net (fo=1)                                                            net: u_ext_status/hold_data[23],  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(7)
+                                                                      pin: u_ext_status/O_payload_reg[23]_syn_2.ima
+reg                 x026y037z7                                        net: u_ext_status/O_payload[23],  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(6)
+
+
+
+From ip sdc
+--------------------
+
+u_video_in/U_w128_d512_fifo
+--------------------
+
+u_video_out/U_w128_d512_fifo
+--------------------

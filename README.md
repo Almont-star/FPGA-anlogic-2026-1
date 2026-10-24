@@ -1,3 +1,23 @@
+# 星瞳实时视觉系统：L04 AE56
+
+## 当前检查点：除ai内容均已完成
+
+2026-10-24 用户确认 L04_r4_AE56 自动调节效果明显，并反馈光照稳定性、明暗切换及调节期间通信/显示没有问题。以本次版本作为后续开发基线，AI 模型及最终 AI 内容仍待继续完成。
+
+- [最新工程与控制说明](fpga/experiments/20261024_video_extensions_L04/README.md)
+- [已板测视频板压缩 bit](fpga/experiments/20261024_video_extensions_L04/delivery/L04_r4_AE56/L04_AE56_video_candidate_compress.bit)
+- [板测反馈及范围](fpga/experiments/20261024_video_extensions_L04/BOARD_ACCEPTANCE_20261024.md)
+- [发布、构建和字节校验说明](fpga/experiments/20261024_video_extensions_L04/REPOSITORY_RELEASE.md)
+- [仿真、构建及时序证据](fpga/experiments/20261024_video_extensions_L04/AE56_VERIFICATION.md)
+
+本次包含 RAW/GRAY/EDGE/独立 FILL、模式/风格切换与 HUD、处理链路延迟可视化、自动曝光/增益，并保留视频板与 AI 板通信。AE 目标 56，保持区间 50..62。
+
+**工程入口为 `fpga/experiments/20261024_video_extensions_L04/integration/build_video.ps1`，配套使用同目录 video_source 与上级 rtl；根目录旧 fpga/xt_vision 工程保留作历史基线，不是最新 L04。**
+
+新增仿真 9/9、原有回归 27/27、独立顶层复测 1/1、候选审计 16/16 通过；当前约束下 SWNS +0.123ns / HWNS +0.020ns，TNS 0，STA coverage 96.26%。用户功能反馈不等于完整 CDC/MTBF 签核、仪器级延迟标定或所有异常场景测试完成。交付内历史离线审计保留原值，后续板测反馈另记，不倒改证据。
+
+## 以下为 20 及更早的历史记录
+
 # 星瞳实时视觉系统：SC500 20
 
 main当前为 **20：温和RAW提亮＋同色RAW降噪**。2026-10-20用户上板确认“20有很大进步”，以此作为下一阶段AI讨论的视频基线。

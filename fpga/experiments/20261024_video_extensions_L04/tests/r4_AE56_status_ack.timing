@@ -1,0 +1,177 @@
+Created by          : Tang Dynasty v6.2.178840
+                    : Copyright (c) 2012-2025 Anlogic Inc.
+Generated           : Sat Oct 24 19:24:31 2026
+
+Top Model           : design_top_wrapper
+Device              : PH1P35MDG324
+Speed               : 3
+STA coverage        : 96.26%
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     pll_clk_24m -> pll_clk_24m
+Type           :     Self
+From Clock     :     pll_clk_24m
+To Clock       :     pll_clk_24m
+Min Period     :     1.169ns
+Fmax           :     855.432MHz
+
+Statistics:
+Max            : SWNS     40.831ns, STNS      0.000ns,         0 Viol Endpoints,         1 Total Endpoints,         1 Paths Analyzed
+Min            : HWNS      0.202ns, HTNS      0.000ns,         0 Viol Endpoints,         1 Total Endpoints,         1 Paths Analyzed
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 40.831ns
+Begin Point         : u_ext_status/req_reg_syn_8.clk (rising edge triggered by clock pll_clk_24m  { rise@0.000000ns  fall@21.000000ns  period=42.000000 })
+End Point           : u_ext_status/ack_sync_reg_syn_6.id (rising edge triggered by clock pll_clk_24m  { rise@0.000000ns  fall@21.000000ns  period=42.000000 })
+Check Type          : setup
+Process             : slow_m40c
+Budget              : 42.000ns { pll_clk_24m rising@42.000ns - pll_clk_24m rising@0.000ns }
+Data Path Delay     : 0.888ns (cell 0.348ns (39%), net 0.540ns (61%))
+Clock Skew          : 0.079ns
+Logic Level         : 1 ( LUT2=1 )
+Max Fanout          : 1
+Clock Uncertainty   : 0.138ns (sdc uncertainty: 0.000ns, default uncertainty: 0.138ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.810          0.810          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.684          1.494          pin: I_sys_clk_syn_7.di
+net (fo=3)          x043y079            0.115          1.609          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.refclk
+PLL                 x043y079           -1.640         -0.031          pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.clkc[1]
+net (fo=1)                              0.820          0.789          net: O_cam_24m_dup_1,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z18         0.016          0.805          pin: O_cam_24m_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.387          1.192          net: O_cam_24m_syn_3,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4.clkin
+SCLK                x023y059z3          0.079          1.271          pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4.clkout
+net (fo=172)                            0.656          1.927          net: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_status/req_reg_syn_8.clk
+launch edge                             0.000    r     1.927               
+--------------------------------------------------------------------  ---------------
+clk2q               x010y073z4          0.137    r     2.064          pin: u_ext_status/req_reg_syn_8.oqb
+net (fo=1)                              0.540          2.604          net: u_ext_status/ack_meta,  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(9)
+                                                                      pin: u_ext_status/ack_sync_reg_syn_6.id
+LUT2 (reg)          x009y078z7          0.211    f     2.815       1  net: u_ext_status/ack_sync,  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(9)
+--------------------------------------------------------------------  ---------------
+Arrival                                                2.815               
+
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.745          0.745          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.629          1.374          pin: I_sys_clk_syn_7.di
+net (fo=3)          x043y079            0.099          1.473          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.refclk
+PLL                 x043y079           -1.406          0.067          pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.clkc[1]
+net (fo=1)                              0.703          0.770          net: O_cam_24m_dup_1,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z18         0.014          0.784          pin: O_cam_24m_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.332          1.116          net: O_cam_24m_syn_3,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4.clkin
+SCLK                x023y059z3          0.068          1.184          pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4.clkout
+net (fo=172)                            0.570          1.754          net: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_status/ack_sync_reg_syn_6.clk
+capture edge                           42.000    r    43.754               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.064         43.690               
+clock uncertainty                      -0.138         43.552               
+clock pessimism                         0.094         43.646               
+--------------------------------------------------------------------  ---------------
+Required                                              43.646               
+--------------------------------------------------------------------  ---------------
+Slack                                                 40.831               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 0.202ns
+Begin Point         : u_ext_status/req_reg_syn_8.clk (rising edge triggered by clock pll_clk_24m  { rise@0.000000ns  fall@21.000000ns  period=42.000000 })
+End Point           : u_ext_status/ack_sync_reg_syn_6.id (rising edge triggered by clock pll_clk_24m  { rise@0.000000ns  fall@21.000000ns  period=42.000000 })
+Check Type          : hold
+Process             : fast_m40c
+Budget              : 0.000ns { pll_clk_24m rising@0.000ns - pll_clk_24m rising@0.000ns }
+Data Path Delay     : 0.285ns (cell 0.123ns (43%), net 0.162ns (57%))
+Clock Skew          : 0.021ns
+Logic Level         : 1 ( LUT2=1 )
+Max Fanout          : 1
+Clock Uncertainty   : 0.050ns (sdc uncertainty: 0.000ns, default uncertainty: 0.050ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.810          0.810          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.257          1.067          pin: I_sys_clk_syn_7.di
+net (fo=3)          x043y079            0.040          1.107          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.refclk
+PLL                 x043y079           -0.619          0.488          pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.clkc[1]
+net (fo=1)                              0.313          0.801          net: O_cam_24m_dup_1,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z18         0.006          0.807          pin: O_cam_24m_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.144          0.951          net: O_cam_24m_syn_3,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4.clkin
+SCLK                x023y059z3          0.025          0.976          pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4.clkout
+net (fo=172)                            0.228          1.204          net: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_status/req_reg_syn_8.clk
+launch edge                             0.000    r     1.204               
+--------------------------------------------------------------------  ---------------
+clk2q               x010y073z4          0.065    r     1.269          pin: u_ext_status/req_reg_syn_8.oqb
+net (fo=1)                              0.162          1.431          net: u_ext_status/ack_meta,  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(9)
+                                                                      pin: u_ext_status/ack_sync_reg_syn_6.id
+LUT2 (reg)          x009y078z7          0.058    f     1.489       1  net: u_ext_status/ack_sync,  ../../../integration/video_source/fpga/rtl/app/xt_ext_mailbox.v(9)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.489               
+
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_7.ipad
+HDIO                x033y078            0.915          0.915          pin: I_sys_clk_syn_7.sg09_di
+HDIO                x033y078            0.290          1.205          pin: I_sys_clk_syn_7.di
+net (fo=3)          x043y079            0.043          1.248          net: I_sys_clk_dup_6,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(7)
+                                                                      pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.refclk
+PLL                 x043y079           -0.674          0.574          pin: u_PLL/ph1p_phy_pll_wrapper_25a56e5ce2f9_Inst/u_PH1P_PHY_PLL.clkc[1]
+net (fo=1)                              0.340          0.914          net: O_cam_24m_dup_1,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z18         0.007          0.921          pin: O_cam_24m_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.156          1.077          net: O_cam_24m_syn_3,  ../../../integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(12)
+                                                                      pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4.clkin
+SCLK                x023y059z3          0.030          1.107          pin: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4.clkout
+net (fo=172)                            0.250          1.357          net: O_cam_24m_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk4_sclk_outnet,  NOFILE(0)
+                                                                      pin: u_ext_status/ack_sync_reg_syn_6.clk
+capture edge                            0.000    r     1.357               
+--------------------------------------------------------------------  ---------------
+hold                                    0.012          1.369               
+clock uncertainty                       0.050          1.419               
+clock pessimism                        -0.132          1.287               
+--------------------------------------------------------------------  ---------------
+Required                                               1.287               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.202               
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

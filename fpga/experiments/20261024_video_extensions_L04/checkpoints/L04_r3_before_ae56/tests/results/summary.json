@@ -1,0 +1,42 @@
+[
+  {
+    "test": "tb_ext_ae",
+    "passed": true,
+    "test_sha256": "9a577cee4161066f30432905436324efe5e851f248be66e17690eea41bbb2296"
+  },
+  {
+    "test": "tb_ext_ae_limits",
+    "passed": true,
+    "test_sha256": "1ffd7b2f640446046608924204a8b655c51ae3be0ae6e342a927a29f778b2fdf"
+  },
+  {
+    "test": "tb_ext_controls_mailbox",
+    "passed": true,
+    "test_sha256": "f6c3841d0bd04b8278e845aab08bf0fb741190c798d14bd45fcadc7880f35cba"
+  },
+  {
+    "test": "tb_ext_fill_osd",
+    "passed": true,
+    "test_sha256": "9ca6961c6bcbeaccef99320890e2dcd9eb634104efd24695e4ce61c196745a98"
+  },
+  {
+    "test": "tb_ext_hud",
+    "passed": true,
+    "test_sha256": "78e37ab9d10329b8c0020de252e4f7249c70e6a79f3cac007ebef26e4c80e7da"
+  },
+  {
+    "test": "tb_ext_latency",
+    "passed": true,
+    "test_sha256": "79fb3d8dd751eba9d4bf2bd4bb94c124e74c8254193db64301dd284eb607e1c6"
+  },
+  {
+    "test": "tb_ext_luma",
+    "passed": true,
+    "test_sha256": "cf03ea2ca75591af6f7b7e345969e694ed8cc23d49e2e747b4344f53cb0b8d74"
+  },
+  {
+    "test": "tb_ext_sensor_i2c",
+    "passed": true,
+    "test_sha256": "a8292b9790bdc9a09aa571f84bf879208d36416d5c4ba6273d04ff9f1b59a8db"
+  }
+]

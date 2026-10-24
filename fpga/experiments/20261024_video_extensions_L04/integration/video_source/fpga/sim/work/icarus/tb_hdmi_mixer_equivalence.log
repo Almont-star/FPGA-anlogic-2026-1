@@ -1,0 +1,2 @@
+tb_hdmi_mixer_equivalence PASS cycles=1912392 active_pixels=1843200 debug_modes=4 lookup_inputs=32
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\sim\tb_hdmi_mixer_equivalence.v:105: $finish called at 19123920000 (1ps)

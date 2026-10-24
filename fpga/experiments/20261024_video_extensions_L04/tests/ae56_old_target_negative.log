@@ -1,0 +1,2 @@
+FATAL: C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\tests\tb_ext_ae_room.v:29: room mean 54 should HOLD, not request more exposure
+       Time: 1060000  Scope: tb_ext_ae_room

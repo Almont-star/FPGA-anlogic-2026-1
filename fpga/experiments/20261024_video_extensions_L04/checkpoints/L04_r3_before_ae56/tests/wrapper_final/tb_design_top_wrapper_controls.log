@@ -1,0 +1,3 @@
+WRAPPER_L02_IMAGE_PASS bytes=43200
+tb_design_top_wrapper_controls PASS
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261024_video_extensions_L04\integration\video_source\fpga\sim\tb_design_top_wrapper_controls.v:155: $finish called at 20729560000 (1ps)

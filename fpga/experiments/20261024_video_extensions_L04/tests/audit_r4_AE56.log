@@ -1,0 +1,52 @@
+{
+  "build_tag": "L04_r4_AE56",
+  "audited_utc": "2026-10-24T11:40:42.943738+00:00",
+  "checks": {
+    "manifest_matches_current_inputs": true,
+    "build_reported_unchanged_inputs": true,
+    "two_completed_stages": true,
+    "syn_1_174_exact_cdc_objects": true,
+    "syn_1_cdc_audit_completed": true,
+    "syn_1_no_errors": true,
+    "phy_1_174_exact_cdc_objects": true,
+    "phy_1_cdc_audit_completed": true,
+    "phy_1_no_errors": true,
+    "five_original_constraints_unchanged": true,
+    "routed_setup_hold_pass": true,
+    "extension_regression_9_pass": true,
+    "extension_test_sources_match": true,
+    "legacy_regression_27_pass": true,
+    "final_wrapper_retest_pass": true,
+    "both_bitstreams_present": true
+  },
+  "passed": true,
+  "timing": {
+    "SWNS_ns": 0.123,
+    "STNS_ns": 0.0,
+    "HWNS_ns": 0.02,
+    "HTNS_ns": 0.0,
+    "sta_coverage_percent": 96.26
+  },
+  "changed_inputs": [],
+  "bits": [
+    {
+      "path": "builds\\video_L04_r4_AE56\\phy_1\\camera_to_dsi_display.bit",
+      "bytes": 1789539,
+      "sha256": "ED338E0B0822326F2C3DE697A0BA77B5F927AEF916BA69969BB1FD14F2EE093C"
+    },
+    {
+      "path": "builds\\video_L04_r4_AE56\\phy_1\\camera_to_dsi_display_compress.bit",
+      "bytes": 1448945,
+      "sha256": "2830E68A097891793A0194D6CB0E1904E8F56DB50280FE70913985E86218CBE0"
+    }
+  ],
+  "board_verified": false,
+  "full_cdc_signoff": false,
+  "status": "OFFLINE_CANDIDATE_ONLY",
+  "limitations": [
+    "Vendor PHY/DDR black boxes in wrapper regression",
+    "STA coverage is not 100%; frozen baseline async clock groups retained",
+    "Exact register existence is not physical synchronizer/MTBF signoff",
+    "Sensor/HDMI/AI link, latency and AE convergence require board acceptance"
+  ]
+}

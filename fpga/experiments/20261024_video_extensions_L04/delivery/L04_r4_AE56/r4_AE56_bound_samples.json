@@ -1,0 +1,93 @@
+[
+  {
+    "report": "r4_AE56_status_ack.timing",
+    "setup_wns_ns": 40.831,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.202,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_status_payload.timing",
+    "setup_wns_ns": 9.525,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.0,
+    "hold_paths": 0
+  },
+  {
+    "report": "r4_AE56_status_sync.timing",
+    "setup_wns_ns": 12.676,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.194,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_hud_control_ack.timing",
+    "setup_wns_ns": 16.199,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.133,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_hud_control_req.timing",
+    "setup_wns_ns": 12.962,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.104,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_latency_u_capture_meta_ack.timing",
+    "setup_wns_ns": 16.109,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.159,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_latency_u_capture_meta_req.timing",
+    "setup_wns_ns": 14.388,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.171,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_latency_u_display_epoch_ack.timing",
+    "setup_wns_ns": 12.708,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.182,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_latency_u_display_epoch_req.timing",
+    "setup_wns_ns": 14.264,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.128,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_latency_u_read_meta_ack.timing",
+    "setup_wns_ns": 14.48,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.142,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_latency_u_read_meta_req.timing",
+    "setup_wns_ns": 12.774,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.159,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_stats_ack.timing",
+    "setup_wns_ns": 16.051,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.178,
+    "hold_paths": 1
+  },
+  {
+    "report": "r4_AE56_u_ext_stats_req.timing",
+    "setup_wns_ns": 41.165,
+    "setup_paths": 1,
+    "hold_wns_ns": 0.24,
+    "hold_paths": 1
+  }
+]

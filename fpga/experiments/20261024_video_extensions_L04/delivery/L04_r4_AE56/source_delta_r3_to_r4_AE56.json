@@ -1,0 +1,9 @@
+{
+  "compared_against": "builds/video_L04_r3/source_manifest.json",
+  "changed_build_inputs": [
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261024_video_extensions_L04\\integration\\video_source\\fpga\\rtl\\app\\xt_auto_exposure.v"
+  ],
+  "production_change": "AE default TARGET 96 -> 56, DEADBAND 8 -> 6; comment only otherwise",
+  "old_delivery_all_hashes_match": true,
+  "board_verified": false
+}
