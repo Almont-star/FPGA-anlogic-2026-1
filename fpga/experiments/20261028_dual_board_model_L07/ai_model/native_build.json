@@ -1,0 +1,29 @@
+{
+  "scope": "OFFLINE_CPU_ORACLE_ONLY_NOT_HARDWARE",
+  "compiler": "gcc.exe (x86_64-posix-seh-rev0, Built by MinGW-W64 project) 8.1.0",
+  "command": [
+    "C:/Program Files/mingw64/bin/gcc.exe",
+    "-shared",
+    "-O3",
+    "-fno-strict-aliasing",
+    "-DL06_NATIVE_ORACLE=1",
+    "-IC:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\extracted\\fpga2\\firmware",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\extracted\\fpga2\\firmware\\kernels.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\extracted\\fpga2\\firmware\\pipeline.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\extracted\\fpga2\\firmware\\l06_image.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\extracted\\fpga2\\firmware\\l06_result.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\ai_model\\native_cnn.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\ai_model\\native_entry.c",
+    "-o",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\ai_model\\l06_native.dll"
+  ],
+  "sources": {
+    "extracted\\fpga2\\firmware\\kernels.c": "664d32729d8bedce5ff19544b5d7d36f8ef720eb1cfc0f584704b4a9a94c3099",
+    "extracted\\fpga2\\firmware\\pipeline.c": "1eecea83b3220a958da5326ca16be271ed0e2af3db39e7e3bfae02eef843138f",
+    "extracted\\fpga2\\firmware\\l06_image.c": "2078df923f370380c3f6afdfed372a007359f6676e74beb5ec3a1219fa9f9a85",
+    "extracted\\fpga2\\firmware\\l06_result.c": "fa7e2e2b19b6e511a9dbb86816f8b5567bf531a8e629838ee653823795c0b943",
+    "ai_model\\native_cnn.c": "daaada47d3792af96a07cadce071c6845b77561b81fe43b6fc41970366f6d3fe",
+    "ai_model\\native_entry.c": "dcb1681a55280aa98ce6486090f880d71ce7d1ea2caa1d3e5651691210d4e288"
+  },
+  "dll_sha256": "b085647df683a5be01ac4c6a52ecf2c2cc17c02666ccf25a4052c571dd6fac01"
+}

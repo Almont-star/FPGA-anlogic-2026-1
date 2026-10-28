@@ -1,0 +1,1 @@
+Ownership: l06_hardware_finish owns l06_production_joint.cpp and run_production_joint.py. Parent may create separate valid-flash CPP variant; please do not edit these concurrently. Production absent-flash+COMMIT r2 failed activation err230 after 157M cycles; debugging real firmware return before CNN. TD final frozen ai_L06_ai_r3 running. Hardware agent will continue.

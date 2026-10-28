@@ -1,0 +1,348 @@
+{
+  "Result": "PASS",
+  "Inputs": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\alert_control.v": "2763d9a5f2d2728cf4a2af3f86dc3cda4a4a3d4502a52a4f7e0a9246c6f6a6b3",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\awb_gain_pipe.v": "450c6bdae20f4a27e5c54a7ad7fc2c801d04c97a699e993722ed4a86a649b94a",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\contrast_enhance_96.v": "700bd41e7e6a6eab178a68d0f70b3a5a61689df678651dfdc7d613d952202a39",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\frame_metadata_cdc.v": "6b4ba79513d8935f1de2158f931c936205c37e80fb420681085d874563e59a91",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\gray_96.v": "4afed0c14252d5fb4aee1a5d8bbacdf4bfc6aacb043c17fc64ce03a6365d64f1",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\key_bank_router.v": "f32d4df35e0c4fc8827bb410914650e48c9cee613bfd29e9826bc0f841309610",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\key_control.v": "3d83fbff592620ddbcb47b87b8b4a0096fc34dc19b6b2419e77c2f74e731aa05",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\mode_control.v": "57c7970b97784530c881e3069457e180820eeff05450afbf2d5b42911863566a",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\motion_intrusion.v": "f32e00f908280697464391665cf1876584a5b55f77c55e5f9ba40b483dc71bbc",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\red_highlight_96.v": "d8aa9604fbc21c6b46fdaa387806d5a7518a0a81a98eb5aea22345f01df779cb",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\red_mask_96.v": "b9d1989958a3b6a1f7ffd9fb41bd40143554b03fec70c9e9527675f57b612be5",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\style_map_96.v": "6d01ffdd3afbd807ad38971cda4ddb1820dc59a4129ac435f27508d22f151c99",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\switch_control.v": "f52708cd97fff09d2a0d43de18a7a8a723dc35e97aa712dcd502b3e69109eb7f",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\target_stats_96.v": "ca9ca6ea28de20cbcafa3a478a8acfa0dc1df7b9f46f0c9bfde843bf304e6e21",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\video_mode_mux_96.v": "caa184c304970f139a3a14cb232c2df3f3ec0275e58a6d7ece6ec23c2523dbba",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\vision_app_top.v": "55a337a3c9420ade6e5c70247835d47d6be07aa5fafc23c2d8cf7fd89297e079",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_auto_exposure.v": "51f12f2b53d4c3fd5498fd247dd461775afa0f344dc2189a644cd6399c3570e7",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_chroma_denoise_hdmi.v": "1fc462adb92417ace9d3c44df40ca982d8596b350851c2c9afa7e07a26e1b64d",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_detail_enhance_hdmi.v": "96365dc3f623afcdd69455604512d98beb4edecbd79ef88f180e10bef54defac",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_ext_controls.v": "c15a5747abdd12540864162ab6f13b04faa2b2e7b21c53ffd5073216fcc74c9c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_ext_hud.v": "0c4f0d946113011986697b78afa17b65a047972e669198b51ca40b3305b776da",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_ext_mailbox.v": "dc735f4bedc8fc299168ff44bbd05387998977f3a521129076aed6c4023ee8e9",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_luma_meter_96.v": "c8b158618d3759064d21980d6bcb50807a46b48507ea8b0d9ac26906a8fe1476",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_osd_overlay.v": "c8f13ea233d5e34b8badfab188c36586824b23a7f55d67ba21e577c935d69607",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v": "2ea78de87b890c7edaf441c025ce0b6f5b0aa6a8243dd15c8e0df25df9f56d53",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v": "5cd8a4c09035134b8e35da7719f70f1bcf3d09e9e647b1c986e8c83a61637413",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v": "7455ff2cdfccb85bce85ab334ccc76fa0f2934ac7f860ae09c3ab6d1b36bff2e",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_status_formatter.v": "4241cd7d354da0d4f3cd49c338d63dcd7e3337b816a74eef0635d8d4964f3db1",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_video_latency.v": "fb34c7844d13b9764838946816416771390535fdd67c3abadb877dfd1852ca87",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_video_pipeline_96.v": "fed1520780ee9f3882ee05e01afd83d52b7a4ce90799618887141bfc3936c4bf",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\reference\\edge_detect_96.v": "33f3c858a6957da2fb783432ea011b5674853998e307aff19f4d5fb1162e928b",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_alert_control.v": "dae917ca6c00b7cca77ab3dea2361ed0fd12f540698ef892242c66110aa827cd",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_gray_96.v": "802c51f9aeb95a76d478e89c7bb31ea03444d15b6a718cc025d8be26bd011730",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_red_mask.v": "ff0eb5a227f443eb980759e74ca3a7ff862c273e850babd0420bbe28314a4a78",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_video_mode_mux_96.v": "8753d0cf892a3a507794c77c6c4cf26bf75f73d78f5660a0824a1879d6e9f765",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_target_stats_96.v": "473ffda0fc4dfaee6d10aa4d4947f5023c250147a9a83f9aed56c7f55525bec9",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_key_control.v": "bd858f81bbd0dcbb4ba427c4605acd48c9453efe81e8a34fabab3882be4855b4",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_mode_control.v": "f98b3f064c053f8105a0b88b9513ba9666f17f46df3735fed9ec1d8996486ee5",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_motion_intrusion.v": "d29c9c5c5f4aeb9745fc8e6133759172c07a25758781bfc80b21015e3d0eccb5",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_frame_metadata_cdc.v": "53bce192a13c34d12066c9900970b12661bf2c8c62e8217bee7fc838aab82938",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_xt_osd_overlay.v": "a7a0bf40de41ff35457026fbf42545f5c5a04260db344717c7e1b681474e18a7",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_xt_video_pipeline_96.v": "44930c0807c103407eedd3ccb7883821d49b3ae81967568c945139de02a8fdc2",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_vision_app_top.v": "318177006aac1504ac9ca961eec63f8bd2db0040b2d25b32a71c2b7046dec3dc",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_style_map_96.v": "69a6dfeb494a22c9e180a8a17a4654da719464898c64b0b5b9c8753fc8f3505e",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_key_bank_router.v": "d0eac29cb1a5a2e7a3bbc1dc738f138a21037b558d24131068febf8a1b4cbce1",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_switch_control.v": "74f162aeef643e49fcaa9e1e7ff3a4af0daf179bb20fae128cb4dff5eba08553",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_contrast_enhance_96.v": "472a0c7af8f2ae86280aff6a11838d3ee215e2fe6f11537f526786c4434640e1",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_display_stream_96.v": "0936bd20ff3440342c7019986843a6ee9720f8040ce426f30329d859afe8f25a",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_brightness_compare.v": "dd90cec334fd0f940e1f370734c8a54d167dc822ce647899d6cb307ef50e0405",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_xt_detail_enhance_hdmi.v": "a857730a559b91f6a2ca5ba43277847e5898445392e50f878d9562b3c9465da9",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_xt_rgb_diagnostic_hdmi.v": "9e52fc9399777f797336b5ba759ebff864326a243860faf503417d82c2434c6e",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_params.vh": "ff680ce30559f2801fb0632dfae3ec17739e54cc1d51a922ef8f4ae69cf331a8",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\run_questa_apps.py": "625cb516476aaa47e1112453f15a592ea5679734a296f7bfa6e4e60220a16030"
+  },
+  "StartedUtc": "2026-10-26T06:00:09.391616+00:00",
+  "Runs": [
+    {
+      "Test": "tb_alert_control",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_gray_96",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_red_mask",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_video_mode_mux_96",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_target_stats_96",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_key_control",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_mode_control",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_motion_intrusion",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_frame_metadata_cdc",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_xt_osd_overlay",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_xt_video_pipeline_96",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_vision_app_top",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_style_map_96",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_key_bank_router",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_switch_control",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_contrast_enhance_96",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_display_stream_96",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_brightness_compare",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_xt_detail_enhance_hdmi",
+      "Result": "PASS"
+    },
+    {
+      "Test": "tb_xt_rgb_diagnostic_hdmi",
+      "Result": "PASS"
+    }
+  ],
+  "Commands": [
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vlib.exe",
+      "work"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vlog.exe",
+      "-sv",
+      "-work",
+      "work",
+      "+incdir+C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\alert_control.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\awb_gain_pipe.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\contrast_enhance_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\frame_metadata_cdc.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\gray_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\key_bank_router.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\key_control.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\mode_control.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\motion_intrusion.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\red_highlight_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\red_mask_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\style_map_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\switch_control.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\target_stats_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\video_mode_mux_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\vision_app_top.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_auto_exposure.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_chroma_denoise_hdmi.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_detail_enhance_hdmi.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_ext_controls.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_ext_hud.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_ext_mailbox.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_luma_meter_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_osd_overlay.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_raw_blacklevel_tone.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_raw_horizontal_denoise_4.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_rgb_diagnostic_hdmi.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_status_formatter.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_video_latency.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\app\\xt_video_pipeline_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\rtl\\reference\\edge_detect_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_alert_control.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_gray_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_red_mask.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_video_mode_mux_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_target_stats_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_key_control.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_mode_control.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_motion_intrusion.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_frame_metadata_cdc.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_xt_osd_overlay.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_xt_video_pipeline_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_vision_app_top.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_style_map_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_key_bank_router.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_switch_control.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_contrast_enhance_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_display_stream_96.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_brightness_compare.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_xt_detail_enhance_hdmi.v",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\integration\\video_source\\fpga\\sim\\tb_xt_rgb_diagnostic_hdmi.v"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_alert_control"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_gray_96"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_red_mask"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_video_mode_mux_96"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_target_stats_96"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_key_control"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_mode_control"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_motion_intrusion"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_frame_metadata_cdc"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_xt_osd_overlay"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_xt_video_pipeline_96"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_vision_app_top"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_style_map_96"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_key_bank_router"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_switch_control"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_contrast_enhance_96"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_display_stream_96"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_brightness_compare"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_xt_detail_enhance_hdmi"
+    ],
+    [
+      "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+      "-c",
+      "-do",
+      "run -all; quit -f",
+      "work.tb_xt_rgb_diagnostic_hdmi"
+    ]
+  ],
+  "InputsUnchanged": true,
+  "Count": 20,
+  "FinishedUtc": "2026-10-26T06:05:01.956609+00:00"
+}

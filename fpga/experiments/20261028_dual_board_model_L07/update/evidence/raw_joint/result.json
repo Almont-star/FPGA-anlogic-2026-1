@@ -1,0 +1,20 @@
+{
+"passed":true,
+"scope":"PRODUCTION_MAIN_REAL_GPIO_CNN_CACHE_ARBITER_BEHAVIORAL_DDR",
+"flash_boot":"absent JEDEC fails closed; model preloaded DDR then actual host COMMIT validates",
+"cycles":761339341,
+"inference_cycles":347916578,
+"replay_duplicate_pass":true,
+"same_id_crc_conflict_pass":true,
+"stale_host_image_pass":true,
+"reset_absent_flash_pass":true,
+"corrupted_model_pass":true,
+"cnn_starts":178,
+"ddr_reads":7235063,
+"ddr_writes":1678619,
+"result_hex":"d3a4042801010001785634129a01ad00f40123020040c86462270000291b0000a3b2bd7101004e3e",
+"seconds":295.308
+,"raw128_pass":true,
+"raw128_ddr_relative_offset":16777728,
+"raw128_hex":"08fd0105040805ff04010005050001ff02fe02fe09fc00f9fcfe080304000502fdfbfcffff06020404fdfa01fb01fa02fb030302080306fe01000600000703fe07fe0804fdfc0505ffff0801000502010208f3fef706fc0600fd03f702fe01fefa030af8fdf6fefefbfefb06fb0106020307fb050107fa03f8fcfc00faf8fa01"
+}

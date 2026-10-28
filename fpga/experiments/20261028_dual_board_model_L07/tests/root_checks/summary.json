@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "scope": "native memory Flash mock plus host/protocol oracles; not RTL, COM, or board proof",
+  "time_utc": "2026-10-28T08:38:21.034498+00:00",
+  "tests": [
+    {
+      "name": "shared_flash_layout",
+      "passed": true,
+      "command": [
+        "C:\\ProgramData\\anaconda3\\python.exe",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\scripts\\generate_flash_layout.py",
+        "--check"
+      ],
+      "elapsed_seconds": 0.32799999999997453
+    },
+    {
+      "name": "flash_compile",
+      "passed": true,
+      "command": [
+        "C:/Program Files/mingw64/bin/gcc.exe",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-misleading-indentation",
+        "-DL06_FLASH_TEST",
+        "-I",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\extracted\\fpga2\\firmware",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\tests\\test_flash.c",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\extracted\\fpga2\\firmware\\l06_flash.c",
+        "-o",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\tests\\root_checks\\test_flash.exe"
+      ],
+      "elapsed_seconds": 1.2660000000000764
+    },
+    {
+      "name": "flash_memory_mock",
+      "passed": true,
+      "command": [
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\tests\\root_checks\\test_flash.exe"
+      ],
+      "elapsed_seconds": 0.5929999999998472
+    },
+    {
+      "name": "host_flash_unit",
+      "passed": true,
+      "command": [
+        "C:\\ProgramData\\anaconda3\\python.exe",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\tests\\test_host_flash.py"
+      ],
+      "elapsed_seconds": 5.4529999999999745
+    },
+    {
+      "name": "uart_transport_unit",
+      "passed": true,
+      "command": [
+        "C:\\ProgramData\\anaconda3\\python.exe",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\tests\\test_uart_recovery.py"
+      ],
+      "elapsed_seconds": 0.5
+    },
+    {
+      "name": "result_protocol_unit",
+      "passed": true,
+      "command": [
+        "C:\\ProgramData\\anaconda3\\python.exe",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\tests\\test_result_protocol.py"
+      ],
+      "elapsed_seconds": 0.45400000000017826
+    }
+  ],
+  "sources": {
+    "extracted/fpga2/firmware/l06_flash.c": "4c9d0ef5cbf764b074e3beb29272d27b7b23874de84943fb4dba2346c14f78f2",
+    "extracted/fpga2/firmware/l06_flash.h": "7bfaba05e00bddacc6cf6486cffc197b9f056707024b763935ced504557987de",
+    "extracted/fpga2/firmware/l06_flash_layout.h": "12f0f6e67f15711b521145fd2067d6719db4c424113a59c84d597443050b3298",
+    "config/flash_partition.json": "ee4a429b4885a6436897b1773224c3a533231b758b51f5173aaff54c5ad0dadb",
+    "scripts/generate_flash_layout.py": "53a25612a12b22b522210afb88adc2f63e981d819ba19a4eaa6de95d854e62a4",
+    "host/model_flash.py": "79803baa0cddadfe8b26e3c6c51c7b0353db7b256c3db16144e103aac97313f2",
+    "host/result_protocol.py": "bdc6aa2a40449c7d4493dbbfdcbb3923bbab0e6115987ffbf65e829df732e04e",
+    "tests/test_flash.c": "896a900f7048dfbdbe909ed498389c12f46c0c076108e98238faa0da5ca3aa16",
+    "tests/test_host_flash.py": "20ca527088283f1f92a4e5c9adceac262ac1a5ca9f3215f18bec22c6feeb5056",
+    "tests/test_uart_recovery.py": "9226fff1d704b319a5462657acded7a10b0b84ae3f9e9924dcc2a46c39a564a1",
+    "tests/test_result_protocol.py": "d6e8b3b15d0f414c37e78b11c3b53a3dee928b4265aaf75c8c141df2e727b07f"
+  }
+}

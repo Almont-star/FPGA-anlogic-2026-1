@@ -1,0 +1,151 @@
+Created by          : Tang Dynasty v6.2.178840
+                    : Copyright (c) 2012-2025 Anlogic Inc.
+Generated           : Wed Oct 28 16:45:37 2026
+
+Top Model           : design_top_wrapper
+Device              : PH1P35MDG324
+Speed               : 3
+STA coverage        : 98.57%
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     sys_clk_50m -> sys_clk_50m
+Type           :     Self
+From Clock     :     sys_clk_50m
+To Clock       :     sys_clk_50m
+Min Period     :     1.000ns
+Fmax           :     1000.000MHz
+
+Statistics:
+Max            : SWNS     19.472ns, STNS      0.000ns,         0 Viol Endpoints,         1 Total Endpoints,         1 Paths Analyzed
+Min            : HWNS      0.086ns, HTNS      0.000ns,         0 Viol Endpoints,         1 Total Endpoints,         1 Paths Analyzed
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 19.472ns
+Begin Point         : calib_pipe_reg[0]_syn_2.clk (rising edge triggered by clock sys_clk_50m  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : calib_pipe_reg[1]_syn_2.ima (rising edge triggered by clock sys_clk_50m  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow_m40c
+Budget              : 20.000ns { sys_clk_50m rising@20.000ns - sys_clk_50m rising@0.000ns }
+Data Path Delay     : 0.414ns (cell 0.213ns (51%), net 0.201ns (49%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.050ns (sdc uncertainty: 0.000ns, default uncertainty: 0.050ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_2.ipad
+HDIO                x033y078            0.810          0.810          pin: I_sys_clk_syn_2.sg09_di
+HDIO                x033y078            0.684          1.494          pin: I_sys_clk_syn_2.di
+net (fo=2)                              0.580          2.074          net: I_sys_clk_dup_1,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z19         0.016          2.090          pin: I_sys_clk_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.386          2.476          net: I_sys_clk_syn_3,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3.clkin
+SCLK                x023y059z2          0.079          2.555          pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3.clkout
+net (fo=1009)                           0.631          3.186          net: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3_sclk_outnet,  NOFILE(0)
+                                                                      pin: calib_pipe_reg[0]_syn_2.clk
+launch edge                             0.000    r     3.186               
+--------------------------------------------------------------------  ---------------
+clk2q               x012y065z3          0.126    f     3.312          pin: calib_pipe_reg[0]_syn_2.oqa
+net (fo=1)                              0.201          3.513          net: calib_pipe[0],  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(28)
+                                                                      pin: calib_pipe_reg[1]_syn_2.ima
+reg                 x012y065z2          0.087    r     3.600          net: calib_pipe[1],  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(28)
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.600               
+
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_2.ipad
+HDIO                x033y078            0.745          0.745          pin: I_sys_clk_syn_2.sg09_di
+HDIO                x033y078            0.629          1.374          pin: I_sys_clk_syn_2.di
+net (fo=2)                              0.498          1.872          net: I_sys_clk_dup_1,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z19         0.014          1.886          pin: I_sys_clk_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.331          2.217          net: I_sys_clk_syn_3,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3.clkin
+SCLK                x023y059z2          0.068          2.285          pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3.clkout
+net (fo=1009)                           0.549          2.834          net: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3_sclk_outnet,  NOFILE(0)
+                                                                      pin: calib_pipe_reg[1]_syn_2.clk
+capture edge                           20.000    r    22.834               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.064         22.770               
+clock uncertainty                      -0.050         22.720               
+clock pessimism                         0.352         23.072               
+--------------------------------------------------------------------  ---------------
+Required                                              23.072               
+--------------------------------------------------------------------  ---------------
+Slack                                                 19.472               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 0.086ns
+Begin Point         : calib_pipe_reg[0]_syn_2.clk (rising edge triggered by clock sys_clk_50m  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : calib_pipe_reg[1]_syn_2.ima (rising edge triggered by clock sys_clk_50m  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : hold
+Process             : fast_m40c
+Budget              : 0.000ns { sys_clk_50m rising@0.000ns - sys_clk_50m rising@0.000ns }
+Data Path Delay     : 0.148ns (cell 0.091ns (61%), net 0.057ns (39%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.050ns (sdc uncertainty: 0.000ns, default uncertainty: 0.050ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_2.ipad
+HDIO                x033y078            0.810          0.810          pin: I_sys_clk_syn_2.sg09_di
+HDIO                x033y078            0.257          1.067          pin: I_sys_clk_syn_2.di
+net (fo=2)                              0.223          1.290          net: I_sys_clk_dup_1,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z19         0.006          1.296          pin: I_sys_clk_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.143          1.439          net: I_sys_clk_syn_3,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3.clkin
+SCLK                x023y059z2          0.025          1.464          pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3.clkout
+net (fo=1009)                           0.219          1.683          net: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3_sclk_outnet,  NOFILE(0)
+                                                                      pin: calib_pipe_reg[0]_syn_2.clk
+launch edge                             0.000    r     1.683               
+--------------------------------------------------------------------  ---------------
+clk2q               x012y065z3          0.062    f     1.745          pin: calib_pipe_reg[0]_syn_2.oqa
+net (fo=1)                              0.057          1.802          net: calib_pipe[0],  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(28)
+                                                                      pin: calib_pipe_reg[1]_syn_2.ima
+reg                 x012y065z2          0.029    f     1.831          net: calib_pipe[1],  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(28)
+--------------------------------------------------------------------  ---------------
+Arrival                                                1.831               
+
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_2.ipad
+HDIO                x033y078            0.915          0.915          pin: I_sys_clk_syn_2.sg09_di
+HDIO                x033y078            0.290          1.205          pin: I_sys_clk_syn_2.di
+net (fo=2)                              0.241          1.446          net: I_sys_clk_dup_1,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z19         0.007          1.453          pin: I_sys_clk_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.155          1.608          net: I_sys_clk_syn_3,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3.clkin
+SCLK                x023y059z2          0.030          1.638          pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3.clkout
+net (fo=1009)                           0.242          1.880          net: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_1_l_bk3_sclk_outnet,  NOFILE(0)
+                                                                      pin: calib_pipe_reg[1]_syn_2.clk
+capture edge                            0.000    r     1.880               
+--------------------------------------------------------------------  ---------------
+hold                                    0.012          1.892               
+clock uncertainty                       0.050          1.942               
+clock pessimism                        -0.197          1.745               
+--------------------------------------------------------------------  ---------------
+Required                                               1.745               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.086               
+
+
+
+
+
+

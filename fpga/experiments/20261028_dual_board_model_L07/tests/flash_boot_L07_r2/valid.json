@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "scenario": "valid",
+  "scope": "PRODUCTION_MAIN_PIN_LEVEL_SPI_FLASH_BOOT_BEHAVIORAL_DDR",
+  "cycles": 846347730,
+  "spi_read_bytes": 1834016,
+  "spi_transactions": 3,
+  "ddr_reads": 427856,
+  "ddr_writes": 114622,
+  "model_ready": true,
+  "no_spi_writes": true
+}

@@ -1,0 +1,42 @@
+{
+  "baseline": "L04_r4_AE56",
+  "candidate": "L06_v4_r4",
+  "stages": {
+    "syn_1": {
+      "baseline_occurrences": 145,
+      "candidate_occurrences": 144,
+      "new_or_increased": [],
+      "all_explained": true
+    },
+    "phy_1": {
+      "baseline_occurrences": 24,
+      "candidate_occurrences": 26,
+      "new_or_increased": [
+        {
+          "occurrences": 2,
+          "text": "PHY-5088 WARNING: Clock_Analyzer: Detected 1 buffer(s) because their regions are different from their drivers. Run \"analyze_clock -detail\" for more infomation."
+        }
+      ],
+      "all_explained": true
+    }
+  },
+  "explanations": [
+    {
+      "type": "PHY-5088 cross-region clock buffer",
+      "scope": "Two additional physical-stage occurrences of the same analyzer category; candidate adds/widens real result/display logic, causing a different physical packing/region assignment. No extra user clock or false-path relaxation was introduced. Routed clocks and cross-domain paths are included in both-corner WNS/TNS reports; setup0.126ns/hold0.020ns and zero violation endpoints. This is an explained routing warning, not a claim of physical MTBF validation."
+    },
+    {
+      "type": "USR-6001 no clocks matched during preliminary read",
+      "scope": "Same 12 preliminary-read warnings as frozen L04 baseline. Final routed timing report defines sys_clk_50m and all sensor/DDR clocks. Final exception report has one covered endpoint for each of eight O_link_data and O_link_req 20ns max-delay constraints. These are applied at final STA; not silently dropped."
+    },
+    {
+      "type": "HDL-5007 DDR write mask width",
+      "scope": "16bit actual vs32bit formal appears in both baseline and candidate; line-number-only change. Frozen vendor DDR wrapper wiring preserved."
+    },
+    {
+      "type": "SYN-5011/5025 vendor DDR undriven bits and PHY-5060/5016 clock implementation",
+      "scope": "Existing baseline categories retained unchanged; no new RTL undriven warning. Hardware sensor/DDR and clock routing still require physical acceptance."
+    }
+  ],
+  "passed": true
+}

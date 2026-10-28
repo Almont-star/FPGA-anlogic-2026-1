@@ -1,0 +1,48 @@
+{
+  "status": "UNCHANGED_L06_ROLLBACK_FILES",
+  "source_delivery": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\deliveries\\L06_full_candidate_20261026",
+  "files": [
+    {
+      "file": "bits/VIDEO_L06.bit",
+      "sha256": "07856a18b5c6265df5d0223b080ad4708b21769d4e0f96e9097e550b65428dc4",
+      "bytes": 1789539
+    },
+    {
+      "file": "bits/VIDEO_L06_compress.bit",
+      "sha256": "015d4f1a55c390289d08fbd77b688a4a1fc12d75431a392f6a3e48a4488b3ff6",
+      "bytes": 1451121
+    },
+    {
+      "file": "bits/AI_L06.bit",
+      "sha256": "4160e69f46e72e076f0277c0c8b7447d313d860ee5e6fa401ce3836b296a3c09",
+      "bytes": 1789539
+    },
+    {
+      "file": "model/model.bfb",
+      "sha256": "e2e1be01a7056a294208a6545564533a2ca1a38273502a3d6c4092da7af6bb9e",
+      "bytes": 1831484
+    },
+    {
+      "file": "host/model_flash.py",
+      "sha256": "5b8ac854482c300ba2425528a060b72da4286c7a01233430fb8b6fcb8ab0e4cb",
+      "bytes": 10409
+    },
+    {
+      "file": "config/flash_partition.json",
+      "sha256": "fcc0bbcbc36bdfcc9a9188fa970f67b9f544d352aafaf7a381eafebad94af4d5",
+      "bytes": 369
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "3ef64e8a3b3683ba724406cfc146501d5a185cafe20ca8ea2a892768127a4c75",
+      "bytes": 3264
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "sha256": "45e141be372506626026c99dcdcd55cfc87635a5eb8a6ef47b7dab23283536e0",
+      "bytes": 1535
+    }
+  ],
+  "model_abi": 4,
+  "note": "L06 bit and ABI4 model must be restored together. Preserve the full pre-upgrade Flash backup. This folder is not an automated ABI5-to-ABI4 migration tool."
+}

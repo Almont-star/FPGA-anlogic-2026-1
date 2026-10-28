@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-28",
+  "kind": "GitHub publication checks only; no COM/JTAG access and no rerun of full CNN or TD builds",
+  "source": "Frozen delivered L07_full_candidate_20261028_r2/source_and_evidence.zip",
+  "checks": {
+    "original_delivery_artifact_hashes": "PASS",
+    "original_source_archive_hashes": "PASS",
+    "original_offline_report": "15 passed checks preserved unchanged",
+    "fresh_host_flash_tests": 8,
+    "fresh_result_protocol_tests": 9,
+    "fresh_uart_recovery_tests": 8,
+    "private_fixture_exclusion": "PASS"
+  },
+  "runtime_logic_changed": false,
+  "weights_changed": false,
+  "constraints_changed": false
+}

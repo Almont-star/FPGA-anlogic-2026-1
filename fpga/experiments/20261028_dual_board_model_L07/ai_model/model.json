@@ -1,0 +1,50 @@
+{
+  "abi": 5,
+  "status": "MODEL_COMPOSED_VALIDATION_PENDING",
+  "bytes": 1833952,
+  "crc32": 1510350344,
+  "sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "source_model": {
+    "path": "incoming/fpga2/deploy/model.bfb",
+    "abi": 3,
+    "bytes": 1117232,
+    "crc32": 351126865,
+    "sha256": "6ee0e6bd2cda4a5b601b8566e1b305e8861461ec6634a945f4ed28f1e412ceea",
+    "embedded_offset": 716720,
+    "preserved_verbatim": true
+  },
+  "identity_net_sha256": "08119d6346b5f4968078a945d9b97852eab26624df7eecfd1d16b9c10dbd58c6",
+  "gallery_sha256": "c3956ffa0a6a7feb465d5a2dfa7524bf46166e37b7237f28ab75cfc280974d96",
+  "template_count": 12,
+  "template_ids": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "identity_ids": {
+    "ai_test": 1,
+    "wangyao": 2,
+    "zhoujinhao": 3
+  },
+  "warning_mask": 12,
+  "tau_q15": 19660,
+  "delta_q15": 1638,
+  "detector_sha256": "548324aba6f6f6eaa09e1318076511290cf0e6780f21d1ddab0e5892aa70f99a",
+  "input_profile": "wire160x90 RGB888; detector letterbox384->192; identity direct center[46,11,114,79) Pillow-exact bilinear112, no landmark alignment",
+  "detector_center_gate": "detected box center must be in central identity ROI",
+  "limitations": [
+    "160x90 wire is unchanged and loses camera detail",
+    "Detector retained from L06; new identity trained for fixed ROI, so subject must be central",
+    "Teammate board/accuracy claims are not independent validation of this integration",
+    "Board acceptance required"
+  ]
+}

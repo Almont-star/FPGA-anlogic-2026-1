@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-28",
+  "timezone": "Asia/Shanghai",
+  "source": "User feedback in this project conversation",
+  "project_completion": "User declared this project complete and authorized GitHub publication.",
+  "confirmed": {
+    "ai_configuration_persisted": true,
+    "model_flash_programmed_and_readback_identical": true,
+    "protected_low_8MiB_unchanged": true,
+    "video_program_loaded": true,
+    "two_enrolled_people_recognized_in_camera_scene": true
+  },
+  "user_report": "成功了，我和一个队友成功识别！",
+  "not_individually_reported": [
+    "Exact displayed identities and colors for each person",
+    "Unknown-person and empty-scene negative tests",
+    "Both boards autonomous cold boot after this final installation",
+    "Independent reset recovery",
+    "Ten-minute stability"
+  ],
+  "model_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "ai_bit_sha256": "18a637eba2f71e79515344462d60450073b4c33c3a6251ac6a69f0babf96d4f9",
+  "video_bit_sha256": "07856a18b5c6265df5d0223b080ad4708b21769d4e0f96e9097e550b65428dc4"
+}

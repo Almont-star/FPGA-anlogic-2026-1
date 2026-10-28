@@ -29,3 +29,8 @@
 # Preserve the exact inputs and evidence for the board-tested L04 AE56 release.
 /fpga/experiments/20261024_video_extensions_L04/** -text
 /fpga/experiments/20261019_sc500_quality/denoise20/** -text
+
+# Keep the frozen L07 source, model and verification evidence byte-identical.
+/fpga/experiments/20261028_dual_board_model_L07/** -text
+/release/L07_20261028/** -text
+/release/L07_20261028_runtime.zip -text

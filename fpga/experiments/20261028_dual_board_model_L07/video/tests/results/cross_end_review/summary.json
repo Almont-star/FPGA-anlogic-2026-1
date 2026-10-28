@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "utc": "2026-10-26T01:18:32.690338+00:00",
+  "commands": [
+    {
+      "command": [
+        "C:/Program Files/mingw64/bin/gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\firmware",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\tests\\results\\cross_end_review\\firmware_protocol_host.c",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\firmware\\l06_result.c",
+        "-o",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\tests\\results\\cross_end_review\\firmware_protocol_host.exe"
+      ],
+      "exit_code": 0,
+      "log": "video\\tests\\results\\cross_end_review\\0.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\tests\\results\\cross_end_review\\firmware_protocol_host.exe"
+      ],
+      "exit_code": 0,
+      "log": "video\\tests\\results\\cross_end_review\\1.log"
+    },
+    {
+      "command": [
+        "C:/iverilog/bin/iverilog.exe",
+        "-g2012",
+        "-s",
+        "tb_video_glyph_scan",
+        "-o",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\tests\\results\\cross_end_review\\glyph.vvp",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\tests\\results\\cross_end_review\\tb_video_glyph_scan.v",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\rtl\\cnn_roi_overlay.v"
+      ],
+      "exit_code": 0,
+      "log": "video\\tests\\results\\cross_end_review\\2.log"
+    },
+    {
+      "command": [
+        "C:/iverilog/bin/vvp.exe",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\video\\tests\\results\\cross_end_review\\glyph.vvp"
+      ],
+      "exit_code": 0,
+      "log": "video\\tests\\results\\cross_end_review\\3.log"
+    }
+  ],
+  "glyph_pixels": 840,
+  "scope": "Protocol unit replay with compute/MMIO doubles plus actual video glyph rendering; not actual CNN joint simulation.",
+  "sources": {
+    "video\\scripts\\cross_end_review.py": "3aadc1db4d1ef1b2c4157722f7b44a1614d8e3d8b17a3f3987015c30ff6683e8",
+    "video\\tests\\results\\cross_end_review\\firmware_protocol_host.c": "5496d1eb2d60578f69cad1fd2b0a67e764bcd4ca445d2370430f4c79a395ac60",
+    "video\\tests\\results\\cross_end_review\\tb_video_glyph_scan.v": "353e7c1d2d7dce15ed6e06af4493b248df40151183cec7801cb33bf81c25f30b",
+    "video\\tests\\tb_video_overlay_v4.v": "d9d3868b5d055ba1da88ceed6d0acd053d9c92c85990fb02dd8db0fe93110576",
+    "extracted\\fpga2\\firmware\\main.c": "15d932875aef226b61c763c39cd450934723e46a36019674d6361765cfe67382",
+    "extracted\\fpga2\\firmware\\pipeline.c": "32b93ddde3b0e47e73949df6952e760eb99673f15d8c711b84b795eac0122294",
+    "extracted\\fpga2\\firmware\\bface.h": "72d6d26ef1675f921666de7a7f367b2a1db2300d9b99469434774233b3cbd8f4",
+    "extracted\\fpga2\\firmware\\string.h": "054dd160dd9fd4f41da70d8ee92aae33d40ba350722a920cb1a30b5019eea5ce",
+    "extracted\\fpga2\\firmware\\l06_result.c": "fa7e2e2b19b6e511a9dbb86816f8b5567bf531a8e629838ee653823795c0b943",
+    "extracted\\fpga2\\firmware\\l06_result.h": "b918c8c88b26819001036b024488c2801a58a4c8f0c5f97189e7c39661b2453c",
+    "extracted\\fpga2\\fpga\\rtl\\l06_link.v": "c2f56775dd8affba7ddb2cd6c80c66788f3b002decc52c9e77ce37bafdb9fbb3",
+    "extracted\\fpga2\\fpga\\rtl\\l06_gpio_byte_rx.v": "657b26c41f9b638b2f791e0488ec5a0c7206f0ef2cc795b2e4e8bc2fcb03660c",
+    "extracted\\fpga2\\fpga\\rtl\\image_frame_rx.v": "1e5a47e2d72e1f15821f76945879b498b1edf30620c21954331ce87e72e5a214",
+    "video\\rtl\\cnn_result_rx.v": "86f5ba74e8daadef37f4387c5c748b13e5bb1d88bd67628111b504c692107956",
+    "video\\rtl\\image_frame_tx.v": "5d8c9714c60bc8207d831e7ed35339ae5219970f30930c7105d15e2180790114",
+    "video\\rtl\\cnn_roi_overlay.v": "655046cc99c8e61c83f1edd484ab8381c100065de637b5d7d684d9eac724f545",
+    "video\\rtl\\image_snapshot.v": "0820e05683842acedca7716fb5ce0f8eba421476370d3c7eeee212140708dc7f"
+  }
+}

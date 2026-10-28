@@ -1,0 +1,281 @@
+{
+  "policy": "No raw Flash backup, face photographs or image tensors, simulator executables or native libraries are published. Runtime model and enrollment templates are included as requested.",
+  "items": [
+    {
+      "file": "ai_model/l06_native.dll",
+      "bytes": 80530,
+      "sha256": "b085647df683a5be01ac4c6a52ecf2c2cc17c02666ccf25a4052c571dd6fac01",
+      "reason": "Generated executable/library; rebuild from included source."
+    },
+    {
+      "file": "ai_model/wire_no_face_center.npy",
+      "bytes": 43328,
+      "sha256": "1fcf05885b514240807499bf4dc2935aa470df25bf4bb75ff56fc7f8b1936cf3",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_no_face_detector_centered.npy",
+      "bytes": 43328,
+      "sha256": "f22784e90f93ced6a87d37377650af7654d19998af494a203f4a208d9e375b1e",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_quality_insufficient_center.npy",
+      "bytes": 43328,
+      "sha256": "789c5d3f2f4019c66a411a3b7f543a824370c73eaebb1f9759126c10c08c4e18",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_quality_insufficient_detector_centered.npy",
+      "bytes": 43328,
+      "sha256": "ebba8aaac4d5ae191e24ec1ffa86b991e4fe30e767574a73e202200775950fcc",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_registered_ai_test_center.npy",
+      "bytes": 43328,
+      "sha256": "1749ca1e437abbe3bef885644d7282fb36306e533338cd81c7dc3bf2b05e8e29",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_registered_ai_test_detector_centered.npy",
+      "bytes": 43328,
+      "sha256": "c9d72183c251cc201ef97477512cba0d8a224c5a8541dc82610a2c50a0c849a1",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_registered_wangyao_center.npy",
+      "bytes": 43328,
+      "sha256": "ce614194398e95a38e352210b048c944db99d94500bbf6fc6f5ac9fa63502cd0",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_registered_wangyao_detector_centered.npy",
+      "bytes": 43328,
+      "sha256": "9630564e805930d4e602dff59d7ac9940edd86e19b3dade7e0b582bae75757c6",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_registered_zhoujinhao_center.npy",
+      "bytes": 43328,
+      "sha256": "f34f6cada7f26a46c04815bcc302f3b10deef6a87ec1ee54a20324206a069eec",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_registered_zhoujinhao_detector_centered.npy",
+      "bytes": 43328,
+      "sha256": "13f1746de74ce9d8566bc8693bd860b1eb9d4d83e84b92ce8c0b322f4c0d229f",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_unknown_center.npy",
+      "bytes": 43328,
+      "sha256": "688dd2d214500e1d3bd6d5e7d70c42fac5a3634988ba9a4017863e517a70e0a4",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "ai_model/wire_unknown_detector_centered.npy",
+      "bytes": 43328,
+      "sha256": "00459d4cb892be21cd7e7ffbb9581dc382bc84b790d4675df1aee9cb0b33679b",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "extracted/fpga2/models/deploy/exp7_int8_v1/board_vectors/no_face.png",
+      "bytes": 90670,
+      "sha256": "5f68feaa1d614b0692bd5e6c2074aa6fb2c9417d3e049626906d4137d2e8f127",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "extracted/fpga2/models/deploy/exp7_int8_v1/board_vectors/quality_insufficient.png",
+      "bytes": 170425,
+      "sha256": "9f10e3cc51a9212d65692604147c6df60857dbff4be40accd805e75bd4f47510",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "extracted/fpga2/models/deploy/exp7_int8_v1/board_vectors/registered_ai_test.png",
+      "bytes": 171173,
+      "sha256": "7ecb27cfb6d8f92fd5140f594655bcde87d41322a130e4e4f9664cce009e4acb",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "extracted/fpga2/models/deploy/exp7_int8_v1/board_vectors/registered_wangyao.png",
+      "bytes": 162575,
+      "sha256": "fd49417bbb4a68b344f86c6bb726bc4a8716cc4190659e69c1e6477697859f7f",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "extracted/fpga2/models/deploy/exp7_int8_v1/board_vectors/registered_zhoujinhao.png",
+      "bytes": 106553,
+      "sha256": "95d56e63ccb8ce0d2b0f444ca95453832a9a80486f3218acfc88fe8b3f1c0dc5",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "extracted/fpga2/models/deploy/exp7_int8_v1/board_vectors/unknown.png",
+      "bytes": 153323,
+      "sha256": "bdddf13c09f6620d0fe1316a9f22626b48d87fb3a8304c365a59a24f5f8d4498",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "tests/flash_boot_L07_r2/flash_boot_simulation.exe",
+      "bytes": 898048,
+      "sha256": "ca8d7185d57325356cfb256324277e6dd9684e4c32911c89475dd2ce9f118cea",
+      "reason": "Generated executable/library; rebuild from included source."
+    },
+    {
+      "file": "tests/production_joint_L07_r2/frame.rgb",
+      "bytes": 43200,
+      "sha256": "5920f8a0141c63dcc28aef2312bcda319479ad714d617e6e549183b0a3938d91",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "tests/production_joint_L07_r2/simulation.exe",
+      "bytes": 919552,
+      "sha256": "ba06dc3f42fa42e038eca0e183691ed9124cc66bf7f6475087a59baf0610e084",
+      "reason": "Generated executable/library; rebuild from included source."
+    },
+    {
+      "file": "tests/production_joint_L07_timeout_r2/frame.rgb",
+      "bytes": 43200,
+      "sha256": "5920f8a0141c63dcc28aef2312bcda319479ad714d617e6e549183b0a3938d91",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "tests/production_joint_L07_timeout_r2/simulation.exe",
+      "bytes": 909824,
+      "sha256": "818a607d5518c63b1aef1b003b2ce0b7a6138cfd1bf25a4337c03454cc04b5df",
+      "reason": "Generated executable/library; rebuild from included source."
+    },
+    {
+      "file": "update/evidence/abi3_identity_reference.dll",
+      "bytes": 66350,
+      "sha256": "2e496097a40c1c3491eb0a067b285273bad148f17ce6d0b750e7d01d1b6e4f44",
+      "reason": "Generated executable/library; rebuild from included source."
+    },
+    {
+      "file": "update/evidence/black_input112.rgb",
+      "bytes": 37632,
+      "sha256": "064472034d4d30eef4b30d1f71db4d142ab7f646582e44e062fe897d0b5b7e23",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/raw_joint/simulation.exe",
+      "bytes": 926208,
+      "sha256": "ceab5cf3bb3abcc5cb7eb5fa67440cd46e0c8fc01c649ccda0efa3562ad4dd4b",
+      "reason": "Generated executable/library; rebuild from included source."
+    },
+    {
+      "file": "update/evidence/registered_ai_test_input112.rgb",
+      "bytes": 37632,
+      "sha256": "a00802e5f4a704c635139fe9425426f95a5462b94785c4c9decc2dbd9f0902a5",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/registered_wangyao_input112.rgb",
+      "bytes": 37632,
+      "sha256": "214f1413487c37d431b169fd48f454364b964d9c6d69c10059d8d6a3f85880cb",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/registered_zhoujinhao_input112.rgb",
+      "bytes": 37632,
+      "sha256": "1ef7f2f54b46ae86d52d24251f161fa37465d6ddc4fe196b15ad5568b1e54fd5",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/rgb_ramp_input112.rgb",
+      "bytes": 37632,
+      "sha256": "9262649a022d8a23255c8e0fd0e643aa079b56a55dfd6f390d2fd034a866e632",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/seeded_random_input112.rgb",
+      "bytes": 37632,
+      "sha256": "99fd37f33dfd5c8ca683b39d826506c11d78c1dda85a24f67bb26a6c8d2b127c",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/unknown_input112.rgb",
+      "bytes": 37632,
+      "sha256": "64eb41bbf0a70a542f42a90f8f1fc68a21c159293c7e7dade77d5f184976e716",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/white_input112.rgb",
+      "bytes": 37632,
+      "sha256": "f278d511427329d16ae4ea3daa35f191dfed66e46f958b60abc6d0fb32289cd9",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_no_face_center_input112.rgb",
+      "bytes": 37632,
+      "sha256": "afc34eec6f35f1c42272503f02e9a73ed7d9a048ce1e8af121fdd430fb11593a",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_no_face_detector_centered_input112.rgb",
+      "bytes": 37632,
+      "sha256": "d601603187952f3529275515901cdcf5d1e2e84d52b586f6901b6282207e085b",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_quality_insufficient_center_input112.rgb",
+      "bytes": 37632,
+      "sha256": "cc2ab2eb606a0b8e7e2ed64a06a20f3b2b292110258e06b662c486b0ae1c65b0",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_quality_insufficient_detector_centered_input112.rgb",
+      "bytes": 37632,
+      "sha256": "c37d4989b975064b1ff13bc03a7ae256e179b54903aed6085c4a70e02b72ef3f",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_registered_ai_test_center_input112.rgb",
+      "bytes": 37632,
+      "sha256": "dda2a4863638c4ca96ee68c97f2e822cdbe5b7a564dcd523e2d20b8055a3b3ad",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_registered_ai_test_detector_centered_input112.rgb",
+      "bytes": 37632,
+      "sha256": "2aaf8a29ff632e40820d7ef52db4026067c2e03a05d01eaa35457c774d848dd1",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_registered_wangyao_center_input112.rgb",
+      "bytes": 37632,
+      "sha256": "3965c2dc7c88b1be14f4a13ef085c5990bee3af8ee490d2f16b126fab0fb8416",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_registered_wangyao_detector_centered_input112.rgb",
+      "bytes": 37632,
+      "sha256": "f61722a8ba4683fb4b4af6caf126349689e5c7e76224ff99043f186b57b1e227",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_registered_zhoujinhao_center_input112.rgb",
+      "bytes": 37632,
+      "sha256": "813c46d68eecb4383cd3b20cab8029a5ee6ce6d9e49b1566d75f31371c62b6da",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_registered_zhoujinhao_detector_centered_input112.rgb",
+      "bytes": 37632,
+      "sha256": "879cc576b14ee44094ad9fcffb0befe388bb0959d2a081e1f5d182271f7a186e",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_unknown_center_input112.rgb",
+      "bytes": 37632,
+      "sha256": "28ab3f49e2ea74aa4bfd1268a874c3a83cd40f79345c39ddc47fb30db3fb8308",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    },
+    {
+      "file": "update/evidence/wire_unknown_detector_centered_input112.rgb",
+      "bytes": 37632,
+      "sha256": "6cedf549321a008b5c2ae9750f692985ec16ec7fcbe6a9b7c9ebbb15825f330f",
+      "reason": "Private image fixture or derived image tensor; retained locally."
+    }
+  ]
+}

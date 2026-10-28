@@ -1,0 +1,2 @@
+PASS tb_video_golden_v4 independent reference all states/signed score + 320 bit flips
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261025_dual_board_full_L06/video/tests/tb_video_golden_v4.v:474: $finish called at 11525620000 (1ps)

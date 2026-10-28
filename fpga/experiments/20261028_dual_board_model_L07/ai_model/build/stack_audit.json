@@ -1,0 +1,579 @@
+{
+  "status": "PASS_CONSERVATIVE_STATIC_BOUND",
+  "elf_sha256": "349d29abe7e43ff34882cb9fee790cf53b7bdb77cde4634a9a9894e99fd535a1",
+  "firmware_bin_sha256": "57b35f0993608af11c433bd6c214fd8ceb19ab401a8c1ad446f11c20d1903cfe",
+  "stack_reserved_bytes": 8192,
+  "main_worst_case_bytes": 1904,
+  "worst_call_path": [
+    "main",
+    "l06_letterbox"
+  ],
+  "functions": [
+    {
+      "name": "main",
+      "size": 3800,
+      "frame": 288,
+      "indirect": [
+        {
+          "pc": 2572,
+          "target": "internal command switch jump table",
+          "linked_table_address": 21560,
+          "table_entries": 10,
+          "targets": [
+            2576,
+            2676,
+            2732,
+            2840,
+            2876,
+            3076,
+            3076,
+            3076,
+            3092,
+            3204
+          ]
+        }
+      ],
+      "address": 52,
+      "calls": [
+        "activate_model",
+        "reply",
+        "ack",
+        "send_bytes",
+        "bf_crc_update",
+        "bf_crc32",
+        "bf_run_wire_verified",
+        "bf_run_verified",
+        "memcpy",
+        "memset",
+        "bf_accel_set_deadline",
+        "l06_letterbox",
+        "l06_bbox",
+        "l06_encode_result",
+        "l06_flash_boot",
+        "l06_flash_command",
+        "__udivdi3"
+      ],
+      "subtree_bound": 1904
+    },
+    {
+      "name": "activate_model",
+      "size": 204,
+      "frame": 16,
+      "indirect": [],
+      "address": 3852,
+      "calls": [
+        "bf_validate",
+        "bf_accel_clear_deadline",
+        "bf_accel_sync",
+        "bf_accel_capable"
+      ],
+      "subtree_bound": 144
+    },
+    {
+      "name": "reply",
+      "size": 348,
+      "frame": 48,
+      "indirect": [],
+      "address": 4056,
+      "calls": [
+        "bf_crc_update"
+      ],
+      "subtree_bound": 48
+    },
+    {
+      "name": "progress",
+      "size": 12,
+      "frame": 0,
+      "indirect": [],
+      "address": 4404,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "ack",
+      "size": 212,
+      "frame": 16,
+      "indirect": [],
+      "address": 4416,
+      "calls": [
+        "memset",
+        "l06_crc16"
+      ],
+      "subtree_bound": 16
+    },
+    {
+      "name": "send_bytes",
+      "size": 132,
+      "frame": 0,
+      "indirect": [],
+      "address": 4628,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "bf_crc_update",
+      "size": 64,
+      "frame": 0,
+      "indirect": [],
+      "address": 4760,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "bf_crc32",
+      "size": 104,
+      "frame": 0,
+      "indirect": [],
+      "address": 4824,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "bf_bundle_crc32",
+      "size": 116,
+      "frame": 0,
+      "indirect": [],
+      "address": 4928,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "bf_validate",
+      "size": 1368,
+      "frame": 80,
+      "indirect": [],
+      "address": 5044,
+      "calls": [
+        "bf_bundle_crc32",
+        "net_validate"
+      ],
+      "subtree_bound": 128
+    },
+    {
+      "name": "net_validate",
+      "size": 996,
+      "frame": 48,
+      "indirect": [],
+      "address": 6412,
+      "calls": [],
+      "subtree_bound": 48
+    },
+    {
+      "name": "bf_net",
+      "size": 8,
+      "frame": 0,
+      "indirect": [],
+      "address": 7408,
+      "calls": [
+        "bf_accel_net"
+      ],
+      "subtree_bound": 176
+    },
+    {
+      "name": "bf_embedding_q15",
+      "size": 424,
+      "frame": 32,
+      "indirect": [],
+      "address": 7416,
+      "calls": [
+        "__divdi3"
+      ],
+      "subtree_bound": 64
+    },
+    {
+      "name": "bf_run_wire_verified",
+      "size": 8,
+      "frame": 0,
+      "indirect": [],
+      "address": 7840,
+      "calls": [
+        "run_input"
+      ],
+      "subtree_bound": 1232
+    },
+    {
+      "name": "run_input",
+      "size": 3156,
+      "frame": 496,
+      "indirect": [],
+      "address": 7848,
+      "calls": [
+        "bf_crc32",
+        "bf_net",
+        "bf_embedding_q15",
+        "sigmoid",
+        "memset",
+        "l07_fixed_roi",
+        "l07_fixed_roi384",
+        "__divdi3",
+        "__udivdi3"
+      ],
+      "subtree_bound": 1232
+    },
+    {
+      "name": "bf_run_verified",
+      "size": 36,
+      "frame": 0,
+      "indirect": [],
+      "address": 11004,
+      "calls": [
+        "run_input"
+      ],
+      "subtree_bound": 1232
+    },
+    {
+      "name": "sigmoid",
+      "size": 128,
+      "frame": 0,
+      "indirect": [],
+      "address": 11040,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "memcpy",
+      "size": 40,
+      "frame": 0,
+      "indirect": [],
+      "address": 11168,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "memset",
+      "size": 32,
+      "frame": 0,
+      "indirect": [],
+      "address": 11208,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "bf_accel_set_deadline",
+      "size": 24,
+      "frame": 0,
+      "indirect": [],
+      "address": 11240,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "bf_accel_clear_deadline",
+      "size": 12,
+      "frame": 0,
+      "indirect": [],
+      "address": 11264,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "bf_accel_sync",
+      "size": 152,
+      "frame": 0,
+      "indirect": [],
+      "address": 11276,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "bf_accel_capable",
+      "size": 388,
+      "frame": 16,
+      "indirect": [],
+      "address": 11428,
+      "calls": [],
+      "subtree_bound": 16
+    },
+    {
+      "name": "bf_accel_net",
+      "size": 1068,
+      "frame": 176,
+      "indirect": [
+        {
+          "pc": 12740,
+          "target": "progress",
+          "basis": "bf_run_verified progress argument comes exclusively from main static progress callback"
+        }
+      ],
+      "address": 11816,
+      "calls": [
+        "progress",
+        "memcpy",
+        "bf_accel_sync"
+      ],
+      "subtree_bound": 176
+    },
+    {
+      "name": "l06_letterbox",
+      "size": 692,
+      "frame": 1616,
+      "indirect": [],
+      "address": 12884,
+      "calls": [
+        "memset"
+      ],
+      "subtree_bound": 1616
+    },
+    {
+      "name": "l06_bbox",
+      "size": 264,
+      "frame": 0,
+      "indirect": [],
+      "address": 13576,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "l07_fixed_roi",
+      "size": 24,
+      "frame": 0,
+      "indirect": [],
+      "address": 13840,
+      "calls": [
+        "fixed_roi"
+      ],
+      "subtree_bound": 736
+    },
+    {
+      "name": "fixed_roi",
+      "size": 612,
+      "frame": 736,
+      "indirect": [],
+      "address": 13864,
+      "calls": [],
+      "subtree_bound": 736
+    },
+    {
+      "name": "l07_fixed_roi384",
+      "size": 24,
+      "frame": 0,
+      "indirect": [],
+      "address": 14476,
+      "calls": [
+        "fixed_roi"
+      ],
+      "subtree_bound": 736
+    },
+    {
+      "name": "l06_crc16",
+      "size": 92,
+      "frame": 0,
+      "indirect": [],
+      "address": 14500,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "l06_encode_result",
+      "size": 768,
+      "frame": 16,
+      "indirect": [],
+      "address": 14592,
+      "calls": [
+        "memset"
+      ],
+      "subtree_bound": 16
+    },
+    {
+      "name": "l06_flash_boot",
+      "size": 288,
+      "frame": 96,
+      "indirect": [],
+      "address": 15360,
+      "calls": [
+        "bf_crc32",
+        "jedec",
+        "header",
+        "read_flash"
+      ],
+      "subtree_bound": 160
+    },
+    {
+      "name": "jedec",
+      "size": 260,
+      "frame": 32,
+      "indirect": [],
+      "address": 15648,
+      "calls": [
+        "byte"
+      ],
+      "subtree_bound": 32
+    },
+    {
+      "name": "header",
+      "size": 464,
+      "frame": 16,
+      "indirect": [],
+      "address": 15908,
+      "calls": [
+        "bf_crc32",
+        "read_flash"
+      ],
+      "subtree_bound": 64
+    },
+    {
+      "name": "read_flash",
+      "size": 200,
+      "frame": 32,
+      "indirect": [],
+      "address": 16372,
+      "calls": [
+        "byte",
+        "address"
+      ],
+      "subtree_bound": 48
+    },
+    {
+      "name": "l06_flash_command",
+      "size": 2388,
+      "frame": 432,
+      "indirect": [],
+      "address": 16572,
+      "calls": [
+        "bf_crc_update",
+        "bf_crc32",
+        "memcpy",
+        "memset",
+        "jedec",
+        "header",
+        "read_flash",
+        "partition_safe",
+        "erase64",
+        "program"
+      ],
+      "subtree_bound": 656
+    },
+    {
+      "name": "partition_safe",
+      "size": 256,
+      "frame": 160,
+      "indirect": [],
+      "address": 18960,
+      "calls": [
+        "header",
+        "read_flash"
+      ],
+      "subtree_bound": 224
+    },
+    {
+      "name": "erase64",
+      "size": 156,
+      "frame": 32,
+      "indirect": [],
+      "address": 19216,
+      "calls": [
+        "byte",
+        "address",
+        "write_enable",
+        "wait_ready"
+      ],
+      "subtree_bound": 80
+    },
+    {
+      "name": "program",
+      "size": 256,
+      "frame": 32,
+      "indirect": [],
+      "address": 19372,
+      "calls": [
+        "byte",
+        "address",
+        "write_enable",
+        "wait_ready"
+      ],
+      "subtree_bound": 80
+    },
+    {
+      "name": "byte",
+      "size": 116,
+      "frame": 0,
+      "indirect": [],
+      "address": 19628,
+      "calls": [],
+      "subtree_bound": 0
+    },
+    {
+      "name": "address",
+      "size": 120,
+      "frame": 16,
+      "indirect": [],
+      "address": 19744,
+      "calls": [
+        "byte"
+      ],
+      "subtree_bound": 16
+    },
+    {
+      "name": "write_enable",
+      "size": 140,
+      "frame": 16,
+      "indirect": [],
+      "address": 19864,
+      "calls": [
+        "byte",
+        "wait_ready",
+        "status"
+      ],
+      "subtree_bound": 48
+    },
+    {
+      "name": "wait_ready",
+      "size": 100,
+      "frame": 16,
+      "indirect": [],
+      "address": 20004,
+      "calls": [
+        "status"
+      ],
+      "subtree_bound": 32
+    },
+    {
+      "name": "status",
+      "size": 108,
+      "frame": 16,
+      "indirect": [],
+      "address": 20104,
+      "calls": [
+        "byte"
+      ],
+      "subtree_bound": 16
+    },
+    {
+      "name": "__udivmoddi4",
+      "size": 1184,
+      "frame": 16,
+      "indirect": [],
+      "address": 20212,
+      "calls": [],
+      "subtree_bound": 16
+    },
+    {
+      "name": "__divdi3",
+      "size": 124,
+      "frame": 16,
+      "indirect": [],
+      "address": 21396,
+      "calls": [
+        "__udivmoddi4"
+      ],
+      "subtree_bound": 32
+    },
+    {
+      "name": "__udivdi3",
+      "size": 40,
+      "frame": 16,
+      "indirect": [],
+      "address": 21520,
+      "calls": [
+        "__udivmoddi4"
+      ],
+      "subtree_bound": 32
+    }
+  ],
+  "assumptions": [
+    "No interrupts enabled in start.S/main, no stack switching",
+    "All BFProgress pointers in production originate at static main progress()",
+    "Sum of all negative SP adjustments per function and caller frame retained across tail calls is conservative",
+    "All linked compiler runtime functions included; no unresolved direct calls or stack assignments"
+  ]
+}

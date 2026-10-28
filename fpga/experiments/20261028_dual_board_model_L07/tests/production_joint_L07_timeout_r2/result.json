@@ -1,0 +1,13 @@
+{
+"passed":true,
+"scope":"PRODUCTION_MAIN_REAL_1P4_BILLION_CYCLE_CNN_TIMEOUT_STALLED_DDR",
+"flash_boot":"absent JEDEC fails closed; model preloaded DDR then actual host COMMIT validates",
+"cycles":1655035720,
+"inference_cycles":1400265172,
+"real_deadline_pass":true,
+"cnn_starts":1,
+"ddr_reads":293533,
+"ddr_writes":55896,
+"result_hex":"d3a40428060000017856341200000000000000000000000000000000606d0000a3b2bd710100bb3e",
+"seconds":640.107
+}

@@ -1,0 +1,11 @@
+# Locally restored image fixtures and generated programs stay private.
+*.png
+*.jpg
+*.jpeg
+*.rgb
+*.npy
+*.exe
+*.dll
+__pycache__/
+flash_backups/
+deliveries/

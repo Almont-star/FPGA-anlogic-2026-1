@@ -1,0 +1,100 @@
+{
+  "status": "OFFLINE_PAIRED_CANDIDATE_PENDING_BOARD",
+  "board_verified": false,
+  "created_utc": "2026-10-26T09:22:23.399046+00:00",
+  "qualification_sha256": "64bc205175486fc54ff750d227c0a2357a3dca9b4cd63b292d51d04d35e71ffb",
+  "ai_build": "builds/ai_L06_ai_r5",
+  "artifacts": [
+    {
+      "role": "VIDEO",
+      "file": "bits/VIDEO_L06.bit",
+      "bytes": 1789539,
+      "sha256": "07856a18b5c6265df5d0223b080ad4708b21769d4e0f96e9097e550b65428dc4"
+    },
+    {
+      "role": "VIDEO",
+      "file": "bits/VIDEO_L06_compress.bit",
+      "bytes": 1451121,
+      "sha256": "015d4f1a55c390289d08fbd77b688a4a1fc12d75431a392f6a3e48a4488b3ff6"
+    },
+    {
+      "role": "AI",
+      "file": "bits/AI_L06.bit",
+      "bytes": 1789539,
+      "sha256": "4160e69f46e72e076f0277c0c8b7447d313d860ee5e6fa401ce3836b296a3c09"
+    },
+    {
+      "role": "MODEL",
+      "file": "model/model.bfb",
+      "bytes": 1831484,
+      "sha256": "e2e1be01a7056a294208a6545564533a2ca1a38273502a3d6c4092da7af6bb9e"
+    },
+    {
+      "role": "ROLLBACK",
+      "file": "rollback/VIDEO_L04_r4_AE56_compress.bit",
+      "bytes": 1448945,
+      "sha256": "2830e68a097891793a0194d6cb0e1904e8f56db50280fe70913985e86218cbe0"
+    },
+    {
+      "role": "ROLLBACK",
+      "file": "rollback/AI_L03_tiny_cnn.bit",
+      "bytes": 1789534,
+      "sha256": "803de6b9882b07f69e65ec723790e8fe7e4b0c4da453cd56ce24403374a24971"
+    },
+    {
+      "role": "TOOL_OR_DOCUMENT",
+      "file": "host/model_flash.py",
+      "bytes": 10409,
+      "sha256": "5b8ac854482c300ba2425528a060b72da4286c7a01233430fb8b6fcb8ab0e4cb"
+    },
+    {
+      "role": "TOOL_OR_DOCUMENT",
+      "file": "config/flash_partition.json",
+      "bytes": 369,
+      "sha256": "fcc0bbcbc36bdfcc9a9188fa970f67b9f544d352aafaf7a381eafebad94af4d5"
+    },
+    {
+      "role": "TOOL_OR_DOCUMENT",
+      "file": "docs/整合与验收说明.md",
+      "bytes": 3887,
+      "sha256": "a8663b046a7083590b4a1f20be452391a24091e1dedee41cb7a2eabaf674f5ba"
+    },
+    {
+      "role": "TOOL_OR_DOCUMENT",
+      "file": "docs/模型维护工具.md",
+      "bytes": 3134,
+      "sha256": "317d6fe9b0658e6e5b4ec6666b4a55523eea5abca5e0ad8bf278709746353c05"
+    },
+    {
+      "role": "TOOL_OR_DOCUMENT",
+      "file": "docs/离线验证摘要.md",
+      "bytes": 4204,
+      "sha256": "a22019c0f576e5c44df1ba607a8216da8afe93b98cb3adaff455953798a823f5"
+    },
+    {
+      "role": "TOOL_OR_DOCUMENT",
+      "file": "docs/构建与验证入口.md",
+      "bytes": 3821,
+      "sha256": "21fb23e40838fc7375ddaaa6cb2861bdc4c7c124a869d372663ffea60745c33e"
+    },
+    {
+      "role": "TOOL_OR_DOCUMENT",
+      "file": "docs/INTERFACES.md",
+      "bytes": 3232,
+      "sha256": "35b3793a885c737058665b63895176c7d9d52298cbf2afd5e48ab6a1339a6360"
+    },
+    {
+      "role": "TOOL_OR_DOCUMENT",
+      "file": "rollback/先读.md",
+      "bytes": 600,
+      "sha256": "c260be16ce3bcca1c07d9cba3c079c7824fa3237a14b9966e46d84d8dcb392f0"
+    },
+    {
+      "role": "SOURCE_AND_EVIDENCE",
+      "file": "source_and_evidence.zip",
+      "bytes": 36142956,
+      "sha256": "fd19126d684c717a6ff42d9feab6736a90c770b40ff15eddad3bc6e4f25f0aaf"
+    }
+  ],
+  "source_files": 1089
+}

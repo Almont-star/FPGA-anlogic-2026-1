@@ -1,0 +1,58 @@
+{
+  "build_tag": "L06_v4_r4",
+  "audited_utc": "2026-10-26T06:07:24.062495+00:00",
+  "checks": {
+    "manifest_matches_current_inputs": true,
+    "build_reported_unchanged_inputs": true,
+    "two_completed_stages": true,
+    "syn_1_174_exact_cdc_objects": true,
+    "syn_1_cdc_audit_completed": true,
+    "syn_1_no_errors": true,
+    "phy_1_174_exact_cdc_objects": true,
+    "phy_1_cdc_audit_completed": true,
+    "phy_1_no_errors": true,
+    "five_original_constraints_unchanged": true,
+    "routed_setup_hold_pass": true,
+    "reported_violation_endpoints_zero": true,
+    "sta_coverage_95_percent": true,
+    "extension_regression_9_pass": true,
+    "extension_test_sources_match": true,
+    "legacy_regression_27_pass": true,
+    "legacy_sources_match": true,
+    "real_wrapper_top_pass": true,
+    "protocol_display_4_pass": true,
+    "protocol_sources_match": true,
+    "both_bitstreams_present": true
+  },
+  "passed": true,
+  "timing": {
+    "SWNS_ns": 0.126,
+    "STNS_ns": 0.0,
+    "HWNS_ns": 0.02,
+    "HTNS_ns": 0.0,
+    "sta_coverage_percent": 96.32
+  },
+  "changed_inputs": [],
+  "bits": [
+    {
+      "path": "builds\\video_L06_v4_r4\\phy_1\\camera_to_dsi_display.bit",
+      "bytes": 1789539,
+      "sha256": "07856A18B5C6265DF5D0223B080AD4708B21769D4E0F96E9097E550B65428DC4"
+    },
+    {
+      "path": "builds\\video_L06_v4_r4\\phy_1\\camera_to_dsi_display_compress.bit",
+      "bytes": 1451121,
+      "sha256": "015D4F1A55C390289D08FBD77B688A4A1FC12D75431A392F6A3E48A4488B3FF6"
+    }
+  ],
+  "board_verified": false,
+  "full_cdc_signoff": false,
+  "apps_tag": "L06_v4_r2",
+  "status": "OFFLINE_CANDIDATE_ONLY",
+  "limitations": [
+    "Vendor PHY/DDR black boxes in wrapper regression",
+    "STA coverage is not 100%; frozen baseline async clock groups retained",
+    "Exact register existence is not physical synchronizer/MTBF signoff",
+    "Sensor/HDMI/AI link, latency and AE convergence require board acceptance"
+  ]
+}

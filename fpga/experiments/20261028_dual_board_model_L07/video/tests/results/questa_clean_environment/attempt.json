@@ -1,0 +1,24 @@
+{
+  "started_utc": "2026-10-25T11:52:14.088001+00:00",
+  "purpose": "Repair attempt using clean PATH and isolated working directory; no system DLL or security settings changed",
+  "attempts": [
+    {
+      "command": [
+        "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vlib.exe",
+        "work"
+      ],
+      "error": "[WinError 623] {无效的系统 DLL 重定位}\r\n系统 DLL %hs 在内存中重定位。应用程序将不能正常运行。\r\n由于 DLL %hs 占用了为 Windows 系统 DLL 保存的地址范围而产生了错误。应当与提供该 DLL 的供应商联系以得到新的 DLL。",
+      "winerror": 623
+    },
+    {
+      "command": [
+        "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+        "-version"
+      ],
+      "error": "[WinError 623] {无效的系统 DLL 重定位}\r\n系统 DLL %hs 在内存中重定位。应用程序将不能正常运行。\r\n由于 DLL %hs 占用了为 Windows 系统 DLL 保存的地址范围而产生了错误。应当与提供该 DLL 的供应商联系以得到新的 DLL。",
+      "winerror": 623
+    }
+  ],
+  "passed": false,
+  "simulated_cases": 0
+}

@@ -1,0 +1,24 @@
+{
+  "attempted": true,
+  "completed": false,
+  "simulated_cases": 0,
+  "attempts": [
+    {
+      "tool": "Intel Questa FSE24.1",
+      "evidence": "tests/results/questa_clean_environment/attempt.json",
+      "failure": "WinError623 system DLL relocation, including clean PATH isolated directory retry"
+    },
+    {
+      "tool": "C:/modeltech64_10.7/win64/vsim.exe",
+      "command": [
+        "-c",
+        "-do",
+        "quit -f"
+      ],
+      "executed_utc": "2026-10-26T00:54:47.595018+00:00",
+      "outside_sandbox": true,
+      "exit_code": 1,
+      "failure": "Unable to checkout a license. Invalid license environment. Vsim is closing."
+    }
+  ]
+}
