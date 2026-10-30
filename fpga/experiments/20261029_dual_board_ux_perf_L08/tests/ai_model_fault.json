@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "scope": "PRODUCTION_PIPELINE_ERROR_PROPAGATION_WITH_NATIVE_BOUNDARY_INJECTION_ONLY",
+  "model_sha256": "e2e1be01a7056a294208a6545564533a2ca1a38273502a3d6c4092da7af6bb9e",
+  "dll_sha256": "4bf4c56caea9ae14069271fe7f000b599c61aaa0c49eed219c17d1e845e146dc",
+  "sources": {
+    "extracted\\fpga2\\firmware\\kernels.c": "a0b5cf98bcfabf59d85e8b47fa86da6300b6917bd9311cea88dc7090207ea495",
+    "extracted\\fpga2\\firmware\\pipeline.c": "32b93ddde3b0e47e73949df6952e760eb99673f15d8c711b84b795eac0122294",
+    "extracted\\fpga2\\firmware\\l06_image.c": "4fb458a89a6ffe00da549c80ed3b411fa7281ada6221b4e620acc9403970a1c0",
+    "ai_model\\native_fault.c": "ca68584465687eedc3dc93ac8b794fe52742802025e3cd8634d9179eef71291e",
+    "ai_model\\native_cnn.c": "daaada47d3792af96a07cadce071c6845b77561b81fe43b6fc41970366f6d3fe"
+  },
+  "cases": [
+    {
+      "fail_network_call": 0,
+      "injected_code": 0,
+      "return": 0,
+      "state": 1,
+      "identity": 1,
+      "reason": 0,
+      "network_calls": 2
+    },
+    {
+      "fail_network_call": 1,
+      "injected_code": -103,
+      "return": -1,
+      "state": 4,
+      "identity": 0,
+      "reason": 10,
+      "network_calls": 1
+    },
+    {
+      "fail_network_call": 1,
+      "injected_code": -104,
+      "return": -1,
+      "state": 4,
+      "identity": 0,
+      "reason": 10,
+      "network_calls": 1
+    },
+    {
+      "fail_network_call": 2,
+      "injected_code": -103,
+      "return": -1,
+      "state": 4,
+      "identity": 0,
+      "reason": 11,
+      "network_calls": 2
+    },
+    {
+      "fail_network_call": 2,
+      "injected_code": -104,
+      "return": -1,
+      "state": 4,
+      "identity": 0,
+      "reason": 11,
+      "network_calls": 2
+    }
+  ],
+  "not_covered": [
+    "main.c disable RX and fault notices",
+    "actual accelerator timeout duration",
+    "production firmware + hardware CNN joint simulation"
+  ]
+}

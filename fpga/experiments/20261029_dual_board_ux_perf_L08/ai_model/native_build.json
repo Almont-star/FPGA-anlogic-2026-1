@@ -1,0 +1,34 @@
+{
+  "scope": "OFFLINE_CPU_ORACLE_ONLY_NOT_HARDWARE",
+  "compiler": "gcc (x86_64-posix-seh-rev0, Built by MinGW-W64 project) 8.1.0",
+  "command": [
+    "gcc",
+    "-shared",
+    "-O3",
+    "-fno-strict-aliasing",
+    "-DL06_NATIVE_ORACLE=1",
+    "-DL08_FUSED_PREPROCESS=0",
+    "-IC:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware\\l08_profile.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware\\l08_preprocess.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware\\kernels.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware\\pipeline.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware\\l06_image.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware\\l06_result.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\ai_model\\native_cnn.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\ai_model\\native_entry.c",
+    "-o",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\ai_model\\l06_native.dll"
+  ],
+  "sources": {
+    "extracted\\fpga2\\firmware\\l08_profile.c": "921d11d408c0dc62b81f37f0a81a5cb45eb223b83525968f76afc03d7cd03377",
+    "extracted\\fpga2\\firmware\\l08_preprocess.c": "56a166ba38b5530bd95e29be970bf3b9d8e3f9fd8788d5a4ff039a58e043583b",
+    "extracted\\fpga2\\firmware\\kernels.c": "664d32729d8bedce5ff19544b5d7d36f8ef720eb1cfc0f584704b4a9a94c3099",
+    "extracted\\fpga2\\firmware\\pipeline.c": "0f8bea88d9567c4a6e7175ffb252fa57a432bd0fc3efc79c613d9cd2f6e86efb",
+    "extracted\\fpga2\\firmware\\l06_image.c": "2078df923f370380c3f6afdfed372a007359f6676e74beb5ec3a1219fa9f9a85",
+    "extracted\\fpga2\\firmware\\l06_result.c": "fa7e2e2b19b6e511a9dbb86816f8b5567bf531a8e629838ee653823795c0b943",
+    "ai_model\\native_cnn.c": "daaada47d3792af96a07cadce071c6845b77561b81fe43b6fc41970366f6d3fe",
+    "ai_model\\native_entry.c": "dcb1681a55280aa98ce6486090f880d71ce7d1ea2caa1d3e5651691210d4e288"
+  },
+  "dll_sha256": "94d32f47e17d8596e5f960b045925f78fca56accbbbf4ba93ca562e457170997"
+}

@@ -1,0 +1,191 @@
+{
+  "passed": true,
+  "status": "OFFLINE_PAIRED_CANDIDATE_PENDING_BOARD",
+  "ai_build": "builds/ai_L06_ai_r5",
+  "final_build_tag": "L06_ai_r5",
+  "firmware_hex_sha256": "0a0d738b448fc7843717a445067960dae03faabf317c338ecfdef03d00cb1a4c",
+  "model_sha256": "e2e1be01a7056a294208a6545564533a2ca1a38273502a3d6c4092da7af6bb9e",
+  "board_verified": false,
+  "generated_utc": "2026-10-26T06:04:00.077005+00:00",
+  "gates": {
+    "production_main_cnn": {
+      "passed": true,
+      "evidence": [
+        "tests/production_joint_r5/summary.json",
+        "tests/production_joint_r5/run.log",
+        "tests/production_joint_r5/input_manifest.json"
+      ],
+      "reason": "Final RV32 firmware + GPIO frame + 81 detector and97 identity hardware operations; native result bytes match except elapsed time."
+    },
+    "replay_reset_timeout": {
+      "passed": true,
+      "evidence": [
+        "tests/production_joint_r5/summary.json",
+        "tests/production_joint_r5/run.log",
+        "tests/production_joint_r5/input_manifest.json",
+        "tests/production_joint_r5_timeout/summary.json",
+        "tests/production_joint_r5_timeout/run.log",
+        "tests/production_joint_r5_timeout/input_manifest.json",
+        "tests/ai_model_main_state.json"
+      ],
+      "reason": "Real cached replay/conflict/stale/reset/corrupt model tests plus 1.4B real-cycle accelerator timeout; native main 64-bit deadline boundaries separately scoped."
+    },
+    "flash_boot_success_failure": {
+      "passed": true,
+      "evidence": [
+        "tests/flash_boot_r2/summary.json",
+        "tests/flash_boot_r2/valid.json",
+        "tests/flash_boot_r2/bad_header.json",
+        "tests/flash_boot_r2/bad_payload.json",
+        "tests/flash_boot_r2/unknown.json"
+      ],
+      "reason": "Actual production main and mode0 SPI pins boot model, bad header/payload and unknown JEDEC fail closed; no SPI writes."
+    },
+    "TD": {
+      "passed": true,
+      "evidence": [
+        "builds/ai_L06_ai_r5/sta_signoff.json",
+        "builds/ai_L06_ai_r5/phy_1/final_timing.rpt",
+        "tests/hardware/final_hardware_audit.json"
+      ],
+      "reason": "Final routed bit, both corners,50zero violation endpoint statistics; no constraint relaxation."
+    },
+    "source_freeze": {
+      "passed": true,
+      "evidence": [
+        "builds/ai_L06_ai_r5/input_manifest.json",
+        "builds/ai_L06_ai_r5/origin_manifest.json",
+        "ai_model/build/build.json"
+      ],
+      "reason": "Current originals/transformed frozen inputs and actual compiled firmware hashes match."
+    },
+    "pins": {
+      "passed": true,
+      "evidence": [
+        "tests/hardware/final_hardware_audit.json",
+        "builds/ai_L06_ai_r5/input_manifest.json"
+      ],
+      "reason": "Exact 12-wire link, host UART and QSPI assignments verified unique; reset R10 follows accepted L04 profile."
+    },
+    "warnings": {
+      "passed": true,
+      "evidence": [
+        "tests/hardware/final_hardware_audit.json",
+        "tests/hardware/flash_datasheet_extract.json",
+        "builds/ai_L06_ai_r5/audit/check.timing"
+      ],
+      "reason": "Original warning classes retained; HDL5001+1 and Flash input timing budget explained. Physical installed-part readback/board timing acceptance remains pending."
+    }
+  },
+  "source_sha256": {
+    "tests/production_joint_r5/l06_joint_top.v": "808f86de3e889c12d6103f42977c431c0f31564946bbc52f24b0647d2e2ea464",
+    "extracted/fpga2/fpga/rtl/bface_soc.v": "224fe1fb12ad2946e90b2946f844bd46a46364bfafb4f1b4056eff9996dbd6fd",
+    "extracted/fpga2/fpga/rtl/bf_uart.v": "e9698d0fbfd04200e71f4e38f1d975eb7c796a753be16258d0cb741cec615a18",
+    "extracted/fpga2/fpga/rtl/bf_cache.v": "8ceb60ad0b0104dd156ba98b74c86047fa368942a15c989ddf0bfedcbaf3b927",
+    "extracted/fpga2/fpga/rtl/bf_line_arbiter.v": "f841251ee68b547a8634237b14bca49ad0d1b72df19fe6e3c80d774514d5a583",
+    "extracted/fpga2/fpga/rtl/bf_cnn_accel.v": "1857b0969c11f7bc56f993f3b4cdd2d21fc92eb460e9ef683efd9d077be5b375",
+    "extracted/fpga2/fpga/rtl/bf_requant_pipe.v": "35d96971b3a011cbb5d7646e1850e88ee6917e114f436f6a37419affe4c36ccb",
+    "extracted/fpga2/fpga/rtl/bf_accel_mem.v": "83c283c3f389ad644cd116330ea410b3e97428efd4c0ed63e2a0c9e2b344cd86",
+    "extracted/fpga2/fpga/rtl/l06_link.v": "c2f56775dd8affba7ddb2cd6c80c66788f3b002decc52c9e77ce37bafdb9fbb3",
+    "extracted/fpga2/fpga/rtl/l06_gpio_byte_rx.v": "657b26c41f9b638b2f791e0488ec5a0c7206f0ef2cc795b2e4e8bc2fcb03660c",
+    "extracted/fpga2/fpga/rtl/image_frame_rx.v": "1e5a47e2d72e1f15821f76945879b498b1edf30620c21954331ce87e72e5a214",
+    "extracted/fpga2/fpga/rtl/l06_spi.v": "ccf9ee00cfce58a7ab93d35b6cb2f1f8a465f4ddeeba0b51d980d6adc7d8747f",
+    "extracted/fpga2/third_party/picorv32/picorv32.v": "353ab4f3cb731b507893300f8633b96bfc4d2e274adb868e7d27d74442cfa8b3",
+    "tests/hardware/l06_production_joint.cpp": "c5fb99b5fbdd487fc9ee1f4aa392d3b50b90c94ce270b2f53e2c9bf7587bda5b",
+    "tests/production_joint_r5/firmware.hex": "0a0d738b448fc7843717a445067960dae03faabf317c338ecfdef03d00cb1a4c",
+    "ai_model/model.bfb": "e2e1be01a7056a294208a6545564533a2ca1a38273502a3d6c4092da7af6bb9e",
+    "ai_model/wire_registered_ai_test_center.npy": "1749ca1e437abbe3bef885644d7282fb36306e533338cd81c7dc3bf2b05e8e29",
+    "tests/ai_model_wire.json": "fdf78b51b0f59ab7c6b914d44ec57afcb8b33ea23f12a6a128cd7e6b2d2ea99d",
+    "host/result_protocol.py": "bdc6aa2a40449c7d4493dbbfdcbb3923bbab0e6115987ffbf65e829df732e04e",
+    "tests/production_joint_r5_timeout/l06_joint_top.v": "bab7a2a979cc2a0fff683b58163a9c9fa447930e534ab87236bbaf29016705ca",
+    "tests/hardware/l06_production_timeout.cpp": "fb0d67cdebeba25e4c35772f918d59f61556369c606c02496d58c940d59cb41e",
+    "tests/production_joint_r5_timeout/firmware.hex": "0a0d738b448fc7843717a445067960dae03faabf317c338ecfdef03d00cb1a4c",
+    "tests/hardware/l06_flash_boot.cpp": "708fd01516cf3f05df42748e84113a47a005798a37d312a7120f419896fa27d9",
+    "scripts/run_flash_boot.py": "c790aa9b0c416e31059fd255254d43b71a70f8f9d27531f481827a22e94d8d41",
+    "config/flash_partition.json": "fcc0bbcbc36bdfcc9a9188fa970f67b9f544d352aafaf7a381eafebad94af4d5",
+    "tests/production_joint_r5/obj/Vl06_joint_top.cpp": "14aad087c5ae38b66abcd3f596d1d85f05c36f06e0bc3326d69701afda4b56ec",
+    "tests/production_joint_r5/obj/Vl06_joint_top___024root__DepSet_h58bebb30__0.cpp": "41ebce1af528f533213254dfeb0a132814ab7312629c01915168bc09b3d6aba2",
+    "tests/production_joint_r5/obj/Vl06_joint_top___024root__DepSet_h58bebb30__0__Slow.cpp": "4b73a0eba8a2009805679b75ec502096a0d7322d1c99871f02874ea14e26c04d",
+    "tests/production_joint_r5/obj/Vl06_joint_top___024root__DepSet_h759abc0f__0.cpp": "220fcdb7188ad422a3f0a7e1ced3e0ba3be17eef149453fcbb569b8a2768ebe7",
+    "tests/production_joint_r5/obj/Vl06_joint_top___024root__DepSet_h759abc0f__0__Slow.cpp": "a557bf1d8a63bd846e912abb059c5a9c8689aee289e0d0d8726ff7a43278d4e8",
+    "tests/production_joint_r5/obj/Vl06_joint_top___024root__DepSet_h759abc0f__1.cpp": "38d5feb195e6b6cae03dca50124976ed464d20ba16830671cf7c6aa03cc28e4e",
+    "tests/production_joint_r5/obj/Vl06_joint_top___024root__Slow.cpp": "6234d7450ac8a05fa53ab02acfca75c03b0185a67c470a2ef31886461a30eb3b",
+    "tests/production_joint_r5/obj/Vl06_joint_top__ConstPool_0.cpp": "92ec6d197ebd6af5011cf0199ac7ba20be61316a710599aa2400d2b29f496ed4",
+    "tests/production_joint_r5/obj/Vl06_joint_top__Syms.cpp": "5407d62a68731750e3f67efadf0999eebedf58745e6d6410b3b1837d314f6609",
+    "tests/production_joint_r5/obj/Vl06_joint_top.h": "87cf3347bdf3a4f38fd3f53dde2c400beca24867a5b93bb8629e3da403ce73ba",
+    "tests/production_joint_r5/obj/Vl06_joint_top___024root.h": "0fcbbed7d4bd5d3f79d16e6deb5cddaa3464ae8a6761e47a26568acf09007b3e",
+    "tests/production_joint_r5/obj/Vl06_joint_top__pch.h": "241b60d588f971eeb7d5794ce580116bd4fdb2b757b5e96a28f6798c53548d23",
+    "tests/production_joint_r5/obj/Vl06_joint_top__Syms.h": "606674269181e82f3c56f5f4ee7320915291176efa9f36b8e6a80c7564f1ffbc",
+    "tests/ai_model_main_state.c": "c45f6192d9fc410e0618ae7c50377d9c37f1a29a375c63cf257bfb97037f793f",
+    "extracted/fpga2/firmware/kernels.c": "a0b5cf98bcfabf59d85e8b47fa86da6300b6917bd9311cea88dc7090207ea495",
+    "extracted/fpga2/firmware/l06_image.c": "4fb458a89a6ffe00da549c80ed3b411fa7281ada6221b4e620acc9403970a1c0",
+    "extracted/fpga2/firmware/l06_result.c": "fa7e2e2b19b6e511a9dbb86816f8b5567bf531a8e629838ee653823795c0b943",
+    "extracted/fpga2/firmware/main.c": "15d932875aef226b61c763c39cd450934723e46a36019674d6361765cfe67382",
+    "tests/ai_model_main_state.py": "507fbc0c35cec5357c19479c9e1b46d3686557346aec29184eac1290ccc0d833"
+  },
+  "evidence_hashes": {
+    "ai_model/build/build.json": "9e2f6ee7f4c2c2d83dc42f82fa09534afc6d5c601f0a43ff1a8f779d9f6375aa",
+    "builds/ai_L06_ai_r5/audit/ACK.timing": "434a876db209781f55018f43acbab70c8dda8277d3a0cb16b260dafd43b76b2b",
+    "builds/ai_L06_ai_r5/audit/CALIB.timing": "d60c6b1405aeb2b26d2d856a51c03c03abb0f1052e319c6c56fd1ca9beea72e4",
+    "builds/ai_L06_ai_r5/audit/GPIO_DATA0.timing": "f78a3e6736e7dfdce88799a12901f6beb184b9eb73d0507f96c7827e8be5034b",
+    "builds/ai_L06_ai_r5/audit/GPIO_DATA1.timing": "64b211647ae82c0ff968edd7fc22d984219c5af046851c4381e6512ada132209",
+    "builds/ai_L06_ai_r5/audit/GPIO_DATA2.timing": "a27d2c55b7be9391407c04ab79fd779448896493a7086ca8429e3268adcdbbfb",
+    "builds/ai_L06_ai_r5/audit/GPIO_DATA3.timing": "520aba3856e7a48db21e8e96d3279da9432f6a5a5e9a233883d4066a392b3173",
+    "builds/ai_L06_ai_r5/audit/GPIO_DATA4.timing": "4e52e0158ce03fc86b78d05c2dc5735423735e10c0ce4094798b2a9148a3f4c3",
+    "builds/ai_L06_ai_r5/audit/GPIO_DATA5.timing": "d633fc6f8f4ada3da9cbe2ae61270ad5b2ead24389da6610f4595e9ee6e14ce4",
+    "builds/ai_L06_ai_r5/audit/GPIO_DATA6.timing": "a8b2422c097b59e61aa701a00d03a03954f767934a5e782215a94e1269db631f",
+    "builds/ai_L06_ai_r5/audit/GPIO_DATA7.timing": "ecd57ff683dfe1afd9ec74a1a1de75b0b910712b57b01a75766b798eb6f11cbd",
+    "builds/ai_L06_ai_r5/audit/GPIO_REQ.timing": "cda44a7955df55efab7f72dc3c04908435e764468589005ffcb50a6fa8d8f863",
+    "builds/ai_L06_ai_r5/audit/HOST_UART.timing": "ef18c35a07618f78dbae3fb8044774099ae60a250d47ac489b50d9ebc638d35d",
+    "builds/ai_L06_ai_r5/audit/REQ.timing": "202e9a89a4ffc8cf0f39b2cfe17ec03e82589bb7e265d052e3144b287aaf8d19",
+    "builds/ai_L06_ai_r5/audit/check.timing": "6a785ab35168aafd91dc83ea008d1fa12f7cdfd4bdf29221b41ce6456e81ed65",
+    "builds/ai_L06_ai_r5/audit/clock_intersection.timing": "da36c36825834b425804733470c59c768d9b6dd799623e01725499b9dc387fa5",
+    "builds/ai_L06_ai_r5/audit/console.log": "a382f27afcb2942b2e0f48c21146f0b580303f980eadb72508777c58cb83abed",
+    "builds/ai_L06_ai_r5/audit/ignored.timing": "490343be0beec90ff065ae8d0130e915dba2d8f24da87c9239f3ce44643c6858",
+    "builds/ai_L06_ai_r5/audit/td_20261026_093255.logw": "a71fa588b34484d019762d461667c2a5df7e619daae4b9fac3a4583090267ffc",
+    "builds/ai_L06_ai_r5/input_manifest.json": "8139c381acaa4cdbca9368a01c62656100498ac69e717560b808a76c16e23d21",
+    "builds/ai_L06_ai_r5/inputs/fpga/xt_vision/td_project/camera_to_dsi_display.sdc": "7f3e90798421919a1e06910b61f543ebec244e7b9dbc4be1fe7a50f90236f22f",
+    "builds/ai_L06_ai_r5/inputs/fpga/xt_vision/user_source/constraints_source/pin.adc": "911d5719c0cab860736b8be348abad05b1fc8ec9c92b6c25ddf838dc89d2dcb6",
+    "builds/ai_L06_ai_r5/inputs/fpga/xt_vision/user_source/hdl_source/ph1p35_ddr/ddr2/src/sdc/ddr2.sdc": "b09a784f3dd474ff2dfd63eddb9c398ab6cfb0cfbb0561886c7474855a5e6c55",
+    "builds/ai_L06_ai_r5/origin_manifest.json": "1b35b5b32914946cc95a9e3606d511a29dcfd291bd63ba2144e1201ba2f4fe44",
+    "builds/ai_L06_ai_r5/phy_1/camera_to_dsi_display_pr.timing": "2d75d9b28bdfa35519a494801a0d1d174f80edbd6f0d58d4afd3c3222b9941b5",
+    "builds/ai_L06_ai_r5/phy_1/console.log": "f754d6163287ea54983845425a449a2731ac8f320cb910ecd73dc1c5e7a2107a",
+    "builds/ai_L06_ai_r5/phy_1/final_timing.rpt": "0009daa3e89936930fa041fcdd40166c03eb717ca9b76b2d68087385d65cc7e0",
+    "builds/ai_L06_ai_r5/phy_1/td_20261026_092318.logw": "4f4649e26080ee28a51fc425a731a1e7f3aaa15fd019913e826bb9aeb7d76f3f",
+    "builds/ai_L06_ai_r5/phy_1/td_20261026_093313.logw": "922f2dfd5caedce5cb97b29f79548b0405bb405e18f50dc7da7bd1534dfe0aee",
+    "builds/ai_L06_ai_r5/sta_signoff.json": "ff91f8a1a55a9c1e8c619e246810459dd900c0b1046dd7053a91dbdd9e4cf8f4",
+    "builds/ai_L06_ai_r5/syn_1/console.log": "c372de4d329343790b1d951f882c69686bf7729ada98fa3964060788fb82ebe2",
+    "builds/ai_L06_ai_r5/syn_1/td_20261026_091852.logw": "e3abfbce9e5b5feb6cdcfbbda475965fececafbfeb86da1e2cd45a9db9025d8f",
+    "docs/HARDWARE_FINAL_AUDIT.md": "f347c7330b106cee4df1a206bfaa5c2dea6832316e0c60f602ca59fe4548df5a",
+    "extracted/fpga2/build/td/b_board_r17_identity_parity_v1_20261024/inputs/fpga/xt_vision/td_project/camera_to_dsi_display.sdc": "e44c0e6d4b9e358397c3f4c8aca1af577ee280cb3a1b2b129e1218de9f05008c",
+    "extracted/fpga2/build/td/b_board_r17_identity_parity_v1_20261024/phy_1/td_20261024_234313.logw": "da8d792831cd7d140fd5aaa1560c1c505fbe521486ee9ba07a466ed99a9e9226",
+    "extracted/fpga2/build/td/b_board_r17_identity_parity_v1_20261024/syn_1/td_20261024_233958.logw": "1a08e5e1b9c6833bfd49f1c211d53313c50eee13d1ccc69250e8f6b132424430",
+    "scripts/audit_final_hardware.py": "06655dfbe4745d77e5d24b5f9943c68cffe56b5504540e0c0e741a7c83d3adb1",
+    "scripts/build_ai.py": "95faa60e9f25c1e7ed2a5b23d251b8dcdbb03c79b2c0a0e56881f5a1e3f8e341",
+    "tests/ai_model_main_state.json": "25fd51d57d6a50e5ac750814339672c2b5f828dfc9204dac694c52624af45fbb",
+    "tests/flash_boot_r2/bad_header.json": "55e2dec05dcaeaff1015e569318b46665f0ce6c10b03e3fe1b4c8c6e864d7601",
+    "tests/flash_boot_r2/bad_payload.json": "14d8aa49d5484012ab97e36a2133f6b88f101c03b9a56974075e449f31b2e1b9",
+    "tests/flash_boot_r2/summary.json": "050dd8a34c6ad9e4cb3564044e4d0c80ca55a2a21d2e1bc27a8d5789e82b5b1c",
+    "tests/flash_boot_r2/unknown.json": "d99344a39c1878cf1fe75c16e282daa4f754d5554c8973fc1e6b9c3be81f8dda",
+    "tests/flash_boot_r2/valid.json": "e83a4832206a3c083d242e75a21fe370015c46e13699707822fc5c92b030e32c",
+    "tests/hardware/final_hardware_audit.json": "46bfbbc4c348f9ebf9fb7d63abea156ef2153d59a6362fe9d5c51b56e1ce4082",
+    "tests/hardware/flash_datasheet_extract.json": "2dc8564e0ba2e9d19acbe9f52c3e1523fd9ddaac16a2fad1f1b075f5b36cb408",
+    "tests/hardware/questa_r1/2.log": "93d7790ba076ac932e7988a4d94d9a733b76d50630261a1635eb60c7a2a97158",
+    "tests/hardware/summary.json": "dfd943eaddb02145742f1cea15c54736365c245ac33c20e4a33eec947f6bfe1e",
+    "tests/main_state_unit/main_under_test.inc": "a10ae7aa89e688637bf9198d4d3bcbaf98e0bd7a3b9b65208f3fb8f04d2e031f",
+    "tests/main_state_unit/run.log": "bb32f098decd7d35b7419dccb5d2f0e995e1149019185a88e50dec119cd55aca",
+    "tests/production_joint_r5/input_manifest.json": "82ef0e33db7be9b0a465bf767ca97f2a7022f4746df9447c1d64ddd1fd089029",
+    "tests/production_joint_r5/run.log": "1f4805a4d288bdaca02d7a3a6aa58f0929991894606e51c3272f407d746df689",
+    "tests/production_joint_r5/summary.json": "37ae579a3e82d6c59b9a33899e078a2ace8e7d08d9fb5eca44ddd9a67763e4c9",
+    "tests/production_joint_r5_timeout/input_manifest.json": "eb060425c8584362c3deae6fb141295409b60ea0b7cd8f7cb3528e3149ff46fe",
+    "tests/production_joint_r5_timeout/run.log": "b6abb20f2191de4eff2a7ec2022129042f5d9c9836ab4059eccd5bf1ac7ced58",
+    "tests/production_joint_r5_timeout/summary.json": "1f11b6e8285dd57d9664dcea861bbaa7525fe25903e4bc2396ce20ae59c7e8a0"
+  },
+  "limitations": [
+    "Behavioral DDR omits physical DDR controller/init/timing.",
+    "Flash model is not actual installed JEDEC/capacity or PCB measurement.",
+    "Single registered real-CNN fixture overlaps template enrollment, no accuracy claim.",
+    "Questa hardware peripheral bench passes; entire production CNN is Verilator. Paired VIDEO second-simulator status is recorded in its separate validation report.",
+    "Real 1.4B CPU cycles with first hardware CNN operation DDR responses stalled, actual production main returns state6 and disables model/RX. Accelerator checks 28s; complete-main >30s/64-bit boundary covered separately by 13 native state tests. No general asynchronous watchdog or permanent CPU DDR-bus-deadlock recovery claimed."
+  ]
+}

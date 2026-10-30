@@ -1,0 +1,160 @@
+{
+  "started_utc": "2026-10-29T09:21:36.252765+00:00",
+  "inputs": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\cnn_result_rx.v": "368b2293aa61326007c029d975c6ba508ca50ea22279372d33a2fdc95478492f",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\cnn_roi_overlay.v": "912a9499d56c4eed0ad1de8bec18832077d988944a5f6c1d470996090e1065d2",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\gpio_byte_rx.v": "4a39710ad46bc812b52d8b6cc6bbdc356249770c6a046d6b2a1f738030d0b323",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\gpio_byte_tx.v": "2cdcded0474084f86c90dab906d50f8eb869df26c7493bf4e5be974532d6d5c1",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\image_frame_rx.v": "5ac247f269a8256d29b422cecdc1ad88035eaed65c56d8fa67bd2261d5b42d43",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\image_frame_tx.v": "985497b768bde5d0b2b26f54dbd153f54185149beff3ca58912954d3a1d75317",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\image_link_tops.v": "9b4dc722e08a6e00b16d1356c3e267f7273db8c0395b7202c7666330a4f1a945",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\image_reply.v": "43131dee02a635265cfe63d6cb04af15de640638c4829751e429ebb0c7de7f0e",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\image_snapshot.v": "0820e05683842acedca7716fb5ce0f8eba421476370d3c7eeee212140708dc7f",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\link_uart.v": "435ec654a3b8f47037b143a78ca2dd6cc3cb54155b5932db867b33b9e6f7c3cb",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\rtl\\tiny_cnn.v": "ed28df50d56e745c89702c114098b6230ef01648b51d0d7e3106a2e195c96c81",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\tb_video_result_v4.v": "0d01d44f16aea27fb83adf01fcd9baa0cb76c4a6145f7a58af4ec29daaa27267",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\tb_video_transaction_v4.v": "1826067ef647296648321c8c2a69bde62f1fee30a5fff9cb486f92b506e0025b",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\tb_video_overlay_v4.v": "8889760836e37214e0973a68bae64361929a69f0da0a1badb5605966984b615e",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\tb_video_golden_v4.v": "434184b4081faf5916c27635d0033d00b24222aebe2c5233346df38510a0bea4",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\tb_video_retention_L08.v": "24ffa0433bc88aa1f48606b735bc6a9d657d08c1df8ba9eb18e84599a3f4770d",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\tb_video_coherence_L08.v": "07422a8dda145e9cbee537a44eb3f337cd32cd7aea2c2f08c9f2b8a8bf9af93d",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\scripts\\run_video_protocol.py": "746aa5a437203984798980e5b334516cf61f24ab435743cce0faf4152ec73655",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\tests\\result_v4_vectors.json": "5cea29c8f231107ca04f287b7526b6b9933ecb1e12df0b5117e6a66c56cc603e"
+  },
+  "tests": [
+    {
+      "name": "tb_video_result_v4",
+      "passed": true,
+      "commands": [
+        [
+          "C:/iverilog/bin/iverilog.exe",
+          "-g2012",
+          "-Wall",
+          "-Wno-timescale",
+          "-s",
+          "tb_video_result_v4",
+          "-o",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_result_v4.vvp",
+          "-c",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_result_v4.f"
+        ],
+        [
+          "C:/iverilog/bin/vvp.exe",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_result_v4.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "tb_video_transaction_v4",
+      "passed": true,
+      "commands": [
+        [
+          "C:/iverilog/bin/iverilog.exe",
+          "-g2012",
+          "-Wall",
+          "-Wno-timescale",
+          "-s",
+          "tb_video_transaction_v4",
+          "-o",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_transaction_v4.vvp",
+          "-c",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_transaction_v4.f"
+        ],
+        [
+          "C:/iverilog/bin/vvp.exe",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_transaction_v4.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "tb_video_overlay_v4",
+      "passed": true,
+      "commands": [
+        [
+          "C:/iverilog/bin/iverilog.exe",
+          "-g2012",
+          "-Wall",
+          "-Wno-timescale",
+          "-s",
+          "tb_video_overlay_v4",
+          "-o",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_overlay_v4.vvp",
+          "-c",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_overlay_v4.f"
+        ],
+        [
+          "C:/iverilog/bin/vvp.exe",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_overlay_v4.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "tb_video_golden_v4",
+      "passed": true,
+      "commands": [
+        [
+          "C:/iverilog/bin/iverilog.exe",
+          "-g2012",
+          "-Wall",
+          "-Wno-timescale",
+          "-s",
+          "tb_video_golden_v4",
+          "-o",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_golden_v4.vvp",
+          "-c",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_golden_v4.f"
+        ],
+        [
+          "C:/iverilog/bin/vvp.exe",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_golden_v4.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "tb_video_retention_L08",
+      "passed": true,
+      "commands": [
+        [
+          "C:/iverilog/bin/iverilog.exe",
+          "-g2012",
+          "-Wall",
+          "-Wno-timescale",
+          "-s",
+          "tb_video_retention_L08",
+          "-o",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_retention_L08.vvp",
+          "-c",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_retention_L08.f"
+        ],
+        [
+          "C:/iverilog/bin/vvp.exe",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_retention_L08.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "tb_video_coherence_L08",
+      "passed": true,
+      "commands": [
+        [
+          "C:/iverilog/bin/iverilog.exe",
+          "-g2012",
+          "-Wall",
+          "-Wno-timescale",
+          "-s",
+          "tb_video_coherence_L08",
+          "-o",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_coherence_L08.vvp",
+          "-c",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_coherence_L08.f"
+        ],
+        [
+          "C:/iverilog/bin/vvp.exe",
+          "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\video\\tests\\results\\protocol_v4\\tb_video_coherence_L08.vvp"
+        ]
+      ]
+    }
+  ],
+  "inputs_unchanged": true,
+  "passed": true
+}

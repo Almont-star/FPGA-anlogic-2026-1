@@ -1,0 +1,11 @@
+{
+  "source_file": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\安路资料\\01_官方赛题包\\HX1P35A_Contest_202606\\4_芯片手册\\N25Q128_Numonyx ( Micron ).pdf",
+  "source_sha256": "cd129943e845c1970427cba75e9768f596eb2d16de4b8070f4cc16d86e8866cf",
+  "vendor": "Numonyx/Micron",
+  "document": "N25Q128 3V",
+  "pages": {
+    "168": "DC and AC parameters N25Q128 - 3 V\nNote: The AC Characteristics data is preliminary.\nTable 32. AC Characteristics (page 1 of 2)\nSymbol Alt. Parameter Min Typ(2) Max Unit\nClock frequency for the all the MHz\nfC fC instructions (Extended SPI, DIO-SPI and D.C. 108\nQIO-SPI protocol) but the READ instruction\nfR Clock frequency for read instructions D.C. 54 MHz\ntCH(1) tCLH Clock High time 4 ns\ntCL(2) tCLL Clock Low time 4 ns\ntCLCH(3) Clock rise time(4) (peak to peak) 0.1 V/ns\ntCHCL(3) Clock fall time(4) (peak to peak) 0.1 V/ns\ntSLCH tCSS S active setup time (relative to C) 4 ns\ntCHSL 4 ns\ntDVCH tDSU Data in setup time 2 ns\ntCHDX tDH Data in hold time 3 ns\ntCHSH S active hold time (relative to C) 4 ns\ntSHCH S not active setup time (relative to C) 4 ns\nS deselect time after a correct read ns\n20\ninstruction\ntSHSL tCSH\nS deselect time after a not correct read or ns\n50\nafter any different instruction\ntSHQZ(3) tDIS Output disable time 8 ns\nClock Low to Output valid under 30 pF 7 ns\ntCLQV tV\nClock Low to Output valid under 10 pF 5 ns\ntCLQX tHO Output hold time 1 ns\ntHLCH HOLD setup time (relative to C) 4 ns\ntCHHH HOLD hold time (relative to C) 4 ns\ntHHCH HOLD setup time (relative to C) 4 ns\ntCHHL HOLD hold time (relative to C) 4 ns\ntHHQX(3) tLZ HOLD to Output Low-Z 8 ns\ntHLQZ(3) tHZ HOLD to Output High-Z 8 ns\ntWHSL(5) Write protect setup time 20 ns\ntSHWL(5) Write protect hold time 100 ns\n168/180",
+    "172": "DC and AC parameters N25Q128 - 3 V\nFigure 106. Output timing\nS\ntCH\nC\ntCLQV tCLQV tCL tSHQZ\ntCLQX tCLQX\nDQ1 LSB OUT\nADDR.\nDQ0 LSB IN\nAI13729\nFigure 107. VPP timing\nH\nEnd of command\n(identified by WIP polling)\nS\nC\nDQ0\nV\nPPH\nV\nPP\ntVPPHSL ai13726-b\n172/180"
+  },
+  "interpretation": "READ max54MHz; clock-low to data-valid max7ns at30pF, output-hold min1ns; preliminary table. This is local nominal-part documentation, not proof of installed JEDEC or board loading/skew."
+}

@@ -1,0 +1,1 @@
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_video_transaction_v4.v:9: warning: Instantiating module image_frame_tx with dangling input port 4 (I_submit_enable) floating.

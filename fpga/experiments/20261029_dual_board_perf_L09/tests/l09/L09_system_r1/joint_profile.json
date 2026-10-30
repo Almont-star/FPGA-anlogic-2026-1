@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "raw_hex": "4c504631010000005000000005000000785634120100000080f0fa0201000000ea714e008ffcdb05a64bb5072cfffe0116a7d702a56202006b6f02000f40bb1200000000c9a602000000000000000000",
+  "words": [
+    826691660,
+    1,
+    80,
+    5,
+    305419896,
+    1,
+    50000000,
+    1,
+    5140970,
+    98303119,
+    129321894,
+    33488684,
+    47687446,
+    156325,
+    159595,
+    314261519,
+    0,
+    173769,
+    0,
+    0
+  ],
+  "fused": true,
+  "firmware_sha256": "68a30e0a48694a14ec054a66980d2d6d314c3824bb349d8b22486b5921f2e635",
+  "rv32_input_crc32": {
+    "detector": 1134705585,
+    "identity": 1676361185
+  },
+  "expected_inputs": {
+    "name": "registered_ai_test_center",
+    "wire_crc32": 1908257443,
+    "detector_input_crc32": 1134705585,
+    "detector_input_sha256": "c489fc97be7353f5d52df0d511591a1c7f88ccfe21e1dc198bf9a519b5c63144",
+    "identity_input_crc32": 1676361185
+  },
+  "raw_profile": {
+    "path": "tests/l09/L09_system_r1/w/tests/production_joint_L09_fused_r1/result.json.profile.bin",
+    "sha256": "f4a2c0d20092dbd4a8326abf5f9b25c73709581102b1826dc37f437eaf73fe9c"
+  }
+}

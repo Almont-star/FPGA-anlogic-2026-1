@@ -1,0 +1,32 @@
+{
+  "changes": [
+    {
+      "path": "video/integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v",
+      "before": "8a1be5fe75f0991b1287c44d8176023d7f5b70d95096e3bdd578cb17106e78f0",
+      "after": "da106f374b654ddab64bec1163e4c00d54cf39a71ec4759aac293507f740940f"
+    },
+    {
+      "path": "video/integration/video_source/fpga/xt_vision/td_project/camera_to_dsi_display.al",
+      "before": "14de380116739733846f12228732537a51c4cf154d5fc4db7075666d5a7d5f8e",
+      "after": "abeac3fe457f5c90b3bd5aa87ccf010e1d3cc07083168381dfd6fd4aa68216c8"
+    },
+    {
+      "path": "video/tests/tb_ai_system_L10.v",
+      "before": "b698aadaa54977512bd4dd0118210bd02a4c28be40099538b4796c08a9f0e04c",
+      "after": "ad78fb4d5b1a6f582115706363306712001b3623540aa0bc09ec25ac17b9d434"
+    },
+    {
+      "path": "l10/run_tests.py",
+      "before": "b9791ddf83c8f388c86138f3ddae0bafc97c5fd0a9fbd5c0143c6dd3754e35d1",
+      "after": "647be885375efb435bf0119d597b6bb62a848d9a27862b49fc338968e56907af"
+    }
+  ],
+  "new_hardware_module": "video/rtl/ai_buzzer_driver.v",
+  "new_test": "video/tests/tb_ai_buzzer_L10B.v",
+  "envelope_cycles_unchanged": 250000000,
+  "clock_hz": 50000000,
+  "half_period_cycles": 12500,
+  "tone_hz": 2000,
+  "SW1_and_K1_user_confirmed_working": true,
+  "new_AI_or_model_required": false
+}

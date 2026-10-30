@@ -1,0 +1,2 @@
+PASS tb_ai_visible_L10 checks=239 pixel_commits=152 normal_publications=154: rejected raw/fault/face, atomic KEY/AUTO forms, combo/NBA epoch priority, delayed/wrong perf, 18 BCD phases, fresh/LAST/expiry/age saturation
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261030_dual_board_buzzer_L10B/video/tests/tb_ai_visible_L10.v:381: $finish called at 1537917000 (1ps)

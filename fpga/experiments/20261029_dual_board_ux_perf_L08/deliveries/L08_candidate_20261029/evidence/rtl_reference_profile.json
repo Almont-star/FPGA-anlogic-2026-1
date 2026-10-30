@@ -1,0 +1,43 @@
+{
+  "scope": "ONE_BEHAVIORAL_DDR_RV32_GPIO_CNN_SIMULATION_NOT_BOARD",
+  "samples": 1,
+  "median_p95_qualification": false,
+  "record": {
+    "version": 1,
+    "frame_id": 305419896,
+    "generation": 1,
+    "state": 1,
+    "complete": true,
+    "fault": false,
+    "fused": false,
+    "clock_hz": 50000000,
+    "cycles": {
+      "read_crc": 5140970,
+      "det_preprocess": 127134233,
+      "det_network": 129321331,
+      "post_crop_quality": 38044618,
+      "id_network": 47687446,
+      "embedding": 156325,
+      "match": 159595,
+      "ai_total": 347648024,
+      "return_transport": 173769
+    },
+    "raw_hex": "4c504631010000005000000001000000785634120100000080f0fa0201000000ea714e0019ea93077349b507ca83440216a7d702a56202006b6f020018b0b81400000000c9a602000000000000000000"
+  },
+  "timings_ms": {
+    "read_crc": 102.8194,
+    "det_preprocess": 2542.68466,
+    "det_network": 2586.42662,
+    "post_crop_quality": 760.89236,
+    "id_network": 953.74892,
+    "embedding": 3.1265,
+    "match": 3.1919,
+    "ai_total": 6952.96048,
+    "return_transport": 3.47538
+  },
+  "source_sha256": {
+    "l08\\export_rtl_profile.py": "085932c9f99a56143e9173a7c177f1652507067707294d41921ce40ac8784cba",
+    "tests\\production_joint_L08_reference_r2\\result.json.profile.bin": "f745f4d7411a7d9775c127a5bbfc98b02c767e08d8e64b136fe6d8f23c38273b",
+    "tests\\production_joint_L08_reference_r2\\summary.json": "7da86993d775f33bc1995a90ec9526c299d43001c542dae62dc85a7712a68837"
+  }
+}

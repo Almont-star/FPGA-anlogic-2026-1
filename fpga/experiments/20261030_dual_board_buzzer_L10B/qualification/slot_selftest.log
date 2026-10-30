@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": {
+    "two_native_arcs_two_proven_ff_slots_pass": true,
+    "third_arc_rejected_even_with_matching_native_statistics": true,
+    "two_arcs_one_active_ff_rejected": true,
+    "wrong_budget_still_rejected": true,
+    "wrong_clock_still_rejected": true,
+    "wrong_source_q_still_rejected": true,
+    "native_truncation_still_rejected": true
+  },
+  "fixture_physical_pin": "u_cnn_roi_overlay/displayed_reg[161]_syn_2.ic",
+  "input_sha256": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261030_dual_board_buzzer_L10B\\qualification_tools_r6\\physical_r6\\slow_path_0650.rpt": "57a80178befc44c6822b896a8aa392a65c15a03fcad7cbbd5cc7cfcd0ba93167",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261030_dual_board_buzzer_L10B\\qualification_tools_r6\\physical_slots.py": "f43ca262aa0ef22d5da66b5853b45e3d00ae13d27b2fea1557b880e74f32fe70",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261030_dual_board_buzzer_L10B\\qualification_tools_r6\\revalidate.py": "5d9cf23a20e68bc9d69a84b363dff5c25563bc5553c6c7eabfede43dcb3d7746",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261030_dual_board_buzzer_L10B\\qualification_tools_r6\\test_physical_slots.py": "9b949de2dc4a83b381c021744e2f068a88d61a0774b6b790390749de1b8629ba"
+  }
+}

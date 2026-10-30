@@ -1,0 +1,6 @@
+RUN-1002 : start command "download -bit ..\..\FPGA-anlogic-2026-1\fpga\experiments\20261030_dual_board_buzzer_L10B\deliveries\L10B_audio_candidate_20261030_r1\bits\VIDEO_L10B_2kHz.bit -mode jtag -spd 7 -cable 0"
+PRG-2014 : Chip validation success: PH1P35MDG324
+RUN-1003 : finish command "download -bit ..\..\FPGA-anlogic-2026-1\fpga\experiments\20261030_dual_board_buzzer_L10B\deliveries\L10B_audio_candidate_20261030_r1\bits\VIDEO_L10B_2kHz.bit -mode jtag -spd 7 -cable 0" in  8.865238s wall, 0.718750s user + 1.078125s system = 1.796875s CPU (20.3%)
+
+RUN-1004 : used memory is 115 MB, reserved memory is 72 MB, peak memory is 204 MB
+GUI-1001 : Downloading succeeded!

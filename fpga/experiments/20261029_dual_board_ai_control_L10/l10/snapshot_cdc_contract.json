@@ -1,0 +1,5543 @@
+{
+  "schema": 1,
+  "role": "video",
+  "module": "ai_snapshot_control",
+  "instance": "u_ai_snapshot_control",
+  "rtl": "video/rtl/ai_snapshot_control.v",
+  "Approved": false,
+  "FullCdcSignoff": false,
+  "interface_frozen": true,
+  "review_status": "Behavioral Icarus simulation only. Build agent must independently audit every synthesized/routed synchronizer and mailbox endpoint, constraints, aliases, clocks and two ERAM banks. No TD or physical signoff was run by snapshot agent.",
+  "parameters": {
+    "SRC_WIDTH": 1280,
+    "SRC_HEIGHT": 720,
+    "STEP": 8,
+    "WIDTH": "SRC_WIDTH/STEP",
+    "HEIGHT": "SRC_HEIGHT/STEP"
+  },
+  "legal_geometry": "SRC_WIDTH divisible by 4 and STEP; SRC_HEIGHT divisible by STEP; STEP>=4 and divisible by 4; WIDTH=SRC_WIDTH/STEP, HEIGHT=SRC_HEIGHT/STEP; 0<WIDTH*HEIGHT<=21845 (16-bit RGB byte address).",
+  "reset": "Both domain resets must be asserted together as for legacy image_snapshot, held across edges of both clocks. RAM and RAM read registers are never reset. Reset aborts outstanding commands, locks and pending requests; independent single-domain reset is not supported.",
+  "RequiredStagePairs": [
+    {
+      "From": "u_ai_snapshot_control/status_req_meta_sys",
+      "To": "u_ai_snapshot_control/status_req_sync_sys",
+      "Clock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "held status request"
+    },
+    {
+      "From": "u_ai_snapshot_control/status_ack_meta_cap",
+      "To": "u_ai_snapshot_control/status_ack_sync_cap",
+      "Clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "Width": 1,
+      "Kind": "status consumed ACK"
+    },
+    {
+      "From": "u_ai_snapshot_control/command_req_meta_cap",
+      "To": "u_ai_snapshot_control/command_req_sync_cap",
+      "Clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "Width": 1,
+      "Kind": "claim/retire command request"
+    },
+    {
+      "From": "u_ai_snapshot_control/command_ack_meta_sys",
+      "To": "u_ai_snapshot_control/command_ack_sync_sys",
+      "Clock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "claim ACK/NACK or retire ACK; qualifies held reply"
+    },
+    {
+      "From": "u_ai_snapshot_control/tx_busy_meta_cap",
+      "To": "u_ai_snapshot_control/tx_busy_sync_cap",
+      "Clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "Width": 1,
+      "Kind": "TX busy advisory level; never grants ownership"
+    }
+  ],
+  "AddedRequiredStagePairs": [
+    {
+      "From": "u_ai_snapshot_control/status_req_meta_sys",
+      "To": "u_ai_snapshot_control/status_req_sync_sys",
+      "Clock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "held status request"
+    },
+    {
+      "From": "u_ai_snapshot_control/status_ack_meta_cap",
+      "To": "u_ai_snapshot_control/status_ack_sync_cap",
+      "Clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "Width": 1,
+      "Kind": "status consumed ACK"
+    },
+    {
+      "From": "u_ai_snapshot_control/command_req_meta_cap",
+      "To": "u_ai_snapshot_control/command_req_sync_cap",
+      "Clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "Width": 1,
+      "Kind": "claim/retire command request"
+    },
+    {
+      "From": "u_ai_snapshot_control/command_ack_meta_sys",
+      "To": "u_ai_snapshot_control/command_ack_sync_sys",
+      "Clock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "claim ACK/NACK or retire ACK; qualifies held reply"
+    },
+    {
+      "From": "u_ai_snapshot_control/tx_busy_meta_cap",
+      "To": "u_ai_snapshot_control/tx_busy_sync_cap",
+      "Clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "Width": 1,
+      "Kind": "TX busy advisory level; never grants ownership"
+    }
+  ],
+  "FirstStageCrossings": [
+    {
+      "From": "u_ai_snapshot_control/status_req_cap",
+      "To": "u_ai_snapshot_control/status_req_meta_sys",
+      "SourceClock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "DestinationClock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "held status request"
+    },
+    {
+      "From": "u_ai_snapshot_control/status_ack_sys",
+      "To": "u_ai_snapshot_control/status_ack_meta_cap",
+      "SourceClock": "sys_clk_50m",
+      "DestinationClock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "Width": 1,
+      "Kind": "status consumed ACK"
+    },
+    {
+      "From": "u_ai_snapshot_control/command_req_sys",
+      "To": "u_ai_snapshot_control/command_req_meta_cap",
+      "SourceClock": "sys_clk_50m",
+      "DestinationClock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "Width": 1,
+      "Kind": "claim/retire command request"
+    },
+    {
+      "From": "u_ai_snapshot_control/command_ack_cap",
+      "To": "u_ai_snapshot_control/command_ack_meta_sys",
+      "SourceClock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "DestinationClock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "claim ACK/NACK or retire ACK; qualifies held reply"
+    },
+    {
+      "From": "u_image_tx/state[3:0] -> state!=IDLE -> I_tx_busy",
+      "To": "u_ai_snapshot_control/tx_busy_meta_cap",
+      "SourceClock": "sys_clk_50m",
+      "DestinationClock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "Width": 1,
+      "Kind": "combinational decode of parent TX state; source is not a single get_regs bit; resolve 4 state flops, do not request get_regs I_tx_busy"
+    }
+  ],
+  "RequiredRegisters": [
+    "u_ai_snapshot_control/status_req_meta_sys",
+    "u_ai_snapshot_control/status_req_sync_sys",
+    "u_ai_snapshot_control/status_ack_meta_cap",
+    "u_ai_snapshot_control/status_ack_sync_cap",
+    "u_ai_snapshot_control/command_req_meta_cap",
+    "u_ai_snapshot_control/command_req_sync_cap",
+    "u_ai_snapshot_control/command_ack_meta_sys",
+    "u_ai_snapshot_control/command_ack_sync_sys",
+    "u_ai_snapshot_control/tx_busy_meta_cap",
+    "u_ai_snapshot_control/tx_busy_sync_cap"
+  ],
+  "AddedRequiredRegisters": [
+    "u_ai_snapshot_control/status_req_meta_sys",
+    "u_ai_snapshot_control/status_req_sync_sys",
+    "u_ai_snapshot_control/status_ack_meta_cap",
+    "u_ai_snapshot_control/status_ack_sync_cap",
+    "u_ai_snapshot_control/command_req_meta_cap",
+    "u_ai_snapshot_control/command_req_sync_cap",
+    "u_ai_snapshot_control/command_ack_meta_sys",
+    "u_ai_snapshot_control/command_ack_sync_sys",
+    "u_ai_snapshot_control/tx_busy_meta_cap",
+    "u_ai_snapshot_control/tx_busy_sync_cap"
+  ],
+  "HeldMailboxes": [
+    {
+      "name": "status",
+      "width": 101,
+      "from": "u_ai_snapshot_control/status_mailbox_cap",
+      "to": "u_ai_snapshot_control/status_sys",
+      "source_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "destination_clock": "sys_clk_50m",
+      "request": "u_ai_snapshot_control/status_req_cap",
+      "acknowledgement": "u_ai_snapshot_control/status_ack_sys",
+      "max_delay_ns": 10.0,
+      "hold_rule": "Source may change only when status_req_cap==status_ack_sync_cap. Destination captures once per synchronized request and returns ACK. Coalescing skips intermediate mode values but never skips the source epoch increments. Enable and mode_epoch share one destination register vector.",
+      "field_layout_msb_first": [
+        {
+          "field": "enabled",
+          "lsb": 100,
+          "msb": 100,
+          "width": 1
+        },
+        {
+          "field": "mode_epoch",
+          "lsb": 68,
+          "msb": 99,
+          "width": 32
+        },
+        {
+          "field": "control_state_low2",
+          "lsb": 66,
+          "msb": 67,
+          "width": 2
+        },
+        {
+          "field": "ready",
+          "lsb": 65,
+          "msb": 65,
+          "width": 1
+        },
+        {
+          "field": "bank",
+          "lsb": 64,
+          "msb": 64,
+          "width": 1
+        },
+        {
+          "field": "version",
+          "lsb": 32,
+          "msb": 63,
+          "width": 32
+        },
+        {
+          "field": "pending_epoch",
+          "lsb": 0,
+          "msb": 31,
+          "width": 32
+        }
+      ],
+      "bits": [
+        {
+          "bit": 0,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[0]",
+          "To": "u_ai_snapshot_control/status_sys[0]"
+        },
+        {
+          "bit": 1,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[1]",
+          "To": "u_ai_snapshot_control/status_sys[1]"
+        },
+        {
+          "bit": 2,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[2]",
+          "To": "u_ai_snapshot_control/status_sys[2]"
+        },
+        {
+          "bit": 3,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[3]",
+          "To": "u_ai_snapshot_control/status_sys[3]"
+        },
+        {
+          "bit": 4,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[4]",
+          "To": "u_ai_snapshot_control/status_sys[4]"
+        },
+        {
+          "bit": 5,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[5]",
+          "To": "u_ai_snapshot_control/status_sys[5]"
+        },
+        {
+          "bit": 6,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[6]",
+          "To": "u_ai_snapshot_control/status_sys[6]"
+        },
+        {
+          "bit": 7,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[7]",
+          "To": "u_ai_snapshot_control/status_sys[7]"
+        },
+        {
+          "bit": 8,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[8]",
+          "To": "u_ai_snapshot_control/status_sys[8]"
+        },
+        {
+          "bit": 9,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[9]",
+          "To": "u_ai_snapshot_control/status_sys[9]"
+        },
+        {
+          "bit": 10,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[10]",
+          "To": "u_ai_snapshot_control/status_sys[10]"
+        },
+        {
+          "bit": 11,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[11]",
+          "To": "u_ai_snapshot_control/status_sys[11]"
+        },
+        {
+          "bit": 12,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[12]",
+          "To": "u_ai_snapshot_control/status_sys[12]"
+        },
+        {
+          "bit": 13,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[13]",
+          "To": "u_ai_snapshot_control/status_sys[13]"
+        },
+        {
+          "bit": 14,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[14]",
+          "To": "u_ai_snapshot_control/status_sys[14]"
+        },
+        {
+          "bit": 15,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[15]",
+          "To": "u_ai_snapshot_control/status_sys[15]"
+        },
+        {
+          "bit": 16,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[16]",
+          "To": "u_ai_snapshot_control/status_sys[16]"
+        },
+        {
+          "bit": 17,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[17]",
+          "To": "u_ai_snapshot_control/status_sys[17]"
+        },
+        {
+          "bit": 18,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[18]",
+          "To": "u_ai_snapshot_control/status_sys[18]"
+        },
+        {
+          "bit": 19,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[19]",
+          "To": "u_ai_snapshot_control/status_sys[19]"
+        },
+        {
+          "bit": 20,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[20]",
+          "To": "u_ai_snapshot_control/status_sys[20]"
+        },
+        {
+          "bit": 21,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[21]",
+          "To": "u_ai_snapshot_control/status_sys[21]"
+        },
+        {
+          "bit": 22,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[22]",
+          "To": "u_ai_snapshot_control/status_sys[22]"
+        },
+        {
+          "bit": 23,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[23]",
+          "To": "u_ai_snapshot_control/status_sys[23]"
+        },
+        {
+          "bit": 24,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[24]",
+          "To": "u_ai_snapshot_control/status_sys[24]"
+        },
+        {
+          "bit": 25,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[25]",
+          "To": "u_ai_snapshot_control/status_sys[25]"
+        },
+        {
+          "bit": 26,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[26]",
+          "To": "u_ai_snapshot_control/status_sys[26]"
+        },
+        {
+          "bit": 27,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[27]",
+          "To": "u_ai_snapshot_control/status_sys[27]"
+        },
+        {
+          "bit": 28,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[28]",
+          "To": "u_ai_snapshot_control/status_sys[28]"
+        },
+        {
+          "bit": 29,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[29]",
+          "To": "u_ai_snapshot_control/status_sys[29]"
+        },
+        {
+          "bit": 30,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[30]",
+          "To": "u_ai_snapshot_control/status_sys[30]"
+        },
+        {
+          "bit": 31,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[31]",
+          "To": "u_ai_snapshot_control/status_sys[31]"
+        },
+        {
+          "bit": 32,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[32]",
+          "To": "u_ai_snapshot_control/status_sys[32]"
+        },
+        {
+          "bit": 33,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[33]",
+          "To": "u_ai_snapshot_control/status_sys[33]"
+        },
+        {
+          "bit": 34,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[34]",
+          "To": "u_ai_snapshot_control/status_sys[34]"
+        },
+        {
+          "bit": 35,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[35]",
+          "To": "u_ai_snapshot_control/status_sys[35]"
+        },
+        {
+          "bit": 36,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[36]",
+          "To": "u_ai_snapshot_control/status_sys[36]"
+        },
+        {
+          "bit": 37,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[37]",
+          "To": "u_ai_snapshot_control/status_sys[37]"
+        },
+        {
+          "bit": 38,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[38]",
+          "To": "u_ai_snapshot_control/status_sys[38]"
+        },
+        {
+          "bit": 39,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[39]",
+          "To": "u_ai_snapshot_control/status_sys[39]"
+        },
+        {
+          "bit": 40,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[40]",
+          "To": "u_ai_snapshot_control/status_sys[40]"
+        },
+        {
+          "bit": 41,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[41]",
+          "To": "u_ai_snapshot_control/status_sys[41]"
+        },
+        {
+          "bit": 42,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[42]",
+          "To": "u_ai_snapshot_control/status_sys[42]"
+        },
+        {
+          "bit": 43,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[43]",
+          "To": "u_ai_snapshot_control/status_sys[43]"
+        },
+        {
+          "bit": 44,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[44]",
+          "To": "u_ai_snapshot_control/status_sys[44]"
+        },
+        {
+          "bit": 45,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[45]",
+          "To": "u_ai_snapshot_control/status_sys[45]"
+        },
+        {
+          "bit": 46,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[46]",
+          "To": "u_ai_snapshot_control/status_sys[46]"
+        },
+        {
+          "bit": 47,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[47]",
+          "To": "u_ai_snapshot_control/status_sys[47]"
+        },
+        {
+          "bit": 48,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[48]",
+          "To": "u_ai_snapshot_control/status_sys[48]"
+        },
+        {
+          "bit": 49,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[49]",
+          "To": "u_ai_snapshot_control/status_sys[49]"
+        },
+        {
+          "bit": 50,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[50]",
+          "To": "u_ai_snapshot_control/status_sys[50]"
+        },
+        {
+          "bit": 51,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[51]",
+          "To": "u_ai_snapshot_control/status_sys[51]"
+        },
+        {
+          "bit": 52,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[52]",
+          "To": "u_ai_snapshot_control/status_sys[52]"
+        },
+        {
+          "bit": 53,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[53]",
+          "To": "u_ai_snapshot_control/status_sys[53]"
+        },
+        {
+          "bit": 54,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[54]",
+          "To": "u_ai_snapshot_control/status_sys[54]"
+        },
+        {
+          "bit": 55,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[55]",
+          "To": "u_ai_snapshot_control/status_sys[55]"
+        },
+        {
+          "bit": 56,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[56]",
+          "To": "u_ai_snapshot_control/status_sys[56]"
+        },
+        {
+          "bit": 57,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[57]",
+          "To": "u_ai_snapshot_control/status_sys[57]"
+        },
+        {
+          "bit": 58,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[58]",
+          "To": "u_ai_snapshot_control/status_sys[58]"
+        },
+        {
+          "bit": 59,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[59]",
+          "To": "u_ai_snapshot_control/status_sys[59]"
+        },
+        {
+          "bit": 60,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[60]",
+          "To": "u_ai_snapshot_control/status_sys[60]"
+        },
+        {
+          "bit": 61,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[61]",
+          "To": "u_ai_snapshot_control/status_sys[61]"
+        },
+        {
+          "bit": 62,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[62]",
+          "To": "u_ai_snapshot_control/status_sys[62]"
+        },
+        {
+          "bit": 63,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[63]",
+          "To": "u_ai_snapshot_control/status_sys[63]"
+        },
+        {
+          "bit": 64,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[64]",
+          "To": "u_ai_snapshot_control/status_sys[64]"
+        },
+        {
+          "bit": 65,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[65]",
+          "To": "u_ai_snapshot_control/status_sys[65]"
+        },
+        {
+          "bit": 66,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[66]",
+          "To": "u_ai_snapshot_control/status_sys[66]"
+        },
+        {
+          "bit": 67,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[67]",
+          "To": "u_ai_snapshot_control/status_sys[67]"
+        },
+        {
+          "bit": 68,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[68]",
+          "To": "u_ai_snapshot_control/status_sys[68]",
+          "FromAliases": [
+            "u_ai_snapshot_control/status_mailbox_cap[100]"
+          ],
+          "ToAliases": [
+            "u_ai_snapshot_control/status_sys[100]",
+            "u_ai_snapshot_control/O_mode_enabled",
+            "u_ai_snapshot_control/O_mode_epoch[0]",
+            "S_ai_mode_enabled",
+            "S_ai_mode_epoch[0]"
+          ],
+          "EquivalenceProof": "SequentialEquivalenceClasses: held_status_source_enable_epoch0 and held_status_destination_enable_epoch0"
+        },
+        {
+          "bit": 69,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[69]",
+          "To": "u_ai_snapshot_control/status_sys[69]"
+        },
+        {
+          "bit": 70,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[70]",
+          "To": "u_ai_snapshot_control/status_sys[70]"
+        },
+        {
+          "bit": 71,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[71]",
+          "To": "u_ai_snapshot_control/status_sys[71]"
+        },
+        {
+          "bit": 72,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[72]",
+          "To": "u_ai_snapshot_control/status_sys[72]"
+        },
+        {
+          "bit": 73,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[73]",
+          "To": "u_ai_snapshot_control/status_sys[73]"
+        },
+        {
+          "bit": 74,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[74]",
+          "To": "u_ai_snapshot_control/status_sys[74]"
+        },
+        {
+          "bit": 75,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[75]",
+          "To": "u_ai_snapshot_control/status_sys[75]"
+        },
+        {
+          "bit": 76,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[76]",
+          "To": "u_ai_snapshot_control/status_sys[76]"
+        },
+        {
+          "bit": 77,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[77]",
+          "To": "u_ai_snapshot_control/status_sys[77]"
+        },
+        {
+          "bit": 78,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[78]",
+          "To": "u_ai_snapshot_control/status_sys[78]"
+        },
+        {
+          "bit": 79,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[79]",
+          "To": "u_ai_snapshot_control/status_sys[79]"
+        },
+        {
+          "bit": 80,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[80]",
+          "To": "u_ai_snapshot_control/status_sys[80]"
+        },
+        {
+          "bit": 81,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[81]",
+          "To": "u_ai_snapshot_control/status_sys[81]"
+        },
+        {
+          "bit": 82,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[82]",
+          "To": "u_ai_snapshot_control/status_sys[82]"
+        },
+        {
+          "bit": 83,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[83]",
+          "To": "u_ai_snapshot_control/status_sys[83]"
+        },
+        {
+          "bit": 84,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[84]",
+          "To": "u_ai_snapshot_control/status_sys[84]"
+        },
+        {
+          "bit": 85,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[85]",
+          "To": "u_ai_snapshot_control/status_sys[85]"
+        },
+        {
+          "bit": 86,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[86]",
+          "To": "u_ai_snapshot_control/status_sys[86]"
+        },
+        {
+          "bit": 87,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[87]",
+          "To": "u_ai_snapshot_control/status_sys[87]"
+        },
+        {
+          "bit": 88,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[88]",
+          "To": "u_ai_snapshot_control/status_sys[88]"
+        },
+        {
+          "bit": 89,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[89]",
+          "To": "u_ai_snapshot_control/status_sys[89]"
+        },
+        {
+          "bit": 90,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[90]",
+          "To": "u_ai_snapshot_control/status_sys[90]"
+        },
+        {
+          "bit": 91,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[91]",
+          "To": "u_ai_snapshot_control/status_sys[91]"
+        },
+        {
+          "bit": 92,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[92]",
+          "To": "u_ai_snapshot_control/status_sys[92]"
+        },
+        {
+          "bit": 93,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[93]",
+          "To": "u_ai_snapshot_control/status_sys[93]"
+        },
+        {
+          "bit": 94,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[94]",
+          "To": "u_ai_snapshot_control/status_sys[94]"
+        },
+        {
+          "bit": 95,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[95]",
+          "To": "u_ai_snapshot_control/status_sys[95]"
+        },
+        {
+          "bit": 96,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[96]",
+          "To": "u_ai_snapshot_control/status_sys[96]"
+        },
+        {
+          "bit": 97,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[97]",
+          "To": "u_ai_snapshot_control/status_sys[97]"
+        },
+        {
+          "bit": 98,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[98]",
+          "To": "u_ai_snapshot_control/status_sys[98]"
+        },
+        {
+          "bit": 99,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[99]",
+          "To": "u_ai_snapshot_control/status_sys[99]"
+        },
+        {
+          "bit": 100,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[100]",
+          "To": "u_ai_snapshot_control/status_sys[100]",
+          "FromAliases": [
+            "u_ai_snapshot_control/status_mailbox_cap[68]"
+          ],
+          "ToAliases": [
+            "u_ai_snapshot_control/status_sys[68]",
+            "u_ai_snapshot_control/O_mode_enabled",
+            "u_ai_snapshot_control/O_mode_epoch[0]",
+            "S_ai_mode_enabled",
+            "S_ai_mode_epoch[0]"
+          ],
+          "EquivalenceProof": "SequentialEquivalenceClasses: held_status_source_enable_epoch0 and held_status_destination_enable_epoch0"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "width": 66,
+      "from": "u_ai_snapshot_control/command_mailbox_sys",
+      "to": "u_ai_snapshot_control/command_cap",
+      "source_clock": "sys_clk_50m",
+      "destination_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "request": "u_ai_snapshot_control/command_req_sys",
+      "acknowledgement": "u_ai_snapshot_control/command_ack_cap",
+      "max_delay_ns": 10.0,
+      "hold_rule": "Source held while command_wait, including synchronization, destination capture, cap execution, reply capture and sys consumption. cap captures command_cap before executing it on the next cap edge. ACK changes only after execution; mode/key priority produces a NACK for an invalid claim.",
+      "field_layout_msb_first": [
+        {
+          "field": "retire_not_claim",
+          "lsb": 65,
+          "msb": 65,
+          "width": 1
+        },
+        {
+          "field": "bank",
+          "lsb": 64,
+          "msb": 64,
+          "width": 1
+        },
+        {
+          "field": "version",
+          "lsb": 32,
+          "msb": 63,
+          "width": 32
+        },
+        {
+          "field": "epoch",
+          "lsb": 0,
+          "msb": 31,
+          "width": 32
+        }
+      ],
+      "bits": [
+        {
+          "bit": 0,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[0]",
+          "To": "u_ai_snapshot_control/command_cap[0]"
+        },
+        {
+          "bit": 1,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[1]",
+          "To": "u_ai_snapshot_control/command_cap[1]"
+        },
+        {
+          "bit": 2,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[2]",
+          "To": "u_ai_snapshot_control/command_cap[2]"
+        },
+        {
+          "bit": 3,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[3]",
+          "To": "u_ai_snapshot_control/command_cap[3]"
+        },
+        {
+          "bit": 4,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[4]",
+          "To": "u_ai_snapshot_control/command_cap[4]"
+        },
+        {
+          "bit": 5,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[5]",
+          "To": "u_ai_snapshot_control/command_cap[5]"
+        },
+        {
+          "bit": 6,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[6]",
+          "To": "u_ai_snapshot_control/command_cap[6]"
+        },
+        {
+          "bit": 7,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[7]",
+          "To": "u_ai_snapshot_control/command_cap[7]"
+        },
+        {
+          "bit": 8,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[8]",
+          "To": "u_ai_snapshot_control/command_cap[8]"
+        },
+        {
+          "bit": 9,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[9]",
+          "To": "u_ai_snapshot_control/command_cap[9]"
+        },
+        {
+          "bit": 10,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[10]",
+          "To": "u_ai_snapshot_control/command_cap[10]"
+        },
+        {
+          "bit": 11,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[11]",
+          "To": "u_ai_snapshot_control/command_cap[11]"
+        },
+        {
+          "bit": 12,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[12]",
+          "To": "u_ai_snapshot_control/command_cap[12]"
+        },
+        {
+          "bit": 13,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[13]",
+          "To": "u_ai_snapshot_control/command_cap[13]"
+        },
+        {
+          "bit": 14,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[14]",
+          "To": "u_ai_snapshot_control/command_cap[14]"
+        },
+        {
+          "bit": 15,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[15]",
+          "To": "u_ai_snapshot_control/command_cap[15]"
+        },
+        {
+          "bit": 16,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[16]",
+          "To": "u_ai_snapshot_control/command_cap[16]"
+        },
+        {
+          "bit": 17,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[17]",
+          "To": "u_ai_snapshot_control/command_cap[17]"
+        },
+        {
+          "bit": 18,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[18]",
+          "To": "u_ai_snapshot_control/command_cap[18]"
+        },
+        {
+          "bit": 19,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[19]",
+          "To": "u_ai_snapshot_control/command_cap[19]"
+        },
+        {
+          "bit": 20,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[20]",
+          "To": "u_ai_snapshot_control/command_cap[20]"
+        },
+        {
+          "bit": 21,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[21]",
+          "To": "u_ai_snapshot_control/command_cap[21]"
+        },
+        {
+          "bit": 22,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[22]",
+          "To": "u_ai_snapshot_control/command_cap[22]"
+        },
+        {
+          "bit": 23,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[23]",
+          "To": "u_ai_snapshot_control/command_cap[23]"
+        },
+        {
+          "bit": 24,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[24]",
+          "To": "u_ai_snapshot_control/command_cap[24]"
+        },
+        {
+          "bit": 25,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[25]",
+          "To": "u_ai_snapshot_control/command_cap[25]"
+        },
+        {
+          "bit": 26,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[26]",
+          "To": "u_ai_snapshot_control/command_cap[26]"
+        },
+        {
+          "bit": 27,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[27]",
+          "To": "u_ai_snapshot_control/command_cap[27]"
+        },
+        {
+          "bit": 28,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[28]",
+          "To": "u_ai_snapshot_control/command_cap[28]"
+        },
+        {
+          "bit": 29,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[29]",
+          "To": "u_ai_snapshot_control/command_cap[29]"
+        },
+        {
+          "bit": 30,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[30]",
+          "To": "u_ai_snapshot_control/command_cap[30]"
+        },
+        {
+          "bit": 31,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[31]",
+          "To": "u_ai_snapshot_control/command_cap[31]"
+        },
+        {
+          "bit": 32,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[32]",
+          "To": "u_ai_snapshot_control/command_cap[32]"
+        },
+        {
+          "bit": 33,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[33]",
+          "To": "u_ai_snapshot_control/command_cap[33]"
+        },
+        {
+          "bit": 34,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[34]",
+          "To": "u_ai_snapshot_control/command_cap[34]"
+        },
+        {
+          "bit": 35,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[35]",
+          "To": "u_ai_snapshot_control/command_cap[35]"
+        },
+        {
+          "bit": 36,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[36]",
+          "To": "u_ai_snapshot_control/command_cap[36]"
+        },
+        {
+          "bit": 37,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[37]",
+          "To": "u_ai_snapshot_control/command_cap[37]"
+        },
+        {
+          "bit": 38,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[38]",
+          "To": "u_ai_snapshot_control/command_cap[38]"
+        },
+        {
+          "bit": 39,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[39]",
+          "To": "u_ai_snapshot_control/command_cap[39]"
+        },
+        {
+          "bit": 40,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[40]",
+          "To": "u_ai_snapshot_control/command_cap[40]"
+        },
+        {
+          "bit": 41,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[41]",
+          "To": "u_ai_snapshot_control/command_cap[41]"
+        },
+        {
+          "bit": 42,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[42]",
+          "To": "u_ai_snapshot_control/command_cap[42]"
+        },
+        {
+          "bit": 43,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[43]",
+          "To": "u_ai_snapshot_control/command_cap[43]"
+        },
+        {
+          "bit": 44,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[44]",
+          "To": "u_ai_snapshot_control/command_cap[44]"
+        },
+        {
+          "bit": 45,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[45]",
+          "To": "u_ai_snapshot_control/command_cap[45]"
+        },
+        {
+          "bit": 46,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[46]",
+          "To": "u_ai_snapshot_control/command_cap[46]"
+        },
+        {
+          "bit": 47,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[47]",
+          "To": "u_ai_snapshot_control/command_cap[47]"
+        },
+        {
+          "bit": 48,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[48]",
+          "To": "u_ai_snapshot_control/command_cap[48]"
+        },
+        {
+          "bit": 49,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[49]",
+          "To": "u_ai_snapshot_control/command_cap[49]"
+        },
+        {
+          "bit": 50,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[50]",
+          "To": "u_ai_snapshot_control/command_cap[50]"
+        },
+        {
+          "bit": 51,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[51]",
+          "To": "u_ai_snapshot_control/command_cap[51]"
+        },
+        {
+          "bit": 52,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[52]",
+          "To": "u_ai_snapshot_control/command_cap[52]"
+        },
+        {
+          "bit": 53,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[53]",
+          "To": "u_ai_snapshot_control/command_cap[53]"
+        },
+        {
+          "bit": 54,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[54]",
+          "To": "u_ai_snapshot_control/command_cap[54]"
+        },
+        {
+          "bit": 55,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[55]",
+          "To": "u_ai_snapshot_control/command_cap[55]"
+        },
+        {
+          "bit": 56,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[56]",
+          "To": "u_ai_snapshot_control/command_cap[56]"
+        },
+        {
+          "bit": 57,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[57]",
+          "To": "u_ai_snapshot_control/command_cap[57]"
+        },
+        {
+          "bit": 58,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[58]",
+          "To": "u_ai_snapshot_control/command_cap[58]"
+        },
+        {
+          "bit": 59,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[59]",
+          "To": "u_ai_snapshot_control/command_cap[59]"
+        },
+        {
+          "bit": 60,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[60]",
+          "To": "u_ai_snapshot_control/command_cap[60]"
+        },
+        {
+          "bit": 61,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[61]",
+          "To": "u_ai_snapshot_control/command_cap[61]"
+        },
+        {
+          "bit": 62,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[62]",
+          "To": "u_ai_snapshot_control/command_cap[62]"
+        },
+        {
+          "bit": 63,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[63]",
+          "To": "u_ai_snapshot_control/command_cap[63]"
+        },
+        {
+          "bit": 64,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[64]",
+          "To": "u_ai_snapshot_control/command_cap[64]"
+        },
+        {
+          "bit": 65,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[65]",
+          "To": "u_ai_snapshot_control/command_cap[65]"
+        }
+      ]
+    },
+    {
+      "name": "reply",
+      "width": 99,
+      "from": "u_ai_snapshot_control/reply_mailbox_cap",
+      "to": "u_ai_snapshot_control/reply_sys",
+      "source_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "destination_clock": "sys_clk_50m",
+      "request": "u_ai_snapshot_control/command_ack_cap",
+      "acknowledgement": "u_ai_snapshot_control/command_req_sys",
+      "max_delay_ns": 10.0,
+      "hold_rule": "Reply is published with command_ack_cap and held until execution of a subsequent command. sys captures reply_sys after synchronized ACK and consumes it on the next sys edge. A subsequent command cannot be issued until that consumption; command_req_sys is therefore an implicit reply receipt, not a separately synchronized ACK chain.",
+      "field_layout_msb_first": [
+        {
+          "field": "claim_ack",
+          "lsb": 98,
+          "msb": 98,
+          "width": 1
+        },
+        {
+          "field": "bank",
+          "lsb": 97,
+          "msb": 97,
+          "width": 1
+        },
+        {
+          "field": "version",
+          "lsb": 65,
+          "msb": 96,
+          "width": 32
+        },
+        {
+          "field": "frame_id",
+          "lsb": 33,
+          "msb": 64,
+          "width": 32
+        },
+        {
+          "field": "manual",
+          "lsb": 32,
+          "msb": 32,
+          "width": 1
+        },
+        {
+          "field": "epoch",
+          "lsb": 0,
+          "msb": 31,
+          "width": 32
+        }
+      ],
+      "bits": [
+        {
+          "bit": 0,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[0]",
+          "To": "u_ai_snapshot_control/reply_sys[0]"
+        },
+        {
+          "bit": 1,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[1]",
+          "To": "u_ai_snapshot_control/reply_sys[1]"
+        },
+        {
+          "bit": 2,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[2]",
+          "To": "u_ai_snapshot_control/reply_sys[2]"
+        },
+        {
+          "bit": 3,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[3]",
+          "To": "u_ai_snapshot_control/reply_sys[3]"
+        },
+        {
+          "bit": 4,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[4]",
+          "To": "u_ai_snapshot_control/reply_sys[4]"
+        },
+        {
+          "bit": 5,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[5]",
+          "To": "u_ai_snapshot_control/reply_sys[5]"
+        },
+        {
+          "bit": 6,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[6]",
+          "To": "u_ai_snapshot_control/reply_sys[6]"
+        },
+        {
+          "bit": 7,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[7]",
+          "To": "u_ai_snapshot_control/reply_sys[7]"
+        },
+        {
+          "bit": 8,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[8]",
+          "To": "u_ai_snapshot_control/reply_sys[8]"
+        },
+        {
+          "bit": 9,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[9]",
+          "To": "u_ai_snapshot_control/reply_sys[9]"
+        },
+        {
+          "bit": 10,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[10]",
+          "To": "u_ai_snapshot_control/reply_sys[10]"
+        },
+        {
+          "bit": 11,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[11]",
+          "To": "u_ai_snapshot_control/reply_sys[11]"
+        },
+        {
+          "bit": 12,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[12]",
+          "To": "u_ai_snapshot_control/reply_sys[12]"
+        },
+        {
+          "bit": 13,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[13]",
+          "To": "u_ai_snapshot_control/reply_sys[13]"
+        },
+        {
+          "bit": 14,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[14]",
+          "To": "u_ai_snapshot_control/reply_sys[14]"
+        },
+        {
+          "bit": 15,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[15]",
+          "To": "u_ai_snapshot_control/reply_sys[15]"
+        },
+        {
+          "bit": 16,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[16]",
+          "To": "u_ai_snapshot_control/reply_sys[16]"
+        },
+        {
+          "bit": 17,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[17]",
+          "To": "u_ai_snapshot_control/reply_sys[17]"
+        },
+        {
+          "bit": 18,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[18]",
+          "To": "u_ai_snapshot_control/reply_sys[18]"
+        },
+        {
+          "bit": 19,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[19]",
+          "To": "u_ai_snapshot_control/reply_sys[19]"
+        },
+        {
+          "bit": 20,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[20]",
+          "To": "u_ai_snapshot_control/reply_sys[20]"
+        },
+        {
+          "bit": 21,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[21]",
+          "To": "u_ai_snapshot_control/reply_sys[21]"
+        },
+        {
+          "bit": 22,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[22]",
+          "To": "u_ai_snapshot_control/reply_sys[22]"
+        },
+        {
+          "bit": 23,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[23]",
+          "To": "u_ai_snapshot_control/reply_sys[23]"
+        },
+        {
+          "bit": 24,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[24]",
+          "To": "u_ai_snapshot_control/reply_sys[24]"
+        },
+        {
+          "bit": 25,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[25]",
+          "To": "u_ai_snapshot_control/reply_sys[25]"
+        },
+        {
+          "bit": 26,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[26]",
+          "To": "u_ai_snapshot_control/reply_sys[26]"
+        },
+        {
+          "bit": 27,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[27]",
+          "To": "u_ai_snapshot_control/reply_sys[27]"
+        },
+        {
+          "bit": 28,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[28]",
+          "To": "u_ai_snapshot_control/reply_sys[28]"
+        },
+        {
+          "bit": 29,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[29]",
+          "To": "u_ai_snapshot_control/reply_sys[29]"
+        },
+        {
+          "bit": 30,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[30]",
+          "To": "u_ai_snapshot_control/reply_sys[30]"
+        },
+        {
+          "bit": 31,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[31]",
+          "To": "u_ai_snapshot_control/reply_sys[31]"
+        },
+        {
+          "bit": 32,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[32]",
+          "To": "u_ai_snapshot_control/reply_sys[32]"
+        },
+        {
+          "bit": 33,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[33]",
+          "To": "u_ai_snapshot_control/reply_sys[33]"
+        },
+        {
+          "bit": 34,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[34]",
+          "To": "u_ai_snapshot_control/reply_sys[34]"
+        },
+        {
+          "bit": 35,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[35]",
+          "To": "u_ai_snapshot_control/reply_sys[35]"
+        },
+        {
+          "bit": 36,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[36]",
+          "To": "u_ai_snapshot_control/reply_sys[36]"
+        },
+        {
+          "bit": 37,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[37]",
+          "To": "u_ai_snapshot_control/reply_sys[37]"
+        },
+        {
+          "bit": 38,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[38]",
+          "To": "u_ai_snapshot_control/reply_sys[38]"
+        },
+        {
+          "bit": 39,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[39]",
+          "To": "u_ai_snapshot_control/reply_sys[39]"
+        },
+        {
+          "bit": 40,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[40]",
+          "To": "u_ai_snapshot_control/reply_sys[40]"
+        },
+        {
+          "bit": 41,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[41]",
+          "To": "u_ai_snapshot_control/reply_sys[41]"
+        },
+        {
+          "bit": 42,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[42]",
+          "To": "u_ai_snapshot_control/reply_sys[42]"
+        },
+        {
+          "bit": 43,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[43]",
+          "To": "u_ai_snapshot_control/reply_sys[43]"
+        },
+        {
+          "bit": 44,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[44]",
+          "To": "u_ai_snapshot_control/reply_sys[44]"
+        },
+        {
+          "bit": 45,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[45]",
+          "To": "u_ai_snapshot_control/reply_sys[45]"
+        },
+        {
+          "bit": 46,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[46]",
+          "To": "u_ai_snapshot_control/reply_sys[46]"
+        },
+        {
+          "bit": 47,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[47]",
+          "To": "u_ai_snapshot_control/reply_sys[47]"
+        },
+        {
+          "bit": 48,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[48]",
+          "To": "u_ai_snapshot_control/reply_sys[48]"
+        },
+        {
+          "bit": 49,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[49]",
+          "To": "u_ai_snapshot_control/reply_sys[49]"
+        },
+        {
+          "bit": 50,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[50]",
+          "To": "u_ai_snapshot_control/reply_sys[50]"
+        },
+        {
+          "bit": 51,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[51]",
+          "To": "u_ai_snapshot_control/reply_sys[51]"
+        },
+        {
+          "bit": 52,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[52]",
+          "To": "u_ai_snapshot_control/reply_sys[52]"
+        },
+        {
+          "bit": 53,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[53]",
+          "To": "u_ai_snapshot_control/reply_sys[53]"
+        },
+        {
+          "bit": 54,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[54]",
+          "To": "u_ai_snapshot_control/reply_sys[54]"
+        },
+        {
+          "bit": 55,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[55]",
+          "To": "u_ai_snapshot_control/reply_sys[55]"
+        },
+        {
+          "bit": 56,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[56]",
+          "To": "u_ai_snapshot_control/reply_sys[56]"
+        },
+        {
+          "bit": 57,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[57]",
+          "To": "u_ai_snapshot_control/reply_sys[57]"
+        },
+        {
+          "bit": 58,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[58]",
+          "To": "u_ai_snapshot_control/reply_sys[58]"
+        },
+        {
+          "bit": 59,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[59]",
+          "To": "u_ai_snapshot_control/reply_sys[59]"
+        },
+        {
+          "bit": 60,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[60]",
+          "To": "u_ai_snapshot_control/reply_sys[60]"
+        },
+        {
+          "bit": 61,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[61]",
+          "To": "u_ai_snapshot_control/reply_sys[61]"
+        },
+        {
+          "bit": 62,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[62]",
+          "To": "u_ai_snapshot_control/reply_sys[62]"
+        },
+        {
+          "bit": 63,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[63]",
+          "To": "u_ai_snapshot_control/reply_sys[63]"
+        },
+        {
+          "bit": 64,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[64]",
+          "To": "u_ai_snapshot_control/reply_sys[64]"
+        },
+        {
+          "bit": 65,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[65]",
+          "To": "u_ai_snapshot_control/reply_sys[65]"
+        },
+        {
+          "bit": 66,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[66]",
+          "To": "u_ai_snapshot_control/reply_sys[66]"
+        },
+        {
+          "bit": 67,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[67]",
+          "To": "u_ai_snapshot_control/reply_sys[67]"
+        },
+        {
+          "bit": 68,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[68]",
+          "To": "u_ai_snapshot_control/reply_sys[68]"
+        },
+        {
+          "bit": 69,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[69]",
+          "To": "u_ai_snapshot_control/reply_sys[69]"
+        },
+        {
+          "bit": 70,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[70]",
+          "To": "u_ai_snapshot_control/reply_sys[70]"
+        },
+        {
+          "bit": 71,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[71]",
+          "To": "u_ai_snapshot_control/reply_sys[71]"
+        },
+        {
+          "bit": 72,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[72]",
+          "To": "u_ai_snapshot_control/reply_sys[72]"
+        },
+        {
+          "bit": 73,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[73]",
+          "To": "u_ai_snapshot_control/reply_sys[73]"
+        },
+        {
+          "bit": 74,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[74]",
+          "To": "u_ai_snapshot_control/reply_sys[74]"
+        },
+        {
+          "bit": 75,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[75]",
+          "To": "u_ai_snapshot_control/reply_sys[75]"
+        },
+        {
+          "bit": 76,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[76]",
+          "To": "u_ai_snapshot_control/reply_sys[76]"
+        },
+        {
+          "bit": 77,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[77]",
+          "To": "u_ai_snapshot_control/reply_sys[77]"
+        },
+        {
+          "bit": 78,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[78]",
+          "To": "u_ai_snapshot_control/reply_sys[78]"
+        },
+        {
+          "bit": 79,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[79]",
+          "To": "u_ai_snapshot_control/reply_sys[79]"
+        },
+        {
+          "bit": 80,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[80]",
+          "To": "u_ai_snapshot_control/reply_sys[80]"
+        },
+        {
+          "bit": 81,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[81]",
+          "To": "u_ai_snapshot_control/reply_sys[81]"
+        },
+        {
+          "bit": 82,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[82]",
+          "To": "u_ai_snapshot_control/reply_sys[82]"
+        },
+        {
+          "bit": 83,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[83]",
+          "To": "u_ai_snapshot_control/reply_sys[83]"
+        },
+        {
+          "bit": 84,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[84]",
+          "To": "u_ai_snapshot_control/reply_sys[84]"
+        },
+        {
+          "bit": 85,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[85]",
+          "To": "u_ai_snapshot_control/reply_sys[85]"
+        },
+        {
+          "bit": 86,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[86]",
+          "To": "u_ai_snapshot_control/reply_sys[86]"
+        },
+        {
+          "bit": 87,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[87]",
+          "To": "u_ai_snapshot_control/reply_sys[87]"
+        },
+        {
+          "bit": 88,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[88]",
+          "To": "u_ai_snapshot_control/reply_sys[88]"
+        },
+        {
+          "bit": 89,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[89]",
+          "To": "u_ai_snapshot_control/reply_sys[89]"
+        },
+        {
+          "bit": 90,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[90]",
+          "To": "u_ai_snapshot_control/reply_sys[90]"
+        },
+        {
+          "bit": 91,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[91]",
+          "To": "u_ai_snapshot_control/reply_sys[91]"
+        },
+        {
+          "bit": 92,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[92]",
+          "To": "u_ai_snapshot_control/reply_sys[92]"
+        },
+        {
+          "bit": 93,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[93]",
+          "To": "u_ai_snapshot_control/reply_sys[93]"
+        },
+        {
+          "bit": 94,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[94]",
+          "To": "u_ai_snapshot_control/reply_sys[94]"
+        },
+        {
+          "bit": 95,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[95]",
+          "To": "u_ai_snapshot_control/reply_sys[95]"
+        },
+        {
+          "bit": 96,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[96]",
+          "To": "u_ai_snapshot_control/reply_sys[96]"
+        },
+        {
+          "bit": 97,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[97]",
+          "To": "u_ai_snapshot_control/reply_sys[97]"
+        },
+        {
+          "bit": 98,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[98]",
+          "To": "u_ai_snapshot_control/reply_sys[98]"
+        }
+      ]
+    }
+  ],
+  "Mailboxes": [
+    {
+      "name": "status",
+      "width": 101,
+      "from": "u_ai_snapshot_control/status_mailbox_cap",
+      "to": "u_ai_snapshot_control/status_sys",
+      "source_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "destination_clock": "sys_clk_50m",
+      "request": "u_ai_snapshot_control/status_req_cap",
+      "acknowledgement": "u_ai_snapshot_control/status_ack_sys",
+      "max_delay_ns": 10.0,
+      "hold_rule": "Source may change only when status_req_cap==status_ack_sync_cap. Destination captures once per synchronized request and returns ACK. Coalescing skips intermediate mode values but never skips the source epoch increments. Enable and mode_epoch share one destination register vector.",
+      "field_layout_msb_first": [
+        {
+          "field": "enabled",
+          "lsb": 100,
+          "msb": 100,
+          "width": 1
+        },
+        {
+          "field": "mode_epoch",
+          "lsb": 68,
+          "msb": 99,
+          "width": 32
+        },
+        {
+          "field": "control_state_low2",
+          "lsb": 66,
+          "msb": 67,
+          "width": 2
+        },
+        {
+          "field": "ready",
+          "lsb": 65,
+          "msb": 65,
+          "width": 1
+        },
+        {
+          "field": "bank",
+          "lsb": 64,
+          "msb": 64,
+          "width": 1
+        },
+        {
+          "field": "version",
+          "lsb": 32,
+          "msb": 63,
+          "width": 32
+        },
+        {
+          "field": "pending_epoch",
+          "lsb": 0,
+          "msb": 31,
+          "width": 32
+        }
+      ],
+      "bits": [
+        {
+          "bit": 0,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[0]",
+          "To": "u_ai_snapshot_control/status_sys[0]"
+        },
+        {
+          "bit": 1,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[1]",
+          "To": "u_ai_snapshot_control/status_sys[1]"
+        },
+        {
+          "bit": 2,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[2]",
+          "To": "u_ai_snapshot_control/status_sys[2]"
+        },
+        {
+          "bit": 3,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[3]",
+          "To": "u_ai_snapshot_control/status_sys[3]"
+        },
+        {
+          "bit": 4,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[4]",
+          "To": "u_ai_snapshot_control/status_sys[4]"
+        },
+        {
+          "bit": 5,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[5]",
+          "To": "u_ai_snapshot_control/status_sys[5]"
+        },
+        {
+          "bit": 6,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[6]",
+          "To": "u_ai_snapshot_control/status_sys[6]"
+        },
+        {
+          "bit": 7,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[7]",
+          "To": "u_ai_snapshot_control/status_sys[7]"
+        },
+        {
+          "bit": 8,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[8]",
+          "To": "u_ai_snapshot_control/status_sys[8]"
+        },
+        {
+          "bit": 9,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[9]",
+          "To": "u_ai_snapshot_control/status_sys[9]"
+        },
+        {
+          "bit": 10,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[10]",
+          "To": "u_ai_snapshot_control/status_sys[10]"
+        },
+        {
+          "bit": 11,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[11]",
+          "To": "u_ai_snapshot_control/status_sys[11]"
+        },
+        {
+          "bit": 12,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[12]",
+          "To": "u_ai_snapshot_control/status_sys[12]"
+        },
+        {
+          "bit": 13,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[13]",
+          "To": "u_ai_snapshot_control/status_sys[13]"
+        },
+        {
+          "bit": 14,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[14]",
+          "To": "u_ai_snapshot_control/status_sys[14]"
+        },
+        {
+          "bit": 15,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[15]",
+          "To": "u_ai_snapshot_control/status_sys[15]"
+        },
+        {
+          "bit": 16,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[16]",
+          "To": "u_ai_snapshot_control/status_sys[16]"
+        },
+        {
+          "bit": 17,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[17]",
+          "To": "u_ai_snapshot_control/status_sys[17]"
+        },
+        {
+          "bit": 18,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[18]",
+          "To": "u_ai_snapshot_control/status_sys[18]"
+        },
+        {
+          "bit": 19,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[19]",
+          "To": "u_ai_snapshot_control/status_sys[19]"
+        },
+        {
+          "bit": 20,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[20]",
+          "To": "u_ai_snapshot_control/status_sys[20]"
+        },
+        {
+          "bit": 21,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[21]",
+          "To": "u_ai_snapshot_control/status_sys[21]"
+        },
+        {
+          "bit": 22,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[22]",
+          "To": "u_ai_snapshot_control/status_sys[22]"
+        },
+        {
+          "bit": 23,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[23]",
+          "To": "u_ai_snapshot_control/status_sys[23]"
+        },
+        {
+          "bit": 24,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[24]",
+          "To": "u_ai_snapshot_control/status_sys[24]"
+        },
+        {
+          "bit": 25,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[25]",
+          "To": "u_ai_snapshot_control/status_sys[25]"
+        },
+        {
+          "bit": 26,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[26]",
+          "To": "u_ai_snapshot_control/status_sys[26]"
+        },
+        {
+          "bit": 27,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[27]",
+          "To": "u_ai_snapshot_control/status_sys[27]"
+        },
+        {
+          "bit": 28,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[28]",
+          "To": "u_ai_snapshot_control/status_sys[28]"
+        },
+        {
+          "bit": 29,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[29]",
+          "To": "u_ai_snapshot_control/status_sys[29]"
+        },
+        {
+          "bit": 30,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[30]",
+          "To": "u_ai_snapshot_control/status_sys[30]"
+        },
+        {
+          "bit": 31,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[31]",
+          "To": "u_ai_snapshot_control/status_sys[31]"
+        },
+        {
+          "bit": 32,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[32]",
+          "To": "u_ai_snapshot_control/status_sys[32]"
+        },
+        {
+          "bit": 33,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[33]",
+          "To": "u_ai_snapshot_control/status_sys[33]"
+        },
+        {
+          "bit": 34,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[34]",
+          "To": "u_ai_snapshot_control/status_sys[34]"
+        },
+        {
+          "bit": 35,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[35]",
+          "To": "u_ai_snapshot_control/status_sys[35]"
+        },
+        {
+          "bit": 36,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[36]",
+          "To": "u_ai_snapshot_control/status_sys[36]"
+        },
+        {
+          "bit": 37,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[37]",
+          "To": "u_ai_snapshot_control/status_sys[37]"
+        },
+        {
+          "bit": 38,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[38]",
+          "To": "u_ai_snapshot_control/status_sys[38]"
+        },
+        {
+          "bit": 39,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[39]",
+          "To": "u_ai_snapshot_control/status_sys[39]"
+        },
+        {
+          "bit": 40,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[40]",
+          "To": "u_ai_snapshot_control/status_sys[40]"
+        },
+        {
+          "bit": 41,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[41]",
+          "To": "u_ai_snapshot_control/status_sys[41]"
+        },
+        {
+          "bit": 42,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[42]",
+          "To": "u_ai_snapshot_control/status_sys[42]"
+        },
+        {
+          "bit": 43,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[43]",
+          "To": "u_ai_snapshot_control/status_sys[43]"
+        },
+        {
+          "bit": 44,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[44]",
+          "To": "u_ai_snapshot_control/status_sys[44]"
+        },
+        {
+          "bit": 45,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[45]",
+          "To": "u_ai_snapshot_control/status_sys[45]"
+        },
+        {
+          "bit": 46,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[46]",
+          "To": "u_ai_snapshot_control/status_sys[46]"
+        },
+        {
+          "bit": 47,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[47]",
+          "To": "u_ai_snapshot_control/status_sys[47]"
+        },
+        {
+          "bit": 48,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[48]",
+          "To": "u_ai_snapshot_control/status_sys[48]"
+        },
+        {
+          "bit": 49,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[49]",
+          "To": "u_ai_snapshot_control/status_sys[49]"
+        },
+        {
+          "bit": 50,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[50]",
+          "To": "u_ai_snapshot_control/status_sys[50]"
+        },
+        {
+          "bit": 51,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[51]",
+          "To": "u_ai_snapshot_control/status_sys[51]"
+        },
+        {
+          "bit": 52,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[52]",
+          "To": "u_ai_snapshot_control/status_sys[52]"
+        },
+        {
+          "bit": 53,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[53]",
+          "To": "u_ai_snapshot_control/status_sys[53]"
+        },
+        {
+          "bit": 54,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[54]",
+          "To": "u_ai_snapshot_control/status_sys[54]"
+        },
+        {
+          "bit": 55,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[55]",
+          "To": "u_ai_snapshot_control/status_sys[55]"
+        },
+        {
+          "bit": 56,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[56]",
+          "To": "u_ai_snapshot_control/status_sys[56]"
+        },
+        {
+          "bit": 57,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[57]",
+          "To": "u_ai_snapshot_control/status_sys[57]"
+        },
+        {
+          "bit": 58,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[58]",
+          "To": "u_ai_snapshot_control/status_sys[58]"
+        },
+        {
+          "bit": 59,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[59]",
+          "To": "u_ai_snapshot_control/status_sys[59]"
+        },
+        {
+          "bit": 60,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[60]",
+          "To": "u_ai_snapshot_control/status_sys[60]"
+        },
+        {
+          "bit": 61,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[61]",
+          "To": "u_ai_snapshot_control/status_sys[61]"
+        },
+        {
+          "bit": 62,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[62]",
+          "To": "u_ai_snapshot_control/status_sys[62]"
+        },
+        {
+          "bit": 63,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[63]",
+          "To": "u_ai_snapshot_control/status_sys[63]"
+        },
+        {
+          "bit": 64,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[64]",
+          "To": "u_ai_snapshot_control/status_sys[64]"
+        },
+        {
+          "bit": 65,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[65]",
+          "To": "u_ai_snapshot_control/status_sys[65]"
+        },
+        {
+          "bit": 66,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[66]",
+          "To": "u_ai_snapshot_control/status_sys[66]"
+        },
+        {
+          "bit": 67,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[67]",
+          "To": "u_ai_snapshot_control/status_sys[67]"
+        },
+        {
+          "bit": 68,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[68]",
+          "To": "u_ai_snapshot_control/status_sys[68]",
+          "FromAliases": [
+            "u_ai_snapshot_control/status_mailbox_cap[100]"
+          ],
+          "ToAliases": [
+            "u_ai_snapshot_control/status_sys[100]",
+            "u_ai_snapshot_control/O_mode_enabled",
+            "u_ai_snapshot_control/O_mode_epoch[0]",
+            "S_ai_mode_enabled",
+            "S_ai_mode_epoch[0]"
+          ],
+          "EquivalenceProof": "SequentialEquivalenceClasses: held_status_source_enable_epoch0 and held_status_destination_enable_epoch0"
+        },
+        {
+          "bit": 69,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[69]",
+          "To": "u_ai_snapshot_control/status_sys[69]"
+        },
+        {
+          "bit": 70,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[70]",
+          "To": "u_ai_snapshot_control/status_sys[70]"
+        },
+        {
+          "bit": 71,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[71]",
+          "To": "u_ai_snapshot_control/status_sys[71]"
+        },
+        {
+          "bit": 72,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[72]",
+          "To": "u_ai_snapshot_control/status_sys[72]"
+        },
+        {
+          "bit": 73,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[73]",
+          "To": "u_ai_snapshot_control/status_sys[73]"
+        },
+        {
+          "bit": 74,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[74]",
+          "To": "u_ai_snapshot_control/status_sys[74]"
+        },
+        {
+          "bit": 75,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[75]",
+          "To": "u_ai_snapshot_control/status_sys[75]"
+        },
+        {
+          "bit": 76,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[76]",
+          "To": "u_ai_snapshot_control/status_sys[76]"
+        },
+        {
+          "bit": 77,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[77]",
+          "To": "u_ai_snapshot_control/status_sys[77]"
+        },
+        {
+          "bit": 78,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[78]",
+          "To": "u_ai_snapshot_control/status_sys[78]"
+        },
+        {
+          "bit": 79,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[79]",
+          "To": "u_ai_snapshot_control/status_sys[79]"
+        },
+        {
+          "bit": 80,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[80]",
+          "To": "u_ai_snapshot_control/status_sys[80]"
+        },
+        {
+          "bit": 81,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[81]",
+          "To": "u_ai_snapshot_control/status_sys[81]"
+        },
+        {
+          "bit": 82,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[82]",
+          "To": "u_ai_snapshot_control/status_sys[82]"
+        },
+        {
+          "bit": 83,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[83]",
+          "To": "u_ai_snapshot_control/status_sys[83]"
+        },
+        {
+          "bit": 84,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[84]",
+          "To": "u_ai_snapshot_control/status_sys[84]"
+        },
+        {
+          "bit": 85,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[85]",
+          "To": "u_ai_snapshot_control/status_sys[85]"
+        },
+        {
+          "bit": 86,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[86]",
+          "To": "u_ai_snapshot_control/status_sys[86]"
+        },
+        {
+          "bit": 87,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[87]",
+          "To": "u_ai_snapshot_control/status_sys[87]"
+        },
+        {
+          "bit": 88,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[88]",
+          "To": "u_ai_snapshot_control/status_sys[88]"
+        },
+        {
+          "bit": 89,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[89]",
+          "To": "u_ai_snapshot_control/status_sys[89]"
+        },
+        {
+          "bit": 90,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[90]",
+          "To": "u_ai_snapshot_control/status_sys[90]"
+        },
+        {
+          "bit": 91,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[91]",
+          "To": "u_ai_snapshot_control/status_sys[91]"
+        },
+        {
+          "bit": 92,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[92]",
+          "To": "u_ai_snapshot_control/status_sys[92]"
+        },
+        {
+          "bit": 93,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[93]",
+          "To": "u_ai_snapshot_control/status_sys[93]"
+        },
+        {
+          "bit": 94,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[94]",
+          "To": "u_ai_snapshot_control/status_sys[94]"
+        },
+        {
+          "bit": 95,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[95]",
+          "To": "u_ai_snapshot_control/status_sys[95]"
+        },
+        {
+          "bit": 96,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[96]",
+          "To": "u_ai_snapshot_control/status_sys[96]"
+        },
+        {
+          "bit": 97,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[97]",
+          "To": "u_ai_snapshot_control/status_sys[97]"
+        },
+        {
+          "bit": 98,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[98]",
+          "To": "u_ai_snapshot_control/status_sys[98]"
+        },
+        {
+          "bit": 99,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[99]",
+          "To": "u_ai_snapshot_control/status_sys[99]"
+        },
+        {
+          "bit": 100,
+          "From": "u_ai_snapshot_control/status_mailbox_cap[100]",
+          "To": "u_ai_snapshot_control/status_sys[100]",
+          "FromAliases": [
+            "u_ai_snapshot_control/status_mailbox_cap[68]"
+          ],
+          "ToAliases": [
+            "u_ai_snapshot_control/status_sys[68]",
+            "u_ai_snapshot_control/O_mode_enabled",
+            "u_ai_snapshot_control/O_mode_epoch[0]",
+            "S_ai_mode_enabled",
+            "S_ai_mode_epoch[0]"
+          ],
+          "EquivalenceProof": "SequentialEquivalenceClasses: held_status_source_enable_epoch0 and held_status_destination_enable_epoch0"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "width": 66,
+      "from": "u_ai_snapshot_control/command_mailbox_sys",
+      "to": "u_ai_snapshot_control/command_cap",
+      "source_clock": "sys_clk_50m",
+      "destination_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "request": "u_ai_snapshot_control/command_req_sys",
+      "acknowledgement": "u_ai_snapshot_control/command_ack_cap",
+      "max_delay_ns": 10.0,
+      "hold_rule": "Source held while command_wait, including synchronization, destination capture, cap execution, reply capture and sys consumption. cap captures command_cap before executing it on the next cap edge. ACK changes only after execution; mode/key priority produces a NACK for an invalid claim.",
+      "field_layout_msb_first": [
+        {
+          "field": "retire_not_claim",
+          "lsb": 65,
+          "msb": 65,
+          "width": 1
+        },
+        {
+          "field": "bank",
+          "lsb": 64,
+          "msb": 64,
+          "width": 1
+        },
+        {
+          "field": "version",
+          "lsb": 32,
+          "msb": 63,
+          "width": 32
+        },
+        {
+          "field": "epoch",
+          "lsb": 0,
+          "msb": 31,
+          "width": 32
+        }
+      ],
+      "bits": [
+        {
+          "bit": 0,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[0]",
+          "To": "u_ai_snapshot_control/command_cap[0]"
+        },
+        {
+          "bit": 1,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[1]",
+          "To": "u_ai_snapshot_control/command_cap[1]"
+        },
+        {
+          "bit": 2,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[2]",
+          "To": "u_ai_snapshot_control/command_cap[2]"
+        },
+        {
+          "bit": 3,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[3]",
+          "To": "u_ai_snapshot_control/command_cap[3]"
+        },
+        {
+          "bit": 4,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[4]",
+          "To": "u_ai_snapshot_control/command_cap[4]"
+        },
+        {
+          "bit": 5,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[5]",
+          "To": "u_ai_snapshot_control/command_cap[5]"
+        },
+        {
+          "bit": 6,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[6]",
+          "To": "u_ai_snapshot_control/command_cap[6]"
+        },
+        {
+          "bit": 7,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[7]",
+          "To": "u_ai_snapshot_control/command_cap[7]"
+        },
+        {
+          "bit": 8,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[8]",
+          "To": "u_ai_snapshot_control/command_cap[8]"
+        },
+        {
+          "bit": 9,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[9]",
+          "To": "u_ai_snapshot_control/command_cap[9]"
+        },
+        {
+          "bit": 10,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[10]",
+          "To": "u_ai_snapshot_control/command_cap[10]"
+        },
+        {
+          "bit": 11,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[11]",
+          "To": "u_ai_snapshot_control/command_cap[11]"
+        },
+        {
+          "bit": 12,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[12]",
+          "To": "u_ai_snapshot_control/command_cap[12]"
+        },
+        {
+          "bit": 13,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[13]",
+          "To": "u_ai_snapshot_control/command_cap[13]"
+        },
+        {
+          "bit": 14,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[14]",
+          "To": "u_ai_snapshot_control/command_cap[14]"
+        },
+        {
+          "bit": 15,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[15]",
+          "To": "u_ai_snapshot_control/command_cap[15]"
+        },
+        {
+          "bit": 16,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[16]",
+          "To": "u_ai_snapshot_control/command_cap[16]"
+        },
+        {
+          "bit": 17,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[17]",
+          "To": "u_ai_snapshot_control/command_cap[17]"
+        },
+        {
+          "bit": 18,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[18]",
+          "To": "u_ai_snapshot_control/command_cap[18]"
+        },
+        {
+          "bit": 19,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[19]",
+          "To": "u_ai_snapshot_control/command_cap[19]"
+        },
+        {
+          "bit": 20,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[20]",
+          "To": "u_ai_snapshot_control/command_cap[20]"
+        },
+        {
+          "bit": 21,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[21]",
+          "To": "u_ai_snapshot_control/command_cap[21]"
+        },
+        {
+          "bit": 22,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[22]",
+          "To": "u_ai_snapshot_control/command_cap[22]"
+        },
+        {
+          "bit": 23,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[23]",
+          "To": "u_ai_snapshot_control/command_cap[23]"
+        },
+        {
+          "bit": 24,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[24]",
+          "To": "u_ai_snapshot_control/command_cap[24]"
+        },
+        {
+          "bit": 25,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[25]",
+          "To": "u_ai_snapshot_control/command_cap[25]"
+        },
+        {
+          "bit": 26,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[26]",
+          "To": "u_ai_snapshot_control/command_cap[26]"
+        },
+        {
+          "bit": 27,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[27]",
+          "To": "u_ai_snapshot_control/command_cap[27]"
+        },
+        {
+          "bit": 28,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[28]",
+          "To": "u_ai_snapshot_control/command_cap[28]"
+        },
+        {
+          "bit": 29,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[29]",
+          "To": "u_ai_snapshot_control/command_cap[29]"
+        },
+        {
+          "bit": 30,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[30]",
+          "To": "u_ai_snapshot_control/command_cap[30]"
+        },
+        {
+          "bit": 31,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[31]",
+          "To": "u_ai_snapshot_control/command_cap[31]"
+        },
+        {
+          "bit": 32,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[32]",
+          "To": "u_ai_snapshot_control/command_cap[32]"
+        },
+        {
+          "bit": 33,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[33]",
+          "To": "u_ai_snapshot_control/command_cap[33]"
+        },
+        {
+          "bit": 34,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[34]",
+          "To": "u_ai_snapshot_control/command_cap[34]"
+        },
+        {
+          "bit": 35,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[35]",
+          "To": "u_ai_snapshot_control/command_cap[35]"
+        },
+        {
+          "bit": 36,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[36]",
+          "To": "u_ai_snapshot_control/command_cap[36]"
+        },
+        {
+          "bit": 37,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[37]",
+          "To": "u_ai_snapshot_control/command_cap[37]"
+        },
+        {
+          "bit": 38,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[38]",
+          "To": "u_ai_snapshot_control/command_cap[38]"
+        },
+        {
+          "bit": 39,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[39]",
+          "To": "u_ai_snapshot_control/command_cap[39]"
+        },
+        {
+          "bit": 40,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[40]",
+          "To": "u_ai_snapshot_control/command_cap[40]"
+        },
+        {
+          "bit": 41,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[41]",
+          "To": "u_ai_snapshot_control/command_cap[41]"
+        },
+        {
+          "bit": 42,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[42]",
+          "To": "u_ai_snapshot_control/command_cap[42]"
+        },
+        {
+          "bit": 43,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[43]",
+          "To": "u_ai_snapshot_control/command_cap[43]"
+        },
+        {
+          "bit": 44,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[44]",
+          "To": "u_ai_snapshot_control/command_cap[44]"
+        },
+        {
+          "bit": 45,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[45]",
+          "To": "u_ai_snapshot_control/command_cap[45]"
+        },
+        {
+          "bit": 46,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[46]",
+          "To": "u_ai_snapshot_control/command_cap[46]"
+        },
+        {
+          "bit": 47,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[47]",
+          "To": "u_ai_snapshot_control/command_cap[47]"
+        },
+        {
+          "bit": 48,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[48]",
+          "To": "u_ai_snapshot_control/command_cap[48]"
+        },
+        {
+          "bit": 49,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[49]",
+          "To": "u_ai_snapshot_control/command_cap[49]"
+        },
+        {
+          "bit": 50,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[50]",
+          "To": "u_ai_snapshot_control/command_cap[50]"
+        },
+        {
+          "bit": 51,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[51]",
+          "To": "u_ai_snapshot_control/command_cap[51]"
+        },
+        {
+          "bit": 52,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[52]",
+          "To": "u_ai_snapshot_control/command_cap[52]"
+        },
+        {
+          "bit": 53,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[53]",
+          "To": "u_ai_snapshot_control/command_cap[53]"
+        },
+        {
+          "bit": 54,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[54]",
+          "To": "u_ai_snapshot_control/command_cap[54]"
+        },
+        {
+          "bit": 55,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[55]",
+          "To": "u_ai_snapshot_control/command_cap[55]"
+        },
+        {
+          "bit": 56,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[56]",
+          "To": "u_ai_snapshot_control/command_cap[56]"
+        },
+        {
+          "bit": 57,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[57]",
+          "To": "u_ai_snapshot_control/command_cap[57]"
+        },
+        {
+          "bit": 58,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[58]",
+          "To": "u_ai_snapshot_control/command_cap[58]"
+        },
+        {
+          "bit": 59,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[59]",
+          "To": "u_ai_snapshot_control/command_cap[59]"
+        },
+        {
+          "bit": 60,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[60]",
+          "To": "u_ai_snapshot_control/command_cap[60]"
+        },
+        {
+          "bit": 61,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[61]",
+          "To": "u_ai_snapshot_control/command_cap[61]"
+        },
+        {
+          "bit": 62,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[62]",
+          "To": "u_ai_snapshot_control/command_cap[62]"
+        },
+        {
+          "bit": 63,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[63]",
+          "To": "u_ai_snapshot_control/command_cap[63]"
+        },
+        {
+          "bit": 64,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[64]",
+          "To": "u_ai_snapshot_control/command_cap[64]"
+        },
+        {
+          "bit": 65,
+          "From": "u_ai_snapshot_control/command_mailbox_sys[65]",
+          "To": "u_ai_snapshot_control/command_cap[65]"
+        }
+      ]
+    },
+    {
+      "name": "reply",
+      "width": 99,
+      "from": "u_ai_snapshot_control/reply_mailbox_cap",
+      "to": "u_ai_snapshot_control/reply_sys",
+      "source_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+      "destination_clock": "sys_clk_50m",
+      "request": "u_ai_snapshot_control/command_ack_cap",
+      "acknowledgement": "u_ai_snapshot_control/command_req_sys",
+      "max_delay_ns": 10.0,
+      "hold_rule": "Reply is published with command_ack_cap and held until execution of a subsequent command. sys captures reply_sys after synchronized ACK and consumes it on the next sys edge. A subsequent command cannot be issued until that consumption; command_req_sys is therefore an implicit reply receipt, not a separately synchronized ACK chain.",
+      "field_layout_msb_first": [
+        {
+          "field": "claim_ack",
+          "lsb": 98,
+          "msb": 98,
+          "width": 1
+        },
+        {
+          "field": "bank",
+          "lsb": 97,
+          "msb": 97,
+          "width": 1
+        },
+        {
+          "field": "version",
+          "lsb": 65,
+          "msb": 96,
+          "width": 32
+        },
+        {
+          "field": "frame_id",
+          "lsb": 33,
+          "msb": 64,
+          "width": 32
+        },
+        {
+          "field": "manual",
+          "lsb": 32,
+          "msb": 32,
+          "width": 1
+        },
+        {
+          "field": "epoch",
+          "lsb": 0,
+          "msb": 31,
+          "width": 32
+        }
+      ],
+      "bits": [
+        {
+          "bit": 0,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[0]",
+          "To": "u_ai_snapshot_control/reply_sys[0]"
+        },
+        {
+          "bit": 1,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[1]",
+          "To": "u_ai_snapshot_control/reply_sys[1]"
+        },
+        {
+          "bit": 2,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[2]",
+          "To": "u_ai_snapshot_control/reply_sys[2]"
+        },
+        {
+          "bit": 3,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[3]",
+          "To": "u_ai_snapshot_control/reply_sys[3]"
+        },
+        {
+          "bit": 4,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[4]",
+          "To": "u_ai_snapshot_control/reply_sys[4]"
+        },
+        {
+          "bit": 5,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[5]",
+          "To": "u_ai_snapshot_control/reply_sys[5]"
+        },
+        {
+          "bit": 6,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[6]",
+          "To": "u_ai_snapshot_control/reply_sys[6]"
+        },
+        {
+          "bit": 7,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[7]",
+          "To": "u_ai_snapshot_control/reply_sys[7]"
+        },
+        {
+          "bit": 8,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[8]",
+          "To": "u_ai_snapshot_control/reply_sys[8]"
+        },
+        {
+          "bit": 9,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[9]",
+          "To": "u_ai_snapshot_control/reply_sys[9]"
+        },
+        {
+          "bit": 10,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[10]",
+          "To": "u_ai_snapshot_control/reply_sys[10]"
+        },
+        {
+          "bit": 11,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[11]",
+          "To": "u_ai_snapshot_control/reply_sys[11]"
+        },
+        {
+          "bit": 12,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[12]",
+          "To": "u_ai_snapshot_control/reply_sys[12]"
+        },
+        {
+          "bit": 13,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[13]",
+          "To": "u_ai_snapshot_control/reply_sys[13]"
+        },
+        {
+          "bit": 14,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[14]",
+          "To": "u_ai_snapshot_control/reply_sys[14]"
+        },
+        {
+          "bit": 15,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[15]",
+          "To": "u_ai_snapshot_control/reply_sys[15]"
+        },
+        {
+          "bit": 16,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[16]",
+          "To": "u_ai_snapshot_control/reply_sys[16]"
+        },
+        {
+          "bit": 17,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[17]",
+          "To": "u_ai_snapshot_control/reply_sys[17]"
+        },
+        {
+          "bit": 18,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[18]",
+          "To": "u_ai_snapshot_control/reply_sys[18]"
+        },
+        {
+          "bit": 19,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[19]",
+          "To": "u_ai_snapshot_control/reply_sys[19]"
+        },
+        {
+          "bit": 20,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[20]",
+          "To": "u_ai_snapshot_control/reply_sys[20]"
+        },
+        {
+          "bit": 21,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[21]",
+          "To": "u_ai_snapshot_control/reply_sys[21]"
+        },
+        {
+          "bit": 22,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[22]",
+          "To": "u_ai_snapshot_control/reply_sys[22]"
+        },
+        {
+          "bit": 23,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[23]",
+          "To": "u_ai_snapshot_control/reply_sys[23]"
+        },
+        {
+          "bit": 24,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[24]",
+          "To": "u_ai_snapshot_control/reply_sys[24]"
+        },
+        {
+          "bit": 25,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[25]",
+          "To": "u_ai_snapshot_control/reply_sys[25]"
+        },
+        {
+          "bit": 26,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[26]",
+          "To": "u_ai_snapshot_control/reply_sys[26]"
+        },
+        {
+          "bit": 27,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[27]",
+          "To": "u_ai_snapshot_control/reply_sys[27]"
+        },
+        {
+          "bit": 28,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[28]",
+          "To": "u_ai_snapshot_control/reply_sys[28]"
+        },
+        {
+          "bit": 29,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[29]",
+          "To": "u_ai_snapshot_control/reply_sys[29]"
+        },
+        {
+          "bit": 30,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[30]",
+          "To": "u_ai_snapshot_control/reply_sys[30]"
+        },
+        {
+          "bit": 31,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[31]",
+          "To": "u_ai_snapshot_control/reply_sys[31]"
+        },
+        {
+          "bit": 32,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[32]",
+          "To": "u_ai_snapshot_control/reply_sys[32]"
+        },
+        {
+          "bit": 33,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[33]",
+          "To": "u_ai_snapshot_control/reply_sys[33]"
+        },
+        {
+          "bit": 34,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[34]",
+          "To": "u_ai_snapshot_control/reply_sys[34]"
+        },
+        {
+          "bit": 35,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[35]",
+          "To": "u_ai_snapshot_control/reply_sys[35]"
+        },
+        {
+          "bit": 36,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[36]",
+          "To": "u_ai_snapshot_control/reply_sys[36]"
+        },
+        {
+          "bit": 37,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[37]",
+          "To": "u_ai_snapshot_control/reply_sys[37]"
+        },
+        {
+          "bit": 38,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[38]",
+          "To": "u_ai_snapshot_control/reply_sys[38]"
+        },
+        {
+          "bit": 39,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[39]",
+          "To": "u_ai_snapshot_control/reply_sys[39]"
+        },
+        {
+          "bit": 40,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[40]",
+          "To": "u_ai_snapshot_control/reply_sys[40]"
+        },
+        {
+          "bit": 41,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[41]",
+          "To": "u_ai_snapshot_control/reply_sys[41]"
+        },
+        {
+          "bit": 42,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[42]",
+          "To": "u_ai_snapshot_control/reply_sys[42]"
+        },
+        {
+          "bit": 43,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[43]",
+          "To": "u_ai_snapshot_control/reply_sys[43]"
+        },
+        {
+          "bit": 44,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[44]",
+          "To": "u_ai_snapshot_control/reply_sys[44]"
+        },
+        {
+          "bit": 45,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[45]",
+          "To": "u_ai_snapshot_control/reply_sys[45]"
+        },
+        {
+          "bit": 46,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[46]",
+          "To": "u_ai_snapshot_control/reply_sys[46]"
+        },
+        {
+          "bit": 47,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[47]",
+          "To": "u_ai_snapshot_control/reply_sys[47]"
+        },
+        {
+          "bit": 48,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[48]",
+          "To": "u_ai_snapshot_control/reply_sys[48]"
+        },
+        {
+          "bit": 49,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[49]",
+          "To": "u_ai_snapshot_control/reply_sys[49]"
+        },
+        {
+          "bit": 50,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[50]",
+          "To": "u_ai_snapshot_control/reply_sys[50]"
+        },
+        {
+          "bit": 51,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[51]",
+          "To": "u_ai_snapshot_control/reply_sys[51]"
+        },
+        {
+          "bit": 52,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[52]",
+          "To": "u_ai_snapshot_control/reply_sys[52]"
+        },
+        {
+          "bit": 53,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[53]",
+          "To": "u_ai_snapshot_control/reply_sys[53]"
+        },
+        {
+          "bit": 54,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[54]",
+          "To": "u_ai_snapshot_control/reply_sys[54]"
+        },
+        {
+          "bit": 55,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[55]",
+          "To": "u_ai_snapshot_control/reply_sys[55]"
+        },
+        {
+          "bit": 56,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[56]",
+          "To": "u_ai_snapshot_control/reply_sys[56]"
+        },
+        {
+          "bit": 57,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[57]",
+          "To": "u_ai_snapshot_control/reply_sys[57]"
+        },
+        {
+          "bit": 58,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[58]",
+          "To": "u_ai_snapshot_control/reply_sys[58]"
+        },
+        {
+          "bit": 59,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[59]",
+          "To": "u_ai_snapshot_control/reply_sys[59]"
+        },
+        {
+          "bit": 60,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[60]",
+          "To": "u_ai_snapshot_control/reply_sys[60]"
+        },
+        {
+          "bit": 61,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[61]",
+          "To": "u_ai_snapshot_control/reply_sys[61]"
+        },
+        {
+          "bit": 62,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[62]",
+          "To": "u_ai_snapshot_control/reply_sys[62]"
+        },
+        {
+          "bit": 63,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[63]",
+          "To": "u_ai_snapshot_control/reply_sys[63]"
+        },
+        {
+          "bit": 64,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[64]",
+          "To": "u_ai_snapshot_control/reply_sys[64]"
+        },
+        {
+          "bit": 65,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[65]",
+          "To": "u_ai_snapshot_control/reply_sys[65]"
+        },
+        {
+          "bit": 66,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[66]",
+          "To": "u_ai_snapshot_control/reply_sys[66]"
+        },
+        {
+          "bit": 67,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[67]",
+          "To": "u_ai_snapshot_control/reply_sys[67]"
+        },
+        {
+          "bit": 68,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[68]",
+          "To": "u_ai_snapshot_control/reply_sys[68]"
+        },
+        {
+          "bit": 69,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[69]",
+          "To": "u_ai_snapshot_control/reply_sys[69]"
+        },
+        {
+          "bit": 70,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[70]",
+          "To": "u_ai_snapshot_control/reply_sys[70]"
+        },
+        {
+          "bit": 71,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[71]",
+          "To": "u_ai_snapshot_control/reply_sys[71]"
+        },
+        {
+          "bit": 72,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[72]",
+          "To": "u_ai_snapshot_control/reply_sys[72]"
+        },
+        {
+          "bit": 73,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[73]",
+          "To": "u_ai_snapshot_control/reply_sys[73]"
+        },
+        {
+          "bit": 74,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[74]",
+          "To": "u_ai_snapshot_control/reply_sys[74]"
+        },
+        {
+          "bit": 75,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[75]",
+          "To": "u_ai_snapshot_control/reply_sys[75]"
+        },
+        {
+          "bit": 76,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[76]",
+          "To": "u_ai_snapshot_control/reply_sys[76]"
+        },
+        {
+          "bit": 77,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[77]",
+          "To": "u_ai_snapshot_control/reply_sys[77]"
+        },
+        {
+          "bit": 78,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[78]",
+          "To": "u_ai_snapshot_control/reply_sys[78]"
+        },
+        {
+          "bit": 79,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[79]",
+          "To": "u_ai_snapshot_control/reply_sys[79]"
+        },
+        {
+          "bit": 80,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[80]",
+          "To": "u_ai_snapshot_control/reply_sys[80]"
+        },
+        {
+          "bit": 81,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[81]",
+          "To": "u_ai_snapshot_control/reply_sys[81]"
+        },
+        {
+          "bit": 82,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[82]",
+          "To": "u_ai_snapshot_control/reply_sys[82]"
+        },
+        {
+          "bit": 83,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[83]",
+          "To": "u_ai_snapshot_control/reply_sys[83]"
+        },
+        {
+          "bit": 84,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[84]",
+          "To": "u_ai_snapshot_control/reply_sys[84]"
+        },
+        {
+          "bit": 85,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[85]",
+          "To": "u_ai_snapshot_control/reply_sys[85]"
+        },
+        {
+          "bit": 86,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[86]",
+          "To": "u_ai_snapshot_control/reply_sys[86]"
+        },
+        {
+          "bit": 87,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[87]",
+          "To": "u_ai_snapshot_control/reply_sys[87]"
+        },
+        {
+          "bit": 88,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[88]",
+          "To": "u_ai_snapshot_control/reply_sys[88]"
+        },
+        {
+          "bit": 89,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[89]",
+          "To": "u_ai_snapshot_control/reply_sys[89]"
+        },
+        {
+          "bit": 90,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[90]",
+          "To": "u_ai_snapshot_control/reply_sys[90]"
+        },
+        {
+          "bit": 91,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[91]",
+          "To": "u_ai_snapshot_control/reply_sys[91]"
+        },
+        {
+          "bit": 92,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[92]",
+          "To": "u_ai_snapshot_control/reply_sys[92]"
+        },
+        {
+          "bit": 93,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[93]",
+          "To": "u_ai_snapshot_control/reply_sys[93]"
+        },
+        {
+          "bit": 94,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[94]",
+          "To": "u_ai_snapshot_control/reply_sys[94]"
+        },
+        {
+          "bit": 95,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[95]",
+          "To": "u_ai_snapshot_control/reply_sys[95]"
+        },
+        {
+          "bit": 96,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[96]",
+          "To": "u_ai_snapshot_control/reply_sys[96]"
+        },
+        {
+          "bit": 97,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[97]",
+          "To": "u_ai_snapshot_control/reply_sys[97]"
+        },
+        {
+          "bit": 98,
+          "From": "u_ai_snapshot_control/reply_mailbox_cap[98]",
+          "To": "u_ai_snapshot_control/reply_sys[98]"
+        }
+      ]
+    }
+  ],
+  "status_mailbox": {
+    "name": "status",
+    "width": 101,
+    "from": "u_ai_snapshot_control/status_mailbox_cap",
+    "to": "u_ai_snapshot_control/status_sys",
+    "source_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+    "destination_clock": "sys_clk_50m",
+    "request": "u_ai_snapshot_control/status_req_cap",
+    "acknowledgement": "u_ai_snapshot_control/status_ack_sys",
+    "max_delay_ns": 10.0,
+    "hold_rule": "Source may change only when status_req_cap==status_ack_sync_cap. Destination captures once per synchronized request and returns ACK. Coalescing skips intermediate mode values but never skips the source epoch increments. Enable and mode_epoch share one destination register vector.",
+    "field_layout_msb_first": [
+      {
+        "field": "enabled",
+        "lsb": 100,
+        "msb": 100,
+        "width": 1
+      },
+      {
+        "field": "mode_epoch",
+        "lsb": 68,
+        "msb": 99,
+        "width": 32
+      },
+      {
+        "field": "control_state_low2",
+        "lsb": 66,
+        "msb": 67,
+        "width": 2
+      },
+      {
+        "field": "ready",
+        "lsb": 65,
+        "msb": 65,
+        "width": 1
+      },
+      {
+        "field": "bank",
+        "lsb": 64,
+        "msb": 64,
+        "width": 1
+      },
+      {
+        "field": "version",
+        "lsb": 32,
+        "msb": 63,
+        "width": 32
+      },
+      {
+        "field": "pending_epoch",
+        "lsb": 0,
+        "msb": 31,
+        "width": 32
+      }
+    ],
+    "bits": [
+      {
+        "bit": 0,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[0]",
+        "To": "u_ai_snapshot_control/status_sys[0]"
+      },
+      {
+        "bit": 1,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[1]",
+        "To": "u_ai_snapshot_control/status_sys[1]"
+      },
+      {
+        "bit": 2,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[2]",
+        "To": "u_ai_snapshot_control/status_sys[2]"
+      },
+      {
+        "bit": 3,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[3]",
+        "To": "u_ai_snapshot_control/status_sys[3]"
+      },
+      {
+        "bit": 4,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[4]",
+        "To": "u_ai_snapshot_control/status_sys[4]"
+      },
+      {
+        "bit": 5,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[5]",
+        "To": "u_ai_snapshot_control/status_sys[5]"
+      },
+      {
+        "bit": 6,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[6]",
+        "To": "u_ai_snapshot_control/status_sys[6]"
+      },
+      {
+        "bit": 7,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[7]",
+        "To": "u_ai_snapshot_control/status_sys[7]"
+      },
+      {
+        "bit": 8,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[8]",
+        "To": "u_ai_snapshot_control/status_sys[8]"
+      },
+      {
+        "bit": 9,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[9]",
+        "To": "u_ai_snapshot_control/status_sys[9]"
+      },
+      {
+        "bit": 10,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[10]",
+        "To": "u_ai_snapshot_control/status_sys[10]"
+      },
+      {
+        "bit": 11,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[11]",
+        "To": "u_ai_snapshot_control/status_sys[11]"
+      },
+      {
+        "bit": 12,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[12]",
+        "To": "u_ai_snapshot_control/status_sys[12]"
+      },
+      {
+        "bit": 13,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[13]",
+        "To": "u_ai_snapshot_control/status_sys[13]"
+      },
+      {
+        "bit": 14,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[14]",
+        "To": "u_ai_snapshot_control/status_sys[14]"
+      },
+      {
+        "bit": 15,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[15]",
+        "To": "u_ai_snapshot_control/status_sys[15]"
+      },
+      {
+        "bit": 16,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[16]",
+        "To": "u_ai_snapshot_control/status_sys[16]"
+      },
+      {
+        "bit": 17,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[17]",
+        "To": "u_ai_snapshot_control/status_sys[17]"
+      },
+      {
+        "bit": 18,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[18]",
+        "To": "u_ai_snapshot_control/status_sys[18]"
+      },
+      {
+        "bit": 19,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[19]",
+        "To": "u_ai_snapshot_control/status_sys[19]"
+      },
+      {
+        "bit": 20,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[20]",
+        "To": "u_ai_snapshot_control/status_sys[20]"
+      },
+      {
+        "bit": 21,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[21]",
+        "To": "u_ai_snapshot_control/status_sys[21]"
+      },
+      {
+        "bit": 22,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[22]",
+        "To": "u_ai_snapshot_control/status_sys[22]"
+      },
+      {
+        "bit": 23,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[23]",
+        "To": "u_ai_snapshot_control/status_sys[23]"
+      },
+      {
+        "bit": 24,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[24]",
+        "To": "u_ai_snapshot_control/status_sys[24]"
+      },
+      {
+        "bit": 25,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[25]",
+        "To": "u_ai_snapshot_control/status_sys[25]"
+      },
+      {
+        "bit": 26,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[26]",
+        "To": "u_ai_snapshot_control/status_sys[26]"
+      },
+      {
+        "bit": 27,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[27]",
+        "To": "u_ai_snapshot_control/status_sys[27]"
+      },
+      {
+        "bit": 28,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[28]",
+        "To": "u_ai_snapshot_control/status_sys[28]"
+      },
+      {
+        "bit": 29,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[29]",
+        "To": "u_ai_snapshot_control/status_sys[29]"
+      },
+      {
+        "bit": 30,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[30]",
+        "To": "u_ai_snapshot_control/status_sys[30]"
+      },
+      {
+        "bit": 31,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[31]",
+        "To": "u_ai_snapshot_control/status_sys[31]"
+      },
+      {
+        "bit": 32,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[32]",
+        "To": "u_ai_snapshot_control/status_sys[32]"
+      },
+      {
+        "bit": 33,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[33]",
+        "To": "u_ai_snapshot_control/status_sys[33]"
+      },
+      {
+        "bit": 34,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[34]",
+        "To": "u_ai_snapshot_control/status_sys[34]"
+      },
+      {
+        "bit": 35,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[35]",
+        "To": "u_ai_snapshot_control/status_sys[35]"
+      },
+      {
+        "bit": 36,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[36]",
+        "To": "u_ai_snapshot_control/status_sys[36]"
+      },
+      {
+        "bit": 37,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[37]",
+        "To": "u_ai_snapshot_control/status_sys[37]"
+      },
+      {
+        "bit": 38,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[38]",
+        "To": "u_ai_snapshot_control/status_sys[38]"
+      },
+      {
+        "bit": 39,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[39]",
+        "To": "u_ai_snapshot_control/status_sys[39]"
+      },
+      {
+        "bit": 40,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[40]",
+        "To": "u_ai_snapshot_control/status_sys[40]"
+      },
+      {
+        "bit": 41,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[41]",
+        "To": "u_ai_snapshot_control/status_sys[41]"
+      },
+      {
+        "bit": 42,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[42]",
+        "To": "u_ai_snapshot_control/status_sys[42]"
+      },
+      {
+        "bit": 43,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[43]",
+        "To": "u_ai_snapshot_control/status_sys[43]"
+      },
+      {
+        "bit": 44,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[44]",
+        "To": "u_ai_snapshot_control/status_sys[44]"
+      },
+      {
+        "bit": 45,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[45]",
+        "To": "u_ai_snapshot_control/status_sys[45]"
+      },
+      {
+        "bit": 46,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[46]",
+        "To": "u_ai_snapshot_control/status_sys[46]"
+      },
+      {
+        "bit": 47,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[47]",
+        "To": "u_ai_snapshot_control/status_sys[47]"
+      },
+      {
+        "bit": 48,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[48]",
+        "To": "u_ai_snapshot_control/status_sys[48]"
+      },
+      {
+        "bit": 49,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[49]",
+        "To": "u_ai_snapshot_control/status_sys[49]"
+      },
+      {
+        "bit": 50,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[50]",
+        "To": "u_ai_snapshot_control/status_sys[50]"
+      },
+      {
+        "bit": 51,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[51]",
+        "To": "u_ai_snapshot_control/status_sys[51]"
+      },
+      {
+        "bit": 52,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[52]",
+        "To": "u_ai_snapshot_control/status_sys[52]"
+      },
+      {
+        "bit": 53,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[53]",
+        "To": "u_ai_snapshot_control/status_sys[53]"
+      },
+      {
+        "bit": 54,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[54]",
+        "To": "u_ai_snapshot_control/status_sys[54]"
+      },
+      {
+        "bit": 55,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[55]",
+        "To": "u_ai_snapshot_control/status_sys[55]"
+      },
+      {
+        "bit": 56,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[56]",
+        "To": "u_ai_snapshot_control/status_sys[56]"
+      },
+      {
+        "bit": 57,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[57]",
+        "To": "u_ai_snapshot_control/status_sys[57]"
+      },
+      {
+        "bit": 58,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[58]",
+        "To": "u_ai_snapshot_control/status_sys[58]"
+      },
+      {
+        "bit": 59,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[59]",
+        "To": "u_ai_snapshot_control/status_sys[59]"
+      },
+      {
+        "bit": 60,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[60]",
+        "To": "u_ai_snapshot_control/status_sys[60]"
+      },
+      {
+        "bit": 61,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[61]",
+        "To": "u_ai_snapshot_control/status_sys[61]"
+      },
+      {
+        "bit": 62,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[62]",
+        "To": "u_ai_snapshot_control/status_sys[62]"
+      },
+      {
+        "bit": 63,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[63]",
+        "To": "u_ai_snapshot_control/status_sys[63]"
+      },
+      {
+        "bit": 64,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[64]",
+        "To": "u_ai_snapshot_control/status_sys[64]"
+      },
+      {
+        "bit": 65,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[65]",
+        "To": "u_ai_snapshot_control/status_sys[65]"
+      },
+      {
+        "bit": 66,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[66]",
+        "To": "u_ai_snapshot_control/status_sys[66]"
+      },
+      {
+        "bit": 67,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[67]",
+        "To": "u_ai_snapshot_control/status_sys[67]"
+      },
+      {
+        "bit": 68,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[68]",
+        "To": "u_ai_snapshot_control/status_sys[68]",
+        "FromAliases": [
+          "u_ai_snapshot_control/status_mailbox_cap[100]"
+        ],
+        "ToAliases": [
+          "u_ai_snapshot_control/status_sys[100]",
+          "u_ai_snapshot_control/O_mode_enabled",
+          "u_ai_snapshot_control/O_mode_epoch[0]",
+          "S_ai_mode_enabled",
+          "S_ai_mode_epoch[0]"
+        ],
+        "EquivalenceProof": "SequentialEquivalenceClasses: held_status_source_enable_epoch0 and held_status_destination_enable_epoch0"
+      },
+      {
+        "bit": 69,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[69]",
+        "To": "u_ai_snapshot_control/status_sys[69]"
+      },
+      {
+        "bit": 70,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[70]",
+        "To": "u_ai_snapshot_control/status_sys[70]"
+      },
+      {
+        "bit": 71,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[71]",
+        "To": "u_ai_snapshot_control/status_sys[71]"
+      },
+      {
+        "bit": 72,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[72]",
+        "To": "u_ai_snapshot_control/status_sys[72]"
+      },
+      {
+        "bit": 73,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[73]",
+        "To": "u_ai_snapshot_control/status_sys[73]"
+      },
+      {
+        "bit": 74,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[74]",
+        "To": "u_ai_snapshot_control/status_sys[74]"
+      },
+      {
+        "bit": 75,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[75]",
+        "To": "u_ai_snapshot_control/status_sys[75]"
+      },
+      {
+        "bit": 76,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[76]",
+        "To": "u_ai_snapshot_control/status_sys[76]"
+      },
+      {
+        "bit": 77,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[77]",
+        "To": "u_ai_snapshot_control/status_sys[77]"
+      },
+      {
+        "bit": 78,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[78]",
+        "To": "u_ai_snapshot_control/status_sys[78]"
+      },
+      {
+        "bit": 79,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[79]",
+        "To": "u_ai_snapshot_control/status_sys[79]"
+      },
+      {
+        "bit": 80,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[80]",
+        "To": "u_ai_snapshot_control/status_sys[80]"
+      },
+      {
+        "bit": 81,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[81]",
+        "To": "u_ai_snapshot_control/status_sys[81]"
+      },
+      {
+        "bit": 82,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[82]",
+        "To": "u_ai_snapshot_control/status_sys[82]"
+      },
+      {
+        "bit": 83,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[83]",
+        "To": "u_ai_snapshot_control/status_sys[83]"
+      },
+      {
+        "bit": 84,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[84]",
+        "To": "u_ai_snapshot_control/status_sys[84]"
+      },
+      {
+        "bit": 85,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[85]",
+        "To": "u_ai_snapshot_control/status_sys[85]"
+      },
+      {
+        "bit": 86,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[86]",
+        "To": "u_ai_snapshot_control/status_sys[86]"
+      },
+      {
+        "bit": 87,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[87]",
+        "To": "u_ai_snapshot_control/status_sys[87]"
+      },
+      {
+        "bit": 88,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[88]",
+        "To": "u_ai_snapshot_control/status_sys[88]"
+      },
+      {
+        "bit": 89,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[89]",
+        "To": "u_ai_snapshot_control/status_sys[89]"
+      },
+      {
+        "bit": 90,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[90]",
+        "To": "u_ai_snapshot_control/status_sys[90]"
+      },
+      {
+        "bit": 91,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[91]",
+        "To": "u_ai_snapshot_control/status_sys[91]"
+      },
+      {
+        "bit": 92,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[92]",
+        "To": "u_ai_snapshot_control/status_sys[92]"
+      },
+      {
+        "bit": 93,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[93]",
+        "To": "u_ai_snapshot_control/status_sys[93]"
+      },
+      {
+        "bit": 94,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[94]",
+        "To": "u_ai_snapshot_control/status_sys[94]"
+      },
+      {
+        "bit": 95,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[95]",
+        "To": "u_ai_snapshot_control/status_sys[95]"
+      },
+      {
+        "bit": 96,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[96]",
+        "To": "u_ai_snapshot_control/status_sys[96]"
+      },
+      {
+        "bit": 97,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[97]",
+        "To": "u_ai_snapshot_control/status_sys[97]"
+      },
+      {
+        "bit": 98,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[98]",
+        "To": "u_ai_snapshot_control/status_sys[98]"
+      },
+      {
+        "bit": 99,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[99]",
+        "To": "u_ai_snapshot_control/status_sys[99]"
+      },
+      {
+        "bit": 100,
+        "From": "u_ai_snapshot_control/status_mailbox_cap[100]",
+        "To": "u_ai_snapshot_control/status_sys[100]",
+        "FromAliases": [
+          "u_ai_snapshot_control/status_mailbox_cap[68]"
+        ],
+        "ToAliases": [
+          "u_ai_snapshot_control/status_sys[68]",
+          "u_ai_snapshot_control/O_mode_enabled",
+          "u_ai_snapshot_control/O_mode_epoch[0]",
+          "S_ai_mode_enabled",
+          "S_ai_mode_epoch[0]"
+        ],
+        "EquivalenceProof": "SequentialEquivalenceClasses: held_status_source_enable_epoch0 and held_status_destination_enable_epoch0"
+      }
+    ]
+  },
+  "command_mailbox": {
+    "name": "command",
+    "width": 66,
+    "from": "u_ai_snapshot_control/command_mailbox_sys",
+    "to": "u_ai_snapshot_control/command_cap",
+    "source_clock": "sys_clk_50m",
+    "destination_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+    "request": "u_ai_snapshot_control/command_req_sys",
+    "acknowledgement": "u_ai_snapshot_control/command_ack_cap",
+    "max_delay_ns": 10.0,
+    "hold_rule": "Source held while command_wait, including synchronization, destination capture, cap execution, reply capture and sys consumption. cap captures command_cap before executing it on the next cap edge. ACK changes only after execution; mode/key priority produces a NACK for an invalid claim.",
+    "field_layout_msb_first": [
+      {
+        "field": "retire_not_claim",
+        "lsb": 65,
+        "msb": 65,
+        "width": 1
+      },
+      {
+        "field": "bank",
+        "lsb": 64,
+        "msb": 64,
+        "width": 1
+      },
+      {
+        "field": "version",
+        "lsb": 32,
+        "msb": 63,
+        "width": 32
+      },
+      {
+        "field": "epoch",
+        "lsb": 0,
+        "msb": 31,
+        "width": 32
+      }
+    ],
+    "bits": [
+      {
+        "bit": 0,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[0]",
+        "To": "u_ai_snapshot_control/command_cap[0]"
+      },
+      {
+        "bit": 1,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[1]",
+        "To": "u_ai_snapshot_control/command_cap[1]"
+      },
+      {
+        "bit": 2,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[2]",
+        "To": "u_ai_snapshot_control/command_cap[2]"
+      },
+      {
+        "bit": 3,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[3]",
+        "To": "u_ai_snapshot_control/command_cap[3]"
+      },
+      {
+        "bit": 4,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[4]",
+        "To": "u_ai_snapshot_control/command_cap[4]"
+      },
+      {
+        "bit": 5,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[5]",
+        "To": "u_ai_snapshot_control/command_cap[5]"
+      },
+      {
+        "bit": 6,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[6]",
+        "To": "u_ai_snapshot_control/command_cap[6]"
+      },
+      {
+        "bit": 7,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[7]",
+        "To": "u_ai_snapshot_control/command_cap[7]"
+      },
+      {
+        "bit": 8,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[8]",
+        "To": "u_ai_snapshot_control/command_cap[8]"
+      },
+      {
+        "bit": 9,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[9]",
+        "To": "u_ai_snapshot_control/command_cap[9]"
+      },
+      {
+        "bit": 10,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[10]",
+        "To": "u_ai_snapshot_control/command_cap[10]"
+      },
+      {
+        "bit": 11,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[11]",
+        "To": "u_ai_snapshot_control/command_cap[11]"
+      },
+      {
+        "bit": 12,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[12]",
+        "To": "u_ai_snapshot_control/command_cap[12]"
+      },
+      {
+        "bit": 13,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[13]",
+        "To": "u_ai_snapshot_control/command_cap[13]"
+      },
+      {
+        "bit": 14,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[14]",
+        "To": "u_ai_snapshot_control/command_cap[14]"
+      },
+      {
+        "bit": 15,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[15]",
+        "To": "u_ai_snapshot_control/command_cap[15]"
+      },
+      {
+        "bit": 16,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[16]",
+        "To": "u_ai_snapshot_control/command_cap[16]"
+      },
+      {
+        "bit": 17,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[17]",
+        "To": "u_ai_snapshot_control/command_cap[17]"
+      },
+      {
+        "bit": 18,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[18]",
+        "To": "u_ai_snapshot_control/command_cap[18]"
+      },
+      {
+        "bit": 19,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[19]",
+        "To": "u_ai_snapshot_control/command_cap[19]"
+      },
+      {
+        "bit": 20,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[20]",
+        "To": "u_ai_snapshot_control/command_cap[20]"
+      },
+      {
+        "bit": 21,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[21]",
+        "To": "u_ai_snapshot_control/command_cap[21]"
+      },
+      {
+        "bit": 22,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[22]",
+        "To": "u_ai_snapshot_control/command_cap[22]"
+      },
+      {
+        "bit": 23,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[23]",
+        "To": "u_ai_snapshot_control/command_cap[23]"
+      },
+      {
+        "bit": 24,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[24]",
+        "To": "u_ai_snapshot_control/command_cap[24]"
+      },
+      {
+        "bit": 25,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[25]",
+        "To": "u_ai_snapshot_control/command_cap[25]"
+      },
+      {
+        "bit": 26,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[26]",
+        "To": "u_ai_snapshot_control/command_cap[26]"
+      },
+      {
+        "bit": 27,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[27]",
+        "To": "u_ai_snapshot_control/command_cap[27]"
+      },
+      {
+        "bit": 28,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[28]",
+        "To": "u_ai_snapshot_control/command_cap[28]"
+      },
+      {
+        "bit": 29,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[29]",
+        "To": "u_ai_snapshot_control/command_cap[29]"
+      },
+      {
+        "bit": 30,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[30]",
+        "To": "u_ai_snapshot_control/command_cap[30]"
+      },
+      {
+        "bit": 31,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[31]",
+        "To": "u_ai_snapshot_control/command_cap[31]"
+      },
+      {
+        "bit": 32,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[32]",
+        "To": "u_ai_snapshot_control/command_cap[32]"
+      },
+      {
+        "bit": 33,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[33]",
+        "To": "u_ai_snapshot_control/command_cap[33]"
+      },
+      {
+        "bit": 34,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[34]",
+        "To": "u_ai_snapshot_control/command_cap[34]"
+      },
+      {
+        "bit": 35,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[35]",
+        "To": "u_ai_snapshot_control/command_cap[35]"
+      },
+      {
+        "bit": 36,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[36]",
+        "To": "u_ai_snapshot_control/command_cap[36]"
+      },
+      {
+        "bit": 37,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[37]",
+        "To": "u_ai_snapshot_control/command_cap[37]"
+      },
+      {
+        "bit": 38,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[38]",
+        "To": "u_ai_snapshot_control/command_cap[38]"
+      },
+      {
+        "bit": 39,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[39]",
+        "To": "u_ai_snapshot_control/command_cap[39]"
+      },
+      {
+        "bit": 40,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[40]",
+        "To": "u_ai_snapshot_control/command_cap[40]"
+      },
+      {
+        "bit": 41,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[41]",
+        "To": "u_ai_snapshot_control/command_cap[41]"
+      },
+      {
+        "bit": 42,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[42]",
+        "To": "u_ai_snapshot_control/command_cap[42]"
+      },
+      {
+        "bit": 43,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[43]",
+        "To": "u_ai_snapshot_control/command_cap[43]"
+      },
+      {
+        "bit": 44,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[44]",
+        "To": "u_ai_snapshot_control/command_cap[44]"
+      },
+      {
+        "bit": 45,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[45]",
+        "To": "u_ai_snapshot_control/command_cap[45]"
+      },
+      {
+        "bit": 46,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[46]",
+        "To": "u_ai_snapshot_control/command_cap[46]"
+      },
+      {
+        "bit": 47,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[47]",
+        "To": "u_ai_snapshot_control/command_cap[47]"
+      },
+      {
+        "bit": 48,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[48]",
+        "To": "u_ai_snapshot_control/command_cap[48]"
+      },
+      {
+        "bit": 49,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[49]",
+        "To": "u_ai_snapshot_control/command_cap[49]"
+      },
+      {
+        "bit": 50,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[50]",
+        "To": "u_ai_snapshot_control/command_cap[50]"
+      },
+      {
+        "bit": 51,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[51]",
+        "To": "u_ai_snapshot_control/command_cap[51]"
+      },
+      {
+        "bit": 52,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[52]",
+        "To": "u_ai_snapshot_control/command_cap[52]"
+      },
+      {
+        "bit": 53,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[53]",
+        "To": "u_ai_snapshot_control/command_cap[53]"
+      },
+      {
+        "bit": 54,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[54]",
+        "To": "u_ai_snapshot_control/command_cap[54]"
+      },
+      {
+        "bit": 55,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[55]",
+        "To": "u_ai_snapshot_control/command_cap[55]"
+      },
+      {
+        "bit": 56,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[56]",
+        "To": "u_ai_snapshot_control/command_cap[56]"
+      },
+      {
+        "bit": 57,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[57]",
+        "To": "u_ai_snapshot_control/command_cap[57]"
+      },
+      {
+        "bit": 58,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[58]",
+        "To": "u_ai_snapshot_control/command_cap[58]"
+      },
+      {
+        "bit": 59,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[59]",
+        "To": "u_ai_snapshot_control/command_cap[59]"
+      },
+      {
+        "bit": 60,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[60]",
+        "To": "u_ai_snapshot_control/command_cap[60]"
+      },
+      {
+        "bit": 61,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[61]",
+        "To": "u_ai_snapshot_control/command_cap[61]"
+      },
+      {
+        "bit": 62,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[62]",
+        "To": "u_ai_snapshot_control/command_cap[62]"
+      },
+      {
+        "bit": 63,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[63]",
+        "To": "u_ai_snapshot_control/command_cap[63]"
+      },
+      {
+        "bit": 64,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[64]",
+        "To": "u_ai_snapshot_control/command_cap[64]"
+      },
+      {
+        "bit": 65,
+        "From": "u_ai_snapshot_control/command_mailbox_sys[65]",
+        "To": "u_ai_snapshot_control/command_cap[65]"
+      }
+    ]
+  },
+  "reply_mailbox": {
+    "name": "reply",
+    "width": 99,
+    "from": "u_ai_snapshot_control/reply_mailbox_cap",
+    "to": "u_ai_snapshot_control/reply_sys",
+    "source_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+    "destination_clock": "sys_clk_50m",
+    "request": "u_ai_snapshot_control/command_ack_cap",
+    "acknowledgement": "u_ai_snapshot_control/command_req_sys",
+    "max_delay_ns": 10.0,
+    "hold_rule": "Reply is published with command_ack_cap and held until execution of a subsequent command. sys captures reply_sys after synchronized ACK and consumes it on the next sys edge. A subsequent command cannot be issued until that consumption; command_req_sys is therefore an implicit reply receipt, not a separately synchronized ACK chain.",
+    "field_layout_msb_first": [
+      {
+        "field": "claim_ack",
+        "lsb": 98,
+        "msb": 98,
+        "width": 1
+      },
+      {
+        "field": "bank",
+        "lsb": 97,
+        "msb": 97,
+        "width": 1
+      },
+      {
+        "field": "version",
+        "lsb": 65,
+        "msb": 96,
+        "width": 32
+      },
+      {
+        "field": "frame_id",
+        "lsb": 33,
+        "msb": 64,
+        "width": 32
+      },
+      {
+        "field": "manual",
+        "lsb": 32,
+        "msb": 32,
+        "width": 1
+      },
+      {
+        "field": "epoch",
+        "lsb": 0,
+        "msb": 31,
+        "width": 32
+      }
+    ],
+    "bits": [
+      {
+        "bit": 0,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[0]",
+        "To": "u_ai_snapshot_control/reply_sys[0]"
+      },
+      {
+        "bit": 1,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[1]",
+        "To": "u_ai_snapshot_control/reply_sys[1]"
+      },
+      {
+        "bit": 2,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[2]",
+        "To": "u_ai_snapshot_control/reply_sys[2]"
+      },
+      {
+        "bit": 3,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[3]",
+        "To": "u_ai_snapshot_control/reply_sys[3]"
+      },
+      {
+        "bit": 4,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[4]",
+        "To": "u_ai_snapshot_control/reply_sys[4]"
+      },
+      {
+        "bit": 5,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[5]",
+        "To": "u_ai_snapshot_control/reply_sys[5]"
+      },
+      {
+        "bit": 6,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[6]",
+        "To": "u_ai_snapshot_control/reply_sys[6]"
+      },
+      {
+        "bit": 7,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[7]",
+        "To": "u_ai_snapshot_control/reply_sys[7]"
+      },
+      {
+        "bit": 8,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[8]",
+        "To": "u_ai_snapshot_control/reply_sys[8]"
+      },
+      {
+        "bit": 9,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[9]",
+        "To": "u_ai_snapshot_control/reply_sys[9]"
+      },
+      {
+        "bit": 10,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[10]",
+        "To": "u_ai_snapshot_control/reply_sys[10]"
+      },
+      {
+        "bit": 11,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[11]",
+        "To": "u_ai_snapshot_control/reply_sys[11]"
+      },
+      {
+        "bit": 12,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[12]",
+        "To": "u_ai_snapshot_control/reply_sys[12]"
+      },
+      {
+        "bit": 13,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[13]",
+        "To": "u_ai_snapshot_control/reply_sys[13]"
+      },
+      {
+        "bit": 14,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[14]",
+        "To": "u_ai_snapshot_control/reply_sys[14]"
+      },
+      {
+        "bit": 15,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[15]",
+        "To": "u_ai_snapshot_control/reply_sys[15]"
+      },
+      {
+        "bit": 16,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[16]",
+        "To": "u_ai_snapshot_control/reply_sys[16]"
+      },
+      {
+        "bit": 17,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[17]",
+        "To": "u_ai_snapshot_control/reply_sys[17]"
+      },
+      {
+        "bit": 18,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[18]",
+        "To": "u_ai_snapshot_control/reply_sys[18]"
+      },
+      {
+        "bit": 19,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[19]",
+        "To": "u_ai_snapshot_control/reply_sys[19]"
+      },
+      {
+        "bit": 20,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[20]",
+        "To": "u_ai_snapshot_control/reply_sys[20]"
+      },
+      {
+        "bit": 21,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[21]",
+        "To": "u_ai_snapshot_control/reply_sys[21]"
+      },
+      {
+        "bit": 22,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[22]",
+        "To": "u_ai_snapshot_control/reply_sys[22]"
+      },
+      {
+        "bit": 23,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[23]",
+        "To": "u_ai_snapshot_control/reply_sys[23]"
+      },
+      {
+        "bit": 24,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[24]",
+        "To": "u_ai_snapshot_control/reply_sys[24]"
+      },
+      {
+        "bit": 25,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[25]",
+        "To": "u_ai_snapshot_control/reply_sys[25]"
+      },
+      {
+        "bit": 26,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[26]",
+        "To": "u_ai_snapshot_control/reply_sys[26]"
+      },
+      {
+        "bit": 27,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[27]",
+        "To": "u_ai_snapshot_control/reply_sys[27]"
+      },
+      {
+        "bit": 28,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[28]",
+        "To": "u_ai_snapshot_control/reply_sys[28]"
+      },
+      {
+        "bit": 29,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[29]",
+        "To": "u_ai_snapshot_control/reply_sys[29]"
+      },
+      {
+        "bit": 30,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[30]",
+        "To": "u_ai_snapshot_control/reply_sys[30]"
+      },
+      {
+        "bit": 31,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[31]",
+        "To": "u_ai_snapshot_control/reply_sys[31]"
+      },
+      {
+        "bit": 32,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[32]",
+        "To": "u_ai_snapshot_control/reply_sys[32]"
+      },
+      {
+        "bit": 33,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[33]",
+        "To": "u_ai_snapshot_control/reply_sys[33]"
+      },
+      {
+        "bit": 34,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[34]",
+        "To": "u_ai_snapshot_control/reply_sys[34]"
+      },
+      {
+        "bit": 35,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[35]",
+        "To": "u_ai_snapshot_control/reply_sys[35]"
+      },
+      {
+        "bit": 36,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[36]",
+        "To": "u_ai_snapshot_control/reply_sys[36]"
+      },
+      {
+        "bit": 37,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[37]",
+        "To": "u_ai_snapshot_control/reply_sys[37]"
+      },
+      {
+        "bit": 38,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[38]",
+        "To": "u_ai_snapshot_control/reply_sys[38]"
+      },
+      {
+        "bit": 39,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[39]",
+        "To": "u_ai_snapshot_control/reply_sys[39]"
+      },
+      {
+        "bit": 40,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[40]",
+        "To": "u_ai_snapshot_control/reply_sys[40]"
+      },
+      {
+        "bit": 41,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[41]",
+        "To": "u_ai_snapshot_control/reply_sys[41]"
+      },
+      {
+        "bit": 42,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[42]",
+        "To": "u_ai_snapshot_control/reply_sys[42]"
+      },
+      {
+        "bit": 43,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[43]",
+        "To": "u_ai_snapshot_control/reply_sys[43]"
+      },
+      {
+        "bit": 44,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[44]",
+        "To": "u_ai_snapshot_control/reply_sys[44]"
+      },
+      {
+        "bit": 45,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[45]",
+        "To": "u_ai_snapshot_control/reply_sys[45]"
+      },
+      {
+        "bit": 46,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[46]",
+        "To": "u_ai_snapshot_control/reply_sys[46]"
+      },
+      {
+        "bit": 47,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[47]",
+        "To": "u_ai_snapshot_control/reply_sys[47]"
+      },
+      {
+        "bit": 48,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[48]",
+        "To": "u_ai_snapshot_control/reply_sys[48]"
+      },
+      {
+        "bit": 49,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[49]",
+        "To": "u_ai_snapshot_control/reply_sys[49]"
+      },
+      {
+        "bit": 50,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[50]",
+        "To": "u_ai_snapshot_control/reply_sys[50]"
+      },
+      {
+        "bit": 51,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[51]",
+        "To": "u_ai_snapshot_control/reply_sys[51]"
+      },
+      {
+        "bit": 52,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[52]",
+        "To": "u_ai_snapshot_control/reply_sys[52]"
+      },
+      {
+        "bit": 53,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[53]",
+        "To": "u_ai_snapshot_control/reply_sys[53]"
+      },
+      {
+        "bit": 54,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[54]",
+        "To": "u_ai_snapshot_control/reply_sys[54]"
+      },
+      {
+        "bit": 55,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[55]",
+        "To": "u_ai_snapshot_control/reply_sys[55]"
+      },
+      {
+        "bit": 56,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[56]",
+        "To": "u_ai_snapshot_control/reply_sys[56]"
+      },
+      {
+        "bit": 57,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[57]",
+        "To": "u_ai_snapshot_control/reply_sys[57]"
+      },
+      {
+        "bit": 58,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[58]",
+        "To": "u_ai_snapshot_control/reply_sys[58]"
+      },
+      {
+        "bit": 59,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[59]",
+        "To": "u_ai_snapshot_control/reply_sys[59]"
+      },
+      {
+        "bit": 60,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[60]",
+        "To": "u_ai_snapshot_control/reply_sys[60]"
+      },
+      {
+        "bit": 61,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[61]",
+        "To": "u_ai_snapshot_control/reply_sys[61]"
+      },
+      {
+        "bit": 62,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[62]",
+        "To": "u_ai_snapshot_control/reply_sys[62]"
+      },
+      {
+        "bit": 63,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[63]",
+        "To": "u_ai_snapshot_control/reply_sys[63]"
+      },
+      {
+        "bit": 64,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[64]",
+        "To": "u_ai_snapshot_control/reply_sys[64]"
+      },
+      {
+        "bit": 65,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[65]",
+        "To": "u_ai_snapshot_control/reply_sys[65]"
+      },
+      {
+        "bit": 66,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[66]",
+        "To": "u_ai_snapshot_control/reply_sys[66]"
+      },
+      {
+        "bit": 67,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[67]",
+        "To": "u_ai_snapshot_control/reply_sys[67]"
+      },
+      {
+        "bit": 68,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[68]",
+        "To": "u_ai_snapshot_control/reply_sys[68]"
+      },
+      {
+        "bit": 69,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[69]",
+        "To": "u_ai_snapshot_control/reply_sys[69]"
+      },
+      {
+        "bit": 70,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[70]",
+        "To": "u_ai_snapshot_control/reply_sys[70]"
+      },
+      {
+        "bit": 71,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[71]",
+        "To": "u_ai_snapshot_control/reply_sys[71]"
+      },
+      {
+        "bit": 72,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[72]",
+        "To": "u_ai_snapshot_control/reply_sys[72]"
+      },
+      {
+        "bit": 73,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[73]",
+        "To": "u_ai_snapshot_control/reply_sys[73]"
+      },
+      {
+        "bit": 74,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[74]",
+        "To": "u_ai_snapshot_control/reply_sys[74]"
+      },
+      {
+        "bit": 75,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[75]",
+        "To": "u_ai_snapshot_control/reply_sys[75]"
+      },
+      {
+        "bit": 76,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[76]",
+        "To": "u_ai_snapshot_control/reply_sys[76]"
+      },
+      {
+        "bit": 77,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[77]",
+        "To": "u_ai_snapshot_control/reply_sys[77]"
+      },
+      {
+        "bit": 78,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[78]",
+        "To": "u_ai_snapshot_control/reply_sys[78]"
+      },
+      {
+        "bit": 79,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[79]",
+        "To": "u_ai_snapshot_control/reply_sys[79]"
+      },
+      {
+        "bit": 80,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[80]",
+        "To": "u_ai_snapshot_control/reply_sys[80]"
+      },
+      {
+        "bit": 81,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[81]",
+        "To": "u_ai_snapshot_control/reply_sys[81]"
+      },
+      {
+        "bit": 82,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[82]",
+        "To": "u_ai_snapshot_control/reply_sys[82]"
+      },
+      {
+        "bit": 83,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[83]",
+        "To": "u_ai_snapshot_control/reply_sys[83]"
+      },
+      {
+        "bit": 84,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[84]",
+        "To": "u_ai_snapshot_control/reply_sys[84]"
+      },
+      {
+        "bit": 85,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[85]",
+        "To": "u_ai_snapshot_control/reply_sys[85]"
+      },
+      {
+        "bit": 86,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[86]",
+        "To": "u_ai_snapshot_control/reply_sys[86]"
+      },
+      {
+        "bit": 87,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[87]",
+        "To": "u_ai_snapshot_control/reply_sys[87]"
+      },
+      {
+        "bit": 88,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[88]",
+        "To": "u_ai_snapshot_control/reply_sys[88]"
+      },
+      {
+        "bit": 89,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[89]",
+        "To": "u_ai_snapshot_control/reply_sys[89]"
+      },
+      {
+        "bit": 90,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[90]",
+        "To": "u_ai_snapshot_control/reply_sys[90]"
+      },
+      {
+        "bit": 91,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[91]",
+        "To": "u_ai_snapshot_control/reply_sys[91]"
+      },
+      {
+        "bit": 92,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[92]",
+        "To": "u_ai_snapshot_control/reply_sys[92]"
+      },
+      {
+        "bit": 93,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[93]",
+        "To": "u_ai_snapshot_control/reply_sys[93]"
+      },
+      {
+        "bit": 94,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[94]",
+        "To": "u_ai_snapshot_control/reply_sys[94]"
+      },
+      {
+        "bit": 95,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[95]",
+        "To": "u_ai_snapshot_control/reply_sys[95]"
+      },
+      {
+        "bit": 96,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[96]",
+        "To": "u_ai_snapshot_control/reply_sys[96]"
+      },
+      {
+        "bit": 97,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[97]",
+        "To": "u_ai_snapshot_control/reply_sys[97]"
+      },
+      {
+        "bit": 98,
+        "From": "u_ai_snapshot_control/reply_mailbox_cap[98]",
+        "To": "u_ai_snapshot_control/reply_sys[98]"
+      }
+    ]
+  },
+  "MailboxSourceRegisters": [
+    "u_ai_snapshot_control/status_mailbox_cap[0]",
+    "u_ai_snapshot_control/status_mailbox_cap[1]",
+    "u_ai_snapshot_control/status_mailbox_cap[2]",
+    "u_ai_snapshot_control/status_mailbox_cap[3]",
+    "u_ai_snapshot_control/status_mailbox_cap[4]",
+    "u_ai_snapshot_control/status_mailbox_cap[5]",
+    "u_ai_snapshot_control/status_mailbox_cap[6]",
+    "u_ai_snapshot_control/status_mailbox_cap[7]",
+    "u_ai_snapshot_control/status_mailbox_cap[8]",
+    "u_ai_snapshot_control/status_mailbox_cap[9]",
+    "u_ai_snapshot_control/status_mailbox_cap[10]",
+    "u_ai_snapshot_control/status_mailbox_cap[11]",
+    "u_ai_snapshot_control/status_mailbox_cap[12]",
+    "u_ai_snapshot_control/status_mailbox_cap[13]",
+    "u_ai_snapshot_control/status_mailbox_cap[14]",
+    "u_ai_snapshot_control/status_mailbox_cap[15]",
+    "u_ai_snapshot_control/status_mailbox_cap[16]",
+    "u_ai_snapshot_control/status_mailbox_cap[17]",
+    "u_ai_snapshot_control/status_mailbox_cap[18]",
+    "u_ai_snapshot_control/status_mailbox_cap[19]",
+    "u_ai_snapshot_control/status_mailbox_cap[20]",
+    "u_ai_snapshot_control/status_mailbox_cap[21]",
+    "u_ai_snapshot_control/status_mailbox_cap[22]",
+    "u_ai_snapshot_control/status_mailbox_cap[23]",
+    "u_ai_snapshot_control/status_mailbox_cap[24]",
+    "u_ai_snapshot_control/status_mailbox_cap[25]",
+    "u_ai_snapshot_control/status_mailbox_cap[26]",
+    "u_ai_snapshot_control/status_mailbox_cap[27]",
+    "u_ai_snapshot_control/status_mailbox_cap[28]",
+    "u_ai_snapshot_control/status_mailbox_cap[29]",
+    "u_ai_snapshot_control/status_mailbox_cap[30]",
+    "u_ai_snapshot_control/status_mailbox_cap[31]",
+    "u_ai_snapshot_control/status_mailbox_cap[32]",
+    "u_ai_snapshot_control/status_mailbox_cap[33]",
+    "u_ai_snapshot_control/status_mailbox_cap[34]",
+    "u_ai_snapshot_control/status_mailbox_cap[35]",
+    "u_ai_snapshot_control/status_mailbox_cap[36]",
+    "u_ai_snapshot_control/status_mailbox_cap[37]",
+    "u_ai_snapshot_control/status_mailbox_cap[38]",
+    "u_ai_snapshot_control/status_mailbox_cap[39]",
+    "u_ai_snapshot_control/status_mailbox_cap[40]",
+    "u_ai_snapshot_control/status_mailbox_cap[41]",
+    "u_ai_snapshot_control/status_mailbox_cap[42]",
+    "u_ai_snapshot_control/status_mailbox_cap[43]",
+    "u_ai_snapshot_control/status_mailbox_cap[44]",
+    "u_ai_snapshot_control/status_mailbox_cap[45]",
+    "u_ai_snapshot_control/status_mailbox_cap[46]",
+    "u_ai_snapshot_control/status_mailbox_cap[47]",
+    "u_ai_snapshot_control/status_mailbox_cap[48]",
+    "u_ai_snapshot_control/status_mailbox_cap[49]",
+    "u_ai_snapshot_control/status_mailbox_cap[50]",
+    "u_ai_snapshot_control/status_mailbox_cap[51]",
+    "u_ai_snapshot_control/status_mailbox_cap[52]",
+    "u_ai_snapshot_control/status_mailbox_cap[53]",
+    "u_ai_snapshot_control/status_mailbox_cap[54]",
+    "u_ai_snapshot_control/status_mailbox_cap[55]",
+    "u_ai_snapshot_control/status_mailbox_cap[56]",
+    "u_ai_snapshot_control/status_mailbox_cap[57]",
+    "u_ai_snapshot_control/status_mailbox_cap[58]",
+    "u_ai_snapshot_control/status_mailbox_cap[59]",
+    "u_ai_snapshot_control/status_mailbox_cap[60]",
+    "u_ai_snapshot_control/status_mailbox_cap[61]",
+    "u_ai_snapshot_control/status_mailbox_cap[62]",
+    "u_ai_snapshot_control/status_mailbox_cap[63]",
+    "u_ai_snapshot_control/status_mailbox_cap[64]",
+    "u_ai_snapshot_control/status_mailbox_cap[65]",
+    "u_ai_snapshot_control/status_mailbox_cap[66]",
+    "u_ai_snapshot_control/status_mailbox_cap[67]",
+    "u_ai_snapshot_control/status_mailbox_cap[68]",
+    "u_ai_snapshot_control/status_mailbox_cap[69]",
+    "u_ai_snapshot_control/status_mailbox_cap[70]",
+    "u_ai_snapshot_control/status_mailbox_cap[71]",
+    "u_ai_snapshot_control/status_mailbox_cap[72]",
+    "u_ai_snapshot_control/status_mailbox_cap[73]",
+    "u_ai_snapshot_control/status_mailbox_cap[74]",
+    "u_ai_snapshot_control/status_mailbox_cap[75]",
+    "u_ai_snapshot_control/status_mailbox_cap[76]",
+    "u_ai_snapshot_control/status_mailbox_cap[77]",
+    "u_ai_snapshot_control/status_mailbox_cap[78]",
+    "u_ai_snapshot_control/status_mailbox_cap[79]",
+    "u_ai_snapshot_control/status_mailbox_cap[80]",
+    "u_ai_snapshot_control/status_mailbox_cap[81]",
+    "u_ai_snapshot_control/status_mailbox_cap[82]",
+    "u_ai_snapshot_control/status_mailbox_cap[83]",
+    "u_ai_snapshot_control/status_mailbox_cap[84]",
+    "u_ai_snapshot_control/status_mailbox_cap[85]",
+    "u_ai_snapshot_control/status_mailbox_cap[86]",
+    "u_ai_snapshot_control/status_mailbox_cap[87]",
+    "u_ai_snapshot_control/status_mailbox_cap[88]",
+    "u_ai_snapshot_control/status_mailbox_cap[89]",
+    "u_ai_snapshot_control/status_mailbox_cap[90]",
+    "u_ai_snapshot_control/status_mailbox_cap[91]",
+    "u_ai_snapshot_control/status_mailbox_cap[92]",
+    "u_ai_snapshot_control/status_mailbox_cap[93]",
+    "u_ai_snapshot_control/status_mailbox_cap[94]",
+    "u_ai_snapshot_control/status_mailbox_cap[95]",
+    "u_ai_snapshot_control/status_mailbox_cap[96]",
+    "u_ai_snapshot_control/status_mailbox_cap[97]",
+    "u_ai_snapshot_control/status_mailbox_cap[98]",
+    "u_ai_snapshot_control/status_mailbox_cap[99]",
+    "u_ai_snapshot_control/status_mailbox_cap[100]",
+    "u_ai_snapshot_control/command_mailbox_sys[0]",
+    "u_ai_snapshot_control/command_mailbox_sys[1]",
+    "u_ai_snapshot_control/command_mailbox_sys[2]",
+    "u_ai_snapshot_control/command_mailbox_sys[3]",
+    "u_ai_snapshot_control/command_mailbox_sys[4]",
+    "u_ai_snapshot_control/command_mailbox_sys[5]",
+    "u_ai_snapshot_control/command_mailbox_sys[6]",
+    "u_ai_snapshot_control/command_mailbox_sys[7]",
+    "u_ai_snapshot_control/command_mailbox_sys[8]",
+    "u_ai_snapshot_control/command_mailbox_sys[9]",
+    "u_ai_snapshot_control/command_mailbox_sys[10]",
+    "u_ai_snapshot_control/command_mailbox_sys[11]",
+    "u_ai_snapshot_control/command_mailbox_sys[12]",
+    "u_ai_snapshot_control/command_mailbox_sys[13]",
+    "u_ai_snapshot_control/command_mailbox_sys[14]",
+    "u_ai_snapshot_control/command_mailbox_sys[15]",
+    "u_ai_snapshot_control/command_mailbox_sys[16]",
+    "u_ai_snapshot_control/command_mailbox_sys[17]",
+    "u_ai_snapshot_control/command_mailbox_sys[18]",
+    "u_ai_snapshot_control/command_mailbox_sys[19]",
+    "u_ai_snapshot_control/command_mailbox_sys[20]",
+    "u_ai_snapshot_control/command_mailbox_sys[21]",
+    "u_ai_snapshot_control/command_mailbox_sys[22]",
+    "u_ai_snapshot_control/command_mailbox_sys[23]",
+    "u_ai_snapshot_control/command_mailbox_sys[24]",
+    "u_ai_snapshot_control/command_mailbox_sys[25]",
+    "u_ai_snapshot_control/command_mailbox_sys[26]",
+    "u_ai_snapshot_control/command_mailbox_sys[27]",
+    "u_ai_snapshot_control/command_mailbox_sys[28]",
+    "u_ai_snapshot_control/command_mailbox_sys[29]",
+    "u_ai_snapshot_control/command_mailbox_sys[30]",
+    "u_ai_snapshot_control/command_mailbox_sys[31]",
+    "u_ai_snapshot_control/command_mailbox_sys[32]",
+    "u_ai_snapshot_control/command_mailbox_sys[33]",
+    "u_ai_snapshot_control/command_mailbox_sys[34]",
+    "u_ai_snapshot_control/command_mailbox_sys[35]",
+    "u_ai_snapshot_control/command_mailbox_sys[36]",
+    "u_ai_snapshot_control/command_mailbox_sys[37]",
+    "u_ai_snapshot_control/command_mailbox_sys[38]",
+    "u_ai_snapshot_control/command_mailbox_sys[39]",
+    "u_ai_snapshot_control/command_mailbox_sys[40]",
+    "u_ai_snapshot_control/command_mailbox_sys[41]",
+    "u_ai_snapshot_control/command_mailbox_sys[42]",
+    "u_ai_snapshot_control/command_mailbox_sys[43]",
+    "u_ai_snapshot_control/command_mailbox_sys[44]",
+    "u_ai_snapshot_control/command_mailbox_sys[45]",
+    "u_ai_snapshot_control/command_mailbox_sys[46]",
+    "u_ai_snapshot_control/command_mailbox_sys[47]",
+    "u_ai_snapshot_control/command_mailbox_sys[48]",
+    "u_ai_snapshot_control/command_mailbox_sys[49]",
+    "u_ai_snapshot_control/command_mailbox_sys[50]",
+    "u_ai_snapshot_control/command_mailbox_sys[51]",
+    "u_ai_snapshot_control/command_mailbox_sys[52]",
+    "u_ai_snapshot_control/command_mailbox_sys[53]",
+    "u_ai_snapshot_control/command_mailbox_sys[54]",
+    "u_ai_snapshot_control/command_mailbox_sys[55]",
+    "u_ai_snapshot_control/command_mailbox_sys[56]",
+    "u_ai_snapshot_control/command_mailbox_sys[57]",
+    "u_ai_snapshot_control/command_mailbox_sys[58]",
+    "u_ai_snapshot_control/command_mailbox_sys[59]",
+    "u_ai_snapshot_control/command_mailbox_sys[60]",
+    "u_ai_snapshot_control/command_mailbox_sys[61]",
+    "u_ai_snapshot_control/command_mailbox_sys[62]",
+    "u_ai_snapshot_control/command_mailbox_sys[63]",
+    "u_ai_snapshot_control/command_mailbox_sys[64]",
+    "u_ai_snapshot_control/command_mailbox_sys[65]",
+    "u_ai_snapshot_control/reply_mailbox_cap[0]",
+    "u_ai_snapshot_control/reply_mailbox_cap[1]",
+    "u_ai_snapshot_control/reply_mailbox_cap[2]",
+    "u_ai_snapshot_control/reply_mailbox_cap[3]",
+    "u_ai_snapshot_control/reply_mailbox_cap[4]",
+    "u_ai_snapshot_control/reply_mailbox_cap[5]",
+    "u_ai_snapshot_control/reply_mailbox_cap[6]",
+    "u_ai_snapshot_control/reply_mailbox_cap[7]",
+    "u_ai_snapshot_control/reply_mailbox_cap[8]",
+    "u_ai_snapshot_control/reply_mailbox_cap[9]",
+    "u_ai_snapshot_control/reply_mailbox_cap[10]",
+    "u_ai_snapshot_control/reply_mailbox_cap[11]",
+    "u_ai_snapshot_control/reply_mailbox_cap[12]",
+    "u_ai_snapshot_control/reply_mailbox_cap[13]",
+    "u_ai_snapshot_control/reply_mailbox_cap[14]",
+    "u_ai_snapshot_control/reply_mailbox_cap[15]",
+    "u_ai_snapshot_control/reply_mailbox_cap[16]",
+    "u_ai_snapshot_control/reply_mailbox_cap[17]",
+    "u_ai_snapshot_control/reply_mailbox_cap[18]",
+    "u_ai_snapshot_control/reply_mailbox_cap[19]",
+    "u_ai_snapshot_control/reply_mailbox_cap[20]",
+    "u_ai_snapshot_control/reply_mailbox_cap[21]",
+    "u_ai_snapshot_control/reply_mailbox_cap[22]",
+    "u_ai_snapshot_control/reply_mailbox_cap[23]",
+    "u_ai_snapshot_control/reply_mailbox_cap[24]",
+    "u_ai_snapshot_control/reply_mailbox_cap[25]",
+    "u_ai_snapshot_control/reply_mailbox_cap[26]",
+    "u_ai_snapshot_control/reply_mailbox_cap[27]",
+    "u_ai_snapshot_control/reply_mailbox_cap[28]",
+    "u_ai_snapshot_control/reply_mailbox_cap[29]",
+    "u_ai_snapshot_control/reply_mailbox_cap[30]",
+    "u_ai_snapshot_control/reply_mailbox_cap[31]",
+    "u_ai_snapshot_control/reply_mailbox_cap[32]",
+    "u_ai_snapshot_control/reply_mailbox_cap[33]",
+    "u_ai_snapshot_control/reply_mailbox_cap[34]",
+    "u_ai_snapshot_control/reply_mailbox_cap[35]",
+    "u_ai_snapshot_control/reply_mailbox_cap[36]",
+    "u_ai_snapshot_control/reply_mailbox_cap[37]",
+    "u_ai_snapshot_control/reply_mailbox_cap[38]",
+    "u_ai_snapshot_control/reply_mailbox_cap[39]",
+    "u_ai_snapshot_control/reply_mailbox_cap[40]",
+    "u_ai_snapshot_control/reply_mailbox_cap[41]",
+    "u_ai_snapshot_control/reply_mailbox_cap[42]",
+    "u_ai_snapshot_control/reply_mailbox_cap[43]",
+    "u_ai_snapshot_control/reply_mailbox_cap[44]",
+    "u_ai_snapshot_control/reply_mailbox_cap[45]",
+    "u_ai_snapshot_control/reply_mailbox_cap[46]",
+    "u_ai_snapshot_control/reply_mailbox_cap[47]",
+    "u_ai_snapshot_control/reply_mailbox_cap[48]",
+    "u_ai_snapshot_control/reply_mailbox_cap[49]",
+    "u_ai_snapshot_control/reply_mailbox_cap[50]",
+    "u_ai_snapshot_control/reply_mailbox_cap[51]",
+    "u_ai_snapshot_control/reply_mailbox_cap[52]",
+    "u_ai_snapshot_control/reply_mailbox_cap[53]",
+    "u_ai_snapshot_control/reply_mailbox_cap[54]",
+    "u_ai_snapshot_control/reply_mailbox_cap[55]",
+    "u_ai_snapshot_control/reply_mailbox_cap[56]",
+    "u_ai_snapshot_control/reply_mailbox_cap[57]",
+    "u_ai_snapshot_control/reply_mailbox_cap[58]",
+    "u_ai_snapshot_control/reply_mailbox_cap[59]",
+    "u_ai_snapshot_control/reply_mailbox_cap[60]",
+    "u_ai_snapshot_control/reply_mailbox_cap[61]",
+    "u_ai_snapshot_control/reply_mailbox_cap[62]",
+    "u_ai_snapshot_control/reply_mailbox_cap[63]",
+    "u_ai_snapshot_control/reply_mailbox_cap[64]",
+    "u_ai_snapshot_control/reply_mailbox_cap[65]",
+    "u_ai_snapshot_control/reply_mailbox_cap[66]",
+    "u_ai_snapshot_control/reply_mailbox_cap[67]",
+    "u_ai_snapshot_control/reply_mailbox_cap[68]",
+    "u_ai_snapshot_control/reply_mailbox_cap[69]",
+    "u_ai_snapshot_control/reply_mailbox_cap[70]",
+    "u_ai_snapshot_control/reply_mailbox_cap[71]",
+    "u_ai_snapshot_control/reply_mailbox_cap[72]",
+    "u_ai_snapshot_control/reply_mailbox_cap[73]",
+    "u_ai_snapshot_control/reply_mailbox_cap[74]",
+    "u_ai_snapshot_control/reply_mailbox_cap[75]",
+    "u_ai_snapshot_control/reply_mailbox_cap[76]",
+    "u_ai_snapshot_control/reply_mailbox_cap[77]",
+    "u_ai_snapshot_control/reply_mailbox_cap[78]",
+    "u_ai_snapshot_control/reply_mailbox_cap[79]",
+    "u_ai_snapshot_control/reply_mailbox_cap[80]",
+    "u_ai_snapshot_control/reply_mailbox_cap[81]",
+    "u_ai_snapshot_control/reply_mailbox_cap[82]",
+    "u_ai_snapshot_control/reply_mailbox_cap[83]",
+    "u_ai_snapshot_control/reply_mailbox_cap[84]",
+    "u_ai_snapshot_control/reply_mailbox_cap[85]",
+    "u_ai_snapshot_control/reply_mailbox_cap[86]",
+    "u_ai_snapshot_control/reply_mailbox_cap[87]",
+    "u_ai_snapshot_control/reply_mailbox_cap[88]",
+    "u_ai_snapshot_control/reply_mailbox_cap[89]",
+    "u_ai_snapshot_control/reply_mailbox_cap[90]",
+    "u_ai_snapshot_control/reply_mailbox_cap[91]",
+    "u_ai_snapshot_control/reply_mailbox_cap[92]",
+    "u_ai_snapshot_control/reply_mailbox_cap[93]",
+    "u_ai_snapshot_control/reply_mailbox_cap[94]",
+    "u_ai_snapshot_control/reply_mailbox_cap[95]",
+    "u_ai_snapshot_control/reply_mailbox_cap[96]",
+    "u_ai_snapshot_control/reply_mailbox_cap[97]",
+    "u_ai_snapshot_control/reply_mailbox_cap[98]"
+  ],
+  "MailboxDestinationRegisters": [
+    "u_ai_snapshot_control/status_sys[0]",
+    "u_ai_snapshot_control/status_sys[1]",
+    "u_ai_snapshot_control/status_sys[2]",
+    "u_ai_snapshot_control/status_sys[3]",
+    "u_ai_snapshot_control/status_sys[4]",
+    "u_ai_snapshot_control/status_sys[5]",
+    "u_ai_snapshot_control/status_sys[6]",
+    "u_ai_snapshot_control/status_sys[7]",
+    "u_ai_snapshot_control/status_sys[8]",
+    "u_ai_snapshot_control/status_sys[9]",
+    "u_ai_snapshot_control/status_sys[10]",
+    "u_ai_snapshot_control/status_sys[11]",
+    "u_ai_snapshot_control/status_sys[12]",
+    "u_ai_snapshot_control/status_sys[13]",
+    "u_ai_snapshot_control/status_sys[14]",
+    "u_ai_snapshot_control/status_sys[15]",
+    "u_ai_snapshot_control/status_sys[16]",
+    "u_ai_snapshot_control/status_sys[17]",
+    "u_ai_snapshot_control/status_sys[18]",
+    "u_ai_snapshot_control/status_sys[19]",
+    "u_ai_snapshot_control/status_sys[20]",
+    "u_ai_snapshot_control/status_sys[21]",
+    "u_ai_snapshot_control/status_sys[22]",
+    "u_ai_snapshot_control/status_sys[23]",
+    "u_ai_snapshot_control/status_sys[24]",
+    "u_ai_snapshot_control/status_sys[25]",
+    "u_ai_snapshot_control/status_sys[26]",
+    "u_ai_snapshot_control/status_sys[27]",
+    "u_ai_snapshot_control/status_sys[28]",
+    "u_ai_snapshot_control/status_sys[29]",
+    "u_ai_snapshot_control/status_sys[30]",
+    "u_ai_snapshot_control/status_sys[31]",
+    "u_ai_snapshot_control/status_sys[32]",
+    "u_ai_snapshot_control/status_sys[33]",
+    "u_ai_snapshot_control/status_sys[34]",
+    "u_ai_snapshot_control/status_sys[35]",
+    "u_ai_snapshot_control/status_sys[36]",
+    "u_ai_snapshot_control/status_sys[37]",
+    "u_ai_snapshot_control/status_sys[38]",
+    "u_ai_snapshot_control/status_sys[39]",
+    "u_ai_snapshot_control/status_sys[40]",
+    "u_ai_snapshot_control/status_sys[41]",
+    "u_ai_snapshot_control/status_sys[42]",
+    "u_ai_snapshot_control/status_sys[43]",
+    "u_ai_snapshot_control/status_sys[44]",
+    "u_ai_snapshot_control/status_sys[45]",
+    "u_ai_snapshot_control/status_sys[46]",
+    "u_ai_snapshot_control/status_sys[47]",
+    "u_ai_snapshot_control/status_sys[48]",
+    "u_ai_snapshot_control/status_sys[49]",
+    "u_ai_snapshot_control/status_sys[50]",
+    "u_ai_snapshot_control/status_sys[51]",
+    "u_ai_snapshot_control/status_sys[52]",
+    "u_ai_snapshot_control/status_sys[53]",
+    "u_ai_snapshot_control/status_sys[54]",
+    "u_ai_snapshot_control/status_sys[55]",
+    "u_ai_snapshot_control/status_sys[56]",
+    "u_ai_snapshot_control/status_sys[57]",
+    "u_ai_snapshot_control/status_sys[58]",
+    "u_ai_snapshot_control/status_sys[59]",
+    "u_ai_snapshot_control/status_sys[60]",
+    "u_ai_snapshot_control/status_sys[61]",
+    "u_ai_snapshot_control/status_sys[62]",
+    "u_ai_snapshot_control/status_sys[63]",
+    "u_ai_snapshot_control/status_sys[64]",
+    "u_ai_snapshot_control/status_sys[65]",
+    "u_ai_snapshot_control/status_sys[66]",
+    "u_ai_snapshot_control/status_sys[67]",
+    "u_ai_snapshot_control/status_sys[68]",
+    "u_ai_snapshot_control/status_sys[69]",
+    "u_ai_snapshot_control/status_sys[70]",
+    "u_ai_snapshot_control/status_sys[71]",
+    "u_ai_snapshot_control/status_sys[72]",
+    "u_ai_snapshot_control/status_sys[73]",
+    "u_ai_snapshot_control/status_sys[74]",
+    "u_ai_snapshot_control/status_sys[75]",
+    "u_ai_snapshot_control/status_sys[76]",
+    "u_ai_snapshot_control/status_sys[77]",
+    "u_ai_snapshot_control/status_sys[78]",
+    "u_ai_snapshot_control/status_sys[79]",
+    "u_ai_snapshot_control/status_sys[80]",
+    "u_ai_snapshot_control/status_sys[81]",
+    "u_ai_snapshot_control/status_sys[82]",
+    "u_ai_snapshot_control/status_sys[83]",
+    "u_ai_snapshot_control/status_sys[84]",
+    "u_ai_snapshot_control/status_sys[85]",
+    "u_ai_snapshot_control/status_sys[86]",
+    "u_ai_snapshot_control/status_sys[87]",
+    "u_ai_snapshot_control/status_sys[88]",
+    "u_ai_snapshot_control/status_sys[89]",
+    "u_ai_snapshot_control/status_sys[90]",
+    "u_ai_snapshot_control/status_sys[91]",
+    "u_ai_snapshot_control/status_sys[92]",
+    "u_ai_snapshot_control/status_sys[93]",
+    "u_ai_snapshot_control/status_sys[94]",
+    "u_ai_snapshot_control/status_sys[95]",
+    "u_ai_snapshot_control/status_sys[96]",
+    "u_ai_snapshot_control/status_sys[97]",
+    "u_ai_snapshot_control/status_sys[98]",
+    "u_ai_snapshot_control/status_sys[99]",
+    "u_ai_snapshot_control/status_sys[100]",
+    "u_ai_snapshot_control/command_cap[0]",
+    "u_ai_snapshot_control/command_cap[1]",
+    "u_ai_snapshot_control/command_cap[2]",
+    "u_ai_snapshot_control/command_cap[3]",
+    "u_ai_snapshot_control/command_cap[4]",
+    "u_ai_snapshot_control/command_cap[5]",
+    "u_ai_snapshot_control/command_cap[6]",
+    "u_ai_snapshot_control/command_cap[7]",
+    "u_ai_snapshot_control/command_cap[8]",
+    "u_ai_snapshot_control/command_cap[9]",
+    "u_ai_snapshot_control/command_cap[10]",
+    "u_ai_snapshot_control/command_cap[11]",
+    "u_ai_snapshot_control/command_cap[12]",
+    "u_ai_snapshot_control/command_cap[13]",
+    "u_ai_snapshot_control/command_cap[14]",
+    "u_ai_snapshot_control/command_cap[15]",
+    "u_ai_snapshot_control/command_cap[16]",
+    "u_ai_snapshot_control/command_cap[17]",
+    "u_ai_snapshot_control/command_cap[18]",
+    "u_ai_snapshot_control/command_cap[19]",
+    "u_ai_snapshot_control/command_cap[20]",
+    "u_ai_snapshot_control/command_cap[21]",
+    "u_ai_snapshot_control/command_cap[22]",
+    "u_ai_snapshot_control/command_cap[23]",
+    "u_ai_snapshot_control/command_cap[24]",
+    "u_ai_snapshot_control/command_cap[25]",
+    "u_ai_snapshot_control/command_cap[26]",
+    "u_ai_snapshot_control/command_cap[27]",
+    "u_ai_snapshot_control/command_cap[28]",
+    "u_ai_snapshot_control/command_cap[29]",
+    "u_ai_snapshot_control/command_cap[30]",
+    "u_ai_snapshot_control/command_cap[31]",
+    "u_ai_snapshot_control/command_cap[32]",
+    "u_ai_snapshot_control/command_cap[33]",
+    "u_ai_snapshot_control/command_cap[34]",
+    "u_ai_snapshot_control/command_cap[35]",
+    "u_ai_snapshot_control/command_cap[36]",
+    "u_ai_snapshot_control/command_cap[37]",
+    "u_ai_snapshot_control/command_cap[38]",
+    "u_ai_snapshot_control/command_cap[39]",
+    "u_ai_snapshot_control/command_cap[40]",
+    "u_ai_snapshot_control/command_cap[41]",
+    "u_ai_snapshot_control/command_cap[42]",
+    "u_ai_snapshot_control/command_cap[43]",
+    "u_ai_snapshot_control/command_cap[44]",
+    "u_ai_snapshot_control/command_cap[45]",
+    "u_ai_snapshot_control/command_cap[46]",
+    "u_ai_snapshot_control/command_cap[47]",
+    "u_ai_snapshot_control/command_cap[48]",
+    "u_ai_snapshot_control/command_cap[49]",
+    "u_ai_snapshot_control/command_cap[50]",
+    "u_ai_snapshot_control/command_cap[51]",
+    "u_ai_snapshot_control/command_cap[52]",
+    "u_ai_snapshot_control/command_cap[53]",
+    "u_ai_snapshot_control/command_cap[54]",
+    "u_ai_snapshot_control/command_cap[55]",
+    "u_ai_snapshot_control/command_cap[56]",
+    "u_ai_snapshot_control/command_cap[57]",
+    "u_ai_snapshot_control/command_cap[58]",
+    "u_ai_snapshot_control/command_cap[59]",
+    "u_ai_snapshot_control/command_cap[60]",
+    "u_ai_snapshot_control/command_cap[61]",
+    "u_ai_snapshot_control/command_cap[62]",
+    "u_ai_snapshot_control/command_cap[63]",
+    "u_ai_snapshot_control/command_cap[64]",
+    "u_ai_snapshot_control/command_cap[65]",
+    "u_ai_snapshot_control/reply_sys[0]",
+    "u_ai_snapshot_control/reply_sys[1]",
+    "u_ai_snapshot_control/reply_sys[2]",
+    "u_ai_snapshot_control/reply_sys[3]",
+    "u_ai_snapshot_control/reply_sys[4]",
+    "u_ai_snapshot_control/reply_sys[5]",
+    "u_ai_snapshot_control/reply_sys[6]",
+    "u_ai_snapshot_control/reply_sys[7]",
+    "u_ai_snapshot_control/reply_sys[8]",
+    "u_ai_snapshot_control/reply_sys[9]",
+    "u_ai_snapshot_control/reply_sys[10]",
+    "u_ai_snapshot_control/reply_sys[11]",
+    "u_ai_snapshot_control/reply_sys[12]",
+    "u_ai_snapshot_control/reply_sys[13]",
+    "u_ai_snapshot_control/reply_sys[14]",
+    "u_ai_snapshot_control/reply_sys[15]",
+    "u_ai_snapshot_control/reply_sys[16]",
+    "u_ai_snapshot_control/reply_sys[17]",
+    "u_ai_snapshot_control/reply_sys[18]",
+    "u_ai_snapshot_control/reply_sys[19]",
+    "u_ai_snapshot_control/reply_sys[20]",
+    "u_ai_snapshot_control/reply_sys[21]",
+    "u_ai_snapshot_control/reply_sys[22]",
+    "u_ai_snapshot_control/reply_sys[23]",
+    "u_ai_snapshot_control/reply_sys[24]",
+    "u_ai_snapshot_control/reply_sys[25]",
+    "u_ai_snapshot_control/reply_sys[26]",
+    "u_ai_snapshot_control/reply_sys[27]",
+    "u_ai_snapshot_control/reply_sys[28]",
+    "u_ai_snapshot_control/reply_sys[29]",
+    "u_ai_snapshot_control/reply_sys[30]",
+    "u_ai_snapshot_control/reply_sys[31]",
+    "u_ai_snapshot_control/reply_sys[32]",
+    "u_ai_snapshot_control/reply_sys[33]",
+    "u_ai_snapshot_control/reply_sys[34]",
+    "u_ai_snapshot_control/reply_sys[35]",
+    "u_ai_snapshot_control/reply_sys[36]",
+    "u_ai_snapshot_control/reply_sys[37]",
+    "u_ai_snapshot_control/reply_sys[38]",
+    "u_ai_snapshot_control/reply_sys[39]",
+    "u_ai_snapshot_control/reply_sys[40]",
+    "u_ai_snapshot_control/reply_sys[41]",
+    "u_ai_snapshot_control/reply_sys[42]",
+    "u_ai_snapshot_control/reply_sys[43]",
+    "u_ai_snapshot_control/reply_sys[44]",
+    "u_ai_snapshot_control/reply_sys[45]",
+    "u_ai_snapshot_control/reply_sys[46]",
+    "u_ai_snapshot_control/reply_sys[47]",
+    "u_ai_snapshot_control/reply_sys[48]",
+    "u_ai_snapshot_control/reply_sys[49]",
+    "u_ai_snapshot_control/reply_sys[50]",
+    "u_ai_snapshot_control/reply_sys[51]",
+    "u_ai_snapshot_control/reply_sys[52]",
+    "u_ai_snapshot_control/reply_sys[53]",
+    "u_ai_snapshot_control/reply_sys[54]",
+    "u_ai_snapshot_control/reply_sys[55]",
+    "u_ai_snapshot_control/reply_sys[56]",
+    "u_ai_snapshot_control/reply_sys[57]",
+    "u_ai_snapshot_control/reply_sys[58]",
+    "u_ai_snapshot_control/reply_sys[59]",
+    "u_ai_snapshot_control/reply_sys[60]",
+    "u_ai_snapshot_control/reply_sys[61]",
+    "u_ai_snapshot_control/reply_sys[62]",
+    "u_ai_snapshot_control/reply_sys[63]",
+    "u_ai_snapshot_control/reply_sys[64]",
+    "u_ai_snapshot_control/reply_sys[65]",
+    "u_ai_snapshot_control/reply_sys[66]",
+    "u_ai_snapshot_control/reply_sys[67]",
+    "u_ai_snapshot_control/reply_sys[68]",
+    "u_ai_snapshot_control/reply_sys[69]",
+    "u_ai_snapshot_control/reply_sys[70]",
+    "u_ai_snapshot_control/reply_sys[71]",
+    "u_ai_snapshot_control/reply_sys[72]",
+    "u_ai_snapshot_control/reply_sys[73]",
+    "u_ai_snapshot_control/reply_sys[74]",
+    "u_ai_snapshot_control/reply_sys[75]",
+    "u_ai_snapshot_control/reply_sys[76]",
+    "u_ai_snapshot_control/reply_sys[77]",
+    "u_ai_snapshot_control/reply_sys[78]",
+    "u_ai_snapshot_control/reply_sys[79]",
+    "u_ai_snapshot_control/reply_sys[80]",
+    "u_ai_snapshot_control/reply_sys[81]",
+    "u_ai_snapshot_control/reply_sys[82]",
+    "u_ai_snapshot_control/reply_sys[83]",
+    "u_ai_snapshot_control/reply_sys[84]",
+    "u_ai_snapshot_control/reply_sys[85]",
+    "u_ai_snapshot_control/reply_sys[86]",
+    "u_ai_snapshot_control/reply_sys[87]",
+    "u_ai_snapshot_control/reply_sys[88]",
+    "u_ai_snapshot_control/reply_sys[89]",
+    "u_ai_snapshot_control/reply_sys[90]",
+    "u_ai_snapshot_control/reply_sys[91]",
+    "u_ai_snapshot_control/reply_sys[92]",
+    "u_ai_snapshot_control/reply_sys[93]",
+    "u_ai_snapshot_control/reply_sys[94]",
+    "u_ai_snapshot_control/reply_sys[95]",
+    "u_ai_snapshot_control/reply_sys[96]",
+    "u_ai_snapshot_control/reply_sys[97]",
+    "u_ai_snapshot_control/reply_sys[98]"
+  ],
+  "MailboxBitCount": 266,
+  "constant_and_alias_rules": {
+    "constants": [
+      {
+        "signal": "u_ai_snapshot_control/O_control_state[2]",
+        "value": 0,
+        "register": false
+      },
+      {
+        "signal": "u_ai_snapshot_control/cap_state[2]",
+        "value": 0,
+        "register": false
+      }
+    ],
+    "removed_reservations": [
+      "There is no command_mailbox_sys[66] or command_cap[66]. Op is one bit [65], width is 66.",
+      "There is no status_mailbox_cap[101] or status_sys[101]. State is two bits [67:66], width is 101."
+    ],
+    "status_destination_aliases": [
+      {
+        "bits": "100",
+        "alias": "u_ai_snapshot_control/O_mode_enabled"
+      },
+      {
+        "bits": "99:68",
+        "alias": "u_ai_snapshot_control/O_mode_epoch[31:0]"
+      },
+      {
+        "bits": "67:66",
+        "alias": "u_ai_snapshot_control/O_control_state[1:0]"
+      }
+    ],
+    "allowed": "Allow only exact RTL continuous-assignment bit aliases and the explicitly proven SequentialEquivalenceClasses in this contract. Each logical endpoint must resolve to exactly one actual register. Logical endpoints may resolve to the same physical register only within a documented equivalence class. Cap control, held source, and held destination are three separate classes: never alias across their pipeline/CDC boundaries. Every logical held path remains audited; do not silently drop [100], wildcard endpoints, or mask unknown/failed invariants. All other observed synthesis merges require separate review.",
+    "sequential_equivalence_classes": [
+      {
+        "name": "cap_control_enable_epoch0",
+        "registers": [
+          "u_ai_snapshot_control/cap_enabled",
+          "u_ai_snapshot_control/cap_epoch[0]"
+        ],
+        "clock": "I_cap_clk",
+        "proof": "Both reset to zero. With no mode_change both retain their values. For a binary changed I_cap_enable, enabled toggles, and incrementing cap_epoch toggles bit 0, including 32-bit wrap. This preserves equality inductively."
+      },
+      {
+        "name": "held_status_source_enable_epoch0",
+        "registers": [
+          "u_ai_snapshot_control/status_mailbox_cap[100]",
+          "u_ai_snapshot_control/status_mailbox_cap[68]"
+        ],
+        "clock": "I_cap_clk",
+        "proof": "Both reset to zero and are only updated by the same full-vector status_now capture. status_now[100]=cap_enabled and status_now[68]=cap_epoch[0], equal by the cap invariant. When held, both retain their previous equal values."
+      },
+      {
+        "name": "held_status_destination_enable_epoch0",
+        "registers": [
+          "u_ai_snapshot_control/status_sys[100]",
+          "u_ai_snapshot_control/status_sys[68]"
+        ],
+        "clock": "I_clk",
+        "proof": "Both reset to zero and are only updated by the same full-vector capture of the stable status_mailbox_cap. Hence equality survives mailbox coalescing and asynchronous clock phases."
+      }
+    ],
+    "enable_is_not_constant": "Enabled and epoch bit 0 both toggle. The source/destination [100] bits are equal to [68], not constant exclusions. Keep both logical bits in the 101-bit layout and audit their resolved equivalent physical endpoints.",
+    "logical_and_physical_paths": "101/66/99 widths and 266 logical held paths remain unchanged. If the only held-bus merge is status bit 100 with bit 68 at source and destination, these represent 265 distinct physical held paths. The identical [100]->[100] and [68]->[68] physical constraints are legal only after the documented register equivalence is resolved; this does not authorize any other merge."
+  },
+  "constraint_intent": {
+    "first_stage_only_async_exceptions": true,
+    "meta_to_sync_must_remain_timed": true,
+    "held_bus_datapath_max_delay_ns": 10,
+    "held_bus_requires_exact_nonempty_endpoints": true,
+    "logical_mailbox_bits": 266,
+    "synchronizer_pairs": 5,
+    "synchronizer_registers": 10,
+    "source_clock_note": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+    "no_new_clock_or_pin_constraints": true
+  },
+  "ownership_contract": [
+    "cap is the only owner arbiter. At most one LOCKED bank and one unlocked pending/capturing bank exist. Only a successful bank/version/epoch-validated cap claim permits sys O_frame_ready.",
+    "cap arbitration: mode change > enabled K1 > claim. A simultaneous losing claim gets an explicit NACK. Retire is idempotent and matches locked bank/version.",
+    "K1 invalidates only unlocked pending/capture, requests the following SOF even if coincident with SOF, and remains pending across malformed/truncated frames until a complete valid frame. Repeated K1 selects the latest request.",
+    "One bank maximum is captured per SOF. The 32-bit frame_id increments on every source SOF including disabled/noncaptured/malformed frames. Version increments on each capture start. Epoch increments on each observed enable transition, including fast OFF/ON.",
+    "AUTO starts only with no LOCKED, READY, manual request or synchronized TX busy. No automatic prefetch while an earlier transaction runs.",
+    "A locked image and descriptor are immutable. TX busy observed once makes the sys lock started until I_release; a later busy-low interval, mode change or K1 cannot cancel/rewrite it.",
+    "OFF aborts unlocked capture/pending. A not-started claim is retired after coherent mode/epoch reaches sys; an already-started transaction drains to I_release. Parent TX must gate new submit with O_mode_enabled and session must check transaction epoch.",
+    "The last descriptor remains stable even after release until a subsequent successful claim. A stale successful reply is internally retired without publishing ready.",
+    "An automatic stale-mode/epoch cancel withdraws O_frame_ready first. Before sending RETIRE, sys rechecks !I_tx_busy && !sys_started. A synchronous TX acceptance on that withdrawal edge asserts busy by NBA; the next sys edge marks the lock started and clears the unsent automatic cancel. A subsequent busy-low retry gap cannot permit cancellation. Only a latched explicit I_release permits RETIRE of a started transaction, including when busy is still high.",
+    "Parent TX submit must be gated by O_mode_enabled && O_frame_epoch==O_mode_epoch. Core independently preserves an accepted lock if a TX with only enable gating accepts an old ready concurrently with epoch invalidation. I_tx_busy is the synchronous indication of TX acceptance; no arbitrary delayed commit indication is assumed.",
+    "Every mode_change clears locked_manual as a scheduling-UI flag, along with the unlocked request/capture/pending state. It does not clear locked, locked_bank, locked_version, the held reply, or sys O_frame_manual/O_frame_id/O_frame_epoch. Thus a started old manual transaction drains immutably while the new session reports control_state=0 AUTO/default AI WAIT, until a new manual request exists."
+  ],
+  "control_state": {
+    "priority": [
+      "manual_request -> 1 KEY_CAPTURE",
+      "pending_valid && pending_manual -> 2 KEY_QUEUED",
+      "locked && locked_manual -> 3 KEY_RUNNING",
+      "otherwise -> 0 AUTO"
+    ],
+    "transport": "coherent status mailbox; latest cap control state eventually mirrored in sys",
+    "mode_change": "Clear the cap-only locked_manual UI flag. An old manual transaction retains its sys descriptor and bank but cannot label a new mode epoch KEY_RUNNING. New requests still take CAPTURE > QUEUED > RUNNING priority."
+  },
+  "ram_contract": {
+    "banks": [
+      {
+        "name": "u_ai_snapshot_control/pixels0",
+        "word_width": 24,
+        "depth_default": 14400
+      },
+      {
+        "name": "u_ai_snapshot_control/pixels1",
+        "word_width": 24,
+        "depth_default": 14400
+      }
+    ],
+    "write_clock": "S_csi_rx_clk (I_cap_clk; resolve parent generated clock by build)",
+    "read_clock": "sys_clk_50m",
+    "ram_reset": false,
+    "read_register_reset": false,
+    "read_mux_location": "bank/channel/range mux outside independent read_pixel0/read_pixel1 RAM registers",
+    "latency_sys_clocks": 1,
+    "byte_order": [
+      "R [23:16]",
+      "G [15:8]",
+      "B [7:0]"
+    ],
+    "sample": "I_rgb[23:0] every STEP/4 source words and every STEP rows",
+    "read_address": "I_read_addr/3; channel I_read_addr%3",
+    "crossing_type": "dual-clock memory; cap write bank excludes LOCKED bank; sys reads only ACK-locked bank; do not audit all RAM data bits as held mailbox flops"
+  },
+  "bench": "video/tests/tb_ai_snapshot_control_L10.v",
+  "validation": {
+    "command": "C:/iverilog/bin/iverilog.exe -g2012 -Wall -s tb_ai_snapshot_control_L10 -o <TEMP>/snapshot_l10.vvp video/rtl/ai_snapshot_control.v video/tests/tb_ai_snapshot_control_L10.v; C:/iverilog/bin/vvp.exe <TEMP>/snapshot_l10.vvp +CAP_HALF=<n> +SYS_HALF=<n> +PHASE=<n>",
+    "clock_cases": [
+      [
+        5,
+        7,
+        2
+      ],
+      [
+        5,
+        7,
+        0
+      ],
+      [
+        5,
+        7,
+        5
+      ],
+      [
+        7,
+        5,
+        1
+      ],
+      [
+        3,
+        11,
+        4
+      ],
+      [
+        11,
+        3,
+        2
+      ],
+      [
+        5,
+        5,
+        0
+      ],
+      [
+        5,
+        5,
+        3
+      ]
+    ],
+    "coverage": [
+      "byte-by-byte real RAM and legacy read latency",
+      "disabled keys/capture",
+      "AUTO no prefetch",
+      "latest pending",
+      "locked retry reread",
+      "modeoff/on and unstarted claim cancel",
+      "fast epoch changes",
+      "K1 claim race NACK",
+      "mode/K1/claim priority NACK",
+      "malformed early/missing EOL/truncation/premature SOF",
+      "reset with LOCKED plus READY",
+      "CAPTURE/QUEUED over RUNNING",
+      "old ready accepted by synchronous enable-only TX on the exact stale-epoch cancellation edge",
+      "late commit suppresses automatic RETIRE and holds bank through concurrent other-bank writes",
+      "busy-low retry gap cannot revive stale cancellation",
+      "explicit I_release retires started lock while TX busy remains high",
+      "OFF and ON both clear old manual scheduling state to AUTO/WAIT while manual descriptor and locked bank bytes remain unchanged",
+      "cap enable/epoch0, held status [100]/[68], received status [100]/[68] invariant on every cap clock in every case",
+      "sys enable/epoch0 parity on every sys falling edge; X equality fails explicitly"
+    ],
+    "compiler_environment": "Windows Icarus 14 devel crashes after code generation inside sandbox (-1073741819). Authorized offline compile outside sandbox exits 0; vvp runs inside sandbox.",
+    "TD_started": false,
+    "serial_opened": false,
+    "programmed": false,
+    "compiler_exit": 0,
+    "all_8_vvp_exits": 0,
+    "checks_by_clock_case": [
+      28685,
+      28678,
+      28656,
+      26961,
+      44626,
+      34709,
+      27387,
+      27100
+    ],
+    "each_case_claim_ACK": 8,
+    "each_case_claim_NACK": 2,
+    "source_sha256": {
+      "video/rtl/ai_snapshot_control.v": "30776ff06c5b1e01fef1961959711ea5add3e61960109ebf878e843415b82f75",
+      "video/tests/tb_ai_snapshot_control_L10.v": "580914f3e407ce1b583ed2e098d25b75593426b23132b2135d18dcf6bfaeb928"
+    },
+    "race_negative_control": {
+      "description": "Unmodified pre-fix frozen snapshot RTL compiled against updated testbench",
+      "compiler_exit": 0,
+      "vvp_exit": 1,
+      "assertion": "late commit preserves withdrawn-ready lock",
+      "time_ns": 62820,
+      "clock_case": [
+        5,
+        7,
+        2
+      ],
+      "pre_fix_rtl_sha256": "7a2feaeb1758501acf8f05ceec8e418ce230064152096a69114633800c8ca761"
+    },
+    "parity_assertion_semantics": "Each parity check passes (left==right)===1'b1 into check; unknown equality becomes false, so X cannot be hidden by Verilog if semantics. No force, assertion disable, or exception masks these invariants.",
+    "ui_negative_control": {
+      "description": "Saved r4 RTL against updated r5 testbench",
+      "compiler_exit": 0,
+      "vvp_exit": 1,
+      "assertion": "OFF clears old manual scheduling UI",
+      "time_ns": 20470,
+      "clock_case": [
+        5,
+        7,
+        2
+      ],
+      "pre_fix_rtl_sha256": "9f03af42a7882ffaa0a0fedc7397e384574fb6c752dfed7e96e9713caf7ca678"
+    }
+  },
+  "revision": "L10_r5_mode_ui_and_parity_alias_proof",
+  "sys_commit_cancel_arbitration": {
+    "new_local_register": "u_ai_snapshot_control/release_pending",
+    "width": 1,
+    "clock": "sys_clk_50m",
+    "CDC": false,
+    "explicit_release": "I_release latches release_pending and retire_pending; this permits RETIRE even with sys_started or I_tx_busy high.",
+    "automatic_cancel": "May send only while !I_tx_busy && !sys_started. Seeing busy before send marks the lock started and clears an unsent automatic cancel. O_frame_ready stays withdrawn; bank and descriptor remain immutable until I_release.",
+    "CDC_layout_changed": false,
+    "cross_domain_mailbox_widths": {
+      "status": 101,
+      "command": 66,
+      "reply": 99
+    }
+  },
+  "SequentialEquivalenceClasses": [
+    {
+      "name": "cap_control_enable_epoch0",
+      "registers": [
+        "u_ai_snapshot_control/cap_enabled",
+        "u_ai_snapshot_control/cap_epoch[0]"
+      ],
+      "clock": "I_cap_clk",
+      "proof": "Both reset to zero. With no mode_change both retain their values. For a binary changed I_cap_enable, enabled toggles, and incrementing cap_epoch toggles bit 0, including 32-bit wrap. This preserves equality inductively."
+    },
+    {
+      "name": "held_status_source_enable_epoch0",
+      "registers": [
+        "u_ai_snapshot_control/status_mailbox_cap[100]",
+        "u_ai_snapshot_control/status_mailbox_cap[68]"
+      ],
+      "clock": "I_cap_clk",
+      "proof": "Both reset to zero and are only updated by the same full-vector status_now capture. status_now[100]=cap_enabled and status_now[68]=cap_epoch[0], equal by the cap invariant. When held, both retain their previous equal values."
+    },
+    {
+      "name": "held_status_destination_enable_epoch0",
+      "registers": [
+        "u_ai_snapshot_control/status_sys[100]",
+        "u_ai_snapshot_control/status_sys[68]"
+      ],
+      "clock": "I_clk",
+      "proof": "Both reset to zero and are only updated by the same full-vector capture of the stable status_mailbox_cap. Hence equality survives mailbox coalescing and asynchronous clock phases."
+    }
+  ],
+  "documented_invariants": [
+    {
+      "expression": "cap_enabled == cap_epoch[0]",
+      "condition": "coordinated reset, binary debounced cap enable, after reset and on every cap clock",
+      "proof_class": "cap_control_enable_epoch0"
+    },
+    {
+      "expression": "status_mailbox_cap[100] == status_mailbox_cap[68]",
+      "condition": "source held mailbox, including in flight and while ack is pending",
+      "proof_class": "held_status_source_enable_epoch0"
+    },
+    {
+      "expression": "status_sys[100] == status_sys[68]",
+      "condition": "coherent destination status vector, including OFF/ON coalescing",
+      "proof_class": "held_status_destination_enable_epoch0"
+    },
+    {
+      "expression": "O_mode_enabled == O_mode_epoch[0]",
+      "condition": "continuous assignment from status_sys[100] and [68]",
+      "proof_class": "held_status_destination_enable_epoch0"
+    }
+  ],
+  "RegisterAliases": {
+    "u_ai_snapshot_control/cap_enabled": [
+      "u_ai_snapshot_control/cap_epoch[0]"
+    ],
+    "u_ai_snapshot_control/cap_epoch[0]": [
+      "u_ai_snapshot_control/cap_enabled"
+    ],
+    "u_ai_snapshot_control/status_mailbox_cap[100]": [
+      "u_ai_snapshot_control/status_mailbox_cap[68]"
+    ],
+    "u_ai_snapshot_control/status_mailbox_cap[68]": [
+      "u_ai_snapshot_control/status_mailbox_cap[100]"
+    ],
+    "u_ai_snapshot_control/status_sys[100]": [
+      "u_ai_snapshot_control/status_sys[68]",
+      "u_ai_snapshot_control/O_mode_enabled",
+      "u_ai_snapshot_control/O_mode_epoch[0]",
+      "S_ai_mode_enabled",
+      "S_ai_mode_epoch[0]"
+    ],
+    "u_ai_snapshot_control/status_sys[68]": [
+      "u_ai_snapshot_control/status_sys[100]",
+      "u_ai_snapshot_control/O_mode_enabled",
+      "u_ai_snapshot_control/O_mode_epoch[0]",
+      "S_ai_mode_enabled",
+      "S_ai_mode_epoch[0]"
+    ]
+  }
+}

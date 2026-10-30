@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "scope": "packaged frozen VIDEO entry prepare-only; no synthesis or original bit change",
+  "source_sha256": {
+    "video/integration/build_video.ps1": "8f37d201d59fbccfabbbcc908fb30ba18c0cd2a5ec3d6bab8c227bfc5c10617d",
+    "video/integration/build_frozen_video.ps1": "e0063e2b69f8ff54906b4882d13877c200e4fa7815c5bd40762b5838f3dd5a3d",
+    "scripts/qualify_candidate.py": "9ba474de1ae9ef16617fa930c57736f2401d7df2057f97f0ef8583c1ef71f540",
+    "scripts/package_candidate.py": "01a1b4e7b77cc343ee90479955b012a9882a75698fec477a2c068c4ba41e4345"
+  },
+  "checks": [
+    {
+      "name": "frozen_video_prepare_only",
+      "exit_code": 0,
+      "build": "video/builds/video_L06_frozen_entry_check"
+    },
+    {
+      "name": "optimized_python_rejected",
+      "exit_code": 1,
+      "message": "Qualification and packaging require Python without -O/-OO."
+    },
+    {
+      "name": "qualify_candidate.py_final_cli_and_optimization_guard",
+      "normal_help_exit": 0,
+      "optimized_exit": 1
+    },
+    {
+      "name": "package_candidate.py_final_cli_and_optimization_guard",
+      "normal_help_exit": 0,
+      "optimized_exit": 1
+    }
+  ]
+}

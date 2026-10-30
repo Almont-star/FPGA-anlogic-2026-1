@@ -1,0 +1,2 @@
+PASS tb_video_overlay_L10 OFF pixel passthrough, fast ACK, all 17 BCD phase/old-mailbox races, same-SOF mode priority, atomic request/source/result, fresh/LAST, frame-only visibility
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_video_overlay_L10.v:194: $finish called at 626920000 (1ps)

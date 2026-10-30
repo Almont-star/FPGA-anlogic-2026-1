@@ -1,0 +1,4 @@
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_video_overlay_v4.v:7: warning: Instantiating module cnn_roi_overlay with dangling input port 32 (I_ai_enable) floating.
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_video_overlay_v4.v:7: warning: Instantiating module cnn_roi_overlay with dangling input port 33 (I_mode_epoch) floating.
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_video_overlay_v4.v:7: warning: Instantiating module cnn_roi_overlay with dangling input port 34 (I_control_state) floating.
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_video_overlay_v4.v:7: warning: Instantiating module cnn_roi_overlay with dangling input port 35 (I_result_manual) floating.

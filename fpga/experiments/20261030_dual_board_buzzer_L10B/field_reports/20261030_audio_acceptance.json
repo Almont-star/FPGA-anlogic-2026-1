@@ -1,0 +1,15 @@
+{
+  "recorded_time_AsiaShanghai": "2026-10-30T21:08:52.008779+08:00",
+  "candidate": "L10B_audio_r2",
+  "download_record": "20261030_sram_download.json",
+  "bit_sha256": "963f1b98cdc1b15c090a62d52f4a5435632d5a6ef14cb06b3a948df459ca9ef8",
+  "question_context": "SW5 down/enabled; wait for a new UNKNOWN after L10B SRAM download",
+  "user_reply": "能听到，响度正常",
+  "audible_output": "USER_CONFIRMED_PASS",
+  "loudness": "USER_CONFIRMED_PASS",
+  "five_second_duration": "NOT_CONFIRMED_ON_BOARD",
+  "mode_off_and_reset_audio_stop": "NOT_CONFIRMED_ON_BOARD",
+  "frequency_instrument_measurement": "NOT_RUN",
+  "ten_minute_run": "NOT_RUN",
+  "full_board_acceptance": false
+}

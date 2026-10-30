@@ -1,0 +1,613 @@
+{
+  "schema": 1,
+  "candidate": "L10_AI_CONTROL_SRAM_TEST_ONLY",
+  "offline_qualified_for_sram_test": true,
+  "board_verified": false,
+  "actual_programming": "NOT_RUN",
+  "physical_acceptance": "NOT_RUN",
+  "physical_10min_acceptance": "NOT_RUN",
+  "physical_ABA": "NOT_RUN",
+  "AI": {
+    "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\deliveries\\L09_sram_test_candidate_20261029_r1\\bits\\AI_L09.bit",
+    "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+    "rebuilt": false,
+    "flash_written": false
+  },
+  "AI_included": false,
+  "AI_rebuilt": false,
+  "model_included": false,
+  "flash_written": false,
+  "qualification_sha256": "132d11aceb426dd325c166481c1fb0d6376d5d0933b379bb3a6d7128f8150a49",
+  "packager_sha256": "a7944b9f32c7a9c08dead4aacc4beb6eec921473645d0401d2e525947c7f5388",
+  "files": {
+    "bits/VIDEO_L10.bit": {
+      "sha256": "d8cc8888cb0d182011dd5a1149960cda3c0310aee42309c8829cfed927c24ec6",
+      "bytes": 1789539,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\camera_to_dsi_display.bit"
+    },
+    "bits/VIDEO_L10_compress.bit": {
+      "sha256": "fa6fb59be819d33e5f6191de31985e2b635b61e59e51f010c3be772d471b40f9",
+      "bytes": 1528113,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\camera_to_dsi_display_compress.bit"
+    },
+    "qualification/L10_summary.json": {
+      "sha256": "132d11aceb426dd325c166481c1fb0d6376d5d0933b379bb3a6d7128f8150a49",
+      "bytes": 763047,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification\\L10_R6_summary.json"
+    },
+    "README_L10.md": {
+      "sha256": "675f9bc645bd89cf155606a7ccecca2021784d62945e635164c049b2ebcd9d38",
+      "bytes": 2732,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\README_L10.md"
+    },
+    "evidence/VIDEO_audit.json": {
+      "sha256": "112dfe42a9eac687ef9f6630de9a537bfa3b8af8bd1ae0eaf69a2bae22f2c3f6",
+      "bytes": 1848174,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\results\\VIDEO_audit_r6.json"
+    },
+    "evidence/original_r5_failed_audit.json": {
+      "sha256": "3a53034f7fd3e63ecc2ee95cfeb1064c6fc17c1c1295e599db3f3b0d6b37e456",
+      "bytes": 15380184,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\candidate_audit.json"
+    },
+    "evidence/original_r5_failed_focused_audit.json": {
+      "sha256": "3a0b04392eb171ac846c6f4dcd41c4ff4c19d910ada61ffcaad63b030179acde",
+      "bytes": 14677365,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\focused_held\\audit.json"
+    },
+    "evidence/focused_held/audit.json": {
+      "sha256": "c57eaa2e53c98e7c34a1627b7b8f7533e724de68eb1bef754a80c49ccbe3a31a",
+      "bytes": 1421349,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\results\\physical_pin_audit_verified.json"
+    },
+    "evidence/focused_held/producer_slot_count_false_rejection.json": {
+      "sha256": "08cbf2c3d095ee4f7aad529441015ea68e8ba2c4109e71caff5479d67688bfde",
+      "bytes": 1242359,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\audit.json"
+    },
+    "evidence/focused_held/slot_selftest.json": {
+      "sha256": "2b88fa95102914a4dcedfeb98d813c7015a4d1e5d7f9e6ba29548c759ca93789",
+      "bytes": 1390,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\results\\slot_selftest.json"
+    },
+    "docs/L10_R6_qualification.md": {
+      "sha256": "c55fde7077eb32eee6d599a11bf2c6952e77cf93b5c9e49f1431bf1201af852a",
+      "bytes": 2911,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\L10_R6_qualification.md"
+    },
+    "evidence/source_manifest.json": {
+      "sha256": "203c2142e13d6f94d7d19074a1fe97a366301c278b8acecc7b00cdd47415a864",
+      "bytes": 87895,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\source_manifest.json"
+    },
+    "evidence/source_after.json": {
+      "sha256": "97bb920d6fd894f4f4977df914ff70c080a845d4f9f641aaa5d5e5a9389947cb",
+      "bytes": 101,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\source_after.json"
+    },
+    "evidence/stage_exits.json": {
+      "sha256": "a2f5f2426eb97b049b5cb714a5b6bc3061801e6540609a2b7c677b51c247932c",
+      "bytes": 173,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\stage_exits.json"
+    },
+    "evidence/regressions.json": {
+      "sha256": "bd34f0dc4533e3627e3f020fc9a72501f2592c687eaeeb53cc63b98dfb3b9233",
+      "bytes": 57511,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\summary.json"
+    },
+    "evidence/apps.json": {
+      "sha256": "afe1ee874be0b7be71e5b2daaac9f43934312f56976d57707a0885d347a45df0",
+      "bytes": 57227,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\integration\\results\\apps_L10_r5\\summary.json"
+    },
+    "evidence/apps_runner.log": {
+      "sha256": "3fbeda703dd62ee9a6e2eb266556e212defcfa63b4669673043de73fe7de1b85",
+      "bytes": 754,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\integration\\results\\apps_L10_r5\\runner.log"
+    },
+    "evidence/protocol.json": {
+      "sha256": "8143ddc9fab005473bbb66dba7db80c71da43de4a355b4b5d2108df85244a2d8",
+      "bytes": 10421,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\summary.json"
+    },
+    "evidence/extensions.json": {
+      "sha256": "bc30f296d6583f4002b5b71b7c79fa81226c072483850d6061a623470fa7f4e8",
+      "bytes": 1356,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\extensions_summary.json"
+    },
+    "evidence/BASELINE_L09.json": {
+      "sha256": "8a600ff15505180ee2a4a71a291df3afd2fa34c51604a16f644c749911ba4c66",
+      "bytes": 368310,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\BASELINE_L09.json"
+    },
+    "evidence/BASELINE_L08.json": {
+      "sha256": "7c14d3799e3eebaed59f9e4bb367fceff9ca36aa69047439bd34265f8854c3ca",
+      "bytes": 400574,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\BASELINE_L08.json"
+    },
+    "evidence/focused_held/request.json": {
+      "sha256": "df6822954d47d1a84112a6f5ad9210072b96426621528d63f6b0a6113d35acce",
+      "bytes": 2889650,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\request.json"
+    },
+    "evidence/focused_held/baseline.tcl": {
+      "sha256": "a2ea90e0e3d9134e0c83f502f81c37a5ece85e3f1f0957009ea6ea13039ee592",
+      "bytes": 803,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\baseline.tcl"
+    },
+    "evidence/focused_held/run.tcl": {
+      "sha256": "92d4aa48591e333fde0e3b6363084903259ecd003dcba911c1a3a82dc01dd32d",
+      "bytes": 256690,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\run.tcl"
+    },
+    "evidence/focused_held/clocks_only.sdc": {
+      "sha256": "f6473737e6a484702f207e70eced97cadde351c30e6ef7a30e755a1b551c965a",
+      "bytes": 853,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\clocks_only.sdc"
+    },
+    "evidence/focused_held/held_only.sdc": {
+      "sha256": "7a0083e6a2223d0711b0b1dc1f3babac57d1d124c60c93552ecc4d0a99c53801",
+      "bytes": 113063,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\held_only.sdc"
+    },
+    "evidence/focused_held/physical_control_bounds.sdc": {
+      "sha256": "a607214499252547c39cc774460bb442bfb494a6d25a12bf7b07c67125c38399",
+      "bytes": 8757,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\physical_control_bounds.sdc"
+    },
+    "evidence/focused_held/effective.sdc": {
+      "sha256": "462b813e25ebcb13fbf41e8c33b3dfc7630813f9dc5ad2ee42421a02ddddc47b",
+      "bytes": 122484,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\effective.sdc"
+    },
+    "evidence/focused_held/original_clocks.rpt": {
+      "sha256": "8d919e7d87724e949811a391d4c15511dd317097422d83c23f4433732926e0f8",
+      "bytes": 293,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\original_clocks.rpt"
+    },
+    "evidence/focused_held/focused_clocks.rpt": {
+      "sha256": "8d919e7d87724e949811a391d4c15511dd317097422d83c23f4433732926e0f8",
+      "bytes": 293,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\focused_clocks.rpt"
+    },
+    "evidence/focused_held/focused_summary.rpt": {
+      "sha256": "7883436f44454aba4acbc7f497c333d82a8c11e2acc144f062a82e6459af8e61",
+      "bytes": 6632048,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\focused_summary.rpt"
+    },
+    "evidence/focused_held/slow_summary.rpt": {
+      "sha256": "f5a78b7e5d5537d707c863d8d149ba75defa5dea60907f8d350731437813414f",
+      "bytes": 6632823,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\slow_summary.rpt"
+    },
+    "evidence/focused_held/fast_summary.rpt": {
+      "sha256": "e52fd28f8e6389ffb706a99d5ee40d99e1b5defa184b8248395913c3d8049882",
+      "bytes": 6618699,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\fast_summary.rpt"
+    },
+    "evidence/focused_held/baseline_sys_pix.rpt": {
+      "sha256": "48edc5f78781009abe7e2d60e070859813238b5afac7cb9b4be4583bf4277b18",
+      "bytes": 39158,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\baseline_sys_pix.rpt"
+    },
+    "evidence/focused_held/baseline_cap.rpt": {
+      "sha256": "23774e9ce5b27c4d4816084f9cfb560e21f8f12486a98b7fabf8674a87157f67",
+      "bytes": 16802,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\baseline_cap.rpt"
+    },
+    "evidence/focused_held/baseline_complete.txt": {
+      "sha256": "1263b2b5ead626777f7bc0b18b009d9950475d0c989c1ef7a33bb901cda0b2fc",
+      "bytes": 19,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\baseline_complete.txt"
+    },
+    "evidence/focused_held/complete.txt": {
+      "sha256": "ccf4c06900960d07fa769f8627ea265944e43c0aaa9810f3ccdb5308559b9ff3",
+      "bytes": 27,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\complete.txt"
+    },
+    "evidence/focused_held/baseline_console.log": {
+      "sha256": "0bdb471d9878f61edac1b562bcc4b7e3c744ae91f88518174e53a7790dd6d48a",
+      "bytes": 8100,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\baseline_console.log"
+    },
+    "evidence/focused_held/console.log": {
+      "sha256": "45713f9bb83bf7e30dba35bd7522db7eb243804aae139e281496e5bf157ac5bb",
+      "bytes": 367767,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6\\console.log"
+    },
+    "docs/L10_board_acceptance.md": {
+      "sha256": "715d758a554df9579b9ea81bd7879a2964a57228744b1e7cca6e4ff9286adb98",
+      "bytes": 2044,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\docs\\L10_board_acceptance.md"
+    },
+    "docs/history/L10_r5_build_plan.md": {
+      "sha256": "973925ed99b51355c5840765fae5b6095389596b76ee099b4f72c02bf7849903",
+      "bytes": 10504,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\docs\\L10_build_and_validation.md"
+    },
+    "docs/L10_operation.md": {
+      "sha256": "ad62e7ab8470fe7663796de817aaf5139b7afe3d0b44ed5d17e22ca6fc63957a",
+      "bytes": 3273,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\L10_operation.md"
+    },
+    "evidence/revalidation_tools/package.py": {
+      "sha256": "a7944b9f32c7a9c08dead4aacc4beb6eec921473645d0401d2e525947c7f5388",
+      "bytes": 10042,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\package.py"
+    },
+    "evidence/revalidation_tools/physical_slots.py": {
+      "sha256": "79ce7d4d69b5b5c61258626b1d0f7bf2a090e1909294d1e7b0d01d7a10161ee8",
+      "bytes": 7043,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_slots.py"
+    },
+    "evidence/revalidation_tools/qualify.py": {
+      "sha256": "d1cee6da0dc72d2361422625913be1bba18d25b2905dd6e8f8a04abc1d9b4d42",
+      "bytes": 18170,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\qualify.py"
+    },
+    "evidence/revalidation_tools/revalidate.py": {
+      "sha256": "987c6dc1a258de65cc254694bb73b9b985651eba2d6a3a24401954956482dd3a",
+      "bytes": 23787,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\revalidate.py"
+    },
+    "evidence/revalidation_tools/test_physical_slots.py": {
+      "sha256": "3cb7ed9ec22a367ae5b4cf09c07d1d6336247fa8c5f296552a7e93f5bff40c06",
+      "bytes": 3840,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\test_physical_slots.py"
+    },
+    "evidence/revalidation_tools/video_audit.py": {
+      "sha256": "11c02711d036e53d62921c1571a14fe7989d6183fd5f9869ce9bfef11c297838",
+      "bytes": 7843,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\video_audit.py"
+    },
+    "evidence/overlay_cdc_contract.json": {
+      "sha256": "39eea8a7932721a93b3665dbb51d837eb4592c44250f82707dfe4c2ffc5b662c",
+      "bytes": 127415,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\l10\\overlay_cdc_contract.json"
+    },
+    "evidence/snapshot_cdc_contract.json": {
+      "sha256": "4da27a1499d3437a6deafb0e74970bcdd6eed7b0e34dc976ac6a0ab1a0f6ddee",
+      "bytes": 196876,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\l10\\snapshot_cdc_contract.json"
+    },
+    "evidence/syn_1/cdc_objects.txt": {
+      "sha256": "1bbb62cbb1606b101990d9c4f79bfb1aaba225ebb67544b88e9b3c1cb332aedd",
+      "bytes": 14800,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\syn_1\\cdc_objects.txt"
+    },
+    "evidence/syn_1/mailbox_objects.txt": {
+      "sha256": "b608552f821f582c30b25d2d7324512e9698a1221fcdf5eab1220c25c63bb8f2",
+      "bytes": 95406,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\syn_1\\mailbox_objects.txt"
+    },
+    "evidence/syn_1/console.log": {
+      "sha256": "dbd5a7515fe5b87b9bea1e63edd71db736a2a3ad575c259660a5f1a71fb6bd39",
+      "bytes": 700990,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\syn_1\\console.log"
+    },
+    "evidence/syn_1/camera_to_dsi_display_gate.area": {
+      "sha256": "a942823c096d77c8abe0fe03af90b37f8a72d75484865e88625b4581a631bdc0",
+      "bytes": 44243,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\syn_1\\camera_to_dsi_display_gate.area"
+    },
+    "evidence/syn_1/camera_to_dsi_display_gate.timing": {
+      "sha256": "6bff7bb9f9e1ebb97db54b2d7f4803bb7375bd056502fda225ab0a899bb7f742",
+      "bytes": 3752251,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\syn_1\\camera_to_dsi_display_gate.timing"
+    },
+    "evidence/syn_1/camera_to_dsi_display_rtl.area": {
+      "sha256": "c7c12cbcb344690cacc55dbbd689b9f9e64a8a1ef726939d8315ba6c1dc99011",
+      "bytes": 29187,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\syn_1\\camera_to_dsi_display_rtl.area"
+    },
+    "evidence/phy_1/cdc_objects.txt": {
+      "sha256": "1bbb62cbb1606b101990d9c4f79bfb1aaba225ebb67544b88e9b3c1cb332aedd",
+      "bytes": 14800,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\cdc_objects.txt"
+    },
+    "evidence/phy_1/mailbox_objects.txt": {
+      "sha256": "b608552f821f582c30b25d2d7324512e9698a1221fcdf5eab1220c25c63bb8f2",
+      "bytes": 95406,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\mailbox_objects.txt"
+    },
+    "evidence/phy_1/console.log": {
+      "sha256": "e154307e6c35f581bee92e2162292f87601e13b4c45fd0cc6b3c698927c82511",
+      "bytes": 931569,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\console.log"
+    },
+    "evidence/phy_1/camera_to_dsi_display_chk.timing": {
+      "sha256": "c83da22594c67d8ac457722d171c195698a8fdd046119d5da24b98e1d10b7bb2",
+      "bytes": 204929,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\camera_to_dsi_display_chk.timing"
+    },
+    "evidence/phy_1/camera_to_dsi_display_exception.timing": {
+      "sha256": "e67d82716ebcc99707042846582329b6e9a9fdc9675d932738b901bee4c06277",
+      "bytes": 4704435,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\camera_to_dsi_display_exception.timing"
+    },
+    "evidence/phy_1/camera_to_dsi_display_phy.area": {
+      "sha256": "b5a995cb83492e56a3a78369f8b51209860927d24d383edca530271cedb3feb9",
+      "bytes": 61991,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\camera_to_dsi_display_phy.area"
+    },
+    "evidence/phy_1/camera_to_dsi_display_place.timing": {
+      "sha256": "95c1e889c743f21d5846fc76db5b7c2718a5ae893d33cd4dad5f77aa37e6eaff",
+      "bytes": 3960042,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\camera_to_dsi_display_place.timing"
+    },
+    "evidence/phy_1/camera_to_dsi_display_pr.timing": {
+      "sha256": "53ecd6c17324d87be3b36d3ac65830a31eed7b24974c8e02d5cffa35b787da0c",
+      "bytes": 4824432,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\camera_to_dsi_display_pr.timing"
+    },
+    "evidence/phy_1/place_clock_utilization.txt": {
+      "sha256": "4ba76edb12cf7f8b42a6ae39f252ca6cf60168810305591e1a8147cf23ed5572",
+      "bytes": 60577,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\place_clock_utilization.txt"
+    },
+    "evidence/phy_1/route_clock_utilization.txt": {
+      "sha256": "8661071cdeeaf029709a5dbfbd7ff2de3a8362d1afdeb001b6e70d871568aa90",
+      "bytes": 83477,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\builds\\video_L10_video_r5\\phy_1\\route_clock_utilization.txt"
+    },
+    "evidence/tests/apps.log": {
+      "sha256": "8a61f517069b286a61bb9c84644da0ad7c6f13d171e22a614240e412e4a739d7",
+      "bytes": 1478,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\apps.log"
+    },
+    "evidence/tests/extensions.log": {
+      "sha256": "3ce15e7be25b1185a06402f5b7d46b8f477df79076115d856f4b1a64501d9eb4",
+      "bytes": 7115,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\extensions.log"
+    },
+    "evidence/tests/extensions_source_provenance.json": {
+      "sha256": "05c51d6089d0fe6a2ce056a3a768d0ab8f49355aad58fbce9c9ff78b1c942619",
+      "bytes": 6259,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\extensions_source_provenance.json"
+    },
+    "evidence/tests/extensions_summary.json": {
+      "sha256": "bc30f296d6583f4002b5b71b7c79fa81226c072483850d6061a623470fa7f4e8",
+      "bytes": 1356,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\extensions_summary.json"
+    },
+    "evidence/tests/protocol/tb_video_coherence_L08.compile.log": {
+      "sha256": "836abe7ef0d7359e4d6594624e742cc0cef30371ae58fafdad9beb57840db84a",
+      "bytes": 949,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_coherence_L08.compile.log"
+    },
+    "evidence/tests/protocol/tb_video_coherence_L08.f": {
+      "sha256": "7814172602e301d750f70e5dc68b012f07aee24e2880f5b99739d65650677511",
+      "bytes": 1850,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_coherence_L08.f"
+    },
+    "evidence/tests/protocol/tb_video_coherence_L08.run.log": {
+      "sha256": "86c556a8d71f085bbbaf38960ade6eea11ce0d98d184e2858a8a4cd06cb46cf4",
+      "bytes": 257,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_coherence_L08.run.log"
+    },
+    "evidence/tests/protocol/tb_video_golden_v4.compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_golden_v4.compile.log"
+    },
+    "evidence/tests/protocol/tb_video_golden_v4.f": {
+      "sha256": "1faf14db02264a1fd3aabd9148198d3d83974b789511fd765b23ee398f38b2db",
+      "bytes": 1860,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_golden_v4.f"
+    },
+    "evidence/tests/protocol/tb_video_golden_v4.run.log": {
+      "sha256": "2aefb8a476dd12ef87f3101e1d7825ea6b4431008082a8aea673d2a16f972785",
+      "bytes": 271,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_golden_v4.run.log"
+    },
+    "evidence/tests/protocol/tb_video_golden_v4.v": {
+      "sha256": "434184b4081faf5916c27635d0033d00b24222aebe2c5233346df38510a0bea4",
+      "bytes": 12104,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_golden_v4.v"
+    },
+    "evidence/tests/protocol/tb_video_overlay_v4.compile.log": {
+      "sha256": "c114a0b95ecfcf80e71d9c641e8ad6a66b09bee0ed06f87abca99a95d2ab41ef",
+      "bytes": 933,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_overlay_v4.compile.log"
+    },
+    "evidence/tests/protocol/tb_video_overlay_v4.f": {
+      "sha256": "88d6ca75493392411306f548fd21e946b8c0f9c7a733de065cf4fc19d6e379d3",
+      "bytes": 1847,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_overlay_v4.f"
+    },
+    "evidence/tests/protocol/tb_video_overlay_v4.run.log": {
+      "sha256": "2cd95f7416345f5f79a6c52546ec275695fe42c52656b3decb27286835453aba",
+      "bytes": 245,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_overlay_v4.run.log"
+    },
+    "evidence/tests/protocol/tb_video_result_v4.compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_result_v4.compile.log"
+    },
+    "evidence/tests/protocol/tb_video_result_v4.f": {
+      "sha256": "d469817437924d3bf35ee2add2e7f2faf982b66488230afe88160dcc15e9eb7e",
+      "bytes": 1846,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_result_v4.f"
+    },
+    "evidence/tests/protocol/tb_video_result_v4.run.log": {
+      "sha256": "867ab6355fd152b5f60b5dd724c5abcd67c0abb51bc9ec4d1cc8e1a7c68a23a9",
+      "bytes": 204,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_result_v4.run.log"
+    },
+    "evidence/tests/protocol/tb_video_retention_L08.compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_retention_L08.compile.log"
+    },
+    "evidence/tests/protocol/tb_video_retention_L08.f": {
+      "sha256": "49219d5a23db214a03231f616bfd5c2dc7633feb13a37aea583416396cd7e424",
+      "bytes": 1850,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_retention_L08.f"
+    },
+    "evidence/tests/protocol/tb_video_retention_L08.run.log": {
+      "sha256": "f0044ce564e29a7ae444555bf2fe540c1d1b7dceba8f2213bf38a7c45797ae40",
+      "bytes": 315,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_retention_L08.run.log"
+    },
+    "evidence/tests/protocol/tb_video_transaction_v4.compile.log": {
+      "sha256": "9ef58baab984a89451eeaf83fbd178ba43fadecd6b2d714e50d11cc2cbdbcc5f",
+      "bytes": 237,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_transaction_v4.compile.log"
+    },
+    "evidence/tests/protocol/tb_video_transaction_v4.f": {
+      "sha256": "732f3298913d44086a883b5b078738679d7ba578c53f053e3ffb20e2f215ba79",
+      "bytes": 1851,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_transaction_v4.f"
+    },
+    "evidence/tests/protocol/tb_video_transaction_v4.run.log": {
+      "sha256": "b8023f06fb8ee62e4abbf6ad629e772902e15b88c05f9e6a63e0c54b9e770c17",
+      "bytes": 270,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol\\tb_video_transaction_v4.run.log"
+    },
+    "evidence/tests/protocol.log": {
+      "sha256": "cd36f5c290b992bf5099d16ab9b77abe419a30642730821128e00134a60c208f",
+      "bytes": 164,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\protocol.log"
+    },
+    "evidence/tests/tb_ai_session_L10.f": {
+      "sha256": "7325d45bf48b845664910e22ca9be48ac2cba9545b4b57428335e9bd3a6d2ae9",
+      "bytes": 1845,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_session_L10.f"
+    },
+    "evidence/tests/tb_ai_session_L10.log": {
+      "sha256": "7ae37f10d8b3b2e5cd5eb8cf8ee5eee41f28dff430f9f376537a612f44f2409f",
+      "bytes": 255,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_session_L10.log"
+    },
+    "evidence/tests/tb_ai_session_L10_compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_session_L10_compile.log"
+    },
+    "evidence/tests/tb_ai_snapshot_control_L10.f": {
+      "sha256": "fc58706bdf263fb157e43b14b28e0f79c2f4a4847bed85dd6461be35ac38f8cf",
+      "bytes": 1854,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_snapshot_control_L10.f"
+    },
+    "evidence/tests/tb_ai_snapshot_control_L10.log": {
+      "sha256": "e7af66898c0f50151bc3d59f0103f380d5ae581c23f9eee79dac2f2eccaa5edb",
+      "bytes": 291,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_snapshot_control_L10.log"
+    },
+    "evidence/tests/tb_ai_snapshot_control_L10_compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_snapshot_control_L10_compile.log"
+    },
+    "evidence/tests/tb_ai_snapshot_full_L10.f": {
+      "sha256": "63f0187326db1708f606544fa6df937c95ad58f6cab072596feb68068ae70dcb",
+      "bytes": 1851,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_snapshot_full_L10.f"
+    },
+    "evidence/tests/tb_ai_snapshot_full_L10.log": {
+      "sha256": "23603a235227532b0986ae73d01b4d422a3988c37cbfb61c27189a358aab8608",
+      "bytes": 1520,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_snapshot_full_L10.log"
+    },
+    "evidence/tests/tb_ai_snapshot_full_L10_compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_snapshot_full_L10_compile.log"
+    },
+    "evidence/tests/tb_ai_system_L10.f": {
+      "sha256": "ea0cbd1722c639b0e196bf16f9fdfa94dd4115e9ef00aaa887579fb5b49daac4",
+      "bytes": 1844,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_system_L10.f"
+    },
+    "evidence/tests/tb_ai_system_L10.log": {
+      "sha256": "048d2e30f01a800a865a05a8c77b00a37babafbb5a63ea5746e44ec99d196d42",
+      "bytes": 281,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_system_L10.log"
+    },
+    "evidence/tests/tb_ai_system_L10_compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_system_L10_compile.log"
+    },
+    "evidence/tests/tb_ai_visible_L10.f": {
+      "sha256": "f960da48a22b8f3f2c0aebda7398fd7241579fa47990e785c7195182607059d1",
+      "bytes": 1845,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_visible_L10.f"
+    },
+    "evidence/tests/tb_ai_visible_L10.log": {
+      "sha256": "a19b0c060efc7cbb6856b69e50b4077527deda83f012c080c488d2e50a11f4e0",
+      "bytes": 388,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_visible_L10.log"
+    },
+    "evidence/tests/tb_ai_visible_L10_compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_ai_visible_L10_compile.log"
+    },
+    "evidence/tests/tb_video_overlay_L10.f": {
+      "sha256": "224213d7250f1482736694d63317a23223644824e10883bee6017cad1407a942",
+      "bytes": 1848,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_video_overlay_L10.f"
+    },
+    "evidence/tests/tb_video_overlay_L10.log": {
+      "sha256": "9309fed6bd79aea6e8e10662bad9828dc1e235a2587f97a7aebf91f6fa651d6f",
+      "bytes": 354,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_video_overlay_L10.log"
+    },
+    "evidence/tests/tb_video_overlay_L10_compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\tests\\l10\\L10_r5\\tb_video_overlay_L10_compile.log"
+    },
+    "evidence/focused_held/evidence_sha256.json": {
+      "sha256": "b024ef5c42216916a108d77e490457fb5d3fea48f489d2227be527d9efad39fd",
+      "bytes": 330417,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification\\L10_R6_summary.json",
+      "derived_from": "details.focused_held.evidence_sha256"
+    }
+  },
+  "build_tag": "L10_video_r5",
+  "apps_tag": "L10_r5",
+  "tests_tag": "L10_r5",
+  "reuse_apps": true,
+  "apps": {
+    "status": "reused_source_verified",
+    "count": 27,
+    "source_verified": true,
+    "source_command": [
+      "C:\\Users\\35087\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+      "-NoProfile",
+      "-ExecutionPolicy",
+      "Bypass",
+      "-File",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\integration\\video_source\\fpga\\sim\\run_iverilog.ps1",
+      "-IcarusBin",
+      "C:/iverilog/bin",
+      "-TDHome",
+      "C:/Users/35087/Desktop/FPGA-local-tools",
+      "-BuildDirectory",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\integration\\results\\apps_L10_r5"
+    ],
+    "source_started_utc": "2026-10-29T23:28:26.228022+00:00",
+    "source_finished_utc": "2026-10-30T00:47:17.852923+00:00",
+    "summary": {
+      "path": "video/integration/results/apps_L10_r5/summary.json",
+      "sha256": "afe1ee874be0b7be71e5b2daaac9f43934312f56976d57707a0885d347a45df0"
+    },
+    "runner_log": {
+      "path": "video/integration/results/apps_L10_r5/runner.log",
+      "sha256": "3fbeda703dd62ee9a6e2eb266556e212defcfa63b4669673043de73fe7de1b85"
+    }
+  },
+  "qualification_revision": "R6_PHYSICAL_Q_PIN_REVALIDATION",
+  "original_build_postcheck_passed": false,
+  "focused_held": {
+    "mode": "routed",
+    "hash_inventory": "evidence/focused_held/evidence_sha256.json",
+    "bound_files": 1418,
+    "original_directory": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification_tools_r6\\physical_r6",
+    "raw_path_reports_included": false,
+    "implementation_db_included": false
+  }
+}

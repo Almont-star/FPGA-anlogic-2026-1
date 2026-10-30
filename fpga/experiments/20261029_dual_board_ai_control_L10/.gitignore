@@ -1,0 +1,23 @@
+# Private fixtures and generated output stay local.
+*.png
+*.jpg
+*.jpeg
+*.npy
+*.npz
+*.rgb
+*.raw
+*.exe
+*.dll
+*.pyc
+*.vvp
+*.vcd
+*.wlf
+*.db
+__pycache__/
+flash_backups/
+builds/
+video/builds/
+video/s/
+ai_model/build/
+ai_model/build_reference/
+candidates/*/build/

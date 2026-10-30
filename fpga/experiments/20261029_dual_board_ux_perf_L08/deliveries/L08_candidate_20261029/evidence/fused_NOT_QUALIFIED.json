@@ -1,0 +1,8 @@
+{
+  "status": "NOT_QUALIFIED",
+  "stage": "RV32 link",
+  "reason": "Firmware overlaps reserved 8KiB stack at 32KiB BRAM; linker rejected candidate. Do not relax stack reservation or expand hardware.",
+  "numerical_equivalence": "tests/l08/numerical.json",
+  "default_path": "reference",
+  "physical_benchmark": "NOT_RUN"
+}

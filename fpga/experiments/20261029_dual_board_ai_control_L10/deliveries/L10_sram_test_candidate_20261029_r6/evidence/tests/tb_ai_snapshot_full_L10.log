@@ -1,0 +1,12 @@
+FULL_SCAN scan=1 frame=1 epoch=1 manual=0 bank=0 seed=12 bytes=43200 crc_actual=580b2169 crc_expected=580b2169
+FULL_SCAN scan=2 frame=1 epoch=1 manual=0 bank=0 seed=12 bytes=43200 crc_actual=580b2169 crc_expected=580b2169
+FULL_SCAN scan=3 frame=1 epoch=1 manual=0 bank=0 seed=12 bytes=43200 crc_actual=580b2169 crc_expected=580b2169
+FULL_SCAN scan=4 frame=1 epoch=1 manual=0 bank=0 seed=12 bytes=43200 crc_actual=580b2169 crc_expected=580b2169
+FULL_SCAN scan=5 frame=3 epoch=1 manual=1 bank=1 seed=a7 bytes=43200 crc_actual=6a5246d1 crc_expected=6a5246d1
+FULL_SCAN scan=6 frame=3 epoch=1 manual=1 bank=1 seed=a7 bytes=43200 crc_actual=6a5246d1 crc_expected=6a5246d1
+FULL_SCAN scan=7 frame=3 epoch=1 manual=1 bank=1 seed=a7 bytes=43200 crc_actual=6a5246d1 crc_expected=6a5246d1
+FULL_SCAN scan=8 frame=3 epoch=1 manual=1 bank=1 seed=a7 bytes=43200 crc_actual=6a5246d1 crc_expected=6a5246d1
+FULL_SCAN scan=9 frame=3 epoch=1 manual=1 bank=1 seed=a7 bytes=43200 crc_actual=6a5246d1 crc_expected=6a5246d1
+FULL_SCAN scan=10 frame=4 epoch=3 manual=1 bank=0 seed=e1 bytes=43200 crc_actual=48553dc2 crc_expected=48553dc2
+PASS tb_ai_snapshot_full_L10 source_frames=4 source_beats=921600 ram_writes=57600 scans=10 byte_checks=432000 boundary_checks=10 descriptor_checks=776127 retire_ACK=2 checks=6437766 writes_per_frame=14400,14400,14400,14400
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_ai_snapshot_full_L10.v:336: $finish called at 13637022500 (1ps)

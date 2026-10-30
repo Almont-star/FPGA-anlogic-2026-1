@@ -1,0 +1,27 @@
+# L06 uses the already board-verified link project clock/reset/LED profile.
+# UART is the teammate 921600 baud host port; SPI is ordinary on-board U30.
+set_pin_assignment { I_sys_clk } { LOCATION = C4; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }
+set_pin_assignment { I_rst_n } { LOCATION = R10; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }
+set_pin_assignment { I_uart_rx } { LOCATION = J1; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }
+set_pin_assignment { O_uart_tx } { LOCATION = H1; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }
+set_pin_assignment { O_led[0] } { LOCATION = D10; IOSTANDARD = LVCMOS33; }
+set_pin_assignment { O_led[1] } { LOCATION = E10; IOSTANDARD = LVCMOS33; }
+set_pin_assignment { O_led[2] } { LOCATION = C6; IOSTANDARD = LVCMOS33; }
+set_pin_assignment { O_led[3] } { LOCATION = D6; IOSTANDARD = LVCMOS33; }
+set_pin_assignment { I_link_data[0] } { LOCATION = V2; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { I_link_data[1] } { LOCATION = V1; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { I_link_data[2] } { LOCATION = U2; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { I_link_data[3] } { LOCATION = U1; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { I_link_data[4] } { LOCATION = T4; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { I_link_data[5] } { LOCATION = T3; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { I_link_data[6] } { LOCATION = T2; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { I_link_data[7] } { LOCATION = R5; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { I_link_req } { LOCATION = R3; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { O_link_ack } { LOCATION = R2; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; }
+set_pin_assignment { O_link_return } { LOCATION = R1; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; }
+set_pin_assignment { O_flash_csn } { LOCATION = D14; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; }
+set_pin_assignment { I_flash_d1 } { LOCATION = D16; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }
+set_pin_assignment { O_flash_d2 } { LOCATION = C16; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; }
+set_pin_assignment { O_flash_d3 } { LOCATION = A13; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; }
+set_pin_assignment { O_flash_d0 } { LOCATION = E13; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; }
+set_pin_assignment { O_flash_clk } { LOCATION = N6; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; }

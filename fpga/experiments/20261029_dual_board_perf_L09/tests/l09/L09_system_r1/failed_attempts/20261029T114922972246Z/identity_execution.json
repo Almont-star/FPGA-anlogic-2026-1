@@ -1,0 +1,24 @@
+{
+  "stage": "identity",
+  "command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "-B",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\update\\validate_identity.py",
+    "--gcc",
+    "C:\\Program Files\\mingw64\\bin\\gcc.exe"
+  ],
+  "started_utc": "2026-10-29T11:47:42.609968+00:00",
+  "exitcode": 1,
+  "status": "FAIL",
+  "input_manifest": {
+    "path": "tests/l09/L09_system_r1/input_manifest.json",
+    "sha256": "210471abf92a1d58d49f063a885c9dfa9ff4975231cf66b3578cd43ec9cac31e"
+  },
+  "error": "identity failed; see C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\identity.log",
+  "finished_utc": "2026-10-29T11:47:45.465784+00:00",
+  "wall_seconds": 2.860000000000582,
+  "log": {
+    "path": "tests/l09/L09_system_r1/identity.log",
+    "sha256": "f9ee492df518a06bb3361abf320b7567be4c852cf100af98e492acbe57b3f8de"
+  }
+}

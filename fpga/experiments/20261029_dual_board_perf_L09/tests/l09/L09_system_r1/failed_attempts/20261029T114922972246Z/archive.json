@@ -1,0 +1,25 @@
+{
+  "reason": "Explicit diagnostic retry; prior Windows GCC launch failed",
+  "preserved": [
+    {
+      "path": "tests/l09/L09_system_r1/failed_attempts/20261029T114922972246Z/system_regressions.json",
+      "sha256": "32b23a0456d2ecf0df0318e90ac80d4acc02c7604622d1ae82f75c8d1ea81bf9"
+    },
+    {
+      "path": "tests/l09/L09_system_r1/failed_attempts/20261029T114922972246Z/identity_execution.json",
+      "sha256": "18b0dc1b2670004126879ac0d9c345cee08bef5bba9890a1533fcbef251c5f97"
+    },
+    {
+      "path": "tests/l09/L09_system_r1/failed_attempts/20261029T114922972246Z/identity.log",
+      "sha256": "f9ee492df518a06bb3361abf320b7567be4c852cf100af98e492acbe57b3f8de"
+    }
+  ],
+  "frozen_input_manifest": {
+    "path": "tests/l09/L09_system_r1/input_manifest.json",
+    "sha256": "210471abf92a1d58d49f063a885c9dfa9ff4975231cf66b3578cd43ec9cac31e"
+  },
+  "retry_driver": {
+    "path": "l09/run_regressions.py",
+    "sha256": "cede5d4728bf7af1a84757e0e075a7fbc88f1c2f61897e6d9b1acc8f78a7101f"
+  }
+}

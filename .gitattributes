@@ -34,3 +34,20 @@
 /fpga/experiments/20261028_dual_board_model_L07/** -text
 /release/L07_20261028/** -text
 /release/L07_20261028_runtime.zip -text
+
+# Preserve frozen L08-L10B inputs, evidence and runtime file hashes.
+/fpga/experiments/20261029_dual_board_ux_perf_L08/** -text
+/fpga/experiments/20261029_dual_board_perf_L09/** -text
+/fpga/experiments/20261029_dual_board_ai_control_L10/** -text
+/fpga/experiments/20261030_dual_board_buzzer_L10B/** -text
+/release/L10B_20261030/** -text
+/release/L10B_20261030_runtime.zip -text
+
+# Keep publication manifests and authored entry documents portable on Windows.
+/.gitattributes text eol=lf
+/README.md text eol=lf
+/md/05_progress.md text eol=lf
+/md/06_changelog.md text eol=lf
+/md/L10B_progress_20261030.md text eol=lf
+/PUBLICATION_L10B_20261030.json text eol=lf
+/release/L10B_20261030_runtime.zip.sha256.txt text eol=lf

@@ -1,0 +1,2 @@
+PASS tb_video_retention_L08 boundaries, age, replacement, duplicate/bad/wrong, no face/quality/fault/link/reset, unchanged handshake/freshness
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_video_retention_L08.v:71: $finish called at 892240000 (1ps)

@@ -1,0 +1,35 @@
+{
+  "schema": "l09.performance.build.v1",
+  "software_type": "software_candidate",
+  "software_label": "fused_rows",
+  "artifacts": {
+    "model": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\ai_model\\model.bfb",
+      "sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66"
+    },
+    "firmware": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\ai_model\\build\\firmware.hex",
+      "sha256": "68a30e0a48694a14ec054a66980d2d6d314c3824bb349d8b22486b5921f2e635"
+    },
+    "ai_bit": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\builds\\ai_L09_fused_r1\\phy_1\\camera_to_dsi_display.bit",
+      "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728"
+    },
+    "video_bit": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\deliveries\\L08_candidate_20261029\\bits\\VIDEO_L08.bit",
+      "sha256": "2347ec88b9dc274ab915a2f451e7e10f9fda571d18248dfcddfafefae8179377"
+    },
+    "firmware_build": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\ai_model\\build\\build.json",
+      "sha256": "9ac3f27aae9f567722847121a8496874aba7016a4f9479bfb1ab9854496b91d1"
+    },
+    "sta_signoff": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\builds\\ai_L09_fused_r1\\sta_signoff.json",
+      "sha256": "eb6be1de1f13e263a8c896b11d06b03f0c7bfc53978538c7c5e83ac46b9edc59"
+    },
+    "input_manifest": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\builds\\ai_L09_fused_r1\\input_manifest.json",
+      "sha256": "d2acc094947ebf23540d9c4323d77d1b498a840b666b9f18130e112a5b84f3cb"
+    }
+  }
+}

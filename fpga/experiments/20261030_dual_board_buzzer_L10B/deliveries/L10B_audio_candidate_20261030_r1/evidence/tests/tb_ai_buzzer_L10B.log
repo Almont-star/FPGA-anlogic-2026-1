@@ -1,0 +1,2 @@
+PASS tb_ai_buzzer_L10B 50MHz/2kHz/50pct, envelope reload, no legacy masking, off/reset, old epoch
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261030_dual_board_buzzer_L10B/video/tests/tb_ai_buzzer_L10B.v:75: $finish called at 5011532000 (1ps)

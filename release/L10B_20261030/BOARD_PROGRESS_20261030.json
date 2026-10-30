@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-30",
+  "timezone": "Asia/Shanghai",
+  "checkpoint": "L10B_audio_r2",
+  "VIDEO": "VIDEO_L10B_2kHz.bit",
+  "AI": "AI_L09.bit",
+  "model_abi": 5,
+  "model_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "changes": [
+    "L08: fresh 2s / LAST retention to 10s; read-only LPF1 performance query 0x0B",
+    "L09: exact integer quantization and fused wire preprocessing, fixed model",
+    "L10: SW1 AI mode, K1 priority dual-bank snapshot, session isolation",
+    "L10B: 2kHz 50% duty UNKNOWN tone with unchanged 5s envelope"
+  ],
+  "offline": {
+    "video_tests_passed": 49,
+    "setup_WNS_ns": 0.13,
+    "hold_WNS_ns": 0.02,
+    "STA_coverage_percent": 96.4,
+    "independent_physical_Q_slot_timing_passed": true,
+    "full_CDC_MTBF_signoff": false
+  },
+  "board": {
+    "VIDEO_PROGRAM_SRAM": "PASS",
+    "SW1_K1_user_feedback": "正常",
+    "UNKNOWN_audible_and_loudness": "能听到，响度正常",
+    "five_second_duration": "NOT_CONFIRMED_ON_BOARD",
+    "mode_off_reset_audio_stop": "NOT_CONFIRMED_ON_BOARD",
+    "ten_minute_run": "NOT_RUN"
+  },
+  "L09_formal_performance_ABA": "NOT_RUN",
+  "speedup_multiplier_claimed": false,
+  "new_flash_or_model_writes": false
+}

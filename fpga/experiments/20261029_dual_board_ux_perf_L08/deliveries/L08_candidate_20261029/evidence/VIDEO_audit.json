@@ -1,0 +1,62 @@
+{
+  "build_tag": "L08_video_r3",
+  "audited_utc": "2026-10-29T09:45:54.962642+00:00",
+  "checks": {
+    "manifest_matches_current_inputs": true,
+    "build_reported_unchanged_inputs": true,
+    "two_completed_stages": true,
+    "syn_1_174_exact_cdc_objects": true,
+    "syn_1_cdc_audit_completed": true,
+    "syn_1_no_errors": true,
+    "phy_1_174_exact_cdc_objects": true,
+    "phy_1_cdc_audit_completed": true,
+    "phy_1_no_errors": true,
+    "syn_1_held_mailbox_objects": true,
+    "phy_1_held_mailbox_objects": true,
+    "all_286_payload_bits_constrained": true,
+    "five_original_constraints_unchanged": true,
+    "routed_setup_hold_pass": true,
+    "reported_violation_endpoints_zero": true,
+    "sta_coverage_95_percent": true,
+    "extension_regression_9_pass": true,
+    "extension_test_sources_match": true,
+    "legacy_regression_27_pass": true,
+    "legacy_sources_match": true,
+    "real_wrapper_top_pass": true,
+    "protocol_display_6_pass": true,
+    "protocol_sources_match": true,
+    "both_bitstreams_present": true
+  },
+  "passed": true,
+  "timing": {
+    "SWNS_ns": 0.104,
+    "STNS_ns": 0.0,
+    "HWNS_ns": 0.021,
+    "HTNS_ns": 0.0,
+    "sta_coverage_percent": 96.44
+  },
+  "auditor_sha256": "861F1D0DFC50C9B6FB3B57D98FF213C47E1466283473C013D087F3537DB71E03",
+  "changed_inputs": [],
+  "bits": [
+    {
+      "path": "builds\\video_L08_video_r3\\phy_1\\camera_to_dsi_display.bit",
+      "bytes": 1789539,
+      "sha256": "2347EC88B9DC274AB915A2F451E7E10F9FDA571D18248DFCDDFAFEFAE8179377"
+    },
+    {
+      "path": "builds\\video_L08_video_r3\\phy_1\\camera_to_dsi_display_compress.bit",
+      "bytes": 1447217,
+      "sha256": "EC75C66E4A7C71FEC5EBE677D66AC5A14B09858A0580CA34DC10F0184ED09409"
+    }
+  ],
+  "board_verified": false,
+  "full_cdc_signoff": false,
+  "apps_tag": "L08_r3",
+  "status": "OFFLINE_CANDIDATE_ONLY",
+  "limitations": [
+    "Vendor PHY/DDR black boxes in wrapper regression",
+    "STA coverage is not 100%; frozen baseline async clock groups retained",
+    "Exact register existence is not physical synchronizer/MTBF signoff",
+    "Sensor/HDMI/AI link, latency and AE convergence require board acceptance"
+  ]
+}

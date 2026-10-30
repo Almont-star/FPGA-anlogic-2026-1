@@ -1,0 +1,2191 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "name": "synthetic_0",
+      "wire_crc32": 3748877697,
+      "detector_input_crc32": 713808889,
+      "detector_input_sha256": "a398529102972a48db8c9db60d50d8cb788feae4d72806069a660723bd529991",
+      "identity_input_crc32": 3562221741
+    },
+    {
+      "name": "synthetic_1",
+      "wire_crc32": 3563897420,
+      "detector_input_crc32": 3859162850,
+      "detector_input_sha256": "38372ab30b48658bb413c0b15ccae038b5e11449eae6ac7771524cdb0e6ac217",
+      "identity_input_crc32": 346051017
+    },
+    {
+      "name": "synthetic_2",
+      "wire_crc32": 1101378604,
+      "detector_input_crc32": 4120570800,
+      "detector_input_sha256": "d1c10eecce0f6fcf960b1f10b28909fbd6b15375cb4d2cb5a322cd2dc127bf4c",
+      "identity_input_crc32": 1789132946
+    },
+    {
+      "name": "synthetic_3",
+      "wire_crc32": 4199798755,
+      "detector_input_crc32": 3932630226,
+      "detector_input_sha256": "fb42ecb1f579ed9691aaca92a4dda57d4a87f0c8d3980438a546e0492aad46b8",
+      "identity_input_crc32": 1039783212
+    },
+    {
+      "name": "synthetic_4",
+      "wire_crc32": 579375480,
+      "detector_input_crc32": 3285227976,
+      "detector_input_sha256": "9e27d564ada720a547ae471ce0c5abc78b368e37628acacabd9940a9c338ac18",
+      "identity_input_crc32": 3562221741
+    },
+    {
+      "name": "synthetic_5",
+      "wire_crc32": 80400776,
+      "detector_input_crc32": 3086625034,
+      "detector_input_sha256": "542e0b355fc48cd4543b11d1621373641607d947a553bdeea27594c84fb158d5",
+      "identity_input_crc32": 394264673
+    },
+    {
+      "name": "synthetic_6",
+      "wire_crc32": 42782502,
+      "detector_input_crc32": 4261175097,
+      "detector_input_sha256": "085ab80bd10bd309234ee4b01f6e1cf83ba2b363d873871fb5102b247bf10a4b",
+      "identity_input_crc32": 3454180373
+    },
+    {
+      "name": "synthetic_7",
+      "wire_crc32": 2299632331,
+      "detector_input_crc32": 465824877,
+      "detector_input_sha256": "31a7c71ff22d601c540f7675c005553da5cf654d04bb3fad4a9d2106692c3b81",
+      "identity_input_crc32": 1312680900
+    },
+    {
+      "name": "synthetic_8",
+      "wire_crc32": 3315922714,
+      "detector_input_crc32": 996498703,
+      "detector_input_sha256": "706b977c960e3b1a166290289dea4ed272eb6f6388343753901bdf53f53fc71d",
+      "identity_input_crc32": 1089256879
+    },
+    {
+      "name": "synthetic_9",
+      "wire_crc32": 702970122,
+      "detector_input_crc32": 4060302708,
+      "detector_input_sha256": "cb0e09f3bad237c2eae6db998bbb1c9b49ae0cdcb50af14df996188affdf012d",
+      "identity_input_crc32": 1723343675
+    },
+    {
+      "name": "synthetic_10",
+      "wire_crc32": 3220967221,
+      "detector_input_crc32": 2111450896,
+      "detector_input_sha256": "1a6d947f8056751844b3650ef9f972ff186483d42241e78ee61214c60f83f97a",
+      "identity_input_crc32": 1125118092
+    },
+    {
+      "name": "synthetic_11",
+      "wire_crc32": 3427813245,
+      "detector_input_crc32": 1608719414,
+      "detector_input_sha256": "f163f3f09864b7d7bbc663c0a3629dad4585059782d71fdc46d5e30860c9a7aa",
+      "identity_input_crc32": 2016142843
+    },
+    {
+      "name": "synthetic_12",
+      "wire_crc32": 3090684390,
+      "detector_input_crc32": 2131467307,
+      "detector_input_sha256": "8c86cc3e2d6e2b569e02fc6969640d96f0eac8fd020427223d093cc40d5f61a3",
+      "identity_input_crc32": 740258139
+    },
+    {
+      "name": "synthetic_13",
+      "wire_crc32": 1855665188,
+      "detector_input_crc32": 2662807768,
+      "detector_input_sha256": "2245a9067959b753b05b06c642b92c51c2cfed8d0a4013f154b29d231c798fb0",
+      "identity_input_crc32": 1664241675
+    },
+    {
+      "name": "synthetic_14",
+      "wire_crc32": 225509905,
+      "detector_input_crc32": 427232004,
+      "detector_input_sha256": "44478fb92e3dcedae9e557c550036146e92e7c605d3adb85b9a1388fc47c4b31",
+      "identity_input_crc32": 422224765
+    },
+    {
+      "name": "synthetic_15",
+      "wire_crc32": 631622313,
+      "detector_input_crc32": 3228425309,
+      "detector_input_sha256": "cb34acff8c544ee1cb682158d3f8782e58606fcc5fac67f3b7417f773e22a0b5",
+      "identity_input_crc32": 1493108834
+    },
+    {
+      "name": "synthetic_16",
+      "wire_crc32": 2653700330,
+      "detector_input_crc32": 3000271865,
+      "detector_input_sha256": "2f0002f3244579f0bc3b46f40940a87f519af3bcfe45fb7062545caf33e7bc1c",
+      "identity_input_crc32": 1679334431
+    },
+    {
+      "name": "synthetic_17",
+      "wire_crc32": 728328208,
+      "detector_input_crc32": 409565888,
+      "detector_input_sha256": "b8df36a850bff260a539adafa68054600d123d7c90833792bf8087de8c5a74a1",
+      "identity_input_crc32": 1765671442
+    },
+    {
+      "name": "synthetic_18",
+      "wire_crc32": 30923446,
+      "detector_input_crc32": 351298929,
+      "detector_input_sha256": "ad3bc72f35a099600db46c63a3bbff84d13048370aa0064a243de7994efdbc35",
+      "identity_input_crc32": 2844796291
+    },
+    {
+      "name": "synthetic_19",
+      "wire_crc32": 1176726038,
+      "detector_input_crc32": 1007998898,
+      "detector_input_sha256": "ee1658337f136eabdeba5d39d66b1491bb28c00cb11a71002b83d0d24aa4e459",
+      "identity_input_crc32": 3271624353
+    },
+    {
+      "name": "synthetic_20",
+      "wire_crc32": 2298257040,
+      "detector_input_crc32": 358030407,
+      "detector_input_sha256": "82b874092c9cff59a7e33b0524f1e63c73caa03bafe9546f518f419c3866562b",
+      "identity_input_crc32": 3435217771
+    },
+    {
+      "name": "synthetic_21",
+      "wire_crc32": 1822381910,
+      "detector_input_crc32": 85417698,
+      "detector_input_sha256": "7992c7cfb9fb3229f56e4251be6804c9c2bd18135a1f44435ea4e0534a862797",
+      "identity_input_crc32": 413696112
+    },
+    {
+      "name": "synthetic_22",
+      "wire_crc32": 1922053612,
+      "detector_input_crc32": 2465100163,
+      "detector_input_sha256": "c54e7323c94b14e3b44b9b6d1668251ac06c803963fe2dffb580622027391b0b",
+      "identity_input_crc32": 2031817978
+    },
+    {
+      "name": "synthetic_23",
+      "wire_crc32": 3935596457,
+      "detector_input_crc32": 4133901106,
+      "detector_input_sha256": "499ef0298960db397aca031e29ab2ceabe18f7d49beb0848626446a983ea4d27",
+      "identity_input_crc32": 1228854927
+    },
+    {
+      "name": "synthetic_24",
+      "wire_crc32": 2705545758,
+      "detector_input_crc32": 1987828423,
+      "detector_input_sha256": "3dd2aeddbecdcd7d8bbc79fbd3994aaf7fe0e04301268072b2850ebff4dd71af",
+      "identity_input_crc32": 619004227
+    },
+    {
+      "name": "synthetic_25",
+      "wire_crc32": 1878933964,
+      "detector_input_crc32": 2138742487,
+      "detector_input_sha256": "7e29598f5809acb8a07b763ac6ddc0db1ce33149cf0b22118b24b5ec530fe848",
+      "identity_input_crc32": 375352419
+    },
+    {
+      "name": "synthetic_26",
+      "wire_crc32": 1616346290,
+      "detector_input_crc32": 2531252541,
+      "detector_input_sha256": "eee0b3e8e74e380566d7242cff65ed9774a8f2ea1cd40b0fd313fc666c9cbf25",
+      "identity_input_crc32": 2212062718
+    },
+    {
+      "name": "synthetic_27",
+      "wire_crc32": 257567319,
+      "detector_input_crc32": 1710552093,
+      "detector_input_sha256": "5590962e2fcc0a40ea408c45bd82c0d11e911b03f1f4f9cc262c6be833624b37",
+      "identity_input_crc32": 1863832157
+    },
+    {
+      "name": "synthetic_28",
+      "wire_crc32": 2333822132,
+      "detector_input_crc32": 2205349813,
+      "detector_input_sha256": "a399b5dd87ac8867a29d67ac91fbe2cd672e9f5ce2b15b51779752d909f3d318",
+      "identity_input_crc32": 3847661439
+    },
+    {
+      "name": "synthetic_29",
+      "wire_crc32": 3732870079,
+      "detector_input_crc32": 297379829,
+      "detector_input_sha256": "c5a91f69ddf138547c0541d4c5fe33ba15cafa120f7fb6988b4304278784d642",
+      "identity_input_crc32": 3063897470
+    },
+    {
+      "name": "synthetic_30",
+      "wire_crc32": 2900102298,
+      "detector_input_crc32": 226824998,
+      "detector_input_sha256": "3914eb9ed33f303153e48e9d478e07207b14aab70de8f432612f0e47d40c474d",
+      "identity_input_crc32": 2056543321
+    },
+    {
+      "name": "synthetic_31",
+      "wire_crc32": 1510697171,
+      "detector_input_crc32": 2328155577,
+      "detector_input_sha256": "672219212d6b32dafe9bd428c4365c430c844ad8ae927b20550da41101c9b7b6",
+      "identity_input_crc32": 3690867568
+    },
+    {
+      "name": "synthetic_32",
+      "wire_crc32": 2395656238,
+      "detector_input_crc32": 1019076914,
+      "detector_input_sha256": "e296b827d72840a4ad6cea761b38ddb76768d862148d47d895e55ad05ab6c264",
+      "identity_input_crc32": 2845086499
+    },
+    {
+      "name": "synthetic_33",
+      "wire_crc32": 2709803755,
+      "detector_input_crc32": 2363602256,
+      "detector_input_sha256": "412de7268a2d46d7c236ffe2e9cf38fd41ae75d01e92b8981c6ca3c95873eecc",
+      "identity_input_crc32": 2753224125
+    },
+    {
+      "name": "synthetic_34",
+      "wire_crc32": 1390432615,
+      "detector_input_crc32": 1837074815,
+      "detector_input_sha256": "d1f4bb5fc097c855f79a16cc05a49726ebb4ff691034ba8d127e117d8a725e39",
+      "identity_input_crc32": 812660427
+    },
+    {
+      "name": "synthetic_35",
+      "wire_crc32": 1047612873,
+      "detector_input_crc32": 3193985022,
+      "detector_input_sha256": "bf4a3ca04b439457e62d96211baefaf5d9aeb900019ad66af6f7cf6bf6a208b7",
+      "identity_input_crc32": 1200024515
+    },
+    {
+      "name": "synthetic_36",
+      "wire_crc32": 1997955769,
+      "detector_input_crc32": 1862942080,
+      "detector_input_sha256": "550cd83c6300236414a97b465c10adf6560eff2021db4f14f7c3819fa8a8718c",
+      "identity_input_crc32": 453569142
+    },
+    {
+      "name": "synthetic_37",
+      "wire_crc32": 557559351,
+      "detector_input_crc32": 2684546681,
+      "detector_input_sha256": "fd6826f8571f934aa5e0e26393f986aff0d06fbc80f3eaa5d438f3dd84975ce2",
+      "identity_input_crc32": 3339951721
+    },
+    {
+      "name": "synthetic_38",
+      "wire_crc32": 2815121683,
+      "detector_input_crc32": 2753137228,
+      "detector_input_sha256": "3573c3908837a45c5e604d8b6acec6377a020c0db864fce1f224718c1dd81f16",
+      "identity_input_crc32": 2138392927
+    },
+    {
+      "name": "synthetic_39",
+      "wire_crc32": 2764637543,
+      "detector_input_crc32": 3168613511,
+      "detector_input_sha256": "ad0507060a97a9a05f48b5cdaf156e03589162293c7f0ba202420b55b978f6c8",
+      "identity_input_crc32": 2044487147
+    },
+    {
+      "name": "synthetic_40",
+      "wire_crc32": 1795113184,
+      "detector_input_crc32": 696023524,
+      "detector_input_sha256": "2a1fd9873808300a2e064b758c50c24f6f711914c0f5c06c65ac2e4e91f930fc",
+      "identity_input_crc32": 1568687024
+    },
+    {
+      "name": "synthetic_41",
+      "wire_crc32": 466738084,
+      "detector_input_crc32": 353099394,
+      "detector_input_sha256": "09df4ba1d87eaf150446af96b6772792c61b470f8af8892150f6afd04eca40d0",
+      "identity_input_crc32": 552788705
+    },
+    {
+      "name": "synthetic_42",
+      "wire_crc32": 587764505,
+      "detector_input_crc32": 3548376609,
+      "detector_input_sha256": "8851e1255db15baf3b46f4ca84b01c24012fd2402f020436839c03a072ba94e7",
+      "identity_input_crc32": 1096287677
+    },
+    {
+      "name": "synthetic_43",
+      "wire_crc32": 2499219131,
+      "detector_input_crc32": 254020364,
+      "detector_input_sha256": "50a6af224caaa93fa3767adc04575af0e10906ac97fecffabc6320943bda04f8",
+      "identity_input_crc32": 156645615
+    },
+    {
+      "name": "synthetic_44",
+      "wire_crc32": 3711277580,
+      "detector_input_crc32": 3531737997,
+      "detector_input_sha256": "9452d1860883229da230392a53d64349b25898a6e3e237aa4a231f2b132a4eb8",
+      "identity_input_crc32": 2377492446
+    },
+    {
+      "name": "synthetic_45",
+      "wire_crc32": 1546251081,
+      "detector_input_crc32": 2566491542,
+      "detector_input_sha256": "e0eaaf86cff545de6ed669b0abfe2dde07eab4d090534579c73896d16bba7c0c",
+      "identity_input_crc32": 233385084
+    },
+    {
+      "name": "synthetic_46",
+      "wire_crc32": 1731712112,
+      "detector_input_crc32": 756548705,
+      "detector_input_sha256": "174d5af6648977cdccb62b0dfa333d982a463a6565b6f141b5d901f7d4b20e57",
+      "identity_input_crc32": 259189550
+    },
+    {
+      "name": "synthetic_47",
+      "wire_crc32": 2523520397,
+      "detector_input_crc32": 3001407470,
+      "detector_input_sha256": "e8d03952ab9832596a685b1c30e6b6656afa2ae4a98dcf78fccdf4808f2d9f73",
+      "identity_input_crc32": 2420903222
+    },
+    {
+      "name": "synthetic_48",
+      "wire_crc32": 1061251931,
+      "detector_input_crc32": 1848404977,
+      "detector_input_sha256": "a7b170372686af75d79dca690ec98e584d1d5727506259dbb1d10305a1ef53fc",
+      "identity_input_crc32": 2672887311
+    },
+    {
+      "name": "synthetic_49",
+      "wire_crc32": 2958755768,
+      "detector_input_crc32": 1633206724,
+      "detector_input_sha256": "b1c4f7f13a409e21462ffce4e263aa5aaf864a40032a289a762f55688f5904ff",
+      "identity_input_crc32": 2999235540
+    },
+    {
+      "name": "synthetic_50",
+      "wire_crc32": 3262152123,
+      "detector_input_crc32": 2502760273,
+      "detector_input_sha256": "2c94781e6fc2fc0e9d4106e52278f839dd24a29de23080d09a95b690cd9fa8c4",
+      "identity_input_crc32": 883318695
+    },
+    {
+      "name": "synthetic_51",
+      "wire_crc32": 873783853,
+      "detector_input_crc32": 170521886,
+      "detector_input_sha256": "35386414393f3209d340ddc73adb8ac33955621ca00d7476da4a036a3dbfc121",
+      "identity_input_crc32": 1470674116
+    },
+    {
+      "name": "synthetic_52",
+      "wire_crc32": 1821994339,
+      "detector_input_crc32": 2967964883,
+      "detector_input_sha256": "295327d4cefa05b90fda2aef41f77d05d2c6ea093431175f59c270faa0f6d2c0",
+      "identity_input_crc32": 1717820655
+    },
+    {
+      "name": "synthetic_53",
+      "wire_crc32": 569298647,
+      "detector_input_crc32": 1467171323,
+      "detector_input_sha256": "31b52e229ff255c7d9796898a75a917310cbf56cb6a4c0af74d825734572b8c9",
+      "identity_input_crc32": 3254666229
+    },
+    {
+      "name": "synthetic_54",
+      "wire_crc32": 2009571583,
+      "detector_input_crc32": 3760354308,
+      "detector_input_sha256": "579e47074ef3d1fb31f9ca0d9dc77330370915d6e32ccc0b494384281436c2e0",
+      "identity_input_crc32": 1058019368
+    },
+    {
+      "name": "synthetic_55",
+      "wire_crc32": 2631839525,
+      "detector_input_crc32": 4134404306,
+      "detector_input_sha256": "066b3fac22ae068c9b0a8541782615f2fa5bd64e2aa30c277422ebb4e0737262",
+      "identity_input_crc32": 3712566614
+    },
+    {
+      "name": "synthetic_56",
+      "wire_crc32": 4053405063,
+      "detector_input_crc32": 931265501,
+      "detector_input_sha256": "9c8f609b648d98734909b02a5229e91f0601d798977ed5373be99c03e4547536",
+      "identity_input_crc32": 817880945
+    },
+    {
+      "name": "synthetic_57",
+      "wire_crc32": 1333092702,
+      "detector_input_crc32": 2157339091,
+      "detector_input_sha256": "2c458b1f4675379e88dd0fbeeaeb54c50b7de5178c660f2a4d0807b7d39fd388",
+      "identity_input_crc32": 3962022604
+    },
+    {
+      "name": "synthetic_58",
+      "wire_crc32": 3708404041,
+      "detector_input_crc32": 2545660459,
+      "detector_input_sha256": "bdc276dae42b355ffee1f65258aac8312db4dbce35511999da6fafae72a073d0",
+      "identity_input_crc32": 1847501815
+    },
+    {
+      "name": "synthetic_59",
+      "wire_crc32": 4122025725,
+      "detector_input_crc32": 3580445710,
+      "detector_input_sha256": "6ff7aad9eab06f35c42d99958e04cf7a9de0b25f90f80c9223959da28186f962",
+      "identity_input_crc32": 1151863901
+    },
+    {
+      "name": "synthetic_60",
+      "wire_crc32": 4106520520,
+      "detector_input_crc32": 2549684596,
+      "detector_input_sha256": "5113d877c61b4000e290ddc5b053db6809a5b22206a0379a432b81342015afc6",
+      "identity_input_crc32": 2713886457
+    },
+    {
+      "name": "synthetic_61",
+      "wire_crc32": 2387170902,
+      "detector_input_crc32": 804667547,
+      "detector_input_sha256": "f62a4d3abc2eefa28f7d9f20799da653cd711a3c2cc79e78f7e9f41ee496a938",
+      "identity_input_crc32": 2371637202
+    },
+    {
+      "name": "synthetic_62",
+      "wire_crc32": 3231539164,
+      "detector_input_crc32": 3360660100,
+      "detector_input_sha256": "af21ea1d3355e7ed4f989e8daa1b6b00d17707a9aa47442dde7de6829cac9955",
+      "identity_input_crc32": 2158421335
+    },
+    {
+      "name": "synthetic_63",
+      "wire_crc32": 688325222,
+      "detector_input_crc32": 2851569132,
+      "detector_input_sha256": "6b576943ffbe51aff04d231e7e6361756ea8d81c480eb772bf6a869d44fe3d36",
+      "identity_input_crc32": 1980792999
+    },
+    {
+      "name": "synthetic_64",
+      "wire_crc32": 2088085367,
+      "detector_input_crc32": 3310136057,
+      "detector_input_sha256": "5b5c3f5ab4f011db5dd632967056a717b9ea00e56dbc9937781f5050df2b3405",
+      "identity_input_crc32": 3310181292
+    },
+    {
+      "name": "synthetic_65",
+      "wire_crc32": 2303511447,
+      "detector_input_crc32": 50365086,
+      "detector_input_sha256": "0c309c7ea2b40eeba0bd0f3bc616d8f769d601f549410c83486f0401233c057b",
+      "identity_input_crc32": 27750637
+    },
+    {
+      "name": "synthetic_66",
+      "wire_crc32": 3078464737,
+      "detector_input_crc32": 401544303,
+      "detector_input_sha256": "e314120b67722cf0d2e7648cc734e780998dd5f6832442aa1a2c5e8d9c1b8201",
+      "identity_input_crc32": 3848560582
+    },
+    {
+      "name": "synthetic_67",
+      "wire_crc32": 3507262492,
+      "detector_input_crc32": 254702185,
+      "detector_input_sha256": "9932e7a8cb87ca7edd10c5ba367d1368ec5f181e0f8b84bece0529da5e9ff118",
+      "identity_input_crc32": 2825487482
+    },
+    {
+      "name": "synthetic_68",
+      "wire_crc32": 2792134108,
+      "detector_input_crc32": 3257171242,
+      "detector_input_sha256": "0d65cf6c877828be2e1ef3a1cb8fc53bab6cae187c820fe92ef838ac1e1fde4b",
+      "identity_input_crc32": 1934761874
+    },
+    {
+      "name": "synthetic_69",
+      "wire_crc32": 4151447999,
+      "detector_input_crc32": 2218477230,
+      "detector_input_sha256": "a5db08785b6adcf05c6810a13d7abe6cf013817b6751c06907deb9b2978de8c4",
+      "identity_input_crc32": 4200670984
+    },
+    {
+      "name": "synthetic_70",
+      "wire_crc32": 1181217685,
+      "detector_input_crc32": 3103103185,
+      "detector_input_sha256": "fbc3e10b9ce860615c5b33dd7a6f032e69c174d2d872446af07e210c8f560a68",
+      "identity_input_crc32": 1881609075
+    },
+    {
+      "name": "synthetic_71",
+      "wire_crc32": 3396872389,
+      "detector_input_crc32": 884109809,
+      "detector_input_sha256": "9c8999bbaca0a95c728d9ffc18aaa7c4526bab08ab5dab2d22dac323c0740e03",
+      "identity_input_crc32": 3771570675
+    },
+    {
+      "name": "synthetic_72",
+      "wire_crc32": 4177855826,
+      "detector_input_crc32": 1060324167,
+      "detector_input_sha256": "7acd6f8f05555fe9081b18dee8eca44a115bd484628d0b3b07af1adf537316eb",
+      "identity_input_crc32": 1408711049
+    },
+    {
+      "name": "synthetic_73",
+      "wire_crc32": 4091498249,
+      "detector_input_crc32": 2772106411,
+      "detector_input_sha256": "895976250124459b22d2639b93c28acaeccd876fb413bceb807425cc4e71e9e1",
+      "identity_input_crc32": 1511754248
+    },
+    {
+      "name": "synthetic_74",
+      "wire_crc32": 1656033215,
+      "detector_input_crc32": 3911290375,
+      "detector_input_sha256": "88835d3c111ee844f6cd6e0f236a6ddd9281c7d4f118fbc52ee4c5c75c95f2cf",
+      "identity_input_crc32": 3999322966
+    },
+    {
+      "name": "synthetic_75",
+      "wire_crc32": 3414448523,
+      "detector_input_crc32": 510994936,
+      "detector_input_sha256": "7bdd3f13faf9f725e783f93c05f3cd4b525a78318f9b32da9f7b3d14a8c2f15c",
+      "identity_input_crc32": 3400084017
+    },
+    {
+      "name": "synthetic_76",
+      "wire_crc32": 835356720,
+      "detector_input_crc32": 4218257264,
+      "detector_input_sha256": "6c72003cc0079056a1e7e0c801f8c8a1bc4326ba1ed7ba06d07777a66021393c",
+      "identity_input_crc32": 2228909717
+    },
+    {
+      "name": "synthetic_77",
+      "wire_crc32": 3750664846,
+      "detector_input_crc32": 4241286655,
+      "detector_input_sha256": "3b1fcfb617433e05b76e66834002f687f2c5d46e9acd423b4904fd212e389cdf",
+      "identity_input_crc32": 218020884
+    },
+    {
+      "name": "synthetic_78",
+      "wire_crc32": 1715431690,
+      "detector_input_crc32": 3229882381,
+      "detector_input_sha256": "8277a76a84066551dadf8b67aee347f7bd4428a78de98aeacd73e02f34d248e9",
+      "identity_input_crc32": 2720699427
+    },
+    {
+      "name": "synthetic_79",
+      "wire_crc32": 3154898881,
+      "detector_input_crc32": 1645684141,
+      "detector_input_sha256": "08a53e744cd21a7149a932082b211e7eac2feaa35ee911480004e96b74acc6a9",
+      "identity_input_crc32": 3396942059
+    },
+    {
+      "name": "synthetic_80",
+      "wire_crc32": 3460140471,
+      "detector_input_crc32": 3391414131,
+      "detector_input_sha256": "4de6a6c4daeef947c280271a726011367b5d4deec903dce3cfff95a5c7931625",
+      "identity_input_crc32": 2484978616
+    },
+    {
+      "name": "synthetic_81",
+      "wire_crc32": 1997669980,
+      "detector_input_crc32": 3241228571,
+      "detector_input_sha256": "c0aa5c94b5553beb92832f02addefff7131d2146b9d122ec397a33acea8875cb",
+      "identity_input_crc32": 3397230538
+    },
+    {
+      "name": "synthetic_82",
+      "wire_crc32": 2463024475,
+      "detector_input_crc32": 3063956584,
+      "detector_input_sha256": "e82fff42e6c4606a8cf449fa15289f2f2c94cf3d6fd6e0d88da442ce1a163c75",
+      "identity_input_crc32": 1691982223
+    },
+    {
+      "name": "synthetic_83",
+      "wire_crc32": 2334619507,
+      "detector_input_crc32": 4148054352,
+      "detector_input_sha256": "cfb6afa485f56b62f938a376c652d3214a706456fb464eff773aa13c89634403",
+      "identity_input_crc32": 4080842743
+    },
+    {
+      "name": "synthetic_84",
+      "wire_crc32": 1592122665,
+      "detector_input_crc32": 2694762965,
+      "detector_input_sha256": "c4b43b74d03d5e51745bcda51a6f451f6956228003f07b25995dcb0a4422c803",
+      "identity_input_crc32": 558849212
+    },
+    {
+      "name": "synthetic_85",
+      "wire_crc32": 2806784213,
+      "detector_input_crc32": 1102697041,
+      "detector_input_sha256": "18aacbd3cb464fff24a56a4702ffd60f83069bfda5a0f58268c24d707a42ede8",
+      "identity_input_crc32": 1971973156
+    },
+    {
+      "name": "synthetic_86",
+      "wire_crc32": 3831897439,
+      "detector_input_crc32": 4233690492,
+      "detector_input_sha256": "98627d83f4c0de1f9e71ae47d391a91869dd611f3ce6dae73bf27fd44d9b9e61",
+      "identity_input_crc32": 2025218690
+    },
+    {
+      "name": "synthetic_87",
+      "wire_crc32": 3713400117,
+      "detector_input_crc32": 3623198100,
+      "detector_input_sha256": "8ba5b88b0bb37f71d86c1878ff73c64283403d171929802c01b612dae401baa3",
+      "identity_input_crc32": 1552948484
+    },
+    {
+      "name": "synthetic_88",
+      "wire_crc32": 3855079178,
+      "detector_input_crc32": 3162732930,
+      "detector_input_sha256": "e385199938616c36ddb72206484daad15f09a5a9785d176d87d4d7c19e542e88",
+      "identity_input_crc32": 154590614
+    },
+    {
+      "name": "synthetic_89",
+      "wire_crc32": 1204670042,
+      "detector_input_crc32": 1285592276,
+      "detector_input_sha256": "6e21df4460179825b098f10db69d6013b6913edd5fd37ef5552ddde66735bc47",
+      "identity_input_crc32": 394611688
+    },
+    {
+      "name": "synthetic_90",
+      "wire_crc32": 3522478307,
+      "detector_input_crc32": 225057928,
+      "detector_input_sha256": "c7b4e53e28ff6eb314dda086b3ba1bf1f9e121d9a5aaab5d913eb817d0a1cf24",
+      "identity_input_crc32": 3311330121
+    },
+    {
+      "name": "synthetic_91",
+      "wire_crc32": 2169839905,
+      "detector_input_crc32": 2872692878,
+      "detector_input_sha256": "6c3efab43c0f3230f44aa6991a3afcf2313fac762f88bf10e2e908f0d42661b1",
+      "identity_input_crc32": 664047601
+    },
+    {
+      "name": "synthetic_92",
+      "wire_crc32": 3082906319,
+      "detector_input_crc32": 3487970200,
+      "detector_input_sha256": "ea51380b1ca56c595524f226bcf6afc302133ea23b90d1b0ee3b6b9513957850",
+      "identity_input_crc32": 2564307184
+    },
+    {
+      "name": "synthetic_93",
+      "wire_crc32": 1772937210,
+      "detector_input_crc32": 3224770402,
+      "detector_input_sha256": "3d19fc33fee8ddec5fe72f51350ade75086382adc03f8abffef088fc934e7c69",
+      "identity_input_crc32": 3929000036
+    },
+    {
+      "name": "synthetic_94",
+      "wire_crc32": 979961181,
+      "detector_input_crc32": 1781142552,
+      "detector_input_sha256": "a575a6533bdfaeff19f357e82c445faf316a743eb09e54bf8ff197615a83517c",
+      "identity_input_crc32": 1401714182
+    },
+    {
+      "name": "synthetic_95",
+      "wire_crc32": 3428225511,
+      "detector_input_crc32": 2791573633,
+      "detector_input_sha256": "676d28eaaacc8c83b69203a8641ce2c195bc57253ace5ed1fed94681d73dd704",
+      "identity_input_crc32": 3319465404
+    },
+    {
+      "name": "synthetic_96",
+      "wire_crc32": 3114406096,
+      "detector_input_crc32": 133839330,
+      "detector_input_sha256": "ef6fa8cd36ffb4f9c6f6fa8b9ae2aa3dd967d4776512da76155e57d269403ce4",
+      "identity_input_crc32": 3296056717
+    },
+    {
+      "name": "synthetic_97",
+      "wire_crc32": 1602732231,
+      "detector_input_crc32": 2626013404,
+      "detector_input_sha256": "006d40a00398e60876f16549433dd6b0408fca4dac0230898bfd9a9d8c2660fc",
+      "identity_input_crc32": 2635800598
+    },
+    {
+      "name": "synthetic_98",
+      "wire_crc32": 3105535797,
+      "detector_input_crc32": 2651863061,
+      "detector_input_sha256": "da92bcebd18520886292acc1b953d448d118e08ff87c22df6465f36cd1971077",
+      "identity_input_crc32": 49058245
+    },
+    {
+      "name": "synthetic_99",
+      "wire_crc32": 474048951,
+      "detector_input_crc32": 445341905,
+      "detector_input_sha256": "d64e17e6d4789ac74c2a626d9f5115627332f690c2d02e88973b40337c7e240e",
+      "identity_input_crc32": 3668113678
+    },
+    {
+      "name": "synthetic_100",
+      "wire_crc32": 209639724,
+      "detector_input_crc32": 1367681574,
+      "detector_input_sha256": "2fdcef2b3ddb36960d1292cce9ff89a6b13e923cc50f54ffc976a9ec9919b742",
+      "identity_input_crc32": 3062753857
+    },
+    {
+      "name": "synthetic_101",
+      "wire_crc32": 2580661666,
+      "detector_input_crc32": 831981697,
+      "detector_input_sha256": "602627be4f632fbe8bfafcc3fc85e143a52160c29658f644ddcea1a16507e81b",
+      "identity_input_crc32": 291883752
+    },
+    {
+      "name": "synthetic_102",
+      "wire_crc32": 2535861411,
+      "detector_input_crc32": 928168713,
+      "detector_input_sha256": "b38b68ed49c82417f38b8045e1f185478569afe946656d8dc8740d15309b8097",
+      "identity_input_crc32": 3387496513
+    },
+    {
+      "name": "synthetic_103",
+      "wire_crc32": 3847983951,
+      "detector_input_crc32": 183816055,
+      "detector_input_sha256": "03e0d960b0120d1f7a3f856a00ce07ed596d1f16f5a3a8f85210d98b5fc35267",
+      "identity_input_crc32": 3014668412
+    },
+    {
+      "name": "synthetic_104",
+      "wire_crc32": 1360048611,
+      "detector_input_crc32": 142361003,
+      "detector_input_sha256": "8e1163001e169c187aa6d43310617db910b380202d6e8c1235574b4cda49d5f2",
+      "identity_input_crc32": 1851417685
+    },
+    {
+      "name": "synthetic_105",
+      "wire_crc32": 4120036232,
+      "detector_input_crc32": 3027249213,
+      "detector_input_sha256": "4aa5ad4522f0e9c5f76431ab0b33bc0759f50cca7fb8acce9c01d335c2069f97",
+      "identity_input_crc32": 761600691
+    },
+    {
+      "name": "synthetic_106",
+      "wire_crc32": 2239983262,
+      "detector_input_crc32": 3918365826,
+      "detector_input_sha256": "98a92e7065d8cf3fcc01cbfb735595c363c8972be910b1d91b94b0e0c2c52288",
+      "identity_input_crc32": 2944907003
+    },
+    {
+      "name": "synthetic_107",
+      "wire_crc32": 689509435,
+      "detector_input_crc32": 3253915489,
+      "detector_input_sha256": "1501e5e077ff3fed8a07695c371811053e25a6094513cb722989b21fad7e566d",
+      "identity_input_crc32": 1149521202
+    },
+    {
+      "name": "synthetic_108",
+      "wire_crc32": 2065762119,
+      "detector_input_crc32": 2971349774,
+      "detector_input_sha256": "b9ec807cecf94d09345e86df55714ce7d281ce406d518a213deb5b20a1ec7c27",
+      "identity_input_crc32": 1104008485
+    },
+    {
+      "name": "synthetic_109",
+      "wire_crc32": 3240168263,
+      "detector_input_crc32": 3277480546,
+      "detector_input_sha256": "10659dee62a6c4bb25b416cd9b3ebd8a166c003308c74046b6203fa027831892",
+      "identity_input_crc32": 1150630931
+    },
+    {
+      "name": "synthetic_110",
+      "wire_crc32": 353110864,
+      "detector_input_crc32": 1572347958,
+      "detector_input_sha256": "b91453450527b800936eea47bc27930f92b35052262ef1f455da0f09bd2b419e",
+      "identity_input_crc32": 2291954244
+    },
+    {
+      "name": "synthetic_111",
+      "wire_crc32": 489611615,
+      "detector_input_crc32": 2851095720,
+      "detector_input_sha256": "056809c7a905b4bd3c1064620e77b3e65fe53190939970424841e56ef9bd617e",
+      "identity_input_crc32": 3732452086
+    },
+    {
+      "name": "synthetic_112",
+      "wire_crc32": 3919606027,
+      "detector_input_crc32": 168695168,
+      "detector_input_sha256": "158a8b7709c2470b4f42e15680955b445297ff12f544571f1a3e222107c081d5",
+      "identity_input_crc32": 3655853004
+    },
+    {
+      "name": "synthetic_113",
+      "wire_crc32": 3573356678,
+      "detector_input_crc32": 2279482762,
+      "detector_input_sha256": "ec21e0f814883eaa31b95e71dd838123c822eba94ce48f7b39f78ce97d9f94e5",
+      "identity_input_crc32": 1928308691
+    },
+    {
+      "name": "synthetic_114",
+      "wire_crc32": 2649296195,
+      "detector_input_crc32": 503443379,
+      "detector_input_sha256": "e7b399413611a49898caf7b2939443e6bd780c2ea7c6a6dab5669999d722d398",
+      "identity_input_crc32": 930819732
+    },
+    {
+      "name": "synthetic_115",
+      "wire_crc32": 2131974891,
+      "detector_input_crc32": 2814016979,
+      "detector_input_sha256": "00b876c3c75275997155feecbae38b2521b862e0e5cad5220c1b84a6fcb0cf12",
+      "identity_input_crc32": 1382656265
+    },
+    {
+      "name": "synthetic_116",
+      "wire_crc32": 2816240309,
+      "detector_input_crc32": 4250805449,
+      "detector_input_sha256": "e227b495ad36f887807fd39c21b0dab048b76f176250f9fe18c900ac47e2856f",
+      "identity_input_crc32": 1618822881
+    },
+    {
+      "name": "synthetic_117",
+      "wire_crc32": 2436753265,
+      "detector_input_crc32": 1568795212,
+      "detector_input_sha256": "d684c6324311c6bf3079683497274524976325e4a2b047d4bca97b33c06d36ae",
+      "identity_input_crc32": 1086893388
+    },
+    {
+      "name": "synthetic_118",
+      "wire_crc32": 4051114535,
+      "detector_input_crc32": 3733972140,
+      "detector_input_sha256": "568c7b17a53e26ac635c9ac12ed9d39c15cab3c0fa5f8902e28a34ddbd519af2",
+      "identity_input_crc32": 1769254384
+    },
+    {
+      "name": "synthetic_119",
+      "wire_crc32": 699838126,
+      "detector_input_crc32": 4034896699,
+      "detector_input_sha256": "a780ea9f88f4ed26f294c3f529de075d81b4f56504bb1db637424a20ddaefe78",
+      "identity_input_crc32": 361307138
+    },
+    {
+      "name": "synthetic_120",
+      "wire_crc32": 2888311159,
+      "detector_input_crc32": 879940104,
+      "detector_input_sha256": "c42bc1fb82edb2d5b490033ef8ac2bd17f1cd943e21539c898e627a9ca56b161",
+      "identity_input_crc32": 625314041
+    },
+    {
+      "name": "synthetic_121",
+      "wire_crc32": 2963573014,
+      "detector_input_crc32": 3186838021,
+      "detector_input_sha256": "3aa5bc1049489d209bc251d512472886440816a02816130102c397d074d4067f",
+      "identity_input_crc32": 2015151681
+    },
+    {
+      "name": "synthetic_122",
+      "wire_crc32": 2591887281,
+      "detector_input_crc32": 561863169,
+      "detector_input_sha256": "a4176efed044b316449192f00eebf8142c83ba880fc1badb2b604b5c0829aca2",
+      "identity_input_crc32": 4217122289
+    },
+    {
+      "name": "synthetic_123",
+      "wire_crc32": 1502403094,
+      "detector_input_crc32": 2584441618,
+      "detector_input_sha256": "434b12805280c07211a56c13a58ca461d7a0ccf2b50d7fee1cf9882076050b3b",
+      "identity_input_crc32": 673375273
+    },
+    {
+      "name": "synthetic_124",
+      "wire_crc32": 708019290,
+      "detector_input_crc32": 3055557819,
+      "detector_input_sha256": "8353a00be608f2f1774843180b92cee531ddfd7ad0d0775c53a614d6956d79c1",
+      "identity_input_crc32": 2709059928
+    },
+    {
+      "name": "synthetic_125",
+      "wire_crc32": 577345158,
+      "detector_input_crc32": 972721137,
+      "detector_input_sha256": "92b6270653a6595596482cb4380badef2e1f0cff85ac35d84cc7b880dca7988a",
+      "identity_input_crc32": 3097628504
+    },
+    {
+      "name": "synthetic_126",
+      "wire_crc32": 3040230179,
+      "detector_input_crc32": 515863862,
+      "detector_input_sha256": "91295b2b91c150a4bbd4920ca90839b60a6020d24d89750fee85780b715888f5",
+      "identity_input_crc32": 749132969
+    },
+    {
+      "name": "synthetic_127",
+      "wire_crc32": 251542991,
+      "detector_input_crc32": 2003112959,
+      "detector_input_sha256": "3449e5b531805799e6c728493284076012e97ce0ad1fe4888c8287adb4e4ee4b",
+      "identity_input_crc32": 3388981556
+    },
+    {
+      "name": "synthetic_128",
+      "wire_crc32": 1148406042,
+      "detector_input_crc32": 1972329927,
+      "detector_input_sha256": "3ec347cbb00e9e10ca3f58d8152f74e18c9489874b19344cc6907af6d4c6aa02",
+      "identity_input_crc32": 568475764
+    },
+    {
+      "name": "synthetic_129",
+      "wire_crc32": 3518732174,
+      "detector_input_crc32": 4018896569,
+      "detector_input_sha256": "41414865a6e4024a9af4750dc942a746720685864ffd24f193e287b3f3969999",
+      "identity_input_crc32": 3606548856
+    },
+    {
+      "name": "synthetic_130",
+      "wire_crc32": 1009566333,
+      "detector_input_crc32": 3028328572,
+      "detector_input_sha256": "b1d2daf6cdbb51ad6872cece7daf0f05bb897bec6c691339b48e3d1fdc1a6f0a",
+      "identity_input_crc32": 2954931032
+    },
+    {
+      "name": "synthetic_131",
+      "wire_crc32": 3766130175,
+      "detector_input_crc32": 2102371270,
+      "detector_input_sha256": "4dd4872ba942bb92320e4e59767d0fca6b54bd778409459f409f9f21b5baffb4",
+      "identity_input_crc32": 1464023365
+    },
+    {
+      "name": "synthetic_132",
+      "wire_crc32": 2416024892,
+      "detector_input_crc32": 3986083963,
+      "detector_input_sha256": "c2c03704b55a95a849544ed2ec9bf1c4936ccaa730b99105eb17cb0fbe72635f",
+      "identity_input_crc32": 1761910942
+    },
+    {
+      "name": "synthetic_133",
+      "wire_crc32": 3160600751,
+      "detector_input_crc32": 1168952402,
+      "detector_input_sha256": "30f0b5af6529e98c05863348a39dbfd6643e53c384b54658d411d1f72b12cdbe",
+      "identity_input_crc32": 3437205948
+    },
+    {
+      "name": "synthetic_134",
+      "wire_crc32": 1378274447,
+      "detector_input_crc32": 1448140440,
+      "detector_input_sha256": "92403a73144577c93ec79ac7672a3894fcfce1acb237c03261ba31d352e921d2",
+      "identity_input_crc32": 198665154
+    },
+    {
+      "name": "synthetic_135",
+      "wire_crc32": 804161093,
+      "detector_input_crc32": 1629987678,
+      "detector_input_sha256": "f15af7aa0c73f682ad05f881d6cb0598100f782e6c6ff3ffaeb5fef1d1e4aa36",
+      "identity_input_crc32": 942319370
+    },
+    {
+      "name": "synthetic_136",
+      "wire_crc32": 1665924366,
+      "detector_input_crc32": 2862895197,
+      "detector_input_sha256": "ec903d0d0430d7a79b1e4a8ea3727c714afe35422694bdb9a51dc6fac1d409d7",
+      "identity_input_crc32": 2502527754
+    },
+    {
+      "name": "synthetic_137",
+      "wire_crc32": 1470134722,
+      "detector_input_crc32": 2357394358,
+      "detector_input_sha256": "ad8880b4b5154c857ae034e96844fa53427b8a4fd988c28af1dbfe14a5fba066",
+      "identity_input_crc32": 973032617
+    },
+    {
+      "name": "synthetic_138",
+      "wire_crc32": 2113564717,
+      "detector_input_crc32": 2799529859,
+      "detector_input_sha256": "ee41fd5f9d7b35342d1438b1231e4b3b1ab33406e68bf9802fb64525cc296593",
+      "identity_input_crc32": 2075522874
+    },
+    {
+      "name": "synthetic_139",
+      "wire_crc32": 2020542056,
+      "detector_input_crc32": 87294095,
+      "detector_input_sha256": "ac4df0be1a06aac9f88bbb2a7543e32390ec8d012938b0003a95a5849bee2b07",
+      "identity_input_crc32": 953579738
+    },
+    {
+      "name": "synthetic_140",
+      "wire_crc32": 3251764177,
+      "detector_input_crc32": 3668677579,
+      "detector_input_sha256": "e20a489874095aff8e3d9131bf6c3b77b2611b380db1ca3a6e4c695a0084871e",
+      "identity_input_crc32": 3385254862
+    },
+    {
+      "name": "synthetic_141",
+      "wire_crc32": 396228494,
+      "detector_input_crc32": 898896809,
+      "detector_input_sha256": "47b1a86a2505ca62bc7133709e4bb332fe8150ea16a7b6c6fdb2d78e84774848",
+      "identity_input_crc32": 1968029805
+    },
+    {
+      "name": "synthetic_142",
+      "wire_crc32": 1023683317,
+      "detector_input_crc32": 1369427585,
+      "detector_input_sha256": "0f279b4763e9992f9a3972e29b036f1a06b9bc323c54a10cbd1071fa9a7b2e87",
+      "identity_input_crc32": 2850204016
+    },
+    {
+      "name": "synthetic_143",
+      "wire_crc32": 1855951050,
+      "detector_input_crc32": 240179268,
+      "detector_input_sha256": "3564efb84a7d1b164a8e248e80cb04355debf3a0879573d3a5e25af89e93bbe7",
+      "identity_input_crc32": 3202794115
+    },
+    {
+      "name": "synthetic_144",
+      "wire_crc32": 3784281275,
+      "detector_input_crc32": 3754524321,
+      "detector_input_sha256": "0fe2bdd8c75f9006cca120de34a8c612bd3bcb1abc9a78f8596e89803321b321",
+      "identity_input_crc32": 764183086
+    },
+    {
+      "name": "synthetic_145",
+      "wire_crc32": 1360471728,
+      "detector_input_crc32": 1820560852,
+      "detector_input_sha256": "d93d6192a0a090e923230356b2331e9bbb20660b43143a301a02fafc31946d32",
+      "identity_input_crc32": 3783618313
+    },
+    {
+      "name": "synthetic_146",
+      "wire_crc32": 2278318362,
+      "detector_input_crc32": 3354558751,
+      "detector_input_sha256": "9c3bb1e1a83b9b8ecf8f8ba21cb83c81b3fb41b3e6b4d79068338dd997055eb0",
+      "identity_input_crc32": 409009284
+    },
+    {
+      "name": "synthetic_147",
+      "wire_crc32": 3950887897,
+      "detector_input_crc32": 2057037109,
+      "detector_input_sha256": "ed9eef2cc0d784aa6b0d6970f37dee65015935ff57f54c8f3a4d881c3c0ec0c1",
+      "identity_input_crc32": 2041298743
+    },
+    {
+      "name": "synthetic_148",
+      "wire_crc32": 1251830218,
+      "detector_input_crc32": 3318548301,
+      "detector_input_sha256": "972314507e326d5417b848e2fe337ddac0ece429fd9d392666ec5de0d21634a1",
+      "identity_input_crc32": 3399322635
+    },
+    {
+      "name": "synthetic_149",
+      "wire_crc32": 1915134664,
+      "detector_input_crc32": 329066075,
+      "detector_input_sha256": "6c129a7d8f5e5ff2b41c28aa5a24e2717a343ede537b7a395eb7f633bfa94479",
+      "identity_input_crc32": 105787226
+    },
+    {
+      "name": "synthetic_150",
+      "wire_crc32": 2175719701,
+      "detector_input_crc32": 1895728208,
+      "detector_input_sha256": "8f33799bf8c64f1b219367a2ca3b1ad027504f6197f9676aed924697764fea3e",
+      "identity_input_crc32": 1234961521
+    },
+    {
+      "name": "synthetic_151",
+      "wire_crc32": 3920171167,
+      "detector_input_crc32": 3441487285,
+      "detector_input_sha256": "4e278d2e510a0a8548b611f42fbf36b42ca9bc33782ead9d0251d950d97650a6",
+      "identity_input_crc32": 364481803
+    },
+    {
+      "name": "synthetic_152",
+      "wire_crc32": 104508431,
+      "detector_input_crc32": 493880998,
+      "detector_input_sha256": "f64161a442eddb472d2203e13ae599263811ad5cb2172b00fd5ee1852a31ceeb",
+      "identity_input_crc32": 165275505
+    },
+    {
+      "name": "synthetic_153",
+      "wire_crc32": 2564178814,
+      "detector_input_crc32": 2341463581,
+      "detector_input_sha256": "bcf8daece5dcf84326c8854183d6fb7c00ab65d84184f9de32e9fdfecc950047",
+      "identity_input_crc32": 2119360124
+    },
+    {
+      "name": "synthetic_154",
+      "wire_crc32": 3234890772,
+      "detector_input_crc32": 3264976536,
+      "detector_input_sha256": "375f3f44a8bd78af46b520b75c44f35bdb1d27667d537ac4d764c4e0bff3a30a",
+      "identity_input_crc32": 994905246
+    },
+    {
+      "name": "synthetic_155",
+      "wire_crc32": 1313611179,
+      "detector_input_crc32": 1020177446,
+      "detector_input_sha256": "0411d204e462ca3b86b5a7d2f693b71062d1c0b3af1f24b2ac40cb78767fb33c",
+      "identity_input_crc32": 2098404897
+    },
+    {
+      "name": "synthetic_156",
+      "wire_crc32": 1571650063,
+      "detector_input_crc32": 3823524576,
+      "detector_input_sha256": "5e7bbb8f3bd4a16f581d7baf6ad7cf01c6698a5ce324a69f431a72fac10e654d",
+      "identity_input_crc32": 3441530327
+    },
+    {
+      "name": "synthetic_157",
+      "wire_crc32": 2992877781,
+      "detector_input_crc32": 4051851697,
+      "detector_input_sha256": "248ae4a52ec9756e179645033c64be893fb652bede41eafddfb10e9b8d60fc69",
+      "identity_input_crc32": 4020401000
+    },
+    {
+      "name": "synthetic_158",
+      "wire_crc32": 4204051137,
+      "detector_input_crc32": 3722300837,
+      "detector_input_sha256": "8226843cb60f73fe5727ca27ab1f028bb08f2a6b7fe39b270f04d0ec2e45779e",
+      "identity_input_crc32": 2376860304
+    },
+    {
+      "name": "synthetic_159",
+      "wire_crc32": 2798946439,
+      "detector_input_crc32": 2495321696,
+      "detector_input_sha256": "b42a8ad7c65911f115eeb2081327cb9da1c5ef8c84e1a09fc31b92f87abe143e",
+      "identity_input_crc32": 3220333678
+    },
+    {
+      "name": "synthetic_160",
+      "wire_crc32": 2263832504,
+      "detector_input_crc32": 1915295454,
+      "detector_input_sha256": "719182c2074b2d3377cd74d84edce39cf5eb1c4d795753b212d9db3214ad4679",
+      "identity_input_crc32": 4077662437
+    },
+    {
+      "name": "synthetic_161",
+      "wire_crc32": 4055682944,
+      "detector_input_crc32": 1623464477,
+      "detector_input_sha256": "331f5b108b196b85cbb8d67b477d141a35d7e9121960ad93ba0665867260c456",
+      "identity_input_crc32": 229060931
+    },
+    {
+      "name": "synthetic_162",
+      "wire_crc32": 1322229946,
+      "detector_input_crc32": 2770126184,
+      "detector_input_sha256": "94f320184b3ebea7c0846ff8ce12af4ac68770031597fe6cce4e9e2e48ac7e49",
+      "identity_input_crc32": 14816332
+    },
+    {
+      "name": "synthetic_163",
+      "wire_crc32": 1896578062,
+      "detector_input_crc32": 31757352,
+      "detector_input_sha256": "ceb973d6cd3fc2ab844e0cc8073e46c0452f714f681391d49bb86b935a406b8d",
+      "identity_input_crc32": 100985778
+    },
+    {
+      "name": "synthetic_164",
+      "wire_crc32": 4260178861,
+      "detector_input_crc32": 1607879131,
+      "detector_input_sha256": "50c3cf0d8e85b83a47af81c0c23ce5e15945e8fe9f3f7adc58fdacfa4136c2ff",
+      "identity_input_crc32": 994022145
+    },
+    {
+      "name": "synthetic_165",
+      "wire_crc32": 2152345874,
+      "detector_input_crc32": 3520088393,
+      "detector_input_sha256": "00f881901dbe77cd94890190ecffd46fa4b689c44dc02cdb328fdc5c94c16076",
+      "identity_input_crc32": 3435968953
+    },
+    {
+      "name": "synthetic_166",
+      "wire_crc32": 366863518,
+      "detector_input_crc32": 3820833811,
+      "detector_input_sha256": "267d4a98a14dac582ff4c30154d04a88f97efaa4c64e2ff98849a2a63dbd0c7d",
+      "identity_input_crc32": 376327361
+    },
+    {
+      "name": "synthetic_167",
+      "wire_crc32": 427499424,
+      "detector_input_crc32": 736626805,
+      "detector_input_sha256": "c82f3ba027bc7b6fbb9857d024177735932abfdcdb9ac47a6638fc793872f0db",
+      "identity_input_crc32": 3282332727
+    },
+    {
+      "name": "synthetic_168",
+      "wire_crc32": 3959952524,
+      "detector_input_crc32": 1466521995,
+      "detector_input_sha256": "9f205e29de482ebc4b256c922e2fba4672ba1276280d3a926fe557afa8e8920c",
+      "identity_input_crc32": 882753955
+    },
+    {
+      "name": "synthetic_169",
+      "wire_crc32": 2470267765,
+      "detector_input_crc32": 2284767523,
+      "detector_input_sha256": "f170df6aed09980c03877cc6cd69a941f8015bf8e1603d7262b7143961e7c18b",
+      "identity_input_crc32": 382037689
+    },
+    {
+      "name": "synthetic_170",
+      "wire_crc32": 955001007,
+      "detector_input_crc32": 1439272379,
+      "detector_input_sha256": "d16190109d766d4d5a3197c7c869dc2e78ad4622d6db25acfa56f7a3eaf10f8b",
+      "identity_input_crc32": 1836665426
+    },
+    {
+      "name": "synthetic_171",
+      "wire_crc32": 931383378,
+      "detector_input_crc32": 139219372,
+      "detector_input_sha256": "6c2e4c3579acf48d209f7a2e91c13e69153c7dd9f6d01f95b050e7fd38eb1e0b",
+      "identity_input_crc32": 403466818
+    },
+    {
+      "name": "synthetic_172",
+      "wire_crc32": 1082073992,
+      "detector_input_crc32": 1787706802,
+      "detector_input_sha256": "ab4e4306b6410a1e396787e223bb8ebb028e62de252227d6d717a40f249e0240",
+      "identity_input_crc32": 3742967080
+    },
+    {
+      "name": "synthetic_173",
+      "wire_crc32": 2355994345,
+      "detector_input_crc32": 2242110856,
+      "detector_input_sha256": "9e2b827bf1cd91be6f5c4efb71dd0a85cabcba83b14646b1872feb3f779bda12",
+      "identity_input_crc32": 3791817977
+    },
+    {
+      "name": "synthetic_174",
+      "wire_crc32": 2804856835,
+      "detector_input_crc32": 331916142,
+      "detector_input_sha256": "20c942b43e5cdd1f74841e09b00cf435158003a286050bf4e7a7683a7d7efa96",
+      "identity_input_crc32": 55249318
+    },
+    {
+      "name": "synthetic_175",
+      "wire_crc32": 1751937337,
+      "detector_input_crc32": 2580820733,
+      "detector_input_sha256": "43bd710a1b99a4f23c01cbe72291aec8b23ef8264fd0193bc38157dea20e8084",
+      "identity_input_crc32": 301868549
+    },
+    {
+      "name": "synthetic_176",
+      "wire_crc32": 3135767606,
+      "detector_input_crc32": 723144950,
+      "detector_input_sha256": "468acf57404cf45353cb85211cdb9706e9f38ccfacdb64a95687b01fb9b74e5f",
+      "identity_input_crc32": 3518791196
+    },
+    {
+      "name": "synthetic_177",
+      "wire_crc32": 3774814883,
+      "detector_input_crc32": 1450752592,
+      "detector_input_sha256": "ffbb5e573f2018f1adcfc195e0f490188c171f17a0a073fa8e505748bbf3ca33",
+      "identity_input_crc32": 2150465666
+    },
+    {
+      "name": "synthetic_178",
+      "wire_crc32": 3601508346,
+      "detector_input_crc32": 345654390,
+      "detector_input_sha256": "d5539ff5b44ccfb77a41aee91358b3a54d8d12b43ac8f4b4567bd2b7f8204b98",
+      "identity_input_crc32": 3924523935
+    },
+    {
+      "name": "synthetic_179",
+      "wire_crc32": 92152949,
+      "detector_input_crc32": 1972944608,
+      "detector_input_sha256": "0e1db5bc83dd7f47005f8ed17fbaecb6ed951de50de2a43269118c1b81b7e76a",
+      "identity_input_crc32": 544040896
+    },
+    {
+      "name": "synthetic_180",
+      "wire_crc32": 3798687726,
+      "detector_input_crc32": 719826430,
+      "detector_input_sha256": "884784ba05aa1b1a6bade39b9595ffb11484c21707fcaba28dd02958b855d65b",
+      "identity_input_crc32": 500018204
+    },
+    {
+      "name": "synthetic_181",
+      "wire_crc32": 1115872239,
+      "detector_input_crc32": 878057532,
+      "detector_input_sha256": "f517ae974ceb6edce5895d0aaea615ce7375b3a69ec00b4ee88cbe0b0727ce5b",
+      "identity_input_crc32": 1825908437
+    },
+    {
+      "name": "synthetic_182",
+      "wire_crc32": 883055977,
+      "detector_input_crc32": 325530779,
+      "detector_input_sha256": "ac7d65ad8d5732f9d21644f803c8491a5a9be367ab54889ebaafd625e6f66fdb",
+      "identity_input_crc32": 3445633483
+    },
+    {
+      "name": "synthetic_183",
+      "wire_crc32": 1816609879,
+      "detector_input_crc32": 894313727,
+      "detector_input_sha256": "1a6df78f6da6a97ff7c3307f385cb88ed9b488fc5c7b8f287c6e803c8ea6cde4",
+      "identity_input_crc32": 1264722748
+    },
+    {
+      "name": "synthetic_184",
+      "wire_crc32": 4124226482,
+      "detector_input_crc32": 1818812199,
+      "detector_input_sha256": "1d6531b32dcd7ed58344289fe3eead31f73fca03e052ce09ef6086d10e1652b1",
+      "identity_input_crc32": 3923123447
+    },
+    {
+      "name": "synthetic_185",
+      "wire_crc32": 2948594320,
+      "detector_input_crc32": 1366216071,
+      "detector_input_sha256": "78fd8a4185851896a49c8d60f86b71acef87a0767bba889c601c786febf7cb09",
+      "identity_input_crc32": 3462898109
+    },
+    {
+      "name": "synthetic_186",
+      "wire_crc32": 1945166386,
+      "detector_input_crc32": 229874990,
+      "detector_input_sha256": "48a7ed15ba4699f1255d3e413db7d73b40952f0c86bd432840308719504cdb9d",
+      "identity_input_crc32": 3397589604
+    },
+    {
+      "name": "synthetic_187",
+      "wire_crc32": 83102953,
+      "detector_input_crc32": 659338737,
+      "detector_input_sha256": "a1d98ed29ed0396ae9086e00c390e3c47b0d2016013961d371ee7ae55c1499bd",
+      "identity_input_crc32": 413313636
+    },
+    {
+      "name": "synthetic_188",
+      "wire_crc32": 1814991128,
+      "detector_input_crc32": 370083398,
+      "detector_input_sha256": "4d1602338ea06cca1428fec5feaac708830a08d101820e21c359c5876663ff64",
+      "identity_input_crc32": 1208408959
+    },
+    {
+      "name": "synthetic_189",
+      "wire_crc32": 1753217190,
+      "detector_input_crc32": 1088481725,
+      "detector_input_sha256": "04e76f74f474ca35fb7dcb7b61166b27dfbd9d7b775d9a0a30e383daf3de2b2d",
+      "identity_input_crc32": 3342638493
+    },
+    {
+      "name": "synthetic_190",
+      "wire_crc32": 218589290,
+      "detector_input_crc32": 3341741178,
+      "detector_input_sha256": "67b620d87530183a1c269c44e4c7586f89fa24a1a3e789050e6f6ccc631a8fbd",
+      "identity_input_crc32": 4215687565
+    },
+    {
+      "name": "synthetic_191",
+      "wire_crc32": 43742645,
+      "detector_input_crc32": 106529433,
+      "detector_input_sha256": "01c7b1589716da0879bdaebe8e1f140a85581426c27643dffbf0732289721217",
+      "identity_input_crc32": 770108137
+    },
+    {
+      "name": "synthetic_192",
+      "wire_crc32": 3234155430,
+      "detector_input_crc32": 2444439142,
+      "detector_input_sha256": "7bf9e1c76b5d38f74bb903f1fdbd1bbd2f2db8efa417bc5a43cf58b388c0f8c1",
+      "identity_input_crc32": 4091328713
+    },
+    {
+      "name": "synthetic_193",
+      "wire_crc32": 1274288145,
+      "detector_input_crc32": 1887820800,
+      "detector_input_sha256": "3ddb4098046aecd64894b8cce2d75d710c204e842b179cf802203b937306baaa",
+      "identity_input_crc32": 1906997400
+    },
+    {
+      "name": "synthetic_194",
+      "wire_crc32": 2643745451,
+      "detector_input_crc32": 1591379221,
+      "detector_input_sha256": "201d013423a80e25bd9aba4e109b42b2fe3be4da2f49153971df04848d8b3248",
+      "identity_input_crc32": 3628656730
+    },
+    {
+      "name": "synthetic_195",
+      "wire_crc32": 3760064316,
+      "detector_input_crc32": 1972177767,
+      "detector_input_sha256": "f8d305cd8b44489cb7e6b4493e71bbd5b57426001df02b613f6e03d00a317e55",
+      "identity_input_crc32": 1192800587
+    },
+    {
+      "name": "synthetic_196",
+      "wire_crc32": 1596788154,
+      "detector_input_crc32": 3545982143,
+      "detector_input_sha256": "932bdc0aae4895910c3979b356e82daceef8cd7fef218e4e4fcf043994add233",
+      "identity_input_crc32": 3107554565
+    },
+    {
+      "name": "synthetic_197",
+      "wire_crc32": 2116240853,
+      "detector_input_crc32": 3199048876,
+      "detector_input_sha256": "cb445fd761e96fbd13728238b970e654544cc541411f67620abd58247f5c4be2",
+      "identity_input_crc32": 1640383328
+    },
+    {
+      "name": "synthetic_198",
+      "wire_crc32": 2460217283,
+      "detector_input_crc32": 2237014003,
+      "detector_input_sha256": "f01dbfdeab85d7b9a08a72cd88cbdf625a3894313278808e4647f4f7b90495fb",
+      "identity_input_crc32": 3239109907
+    },
+    {
+      "name": "synthetic_199",
+      "wire_crc32": 1124146533,
+      "detector_input_crc32": 2925247623,
+      "detector_input_sha256": "ec45ed13fd5b27d0e34f472adef06c9284d4280ec005f370d67f0c696b64c74d",
+      "identity_input_crc32": 3775169550
+    },
+    {
+      "name": "synthetic_200",
+      "wire_crc32": 2572798599,
+      "detector_input_crc32": 2130741760,
+      "detector_input_sha256": "89d9047a1ea9f2bc3cdbeb594c6da5293a0209e8672019561b257f87d642da21",
+      "identity_input_crc32": 160074295
+    },
+    {
+      "name": "synthetic_201",
+      "wire_crc32": 1864603547,
+      "detector_input_crc32": 2520408799,
+      "detector_input_sha256": "afa9da0a5291b100d1790aff51f2fcee3aeb03d05385f25048b77a71ef5c9720",
+      "identity_input_crc32": 930543485
+    },
+    {
+      "name": "synthetic_202",
+      "wire_crc32": 1637014205,
+      "detector_input_crc32": 3973196440,
+      "detector_input_sha256": "9c6ecb37e594a54bd6d348d846f590e12a07f2661c24781ab1fed86243d18e90",
+      "identity_input_crc32": 2204342868
+    },
+    {
+      "name": "synthetic_203",
+      "wire_crc32": 1306415478,
+      "detector_input_crc32": 1327896910,
+      "detector_input_sha256": "740d07188d9dda0142daf6ad0f780502935ce4c1a184a9a6eb43f6907adb4b56",
+      "identity_input_crc32": 3491291713
+    },
+    {
+      "name": "synthetic_204",
+      "wire_crc32": 4148068498,
+      "detector_input_crc32": 3512421718,
+      "detector_input_sha256": "259eabee3b283826b6e6b7c575880ecd4f21ede8839d7f55d5492c18cfb6526b",
+      "identity_input_crc32": 1812953689
+    },
+    {
+      "name": "synthetic_205",
+      "wire_crc32": 380060422,
+      "detector_input_crc32": 3536830956,
+      "detector_input_sha256": "7985cb4f4955c24836d9ce3207d0d225537ea4adb7b95f380ef142079bb2c01c",
+      "identity_input_crc32": 437926641
+    },
+    {
+      "name": "synthetic_206",
+      "wire_crc32": 2734496558,
+      "detector_input_crc32": 3194584186,
+      "detector_input_sha256": "f9f258933672ae9fded8592a3f103ffc6e7bb9d0fea01fd370115b7860ec6857",
+      "identity_input_crc32": 843573181
+    },
+    {
+      "name": "synthetic_207",
+      "wire_crc32": 3190264086,
+      "detector_input_crc32": 2387755329,
+      "detector_input_sha256": "8bea6045240efe67d820f0ab4c4fc1867e6820726809072d11b968cd7715271b",
+      "identity_input_crc32": 1944694565
+    },
+    {
+      "name": "synthetic_208",
+      "wire_crc32": 3172089043,
+      "detector_input_crc32": 529313680,
+      "detector_input_sha256": "ded1f9e2f889dd0e0bbd5b472beec5ff0845e9fbd2f2078699e8e6d261d3e512",
+      "identity_input_crc32": 314130823
+    },
+    {
+      "name": "synthetic_209",
+      "wire_crc32": 2226912153,
+      "detector_input_crc32": 3187539836,
+      "detector_input_sha256": "6e92074159b1c58d06a6770bbcadfe6789296aa2b4e7615d807e314c2e31209f",
+      "identity_input_crc32": 3799095265
+    },
+    {
+      "name": "synthetic_210",
+      "wire_crc32": 2335722741,
+      "detector_input_crc32": 2245499070,
+      "detector_input_sha256": "296d15af08bfc8947f53d7d27639aa84bd34c831b43bba298fffb23f5c2b4329",
+      "identity_input_crc32": 3537290233
+    },
+    {
+      "name": "synthetic_211",
+      "wire_crc32": 596109270,
+      "detector_input_crc32": 1593913263,
+      "detector_input_sha256": "10165811d643d7c322dade0dc77fa1299c987764ff8d7d56291e89f82850fd29",
+      "identity_input_crc32": 3455782565
+    },
+    {
+      "name": "synthetic_212",
+      "wire_crc32": 280815053,
+      "detector_input_crc32": 201603651,
+      "detector_input_sha256": "3f241b404a7ee5fa43b30d2b1d09568c4a6df31db0b747750666c53c87eb5d81",
+      "identity_input_crc32": 1735301011
+    },
+    {
+      "name": "synthetic_213",
+      "wire_crc32": 141505562,
+      "detector_input_crc32": 314095422,
+      "detector_input_sha256": "0df049898afa79a88618c21e263fd7eb6547cfe1cc9d100076adb2577ad99f55",
+      "identity_input_crc32": 3718021254
+    },
+    {
+      "name": "synthetic_214",
+      "wire_crc32": 1791307916,
+      "detector_input_crc32": 1227044112,
+      "detector_input_sha256": "1d04ff54505fe990f63832c1787a7ef0de9d9ea00c8219a91b0a04baece409f5",
+      "identity_input_crc32": 4196906354
+    },
+    {
+      "name": "synthetic_215",
+      "wire_crc32": 5807918,
+      "detector_input_crc32": 2272680058,
+      "detector_input_sha256": "9bef15d0207cff39206bffc63b3d0ffd4c5734806e226766e6bea9a45de85629",
+      "identity_input_crc32": 3775013183
+    },
+    {
+      "name": "synthetic_216",
+      "wire_crc32": 1933017295,
+      "detector_input_crc32": 4244135380,
+      "detector_input_sha256": "7937c8e09d206a6c0ed1e5efa259d9ee1aaaef85934826a6b606444a56e4d7dc",
+      "identity_input_crc32": 75636794
+    },
+    {
+      "name": "synthetic_217",
+      "wire_crc32": 2799008101,
+      "detector_input_crc32": 3398768746,
+      "detector_input_sha256": "a35fd815c3bd51ee41b89db746a0845c3f45e850646ab5a9e1b9cbdf3b825e92",
+      "identity_input_crc32": 3563418133
+    },
+    {
+      "name": "synthetic_218",
+      "wire_crc32": 437482322,
+      "detector_input_crc32": 2088319963,
+      "detector_input_sha256": "27572dc5f2b828213398b8d6eb90193f9aac83295af74d86ebde6deffa327c97",
+      "identity_input_crc32": 3637848896
+    },
+    {
+      "name": "synthetic_219",
+      "wire_crc32": 2713207197,
+      "detector_input_crc32": 1633865637,
+      "detector_input_sha256": "573508067b8cd76cf16d814a04b3330008bb14f20d742ca3cad58ad252e145c6",
+      "identity_input_crc32": 3694540788
+    },
+    {
+      "name": "synthetic_220",
+      "wire_crc32": 787257851,
+      "detector_input_crc32": 2236435932,
+      "detector_input_sha256": "27d906aefe62462939902881d01cec09d7dbc23bc450ca45d472db1830b4f234",
+      "identity_input_crc32": 3427898293
+    },
+    {
+      "name": "synthetic_221",
+      "wire_crc32": 357280743,
+      "detector_input_crc32": 1376094959,
+      "detector_input_sha256": "ee423b8fe3b186fe77be16dde5dd290a87b23fcde73d7f9f61272d30c18a027b",
+      "identity_input_crc32": 1108658916
+    },
+    {
+      "name": "synthetic_222",
+      "wire_crc32": 640366501,
+      "detector_input_crc32": 2688463384,
+      "detector_input_sha256": "9be0ffb2fd43e3819fd4bad6a36956497361a482b48565c3d371a987a9f518df",
+      "identity_input_crc32": 1443697752
+    },
+    {
+      "name": "synthetic_223",
+      "wire_crc32": 805396630,
+      "detector_input_crc32": 1626212689,
+      "detector_input_sha256": "026e9d6d6aa46dfbef58bd9a54eac86a899286c13e3240683c8a8c0f40c3f266",
+      "identity_input_crc32": 3850619598
+    },
+    {
+      "name": "synthetic_224",
+      "wire_crc32": 166352150,
+      "detector_input_crc32": 3125939879,
+      "detector_input_sha256": "92fd6eea53227376ed49b4657f175bbf842c19b2cc15e5a8f7fe527c56282f72",
+      "identity_input_crc32": 3857683713
+    },
+    {
+      "name": "synthetic_225",
+      "wire_crc32": 983914193,
+      "detector_input_crc32": 1716564757,
+      "detector_input_sha256": "047878d5e18ac900a62fcf3ec73581e8f38b8ff46664d367e68e2e6eac9dc612",
+      "identity_input_crc32": 2585249612
+    },
+    {
+      "name": "synthetic_226",
+      "wire_crc32": 3483371710,
+      "detector_input_crc32": 966152316,
+      "detector_input_sha256": "72c88397adfecb596a992942ab050f44c80099f93d95ca0bd53157662d659213",
+      "identity_input_crc32": 4272298978
+    },
+    {
+      "name": "synthetic_227",
+      "wire_crc32": 4168372476,
+      "detector_input_crc32": 2134685662,
+      "detector_input_sha256": "90a3a6d906d9b7298ea49da50ccadde84c79c68e499b86b44a6c6bfc5efc54ce",
+      "identity_input_crc32": 4000838236
+    },
+    {
+      "name": "synthetic_228",
+      "wire_crc32": 1735656528,
+      "detector_input_crc32": 3605390772,
+      "detector_input_sha256": "58123054f37292e35afa223884e8cab353a2317e916e881d5dcdc5ec4b73f9b3",
+      "identity_input_crc32": 2765156646
+    },
+    {
+      "name": "synthetic_229",
+      "wire_crc32": 1956278716,
+      "detector_input_crc32": 403222679,
+      "detector_input_sha256": "2c8c77c717effcd2b837dba17eac7917fa3f36fdf8bde3cb2682fae38bac0d78",
+      "identity_input_crc32": 2745294465
+    },
+    {
+      "name": "synthetic_230",
+      "wire_crc32": 596083833,
+      "detector_input_crc32": 2705372274,
+      "detector_input_sha256": "a2f7b0c261846792182e09625c299356726e66a7ca3a70ecb87138d8b5e7db94",
+      "identity_input_crc32": 1603447304
+    },
+    {
+      "name": "synthetic_231",
+      "wire_crc32": 3745549527,
+      "detector_input_crc32": 1107064843,
+      "detector_input_sha256": "ad4a56fad26910c5c8d4763bad478cf4da9f6418bddf20f9ad7b014b08a2ff39",
+      "identity_input_crc32": 2833992903
+    },
+    {
+      "name": "synthetic_232",
+      "wire_crc32": 3326782496,
+      "detector_input_crc32": 806270922,
+      "detector_input_sha256": "2089d92b6c1efc6a532c03ad3a81101705286d10eb301d391790ca30d3111a8d",
+      "identity_input_crc32": 2033725926
+    },
+    {
+      "name": "synthetic_233",
+      "wire_crc32": 1645684347,
+      "detector_input_crc32": 3025477636,
+      "detector_input_sha256": "fff425f9cd089a9a2d277fc6e8c32490065eb56091e85b2bae0293dc052af3d2",
+      "identity_input_crc32": 3891278410
+    },
+    {
+      "name": "synthetic_234",
+      "wire_crc32": 2301450181,
+      "detector_input_crc32": 927171067,
+      "detector_input_sha256": "11e480116ffed30c67f597f98cee91756bbbe002a4712ff72124acefb8aa5515",
+      "identity_input_crc32": 178317186
+    },
+    {
+      "name": "synthetic_235",
+      "wire_crc32": 276987134,
+      "detector_input_crc32": 3155000311,
+      "detector_input_sha256": "8a354f5646139b88900fc27bee0d2e50f20aec916b53053222b88fa656a94ac6",
+      "identity_input_crc32": 3511466299
+    },
+    {
+      "name": "synthetic_236",
+      "wire_crc32": 3212630004,
+      "detector_input_crc32": 2437633722,
+      "detector_input_sha256": "27d38c7a8c7222eaa49be6123dbe791e20cf431e08a2c5dae5c6d59f21722a13",
+      "identity_input_crc32": 4050711709
+    },
+    {
+      "name": "synthetic_237",
+      "wire_crc32": 700926525,
+      "detector_input_crc32": 76948957,
+      "detector_input_sha256": "5193771ed927ecfd7f0f4f9f5d1cd0d51be1218ca799abf76086e34bd3867e1c",
+      "identity_input_crc32": 3498225125
+    },
+    {
+      "name": "synthetic_238",
+      "wire_crc32": 329279599,
+      "detector_input_crc32": 1391954219,
+      "detector_input_sha256": "63345add96f94ef8857a97263c3ccc667f8d52ee44f03ed9e4556926dd7f8fc7",
+      "identity_input_crc32": 3622883781
+    },
+    {
+      "name": "synthetic_239",
+      "wire_crc32": 283638230,
+      "detector_input_crc32": 660636307,
+      "detector_input_sha256": "d2a005fb32c3d524ebd744f75f543b2cf1a4bbd552eef6881a198857b3386dec",
+      "identity_input_crc32": 297916907
+    },
+    {
+      "name": "synthetic_240",
+      "wire_crc32": 252762680,
+      "detector_input_crc32": 3894866388,
+      "detector_input_sha256": "0e5e41720126881d15030dfd353d996c7e2e2049a92b88d4bdd861f625314cab",
+      "identity_input_crc32": 2154637417
+    },
+    {
+      "name": "synthetic_241",
+      "wire_crc32": 2315456965,
+      "detector_input_crc32": 3178938934,
+      "detector_input_sha256": "6d63d7db06a0b719b3392e94cc632bf0b304d06d7d4bb67d876da918daa9fdcb",
+      "identity_input_crc32": 3103798751
+    },
+    {
+      "name": "synthetic_242",
+      "wire_crc32": 1141612195,
+      "detector_input_crc32": 1427973336,
+      "detector_input_sha256": "b42c3a70afcc7edef4dcea2823c55d8da6ec1ae86c0a5f2c38dbba3f42c5f032",
+      "identity_input_crc32": 2155912387
+    },
+    {
+      "name": "synthetic_243",
+      "wire_crc32": 241660147,
+      "detector_input_crc32": 1056213901,
+      "detector_input_sha256": "42a6000e6f736d178d6a13437230b0fbbb47a58aabc8e93bea61c98a57ba4732",
+      "identity_input_crc32": 740891026
+    },
+    {
+      "name": "synthetic_244",
+      "wire_crc32": 4100428676,
+      "detector_input_crc32": 993944409,
+      "detector_input_sha256": "9f9c8a04c6065127d989ce9682de8996f46bdc35c056467dba5896c482b58ad0",
+      "identity_input_crc32": 3996199744
+    },
+    {
+      "name": "synthetic_245",
+      "wire_crc32": 4069880738,
+      "detector_input_crc32": 1824050212,
+      "detector_input_sha256": "c64cb0c035e3ed397ba99e3c3c72e9ea16f8519cd204dcc6b99f9e77e0ab073c",
+      "identity_input_crc32": 2148749376
+    },
+    {
+      "name": "synthetic_246",
+      "wire_crc32": 1120535699,
+      "detector_input_crc32": 31883236,
+      "detector_input_sha256": "7b43bc07a618da3f3f768eb5ba2153a92030f5adfc2918faef0ceedbc889ba2e",
+      "identity_input_crc32": 5536091
+    },
+    {
+      "name": "synthetic_247",
+      "wire_crc32": 331343895,
+      "detector_input_crc32": 656697014,
+      "detector_input_sha256": "e385e977b7aeebfc22fd7d352a8a2693b876f21848edd250cb644c4a947877d3",
+      "identity_input_crc32": 2020206810
+    },
+    {
+      "name": "synthetic_248",
+      "wire_crc32": 489410618,
+      "detector_input_crc32": 3406420495,
+      "detector_input_sha256": "8fd707702c57c54a555eb541188e8ed35dd46011b47dcf6dab4cfe2dc883a7ff",
+      "identity_input_crc32": 1065361420
+    },
+    {
+      "name": "synthetic_249",
+      "wire_crc32": 2229599426,
+      "detector_input_crc32": 2699607730,
+      "detector_input_sha256": "1cb5ecbcceefed2653ba9d2693a0e82cea8df78e7ca536770603677857ed544a",
+      "identity_input_crc32": 3409283303
+    },
+    {
+      "name": "synthetic_250",
+      "wire_crc32": 4259811869,
+      "detector_input_crc32": 2616933340,
+      "detector_input_sha256": "36ad1e9a6cbdfde4fce7bdf1b279f868b276128f8550721f4a7f7e28c9093531",
+      "identity_input_crc32": 999607146
+    },
+    {
+      "name": "synthetic_251",
+      "wire_crc32": 2479014721,
+      "detector_input_crc32": 3774347869,
+      "detector_input_sha256": "eb74894086204fdf02fe19fb5d8eea4cbc1b6acdc1deda429888716c92506164",
+      "identity_input_crc32": 3375166415
+    },
+    {
+      "name": "synthetic_252",
+      "wire_crc32": 572370496,
+      "detector_input_crc32": 4241692914,
+      "detector_input_sha256": "22684d82eb1854a566d095f0ab899c54b24ef2552d63287dbfa0c1d6c3c95111",
+      "identity_input_crc32": 1570509095
+    },
+    {
+      "name": "synthetic_253",
+      "wire_crc32": 3872070143,
+      "detector_input_crc32": 2907286291,
+      "detector_input_sha256": "9f54e8cf29449975f6f9d84964fc995b0d49cc696a31391cb11ddae509f29e27",
+      "identity_input_crc32": 946193738
+    },
+    {
+      "name": "synthetic_254",
+      "wire_crc32": 3924224723,
+      "detector_input_crc32": 1449638611,
+      "detector_input_sha256": "f6d61ccdc7d0b4b9a0ab6a01240d90f6b32c6d9274274b1149694329a1adf7ba",
+      "identity_input_crc32": 2523347564
+    },
+    {
+      "name": "synthetic_255",
+      "wire_crc32": 3817434300,
+      "detector_input_crc32": 4278810038,
+      "detector_input_sha256": "fa83fa97a28c0c185d26c5bec17917b9fcfd2ddcfcfcf23033f1fca77a4b47a3",
+      "identity_input_crc32": 1907776009
+    },
+    {
+      "name": "synthetic_256",
+      "wire_crc32": 3757287203,
+      "detector_input_crc32": 4101245133,
+      "detector_input_sha256": "8a3fe568502e9f6daca347a99955dd0b7af8f4caaea4e042ec16690c3f94f4e9",
+      "identity_input_crc32": 2013469519
+    },
+    {
+      "name": "synthetic_257",
+      "wire_crc32": 3201695601,
+      "detector_input_crc32": 4079184623,
+      "detector_input_sha256": "5cfb0d6dfa6e9073636816f60011c418f81787e63fc782e57435c3889ba2f748",
+      "identity_input_crc32": 1510618136
+    },
+    {
+      "name": "synthetic_258",
+      "wire_crc32": 2414354024,
+      "detector_input_crc32": 2867752590,
+      "detector_input_sha256": "fbf241dab2cf82ff195e9b01ce91602fe111252c7f0f9467c0bbe630d423af62",
+      "identity_input_crc32": 3809362915
+    },
+    {
+      "name": "synthetic_259",
+      "wire_crc32": 3153349072,
+      "detector_input_crc32": 2904436837,
+      "detector_input_sha256": "791ab1586faff7305305778c2ac8b540a2ae1b810035a3e0b646b29e54e80767",
+      "identity_input_crc32": 2230836643
+    },
+    {
+      "name": "synthetic_260",
+      "wire_crc32": 57764343,
+      "detector_input_crc32": 3732970030,
+      "detector_input_sha256": "25578fa85e1d68c384ac7d69b37bfad2678e8c4bd82747472d3b3d557d77362a",
+      "identity_input_crc32": 4109835717
+    },
+    {
+      "name": "synthetic_261",
+      "wire_crc32": 2615532364,
+      "detector_input_crc32": 2852646804,
+      "detector_input_sha256": "1ebe871ef886b685f680de925748c986f732431298fcd3bae86c7ad3b6b116aa",
+      "identity_input_crc32": 3456255047
+    },
+    {
+      "name": "synthetic_262",
+      "wire_crc32": 2815066801,
+      "detector_input_crc32": 346114526,
+      "detector_input_sha256": "6d8fc6c937ddd52b736603b5fdd7c440680fd8042c1e967150884385823478bc",
+      "identity_input_crc32": 388199675
+    },
+    {
+      "name": "synthetic_263",
+      "wire_crc32": 1973217965,
+      "detector_input_crc32": 3104664421,
+      "detector_input_sha256": "8a3f727e0f9da58471f622dd60410fef6385657be68954cd032b735d8fff2018",
+      "identity_input_crc32": 1811182508
+    },
+    {
+      "name": "synthetic_264",
+      "wire_crc32": 4283032317,
+      "detector_input_crc32": 926474977,
+      "detector_input_sha256": "1c751e05a4afa86eb82558831e3269db20d2cc107b09b17997d034ca1cacb92a",
+      "identity_input_crc32": 2173033765
+    },
+    {
+      "name": "synthetic_265",
+      "wire_crc32": 423240148,
+      "detector_input_crc32": 487936482,
+      "detector_input_sha256": "3f5dc4696c3d09e17c8ea4e72e4cfdd89dc8496b26f5a9607b2f99b091093ca7",
+      "identity_input_crc32": 2139077931
+    },
+    {
+      "name": "synthetic_266",
+      "wire_crc32": 870815591,
+      "detector_input_crc32": 1674223689,
+      "detector_input_sha256": "947e228e50c67de1782b9de7537f2f909520c9d5b37d02cfd1e38353db01fdfb",
+      "identity_input_crc32": 3969685042
+    },
+    {
+      "name": "synthetic_267",
+      "wire_crc32": 3623324549,
+      "detector_input_crc32": 3645132504,
+      "detector_input_sha256": "7f9ddb843aa31f77008acf5d65120ade891857b4f106c30a204bda8c11d69755",
+      "identity_input_crc32": 2631742733
+    },
+    {
+      "name": "synthetic_268",
+      "wire_crc32": 289844986,
+      "detector_input_crc32": 3674627322,
+      "detector_input_sha256": "f0b48b1e11d4e9283eee700683f2d3f8a85e6602dbf5fa7a1f3d3dad158a217d",
+      "identity_input_crc32": 4064285234
+    },
+    {
+      "name": "synthetic_269",
+      "wire_crc32": 4255956364,
+      "detector_input_crc32": 2583039944,
+      "detector_input_sha256": "8d2076169455a24a7854be81b6e835ca554550e5d70ce306d394754d96c0bf84",
+      "identity_input_crc32": 1512817462
+    },
+    {
+      "name": "synthetic_270",
+      "wire_crc32": 68590905,
+      "detector_input_crc32": 2241009531,
+      "detector_input_sha256": "730ff3c57eab4672f176dd3d090dc970b25033095aff8bcb3aa93e835b7fe8c9",
+      "identity_input_crc32": 3650332062
+    },
+    {
+      "name": "synthetic_271",
+      "wire_crc32": 4128488344,
+      "detector_input_crc32": 3137083311,
+      "detector_input_sha256": "7eb93cd919cf26ac5b4560220ce34fd806b3943d7e940b1a7ba06d45b868bf46",
+      "identity_input_crc32": 360593173
+    },
+    {
+      "name": "synthetic_272",
+      "wire_crc32": 2699725316,
+      "detector_input_crc32": 2312266105,
+      "detector_input_sha256": "dfc819b5fde68e77bd6b7f71f9d4ef5d0d4890fde09d6dd269a8bf7416768269",
+      "identity_input_crc32": 821041994
+    },
+    {
+      "name": "synthetic_273",
+      "wire_crc32": 4096380284,
+      "detector_input_crc32": 3701850806,
+      "detector_input_sha256": "9a6b85f7d63a39f0b465ea96effbde035a76f570173ce5bc966c52d86505cb4f",
+      "identity_input_crc32": 1861523333
+    },
+    {
+      "name": "synthetic_274",
+      "wire_crc32": 4222456998,
+      "detector_input_crc32": 3571193446,
+      "detector_input_sha256": "c45ede54888b829fd48f6dbbf0f14de22f065607c84e902e583668eea2ffdf68",
+      "identity_input_crc32": 4270470430
+    },
+    {
+      "name": "synthetic_275",
+      "wire_crc32": 164286943,
+      "detector_input_crc32": 2101736556,
+      "detector_input_sha256": "0888b7156344988ea9863aecec6379d875a5eb052184e494c8a12d3debc0ed62",
+      "identity_input_crc32": 1077893140
+    },
+    {
+      "name": "synthetic_276",
+      "wire_crc32": 3006012042,
+      "detector_input_crc32": 3030239644,
+      "detector_input_sha256": "a80984e2f46ba20d64106bd75c0474090956017427904425452d862dbedb0315",
+      "identity_input_crc32": 777024836
+    },
+    {
+      "name": "synthetic_277",
+      "wire_crc32": 4198763367,
+      "detector_input_crc32": 1110610209,
+      "detector_input_sha256": "50ac3f468dd00a6f2c03311585490757c6330fa76e8b9971aeeb928837db47f6",
+      "identity_input_crc32": 2016645176
+    },
+    {
+      "name": "synthetic_278",
+      "wire_crc32": 4156625286,
+      "detector_input_crc32": 3085800908,
+      "detector_input_sha256": "42878f462e2c71a6a43be56f3bf41124a7c28b0667a866dbc4b6a9896064d9bd",
+      "identity_input_crc32": 3993647356
+    },
+    {
+      "name": "synthetic_279",
+      "wire_crc32": 912501779,
+      "detector_input_crc32": 490136304,
+      "detector_input_sha256": "f03057a96d286f8ba800308541447c1bb66b8b900ad080ba1adeef88a234d309",
+      "identity_input_crc32": 1442237655
+    },
+    {
+      "name": "synthetic_280",
+      "wire_crc32": 160637542,
+      "detector_input_crc32": 2665654748,
+      "detector_input_sha256": "e6aee58d49c181aff5dc5de5265a6b774547e1b3246579e59e4d5bb48874cd3d",
+      "identity_input_crc32": 2780907376
+    },
+    {
+      "name": "synthetic_281",
+      "wire_crc32": 1517459266,
+      "detector_input_crc32": 3660189204,
+      "detector_input_sha256": "69655d08495257700c90a979d5be20962a72542134f62c57f0609666c97ea73a",
+      "identity_input_crc32": 225802023
+    },
+    {
+      "name": "synthetic_282",
+      "wire_crc32": 1029500765,
+      "detector_input_crc32": 1736373338,
+      "detector_input_sha256": "fae04f0a0bf01278ff3d3372be6547cd10423f2eeed080bc5c02c5392e3e333f",
+      "identity_input_crc32": 2708121268
+    },
+    {
+      "name": "synthetic_283",
+      "wire_crc32": 1600464102,
+      "detector_input_crc32": 1898493456,
+      "detector_input_sha256": "e618706135beb7cedd5a09f357e776f5bfaf877617a320d0da02653d4065a5b9",
+      "identity_input_crc32": 3192100222
+    },
+    {
+      "name": "synthetic_284",
+      "wire_crc32": 3487308480,
+      "detector_input_crc32": 2732814760,
+      "detector_input_sha256": "0560b3bf65466bd690d108f1c2f2a3e3b26aa2a9251a655db4191bed19426c1c",
+      "identity_input_crc32": 205447415
+    },
+    {
+      "name": "synthetic_285",
+      "wire_crc32": 1345222728,
+      "detector_input_crc32": 2458495162,
+      "detector_input_sha256": "57c2121e015053efe2506ee885f93b966b123ad66e2ea6b7f9aa09d44688e323",
+      "identity_input_crc32": 2888588431
+    },
+    {
+      "name": "synthetic_286",
+      "wire_crc32": 93191578,
+      "detector_input_crc32": 4057802866,
+      "detector_input_sha256": "31cbe8079355d9a7005a03bf657bdefc1d0c7e38f78cdbbb482bd678742dd66d",
+      "identity_input_crc32": 885145758
+    },
+    {
+      "name": "synthetic_287",
+      "wire_crc32": 2069467897,
+      "detector_input_crc32": 2954310397,
+      "detector_input_sha256": "a88b7e950d3a095e8fc6b2cbc824eaa9391b2b816b68ffb10ec72dc86c88cb80",
+      "identity_input_crc32": 2981946865
+    },
+    {
+      "name": "synthetic_288",
+      "wire_crc32": 2827225893,
+      "detector_input_crc32": 2794412297,
+      "detector_input_sha256": "28c1a7e8fc43cc98fbebe3326048ca7950c8889e3f4ea338ad70b69fce03a6fe",
+      "identity_input_crc32": 3585578336
+    },
+    {
+      "name": "synthetic_289",
+      "wire_crc32": 224520283,
+      "detector_input_crc32": 2498412339,
+      "detector_input_sha256": "b29b3f3fb49eed8f13518c1352a5dab92db1bafc61299040cf789729b1b095d8",
+      "identity_input_crc32": 974232485
+    },
+    {
+      "name": "synthetic_290",
+      "wire_crc32": 1393927653,
+      "detector_input_crc32": 3957805032,
+      "detector_input_sha256": "bec16261c2a164e6f018e72bb3a6f4a43f931216169c3e093bcc969c09a97193",
+      "identity_input_crc32": 1670974347
+    },
+    {
+      "name": "synthetic_291",
+      "wire_crc32": 383010080,
+      "detector_input_crc32": 1214769490,
+      "detector_input_sha256": "cb195793d143de600e4b9b06c6aebdc7c8f2ac42b98dec3f5bcbbeedee7fd93c",
+      "identity_input_crc32": 2863496696
+    },
+    {
+      "name": "synthetic_292",
+      "wire_crc32": 606140128,
+      "detector_input_crc32": 2047330789,
+      "detector_input_sha256": "ec09b01858eb19cec5d8ecc41c05f0cdfb08e5010fb3a19d5db155c96493917a",
+      "identity_input_crc32": 322415012
+    },
+    {
+      "name": "synthetic_293",
+      "wire_crc32": 492534526,
+      "detector_input_crc32": 858469562,
+      "detector_input_sha256": "99d725baa45a37d2e944608b68492428b1647db7ce2da3740ac6d2290ee38bed",
+      "identity_input_crc32": 1050496095
+    },
+    {
+      "name": "synthetic_294",
+      "wire_crc32": 2088186205,
+      "detector_input_crc32": 1488702537,
+      "detector_input_sha256": "f4a1e87203424ae1ec159eddb8641335f8b6e0f1345f53d74dcfbc3d864bb916",
+      "identity_input_crc32": 1568993330
+    },
+    {
+      "name": "synthetic_295",
+      "wire_crc32": 2207934660,
+      "detector_input_crc32": 1303571394,
+      "detector_input_sha256": "03f7c258a0c0d6f0c0c3086a5193480ec1753ab61c1dc62c43cc4e139312b508",
+      "identity_input_crc32": 1031273945
+    },
+    {
+      "name": "synthetic_296",
+      "wire_crc32": 608353766,
+      "detector_input_crc32": 1346598371,
+      "detector_input_sha256": "baebf1d987a7b7b690035018ac9991bb3bfa851bf572de62890b6ef2354bffe4",
+      "identity_input_crc32": 891237258
+    },
+    {
+      "name": "synthetic_297",
+      "wire_crc32": 1160784123,
+      "detector_input_crc32": 1397209582,
+      "detector_input_sha256": "37b53c917a3089c534257dfb580d65d0016c7adfc55483448d4cfb50b2e4f692",
+      "identity_input_crc32": 3243406179
+    },
+    {
+      "name": "synthetic_298",
+      "wire_crc32": 4007557269,
+      "detector_input_crc32": 2914058431,
+      "detector_input_sha256": "bc3f6de608b796b7fc3aa2f0586f810c50d8d8dde3c4a93568104c2a0d6d783c",
+      "identity_input_crc32": 2154421336
+    },
+    {
+      "name": "synthetic_299",
+      "wire_crc32": 1375548834,
+      "detector_input_crc32": 13591746,
+      "detector_input_sha256": "7ae3e5f373f857b421a62e13590da2633db97ad30fe0211237461b7f78ed8c6f",
+      "identity_input_crc32": 1993233888
+    },
+    {
+      "name": "no_face_center",
+      "wire_crc32": 1503324265,
+      "detector_input_crc32": 2985374135,
+      "detector_input_sha256": "f091b8e5d85a7dacd522ff1a89715fdacd2ed86bb21809cf02d47a8495741c1d",
+      "identity_input_crc32": 2321567730
+    },
+    {
+      "name": "no_face_detector_centered",
+      "wire_crc32": 3902214923,
+      "detector_input_crc32": 3687911997,
+      "detector_input_sha256": "7cf55d72c7e1f8b7cbf100fc48336c622c9ca716ee518968780abfd74a8cfcb8",
+      "identity_input_crc32": 364264845
+    },
+    {
+      "name": "quality_insufficient_center",
+      "wire_crc32": 743828617,
+      "detector_input_crc32": 4222389753,
+      "detector_input_sha256": "cd06e5103e1885e575d0adf360e16686297da5d5b02155a4a23d6d23a14d50fa",
+      "identity_input_crc32": 2098503818
+    },
+    {
+      "name": "quality_insufficient_detector_centered",
+      "wire_crc32": 1815782235,
+      "detector_input_crc32": 4046854501,
+      "detector_input_sha256": "891b6948ef8f08fa59b2e7c57385ba4516e518a7e420b02bc7fac51f2756e2f1",
+      "identity_input_crc32": 1530062834
+    },
+    {
+      "name": "registered_ai_test_center",
+      "wire_crc32": 1908257443,
+      "detector_input_crc32": 1134705585,
+      "detector_input_sha256": "c489fc97be7353f5d52df0d511591a1c7f88ccfe21e1dc198bf9a519b5c63144",
+      "identity_input_crc32": 1676361185
+    },
+    {
+      "name": "registered_ai_test_detector_centered",
+      "wire_crc32": 2880800825,
+      "detector_input_crc32": 2094780304,
+      "detector_input_sha256": "ebbd3f6925b65f331eaf61b2389f6eb9f176b22559ecdd6d9b0dfb730b2f6cd9",
+      "identity_input_crc32": 4016829195
+    },
+    {
+      "name": "registered_wangyao_center",
+      "wire_crc32": 2010865338,
+      "detector_input_crc32": 3581588748,
+      "detector_input_sha256": "da1035ca666a604f545e8e4ff33d447352044f696ececacf190a1068470a1c9a",
+      "identity_input_crc32": 362475243
+    },
+    {
+      "name": "registered_wangyao_detector_centered",
+      "wire_crc32": 3924942754,
+      "detector_input_crc32": 2929896279,
+      "detector_input_sha256": "d34bf11277e0a4580c6babb9a2cad82af770f26adc8bd38626e3914337b6eac8",
+      "identity_input_crc32": 3299442978
+    },
+    {
+      "name": "registered_zhoujinhao_center",
+      "wire_crc32": 3775653882,
+      "detector_input_crc32": 1082404492,
+      "detector_input_sha256": "5b126e0d16ae2036b97af37f8a74212c1a4803ed4b36ea1cc810c7a3412fbe95",
+      "identity_input_crc32": 3725784508
+    },
+    {
+      "name": "registered_zhoujinhao_detector_centered",
+      "wire_crc32": 2862177702,
+      "detector_input_crc32": 3862104854,
+      "detector_input_sha256": "2325dc2af063a70310383aecd96accf43bdaace88cb4b4b7ce03d7d62775a803",
+      "identity_input_crc32": 2226244799
+    },
+    {
+      "name": "unknown_center",
+      "wire_crc32": 650433846,
+      "detector_input_crc32": 2245825383,
+      "detector_input_sha256": "ce59be08ff6bf3d09f2d4e85d2621181b4cc1da623534f1f6e0ddc6f7221e053",
+      "identity_input_crc32": 4149725058
+    },
+    {
+      "name": "unknown_detector_centered",
+      "wire_crc32": 3590433571,
+      "detector_input_crc32": 1636753526,
+      "detector_input_sha256": "038e27b4b53c0704e965c2982b7cc17e21dbfad416c239026ab5ea80998c47a4",
+      "identity_input_crc32": 4174506559
+    }
+  ],
+  "compared_bytes": 34504704,
+  "scope": "reference versus fused byte equality, with CRC32 for RTL input comparison"
+}

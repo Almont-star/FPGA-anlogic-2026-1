@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE_FROZEN_CURRENT_INPUTS",
+  "production_report": "tests/production_validation.json",
+  "audit_script": "scripts/audit_final_hardware.py",
+  "doc": "docs/HARDWARE_FINAL_AUDIT.md",
+  "timeout": "Existing final-FW production_joint_r5_timeout genuinely ran 1400265215 real cycles. No injected timer. State6,zeroidentity/box, RX disabled/modelnotready. Native13casesseparate30s/64bit.",
+  "timing": "AI50endpointstatisticsallzero,.104/.02098.57; rawreportsdifferonlytimestamp",
+  "hardware_mutations": "No RTL/firmware changes. Current source and frozen inputs hashes verified.",
+  "scope": "OFFLINE only; no permanent CPU bus deadlock watchdog or physical board proof."
+}

@@ -1,0 +1,89 @@
+{
+  "scope": "ONE_FIXED_INPUT_BEHAVIORAL_DDR_RV32_SIMULATION_NOT_BOARD_ABA",
+  "samples_per_variant": 1,
+  "physical_speedup_qualified": false,
+  "reference": {
+    "record": {
+      "version": 1,
+      "frame_id": 305419896,
+      "generation": 1,
+      "state": 1,
+      "complete": true,
+      "fault": false,
+      "fused": false,
+      "clock_hz": 50000000,
+      "cycles": {
+        "read_crc": 5140970,
+        "det_preprocess": 127134233,
+        "det_network": 129321331,
+        "post_crop_quality": 38044618,
+        "id_network": 47687446,
+        "embedding": 156325,
+        "match": 159595,
+        "ai_total": 347648024,
+        "return_transport": 173769
+      },
+      "raw_hex": "4c504631010000005000000001000000785634120100000080f0fa0201000000ea714e0019ea93077349b507ca83440216a7d702a56202006b6f020018b0b81400000000c9a602000000000000000000"
+    },
+    "timings_ms": {
+      "read_crc": 102.8194,
+      "det_preprocess": 2542.68466,
+      "det_network": 2586.42662,
+      "post_crop_quality": 760.89236,
+      "id_network": 953.74892,
+      "embedding": 3.1265,
+      "match": 3.1919,
+      "ai_total": 6952.96048,
+      "return_transport": 3.47538
+    }
+  },
+  "candidate": {
+    "record": {
+      "version": 1,
+      "frame_id": 305419896,
+      "generation": 1,
+      "state": 1,
+      "complete": true,
+      "fault": false,
+      "fused": true,
+      "clock_hz": 50000000,
+      "cycles": {
+        "read_crc": 5140970,
+        "det_preprocess": 98303119,
+        "det_network": 129321894,
+        "post_crop_quality": 33488684,
+        "id_network": 47687446,
+        "embedding": 156325,
+        "match": 159595,
+        "ai_total": 314261519,
+        "return_transport": 173769
+      },
+      "raw_hex": "4c504631010000005000000005000000785634120100000080f0fa0201000000ea714e008ffcdb05a64bb5072cfffe0116a7d702a56202006b6f02000f40bb1200000000c9a602000000000000000000"
+    },
+    "timings_ms": {
+      "read_crc": 102.8194,
+      "det_preprocess": 1966.06238,
+      "det_network": 2586.43788,
+      "post_crop_quality": 669.77368,
+      "id_network": 953.74892,
+      "embedding": 3.1265,
+      "match": 3.1919,
+      "ai_total": 6285.23038,
+      "return_transport": 3.47538
+    }
+  },
+  "source_sha256": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\l09\\export_rtl_profile.py": "88aa6f4d26467bdfa819400c3064ca2ad387fa2ce8efa129e57adaca20c7d0e2",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\host\\performance.py": "5e071ce346d11b4ff6b31b05af777e9c8b1cadb90024f297961972bfa2bb2b7e",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\tests\\production_joint_L08_reference_r2\\summary.json": "7da86993d775f33bc1995a90ec9526c299d43001c542dae62dc85a7712a68837",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\tests\\production_joint_L08_reference_r2\\frame.rgb": "5920f8a0141c63dcc28aef2312bcda319479ad714d617e6e549183b0a3938d91",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\tests\\production_joint_L08_reference_r2\\result.json.profile.bin": "f745f4d7411a7d9775c127a5bbfc98b02c767e08d8e64b136fe6d8f23c38273b",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\production_joint_L09_fused_r1\\summary.json": "d98b9161622ce0d0396f2aa202c28f6eadb4652dfc43cf9c80ee59739dee4f18",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\production_joint_L09_fused_r1\\frame.rgb": "5920f8a0141c63dcc28aef2312bcda319479ad714d617e6e549183b0a3938d91",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\production_joint_L09_fused_r1\\result.json.profile.bin": "f4a2c0d20092dbd4a8326abf5f9b25c73709581102b1826dc37f437eaf73fe9c"
+  },
+  "limitations": [
+    "Behavioral DDR is not physical controller latency.",
+    "These single runs are not median/P95 or physical speedup."
+  ]
+}

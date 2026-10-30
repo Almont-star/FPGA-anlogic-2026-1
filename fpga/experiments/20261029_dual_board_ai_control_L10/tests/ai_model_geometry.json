@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "letterbox_byte_comparisons": 7077888,
+  "letterbox_cases": 16,
+  "bbox_cases": 20007,
+  "scope": "independent NumPy rational-coordinate oracle versus production C"
+}

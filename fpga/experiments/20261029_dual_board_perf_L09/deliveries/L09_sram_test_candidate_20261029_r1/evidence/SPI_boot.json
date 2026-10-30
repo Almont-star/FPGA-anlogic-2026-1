@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "scope": "unchanged production RV32 main + mode0 SPI pins + actual cache/DDR line transactions",
+  "cases": [
+    {
+      "passed": true,
+      "scenario": "valid",
+      "scope": "PRODUCTION_MAIN_PIN_LEVEL_SPI_FLASH_BOOT_BEHAVIORAL_DDR",
+      "cycles": 846348489,
+      "spi_read_bytes": 1834016,
+      "spi_transactions": 3,
+      "ddr_reads": 427856,
+      "ddr_writes": 114622,
+      "model_ready": true,
+      "no_spi_writes": true
+    },
+    {
+      "passed": true,
+      "scenario": "bad_header",
+      "scope": "PRODUCTION_MAIN_PIN_LEVEL_SPI_FLASH_BOOT_BEHAVIORAL_DDR",
+      "cycles": 50223561,
+      "spi_read_bytes": 64,
+      "spi_transactions": 2,
+      "ddr_reads": 0,
+      "ddr_writes": 0,
+      "model_ready": false,
+      "no_spi_writes": true
+    },
+    {
+      "passed": true,
+      "scenario": "bad_payload",
+      "scope": "PRODUCTION_MAIN_PIN_LEVEL_SPI_FLASH_BOOT_BEHAVIORAL_DDR",
+      "cycles": 592621292,
+      "spi_read_bytes": 1834016,
+      "spi_transactions": 3,
+      "ddr_reads": 229244,
+      "ddr_writes": 114622,
+      "model_ready": false,
+      "no_spi_writes": true
+    },
+    {
+      "passed": true,
+      "scenario": "unknown",
+      "scope": "PRODUCTION_MAIN_PIN_LEVEL_SPI_FLASH_BOOT_BEHAVIORAL_DDR",
+      "cycles": 50223521,
+      "spi_read_bytes": 0,
+      "spi_transactions": 1,
+      "ddr_reads": 0,
+      "ddr_writes": 0,
+      "model_ready": false,
+      "no_spi_writes": true
+    }
+  ],
+  "source_sha256": {
+    "tests/hardware/l06_flash_boot.cpp": "479eee8a218785f26c4faec542ec238f6a5cfdd9e4c8f678793834df014d2e0e",
+    "scripts/run_flash_boot.py": "1ea24bd960c624be68f4870ebcd6a0308411a8e154738ce94653cc10e90d65e6",
+    "config/flash_partition.json": "ee4a429b4885a6436897b1773224c3a533231b758b51f5173aaff54c5ad0dadb",
+    "ai_model/model.bfb": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+    "tests/production_joint_L09_fused_r1/firmware.hex": "68a30e0a48694a14ec054a66980d2d6d314c3824bb349d8b22486b5921f2e635",
+    "tests/production_joint_L09_fused_r1/l06_joint_top.v": "a39995b6eb89406c8afe50cc3ecc1c8e1cf4b7d256ff0e5fc91afd1d62de0f8e",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top.cpp": "14aad087c5ae38b66abcd3f596d1d85f05c36f06e0bc3326d69701afda4b56ec",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top___024root__DepSet_h58bebb30__0.cpp": "41ebce1af528f533213254dfeb0a132814ab7312629c01915168bc09b3d6aba2",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top___024root__DepSet_h58bebb30__0__Slow.cpp": "4b73a0eba8a2009805679b75ec502096a0d7322d1c99871f02874ea14e26c04d",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top___024root__DepSet_h759abc0f__0.cpp": "220fcdb7188ad422a3f0a7e1ced3e0ba3be17eef149453fcbb569b8a2768ebe7",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top___024root__DepSet_h759abc0f__0__Slow.cpp": "e604aab461dcf87ca0ea0689e52705ebe00817790a076c5c0276e89844ae98bf",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top___024root__DepSet_h759abc0f__1.cpp": "fbc061dbc70c386efd393be2474081f00dc9ae511ca954cffe072bad45cd99b0",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top___024root__Slow.cpp": "6234d7450ac8a05fa53ab02acfca75c03b0185a67c470a2ef31886461a30eb3b",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top__ConstPool_0.cpp": "dff835603f8477ccc991fff8d140f112629962fd49cbd7fe6c67767266d035a9",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top__Syms.cpp": "5407d62a68731750e3f67efadf0999eebedf58745e6d6410b3b1837d314f6609",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top.h": "87cf3347bdf3a4f38fd3f53dde2c400beca24867a5b93bb8629e3da403ce73ba",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top___024root.h": "0fcbbed7d4bd5d3f79d16e6deb5cddaa3464ae8a6761e47a26568acf09007b3e",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top__pch.h": "241b60d588f971eeb7d5794ce580116bd4fdb2b757b5e96a28f6798c53548d23",
+    "tests/production_joint_L09_fused_r1/obj/Vl06_joint_top__Syms.h": "606674269181e82f3c56f5f4ee7320915291176efa9f36b8e6a80c7564f1ffbc"
+  },
+  "firmware_hex_sha256": "68a30e0a48694a14ec054a66980d2d6d314c3824bb349d8b22486b5921f2e635",
+  "model_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "commands": [
+    [
+      "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\toolchains\\zig-windows-x86_64-0.13.0\\zig.exe",
+      "c++",
+      "-O2",
+      "-std=c++17",
+      "-DVL_NO_SYSTEMC",
+      "-DVERILATOR",
+      "-IC:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj",
+      "-IC:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\build\\validation_tools\\verilator_5_040\\ucrt64\\share\\verilator\\include",
+      "-IC:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\build\\validation_tools\\verilator_5_040\\ucrt64\\share\\verilator\\include\\vltstd",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj\\Vl06_joint_top.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj\\Vl06_joint_top___024root__DepSet_h58bebb30__0.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj\\Vl06_joint_top___024root__DepSet_h58bebb30__0__Slow.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj\\Vl06_joint_top___024root__DepSet_h759abc0f__0.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj\\Vl06_joint_top___024root__DepSet_h759abc0f__0__Slow.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj\\Vl06_joint_top___024root__DepSet_h759abc0f__1.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj\\Vl06_joint_top___024root__Slow.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj\\Vl06_joint_top__ConstPool_0.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\obj\\Vl06_joint_top__Syms.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\build\\validation_tools\\verilator_5_040\\ucrt64\\share\\verilator\\include\\verilated.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\build\\validation_tools\\verilator_5_040\\ucrt64\\share\\verilator\\include\\verilated_threads.cpp",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\hardware\\l06_flash_boot.cpp",
+      "-o",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\flash_boot_simulation.exe"
+    ],
+    [
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\flash_boot_simulation.exe",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\simulated_flash.bin",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\ai_model\\model.bfb",
+      "valid",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\valid.json"
+    ],
+    [
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\flash_boot_simulation.exe",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\simulated_flash.bin",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\ai_model\\model.bfb",
+      "bad_header",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\bad_header.json"
+    ],
+    [
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\flash_boot_simulation.exe",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\simulated_flash.bin",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\ai_model\\model.bfb",
+      "bad_payload",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\bad_payload.json"
+    ],
+    [
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\flash_boot_simulation.exe",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\simulated_flash.bin",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\ai_model\\model.bfb",
+      "unknown",
+      "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\unknown.json"
+    ]
+  ],
+  "executable_sha256": "ab7f44034ae500a078e768f642c782d38ca4f991822eb32bc3aba16e06a7382e",
+  "wall_seconds": 499.09400000000096,
+  "limitations": [
+    "Behavioral SPI Flash is not an actual JEDEC/capacity/partition observation.",
+    "DDR line memory does not test physical DDR initialization or board timing.",
+    "Cold boot runs model validation and RX enable/fail-closed behavior; CNN inference is a separate joint simulation."
+  ]
+}

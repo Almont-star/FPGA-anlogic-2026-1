@@ -1,0 +1,31 @@
+{
+  "stage": "joint",
+  "command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "-B",
+    "-c",
+    "import pathlib,runpy,sys; p=sys.argv[1]; a=sys.argv[2:]; n=runpy.run_path(p); g=n[\"main\"].__globals__; v=pathlib.Path('C:\\\\Users\\\\35087\\\\Desktop\\\\FPGA-anlogic-2026-1\\\\fpga\\\\experiments\\\\20261025_dual_board_full_L06\\\\extracted\\\\fpga2\\\\build\\\\validation_tools\\\\verilator_5_040\\\\ucrt64'); g.update(VT=v,VH=v/\"share/verilator/include\",ZIG=pathlib.Path('C:\\\\Users\\\\35087\\\\Desktop\\\\FPGA-local-tools\\\\toolchains\\\\zig-windows-x86_64-0.13.0\\\\zig.exe')); sys.argv=[p]+a; n[\"main\"]()",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\scripts\\run_production_joint.py",
+    "--tag",
+    "L09_fused_r1",
+    "--timeout",
+    "14400"
+  ],
+  "started_utc": "2026-10-29T11:50:29.460028+00:00",
+  "exitcode": 0,
+  "status": "PASS",
+  "input_manifest": {
+    "path": "tests/l09/L09_system_r1/input_manifest.json",
+    "sha256": "210471abf92a1d58d49f063a885c9dfa9ff4975231cf66b3578cd43ec9cac31e"
+  },
+  "driver": {
+    "path": "l09/run_regressions.py",
+    "sha256": "cede5d4728bf7af1a84757e0e075a7fbc88f1c2f61897e6d9b1acc8f78a7101f"
+  },
+  "finished_utc": "2026-10-29T11:56:20.326526+00:00",
+  "wall_seconds": 350.84400000000096,
+  "log": {
+    "path": "tests/l09/L09_system_r1/joint.log",
+    "sha256": "afca59cc83f4ad6ea6148fd0fd772ee565fa9d06585a1539a1dc68e443f2d1c3"
+  }
+}

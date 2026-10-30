@@ -1,0 +1,125 @@
+Checking registered_ai_test
+Checking registered_wangyao
+Checking registered_zhoujinhao
+Checking unknown
+Checking wire_no_face_center
+Checking wire_no_face_detector_centered
+Checking wire_quality_insufficient_center
+Checking wire_quality_insufficient_detector_centered
+Checking wire_registered_ai_test_center
+Checking wire_registered_ai_test_detector_centered
+Checking wire_registered_wangyao_center
+Checking wire_registered_wangyao_detector_centered
+Checking wire_registered_zhoujinhao_center
+Checking wire_registered_zhoujinhao_detector_centered
+Checking wire_unknown_center
+Checking wire_unknown_detector_centered
+Checking rgb_ramp
+Checking seeded_random
+Checking black
+Checking white
+{
+  "status": "PASS",
+  "scope": "Offline integer reference only; not routed RTL or board accuracy proof",
+  "new_identity_bundle_sha256": "6ee0e6bd2cda4a5b601b8566e1b305e8861461ec6634a945f4ed28f1e412ceea",
+  "integrated_bundle_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "nested_identity_offset": 716720,
+  "gallery_sha256": "c3956ffa0a6a7feb465d5a2dfa7524bf46166e37b7237f28ab75cfc280974d96",
+  "gallery_count": 12,
+  "gallery_identity_ids": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "gallery_entirely_new_bundle_bytes": true,
+  "policy": {
+    "tau_q15": 19660,
+    "delta_q15": 1638,
+    "warning_mask": 12
+  },
+  "new_metadata_parsed_from_binary": true,
+  "negative_validation": [
+    "ABI5 accepted",
+    "old ABI4 rejected",
+    "bare ABI3 rejected",
+    {
+      "case": "outer_crc",
+      "rejected": true
+    },
+    {
+      "case": "nested_crc",
+      "rejected": true
+    },
+    {
+      "case": "identity_data",
+      "rejected": true
+    },
+    {
+      "case": "outer_wrong_profile",
+      "rejected": true
+    },
+    {
+      "case": "source_wrong_profile",
+      "rejected": true
+    },
+    {
+      "case": "source_wrong_flags",
+      "rejected": true
+    },
+    {
+      "case": "outer_bad_id_offset",
+      "rejected": true
+    },
+    {
+      "case": "source_bad_id_offset",
+      "rejected": true
+    },
+    {
+      "case": "outer_bad_gallery_offset",
+      "rejected": true
+    },
+    {
+      "case": "source_bad_gallery_offset",
+      "rejected": true
+    },
+    {
+      "case": "wrong_template_count",
+      "rejected": true
+    },
+    {
+      "case": "invalid_template_identity_zero",
+      "rejected": true
+    },
+    {
+      "case": "invalid_template_identity_four",
+      "rejected": true
+    },
+    {
+      "case": "wrong_warning_mask",
+      "rejected": true
+    },
+    {
+      "case": "wrong_tau",
+      "rejected": true
+    },
+    {
+      "case": "wrong_delta",
+      "rejected": true
+    },
+    {
+      "case": "mismatched_source_tau",
+      "rejected": true
+    }
+  ],
+  "validation_failures": [],
+  "elapsed_seconds": 20.265
+}

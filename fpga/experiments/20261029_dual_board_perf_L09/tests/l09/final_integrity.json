@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "checked_utc": "2026-10-29T12:06:10.361789+00:00",
+  "aggregate": {
+    "path": "tests/l09/system_regressions.json",
+    "sha256": "d2af1e0342f765446a602c37362a56fcd31d7dc3fe000428f1573cf54001d07b"
+  },
+  "driver": {
+    "path": "l09/run_regressions.py",
+    "sha256": "cede5d4728bf7af1a84757e0e075a7fbc88f1c2f61897e6d9b1acc8f78a7101f"
+  },
+  "readme": {
+    "path": "l09/README_run_regressions.md",
+    "sha256": "c2bde96f9850b47372a57afcef82033aa0353de65d4405ce3d412cf8ea8c1ba6"
+  },
+  "firmware_sha256": "68a30e0a48694a14ec054a66980d2d6d314c3824bb349d8b22486b5921f2e635",
+  "wire_sha256": "105616bb0b7907334db4815b8d9954c4834b9e9f59d81200b8ab30d7813de05b",
+  "identity_cases": 20,
+  "identity_layers": 1940,
+  "identity_validation_cases": 20,
+  "roi_images": 260,
+  "wire_cases": 12,
+  "spi_cases": [
+    [
+      "valid",
+      true,
+      true
+    ],
+    [
+      "bad_header",
+      true,
+      true
+    ],
+    [
+      "bad_payload",
+      true,
+      true
+    ],
+    [
+      "unknown",
+      true,
+      true
+    ]
+  ],
+  "executions": [
+    {
+      "stage": "flash",
+      "exitcode": 0,
+      "started_utc": "2026-10-29T11:56:20.949785+00:00",
+      "finished_utc": "2026-10-29T12:05:02.598910+00:00",
+      "wall_seconds": 521.6090000000004
+    },
+    {
+      "stage": "identity",
+      "exitcode": 0,
+      "started_utc": "2026-10-29T11:49:23.376067+00:00",
+      "finished_utc": "2026-10-29T11:49:46.270594+00:00",
+      "wall_seconds": 22.89099999999962
+    },
+    {
+      "stage": "joint",
+      "exitcode": 0,
+      "started_utc": "2026-10-29T11:50:29.460028+00:00",
+      "finished_utc": "2026-10-29T11:56:20.326526+00:00",
+      "wall_seconds": 350.84400000000096
+    },
+    {
+      "stage": "timeout",
+      "exitcode": 0,
+      "started_utc": "2026-10-29T11:50:29.453515+00:00",
+      "finished_utc": "2026-10-29T12:02:09.734322+00:00",
+      "wall_seconds": 700.219000000001
+    },
+    {
+      "stage": "wire",
+      "exitcode": 0,
+      "started_utc": "2026-10-29T11:49:46.785681+00:00",
+      "finished_utc": "2026-10-29T11:49:51.385253+00:00",
+      "wall_seconds": 4.59400000000096
+    }
+  ],
+  "checks": [
+    "frozen workspace and current repository source hashes",
+    "all aggregate artifact hashes",
+    "five fresh execution records and logs",
+    "published simulation source hashes",
+    "frozen wire report unchanged"
+  ]
+}

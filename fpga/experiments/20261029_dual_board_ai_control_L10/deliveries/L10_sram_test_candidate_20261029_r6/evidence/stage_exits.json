@@ -1,0 +1,12 @@
+[
+  {
+    "Stage": "syn_1",
+    "ExitCode": 0,
+    "CompletionMarker": true
+  },
+  {
+    "Stage": "phy_1",
+    "ExitCode": 0,
+    "CompletionMarker": true
+  }
+]

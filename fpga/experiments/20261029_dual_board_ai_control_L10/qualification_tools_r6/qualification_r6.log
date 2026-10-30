@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "revision": "R6_INDEPENDENT_POSTROUTE_REVALIDATION",
+  "passed": true,
+  "checks": {
+    "manifest_matches_current_inputs": true,
+    "build_reported_unchanged_inputs": true,
+    "two_completed_stages": true,
+    "syn_1_exact_cdc_objects": true,
+    "syn_1_cdc_audit_completed": true,
+    "syn_1_no_errors": true,
+    "phy_1_exact_cdc_objects": true,
+    "phy_1_cdc_audit_completed": true,
+    "phy_1_no_errors": true,
+    "syn_1_held_mailbox_objects": true,
+    "phy_1_held_mailbox_objects": true,
+    "all_contract_payload_paths_constrained": true,
+    "contract_sources_current": true,
+    "focused_held_evidence_current": true,
+    "syn_1_resources_within_capacity": true,
+    "syn_1_dual_bank_real_ERAM": true,
+    "phy_1_resources_within_capacity": true,
+    "phy_1_dual_bank_real_ERAM": true,
+    "both_snapshot_RAMS_extracted": true,
+    "five_original_constraints_unchanged": true,
+    "routed_setup_hold_pass": true,
+    "reported_violation_endpoints_zero": true,
+    "sta_coverage_95_percent": true,
+    "extension_regression_9_pass": true,
+    "extension_test_sources_match": true,
+    "legacy_regression_27_pass": true,
+    "legacy_sources_match": true,
+    "real_wrapper_top_pass": true,
+    "protocol_display_6_pass": true,
+    "protocol_sources_match": true,
+    "both_bitstreams_present": true,
+    "original_failed_postcheck_is_explicit": true,
+    "fresh_physical_Q_slot_capture_pin_revalidation": true,
+    "slot_arc_positive_and_negative_fixtures": true
+  },
+  "build_tag": "L10_video_r5",
+  "apps_tag": "L10_r5",
+  "tests_tag": "L10_r5",
+  "original_build_postcheck_passed": false,
+  "original_failed_checks": [
+    "independent_routed_held_paths_max10"
+  ],
+  "original_auditor_sha256": "3AD37CF4428F1FB4F3DADF5E549CCFC22857981B9E66EB02FAF6E9A463002C2D",
+  "implementation_and_test_sources_modified": false,
+  "timing": {
+    "SWNS_ns": 0.166,
+    "STNS_ns": 0.0,
+    "HWNS_ns": 0.02,
+    "HTNS_ns": 0.0,
+    "sta_coverage_percent": 96.36
+  },
+  "resources": {
+    "syn_1": {
+      "IO": {
+        "used": 80,
+        "capacity": 160
+      },
+      "slice reg": {
+        "used": 20102,
+        "capacity": 42432
+      },
+      "slice*": {
+        "used": 20373,
+        "capacity": 21216
+      },
+      "f7mux": {
+        "used": 32,
+        "capacity": 10608
+      },
+      "f8mux": {
+        "used": 0,
+        "capacity": 5304
+      },
+      "eram": {
+        "used": 80,
+        "capacity": 108
+      },
+      "dsp": {
+        "used": 8,
+        "capacity": 40
+      },
+      "ddr_byte": {
+        "used": 6,
+        "capacity": 12
+      },
+      "mipi_tx": {
+        "used": 0,
+        "capacity": 2
+      },
+      "mipi_rx": {
+        "used": 1,
+        "capacity": 2
+      },
+      "pad": {
+        "used": 39,
+        "capacity": 160
+      },
+      "pll": {
+        "used": 3,
+        "capacity": 6
+      },
+      "gclk": {
+        "used": 3,
+        "capacity": 32
+      },
+      "lclk": {
+        "used": 0,
+        "capacity": 12
+      },
+      "sclk": {
+        "used": 0,
+        "capacity": 48
+      },
+      "mlclk": {
+        "used": 2,
+        "capacity": 6
+      },
+      "ioclk": {
+        "used": 4,
+        "capacity": 18
+      }
+    },
+    "phy_1": {
+      "IO": {
+        "used": 80,
+        "capacity": 160
+      },
+      "lut6": {
+        "used": 18399,
+        "capacity": 21216
+      },
+      "slice reg": {
+        "used": 19790,
+        "capacity": 42432
+      },
+      "slice": {
+        "used": 19562,
+        "capacity": 21216
+      },
+      "f7mux": {
+        "used": 32,
+        "capacity": 10608
+      },
+      "f8mux": {
+        "used": 0,
+        "capacity": 5304
+      },
+      "eram": {
+        "used": 80,
+        "capacity": 108
+      },
+      "dsp": {
+        "used": 8,
+        "capacity": 40
+      },
+      "ddr_byte": {
+        "used": 6,
+        "capacity": 12
+      },
+      "mipi_tx": {
+        "used": 0,
+        "capacity": 2
+      },
+      "mipi_rx": {
+        "used": 1,
+        "capacity": 2
+      },
+      "pad": {
+        "used": 39,
+        "capacity": 160
+      },
+      "pll": {
+        "used": 3,
+        "capacity": 6
+      },
+      "gclk": {
+        "used": 9,
+        "capacity": 32
+      },
+      "lclk": {
+        "used": 0,
+        "capacity": 12
+      },
+      "sclk": {
+        "used": 22,
+        "capacity": 48
+      },
+      "mlclk": {
+        "used": 2,
+        "capacity": 6
+      },
+      "ioclk": {
+        "used": 4,
+        "capacity": 18
+      }
+    }
+  },
+  "bits": [
+    {
+      "path": "builds\\video_L10_video_r5\\phy_1\\camera_to_dsi_display.bit",
+      "bytes": 1789539,
+      "sha256": "D8CC8888CB0D182011DD5A1149960CDA3C0310AEE42309C8829CFED927C24EC6"
+    },
+    {
+      "path": "builds\\video_L10_video_r5\\phy_1\\camera_to_dsi_display_compress.bit",
+      "bytes": 1528113,
+      "sha256": "FA6FB59BE819D33E5F6191DE31985E2B635B61E59E51F010C3BE772D471B40F9"
+    }
+  ],
+  "auditor_sha256": "11c02711d036e53d62921c1571a14fe7989d6183fd5f9869ce9bfef11c297838",
+  "board_verified": false,
+  "full_cdc_signoff": false,
+  "physical_acceptance": "NOT_RUN",
+  "AI_rebuilt": false,
+  "flash_written": false
+}
+{
+  "offline_qualified_for_sram_test": true,
+  "checks": {
+    "L09_full_inventory_unchanged": true,
+    "L08_baseline_record_unchanged": true,
+    "L08_full_inventory_unchanged": true,
+    "AI_firmware_model_protocol_sources_unchanged": true,
+    "production_alarm_5s_at_50MHz": true,
+    "production_visible_fresh2s_retain10s_age1ms_at_50MHz": true,
+    "AI_sealed_L09_hash": true,
+    "fresh_L10_regressions": true,
+    "fresh_routed_VIDEO_audit": true,
+    "two_reviewed_CDC_contracts": true,
+    "qualified_bits_present": true,
+    "regression_sources_and_evidence_still_current": true
+  },
+  "summary": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\qualification\\L10_R6_summary.json"
+}

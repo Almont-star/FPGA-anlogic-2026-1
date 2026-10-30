@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "attempts": [
+    {
+      "command": [
+        "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vlib.exe",
+        "work"
+      ],
+      "returncode": 0,
+      "seconds": 6.234000000000151
+    },
+    {
+      "command": [
+        "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vlog.exe",
+        "-sv",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\tests\\hardware\\tb_l06_hardware.v",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\fpga\\rtl\\l06_link.v",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\fpga\\rtl\\l06_gpio_byte_rx.v",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\fpga\\rtl\\image_frame_rx.v",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\fpga\\rtl\\bf_uart.v",
+        "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\fpga\\rtl\\l06_spi.v"
+      ],
+      "returncode": 0,
+      "seconds": 7.171999999999798
+    },
+    {
+      "command": [
+        "C:\\intelFPGA_lite\\24.1std\\questa_fse\\win64\\vsim.exe",
+        "-c",
+        "-onfinish",
+        "exit",
+        "work.tb_l06_hardware",
+        "-do",
+        "run -all; quit -f"
+      ],
+      "returncode": 0,
+      "seconds": 41.047000000000025
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "setup_ns": 0.104,
+  "hold_ns": 0.02,
+  "coverage_percent": 98.57,
+  "TNS_ns": 0,
+  "violation_endpoints": 0,
+  "corners": [
+    "Slow",
+    "Fast"
+  ],
+  "CDC": "explicit first and second stages present; see audit reports",
+  "board_accepted": false,
+  "bit_sha256": "563c5d78b182836fb079aab031e900c4c1bbc0f413ae328180313c75f3c16b26",
+  "bit": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\builds\\ai_L08_ai_r1\\phy_1\\camera_to_dsi_display.bit"
+}

@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "scope": "PRODUCTION_MAIN_C_BRANCHES_WITH_INJECTED_CLOCK_MMIO_UART_AND_CNN_NOT_RTL",
+  "model_sha256": "e2e1be01a7056a294208a6545564533a2ca1a38273502a3d6c4092da7af6bb9e",
+  "sources": {
+    "tests\\ai_model_main_state.c": "c45f6192d9fc410e0618ae7c50377d9c37f1a29a375c63cf257bfb97037f793f",
+    "extracted\\fpga2\\firmware\\kernels.c": "a0b5cf98bcfabf59d85e8b47fa86da6300b6917bd9311cea88dc7090207ea495",
+    "extracted\\fpga2\\firmware\\l06_image.c": "4fb458a89a6ffe00da549c80ed3b411fa7281ada6221b4e620acc9403970a1c0",
+    "extracted\\fpga2\\firmware\\l06_result.c": "fa7e2e2b19b6e511a9dbb86816f8b5567bf531a8e629838ee653823795c0b943",
+    "extracted\\fpga2\\firmware\\main.c": "15d932875aef226b61c763c39cd450934723e46a36019674d6361765cfe67382",
+    "tests\\ai_model_main_state.py": "507fbc0c35cec5357c19479c9e1b46d3686557346aec29184eac1290ccc0d833"
+  },
+  "hooked_source_sha256": "a10ae7aa89e688637bf9198d4d3bcbaf98e0bd7a3b9b65208f3fb8f04d2e031f",
+  "hooks": {
+    "^#define MMIO\\(a\\).*$": "#define MMIO(a) (*test_mmio(a))",
+    "^#define BUNDLE .*$": "#define BUNDLE test_bundle",
+    "^#define FRAME .*$": "#define FRAME test_frame",
+    "^#define WIRE .*$": "#define WIRE test_wire",
+    "^#define SCRATCH .*$": "#define SCRATCH test_scratch",
+    "^#define ARENA .*$": "#define ARENA test_arena",
+    "^static uint64_t cycles\\(void\\).*$": "static uint64_t cycles(void){return test_clock;}",
+    "^static uint32_t cycle32\\(void\\).*$": "static uint32_t cycle32(void){return (uint32_t)test_clock;}",
+    "^static int getbyte\\(.*$": "static int getbyte(uint8_t *v,uint32_t t){return test_getbyte(v,t);}",
+    "^static void putbyte\\(.*$": "static void putbyte(uint8_t b){test_putbyte(b);}",
+    "^static void linkbyte\\(.*$": "static void linkbyte(uint8_t b){test_linkbyte(b);}"
+  },
+  "command": [
+    "C:/Program Files/mingw64/bin/gcc.exe",
+    "-std=c11",
+    "-O2",
+    "-fno-strict-aliasing",
+    "-DL06_NATIVE_ORACLE=1",
+    "-IC:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\firmware",
+    "-IC:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\tests\\main_state_unit",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\tests\\ai_model_main_state.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\firmware\\kernels.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\firmware\\l06_image.c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\firmware\\l06_result.c",
+    "-o",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\tests\\main_state_unit\\main_state.exe"
+  ],
+  "executable_sha256": "ec23aff9a9be4fd7cfeaad2560e850ebb43bd2a10a5688ad86a5b5ab2d47ffd6",
+  "cases": [
+    {
+      "name": "host_29_seconds_success",
+      "passed": true
+    },
+    {
+      "name": "host_exact_30_seconds_matches_gpio_boundary",
+      "passed": true
+    },
+    {
+      "name": "host_over_30_seconds_rejects_precomputed_identity",
+      "passed": true
+    },
+    {
+      "name": "host_timeout_across_cycle32_wrap",
+      "passed": true
+    },
+    {
+      "name": "host_full_64bit_elapsed_is_not_truncated",
+      "passed": true
+    },
+    {
+      "name": "late_hardware_fault_clears_identity_bbox_and_scores",
+      "passed": true
+    },
+    {
+      "name": "inference_failure_disables_rx_without_identity",
+      "passed": true
+    },
+    {
+      "name": "gpio_overwrite_invalidates_committed_host_image_and_crc",
+      "passed": true
+    },
+    {
+      "name": "wire_crc_error_has_no_inference_or_identity",
+      "passed": true
+    },
+    {
+      "name": "same_id_same_crc_replays_identical_packet_without_overwrite",
+      "passed": true
+    },
+    {
+      "name": "same_id_different_crc_rejected_preserving_cache",
+      "passed": true
+    },
+    {
+      "name": "gpio_original_30_seconds_error_policy_retained",
+      "passed": true
+    },
+    {
+      "name": "fault_notice_is_not_a_frame_ack_or_identity",
+      "passed": true
+    }
+  ],
+  "not_covered": [
+    "real cycle CSR or wall-clock timeout duration",
+    "GPIO/return UART electrical or cycle-level handshakes",
+    "actual hardware CNN execution or DDR timing",
+    "production flash cold boot and reset phase races"
+  ]
+}

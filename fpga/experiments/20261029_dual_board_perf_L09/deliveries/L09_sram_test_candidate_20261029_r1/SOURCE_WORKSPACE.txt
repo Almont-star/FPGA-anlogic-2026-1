@@ -1,0 +1,3 @@
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261029_dual_board_perf_L09
+Performance build manifests use the original frozen build evidence.
+This test package does not include the model or the full RTL/source tree.

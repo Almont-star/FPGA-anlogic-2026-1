@@ -1,0 +1,11 @@
+set_pin_assignment { O_link_data[0] } { LOCATION = V2; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 4; PULLTYPE = NONE; }
+set_pin_assignment { O_link_data[1] } { LOCATION = V1; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 4; PULLTYPE = NONE; }
+set_pin_assignment { O_link_data[2] } { LOCATION = U2; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 4; PULLTYPE = NONE; }
+set_pin_assignment { O_link_data[3] } { LOCATION = U1; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 4; PULLTYPE = NONE; }
+set_pin_assignment { O_link_data[4] } { LOCATION = T4; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 4; PULLTYPE = NONE; }
+set_pin_assignment { O_link_data[5] } { LOCATION = T3; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 4; PULLTYPE = NONE; }
+set_pin_assignment { O_link_data[6] } { LOCATION = T2; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 4; PULLTYPE = NONE; }
+set_pin_assignment { O_link_data[7] } { LOCATION = R5; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 4; PULLTYPE = NONE; }
+set_pin_assignment { O_link_req } { LOCATION = R3; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 4; PULLTYPE = NONE; }
+set_pin_assignment { I_link_ack } { LOCATION = R2; IOSTANDARD = LVCMOS33; PULLTYPE = PULLDOWN; }
+set_pin_assignment { I_link_return } { LOCATION = R1; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "candidate": "L10_AI_CONTROL_SRAM_TEST_ONLY",
+  "created_utc": "2026-10-29T13:52:35.319189+00:00",
+  "checks": {
+    "L09_full_inventory_unchanged": true,
+    "L08_baseline_record_unchanged": true,
+    "L08_full_inventory_unchanged": true,
+    "AI_firmware_model_protocol_sources_unchanged": true,
+    "AI_sealed_L09_hash": true,
+    "fresh_L10_regressions": false,
+    "fresh_routed_VIDEO_audit": false,
+    "two_reviewed_CDC_contracts": false,
+    "qualified_bits_present": false
+  },
+  "details": {
+    "L09": {
+      "recorded_files": 1670,
+      "current_files": 1670,
+      "changed": [],
+      "added": []
+    },
+    "L08": {
+      "recorded_files": 1718,
+      "current_files": 1718,
+      "changed": [],
+      "added": []
+    },
+    "protected_ai_changes": [],
+    "AI_reference": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\deliveries\\L09_sram_test_candidate_20261029_r1\\bits\\AI_L09.bit",
+      "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+      "rebuilt": false,
+      "flash_written": false
+    },
+    "fresh_L10_regressions": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\35087\\\\Desktop\\\\FPGA-anlogic-2026-1\\\\fpga\\\\experiments\\\\20261029_dual_board_ai_control_L10\\\\tests\\\\l10\\\\L10_r1\\\\summary.json'",
+    "fresh_routed_VIDEO_audit": "audit() takes 2 positional arguments but 3 were given",
+    "two_reviewed_CDC_contracts": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\35087\\\\Desktop\\\\FPGA-anlogic-2026-1\\\\fpga\\\\experiments\\\\20261029_dual_board_ai_control_L10\\\\l10\\\\snapshot_cdc_contract.json'"
+  },
+  "offline_qualified_for_sram_test": false,
+  "board_verified": false,
+  "physical_acceptance": "NOT_RUN",
+  "actual_programming": "NOT_RUN",
+  "physical_10min_acceptance": "NOT_RUN",
+  "physical_ABA": "NOT_RUN",
+  "physical_speedup_qualified": false,
+  "final_release_qualified": false,
+  "serial_opened": false,
+  "AI_rebuilt": false,
+  "flash_written": false,
+  "evidence_sha256": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\BASELINE_L09.json": "8a600ff15505180ee2a4a71a291df3afd2fa34c51604a16f644c749911ba4c66",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\BASELINE_L08.json": "7c14d3799e3eebaed59f9e4bb367fceff9ca36aa69047439bd34265f8854c3ca"
+  },
+  "qualified_artifact_sha256": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\deliveries\\L09_sram_test_candidate_20261029_r1\\bits\\AI_L09.bit": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728"
+  },
+  "build_tag": "L10_video_r1",
+  "apps_tag": "L10_r1",
+  "tests_tag": "L10_r1",
+  "auditor_sha256": "793d35635ed447e1ac5b234623e19d373d11b49262258594ee97da9202701052"
+}

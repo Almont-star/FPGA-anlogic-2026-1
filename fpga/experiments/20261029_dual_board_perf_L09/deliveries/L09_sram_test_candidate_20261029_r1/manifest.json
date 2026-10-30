@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "candidate": "L09_FUSED_ROWS_SRAM_TEST_ONLY",
+  "offline_qualified_for_sram_test": true,
+  "physical_speedup_qualified": false,
+  "final_release_qualified": false,
+  "actual_programming": "NOT_PERFORMED",
+  "physical_ABA": "NOT_RUN",
+  "physical_10min_acceptance": "NOT_RUN",
+  "model_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "model_abi": 5,
+  "model_included": false,
+  "model_flash_rewrite_required": false,
+  "video": "REUSE_HASH_VERIFIED_L08_NOT_INCLUDED_OR_REBUILT",
+  "reused_video_and_rollback": {
+    "AI_L08.bit": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\deliveries\\L08_candidate_20261029\\bits\\AI_L08.bit",
+      "sha256": "563c5d78b182836fb079aab031e900c4c1bbc0f413ae328180313c75f3c16b26",
+      "bytes": 1789539
+    },
+    "VIDEO_L08.bit": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\deliveries\\L08_candidate_20261029\\bits\\VIDEO_L08.bit",
+      "sha256": "2347ec88b9dc274ab915a2f451e7e10f9fda571d18248dfcddfafefae8179377",
+      "bytes": 1789539
+    },
+    "VIDEO_L08_compress.bit": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\deliveries\\L08_candidate_20261029\\bits\\VIDEO_L08_compress.bit",
+      "sha256": "ec75c66e4a7c71fec5ebe677d66ac5a14b09858a0580ca34dc10f0184ed09409",
+      "bytes": 1447217
+    }
+  },
+  "qualification_sha256": "a7ddf0c54362900251a567e4d199f28cea35c18e0a0a8992b8ab5207a9a223c1",
+  "packager_sha256": "84811190c00ce894f24fbd03058065c88bcb625caecf41603373103069f36819",
+  "files": {
+    "bits/AI_L09.bit": {
+      "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+      "bytes": 1789539,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\builds\\ai_L09_fused_r1\\phy_1\\camera_to_dsi_display.bit"
+    },
+    "qualification/L09_summary.json": {
+      "sha256": "a7ddf0c54362900251a567e4d199f28cea35c18e0a0a8992b8ab5207a9a223c1",
+      "bytes": 15011,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\qualification\\L09_summary.json"
+    },
+    "README_L09.md": {
+      "sha256": "23efa0754c9c4647dc5de1a7b56d2202235ee8c3562d0a543c320a539e22237f",
+      "bytes": 2814,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\README_L09.md"
+    },
+    "host/performance.py": {
+      "sha256": "5e071ce346d11b4ff6b31b05af777e9c8b1cadb90024f297961972bfa2bb2b7e",
+      "bytes": 31256,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\host\\performance.py"
+    },
+    "host/model_flash.py": {
+      "sha256": "79803baa0cddadfe8b26e3c6c51c7b0353db7b256c3db16144e103aac97313f2",
+      "bytes": 14386,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\host\\model_flash.py"
+    },
+    "config/flash_partition.json": {
+      "sha256": "ee4a429b4885a6436897b1773224c3a533231b758b51f5173aaff54c5ad0dadb",
+      "bytes": 369,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\config\\flash_partition.json"
+    },
+    "firmware/firmware.hex": {
+      "sha256": "68a30e0a48694a14ec054a66980d2d6d314c3824bb349d8b22486b5921f2e635",
+      "bytes": 73728,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\ai_model\\build\\firmware.hex"
+    },
+    "evidence/firmware_build.json": {
+      "sha256": "9ac3f27aae9f567722847121a8496874aba7016a4f9479bfb1ab9854496b91d1",
+      "bytes": 16447,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\ai_model\\build\\build.json"
+    },
+    "evidence/stack_audit.json": {
+      "sha256": "2150130e7b1467fd35cfd485640b38f973d6e48d063f998e580cdb5c23b1fd3d",
+      "bytes": 12656,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\ai_model\\build\\stack_audit.json"
+    },
+    "evidence/AI_STA_CDC.json": {
+      "sha256": "eb6be1de1f13e263a8c896b11d06b03f0c7bfc53978538c7c5e83ac46b9edc59",
+      "bytes": 525,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\builds\\ai_L09_fused_r1\\sta_signoff.json"
+    },
+    "evidence/AI_frozen_inputs.json": {
+      "sha256": "d2acc094947ebf23540d9c4323d77d1b498a840b666b9f18130e112a5b84f3cb",
+      "bytes": 29417,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\builds\\ai_L09_fused_r1\\input_manifest.json"
+    },
+    "evidence/L08_delivery_manifest.json": {
+      "sha256": "d36a3d273f82ee61a3fe8c50d20ccf244fe392852fb679c0b9a8ef76dae35960",
+      "bytes": 5859,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\deliveries\\L08_candidate_20261029\\manifest.json"
+    },
+    "docs/L09_board_acceptance.md": {
+      "sha256": "a21ea2eea749908aa6a27e1c275d7f8a4220fb3535c9023bc71ad0695b0a364c",
+      "bytes": 1116,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\docs\\L09_board_acceptance.md"
+    },
+    "docs/L09_build_and_validation.md": {
+      "sha256": "1a2c5d063f04d937d8ca1c6ef0a7a8a2d0ae257caa553dcc841d9a4b8c82c968",
+      "bytes": 3271,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\docs\\L09_build_and_validation.md"
+    },
+    "docs/L09_performance.md": {
+      "sha256": "565435f3827bbf35e84d0fa54cbdbc93e946d14445f44bc9f3db7af5f1d7ab51",
+      "bytes": 3812,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\docs\\L09_performance.md"
+    },
+    "docs/L09_program_and_rollback.md": {
+      "sha256": "f3026df8d4e6c4db5898b2a1b1ec0524ab808e06248dff44a2077633294c0d00",
+      "bytes": 2336,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\docs\\L09_program_and_rollback.md"
+    },
+    "docs/L09_sampling.md": {
+      "sha256": "61f670fa993fef991bfcbd8648e29bcdbb4ad9db6c639524ccfceb84b303b206",
+      "bytes": 12282,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\docs\\L09_sampling.md"
+    },
+    "evidence/math.json": {
+      "sha256": "8f5cfced479717d7a586921e27edf524f56d1bfd25c03f297f90163d31cd7eb0",
+      "bytes": 3736,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\math.json"
+    },
+    "evidence/numerical.json": {
+      "sha256": "3605a0f35d37f1c76e592bf53311c7404981e3925d40a72433f9ffc8f56f399c",
+      "bytes": 268995,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\numerical.json"
+    },
+    "evidence/host_performance.json": {
+      "sha256": "d9dcde2866313c520c0b6a3f84cde77cf439bbd9ab886970bc5b4a050f51e61e",
+      "bytes": 449,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\host_performance.json"
+    },
+    "evidence/system_regressions.json": {
+      "sha256": "d2af1e0342f765446a602c37362a56fcd31d7dc3fe000428f1573cf54001d07b",
+      "bytes": 20119,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\system_regressions.json"
+    },
+    "evidence/build_review.json": {
+      "sha256": "45b39c9bd550fe0c81d237011490c09e1e62eb6ed8caed98b40e28e00a3b40cc",
+      "bytes": 323106,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\build_review.json"
+    },
+    "evidence/rtl_profile_comparison.json": {
+      "sha256": "39666c24445630753fdf71d95a9489efca2f0c7afaf66d9ae50a51dc2c864ca3",
+      "bytes": 4240,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\rtl_profile_comparison.json"
+    },
+    "evidence/initial_board_observation.json": {
+      "sha256": "569022592e6ebdf8179a95c1c364706bcaf624390e1155835a6ffdcb4e3ba14c",
+      "bytes": 734,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\initial_board_observation.json"
+    },
+    "evidence/identity_validation.json": {
+      "sha256": "7bd585470d441f8ac8ee08abaf41f23bb76c81ab9993679280c53f807f60cc6c",
+      "bytes": 638740,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\update\\evidence\\identity_validation.json"
+    },
+    "evidence/wire_validation.json": {
+      "sha256": "105616bb0b7907334db4815b8d9954c4834b9e9f59d81200b8ab30d7813de05b",
+      "bytes": 49824,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\ai_model_wire.json"
+    },
+    "evidence/CPU_GPIO_CNN.json": {
+      "sha256": "d98b9161622ce0d0396f2aa202c28f6eadb4652dfc43cf9c80ee59739dee4f18",
+      "bytes": 10740,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_fused_r1\\summary.json"
+    },
+    "evidence/real_timeout.json": {
+      "sha256": "210bc0053e392ffeae64a3920673ee436f407e837031f45691285c687913c9c1",
+      "bytes": 10671,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\production_joint_L09_timeout_r1\\summary.json"
+    },
+    "evidence/SPI_boot.json": {
+      "sha256": "4534331135e8abcce639751cc4fd4813e02bfea1f3ff4da69808fce30213f619",
+      "bytes": 11473,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\w\\tests\\flash_boot_L09_fused_r1\\summary.json"
+    },
+    "evidence/joint_profile.json": {
+      "sha256": "28760de34e38296deb3d2e6022f4ddc1579ea884d16ad7c459ca67e5a6344acd",
+      "bytes": 1151,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\L09_system_r1\\joint_profile.json"
+    },
+    "evidence/software_build_manifest.json": {
+      "sha256": "3e04d85c11072abda84af18eca55d75b050745a34fc999a2f2f0d48d4dac11e1",
+      "bytes": 2021,
+      "source": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\tests\\l09\\host_performance_build_manifest.json"
+    },
+    "SOURCE_WORKSPACE.txt": {
+      "sha256": "ec699674ab08d94e0ee587214d473507526d973a63ee97834f86575a90b91fc3",
+      "bytes": 234,
+      "source": "generated workspace location note"
+    }
+  }
+}

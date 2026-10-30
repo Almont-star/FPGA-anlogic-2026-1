@@ -1,0 +1,19 @@
+{
+  "RecordedTimeAsiaShanghai": "2026-10-30T20:25:03.5897495+08:00",
+  "TargetBoard": "VIDEO (USB/JTAG connection explicitly confirmed by user)",
+  "File": "C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/deliveries/L10_sram_test_candidate_20261029_r6/bits/VIDEO_L10.bit",
+  "SHA256": "D8CC8888CB0D182011DD5A1149960CDA3C0310AEE42309C8829CFED927C24EC6",
+  "Mode": "PROGRAM_SRAM / jtag",
+  "Tool": "BitWriter V1.2.178840",
+  "Device": "PH1P35MDG324",
+  "Cable": 0,
+  "DurationSeconds": 9.071218,
+  "DownloadStatus": "PASS: Downloading succeeded! / PROGRAM_SRAM success! / 100%",
+  "FunctionalAcceptance": "PENDING_USER_OBSERVATION",
+  "FlashWritePerformed": false,
+  "AIReprogrammed": false,
+  "ModelRewritten": false,
+  "OriginalLog": "C:/Users/35087/Desktop/FPGA-local-tools/bin/log/bw_2026-10-30_19-58-17.log",
+  "SavedLog": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\field_reports\\20261030_VIDEO_L10_sram_download.log",
+  "SavedLogSHA256": "E05BADBC14852FA43557B0FC2B45A633F0C7CB225356C14361E95E07EB44CCDC"
+}

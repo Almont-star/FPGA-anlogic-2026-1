@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "production_C_encoder_golden_vectors": 12,
+  "encoder_invalid_inputs": 7,
+  "model_rejection_cases": [
+    {
+      "name": "old_abi3",
+      "return": -2
+    },
+    {
+      "name": "fixed_profile",
+      "return": -2
+    },
+    {
+      "name": "wrong_input_profile",
+      "return": -2
+    },
+    {
+      "name": "reserved_field",
+      "return": -2
+    },
+    {
+      "name": "wrong_warning_mask",
+      "return": -2
+    },
+    {
+      "name": "gallery_id4",
+      "return": -6
+    },
+    {
+      "name": "missing_identity1",
+      "return": -7
+    },
+    {
+      "name": "min_face_overflow",
+      "return": -2
+    },
+    {
+      "name": "bad_detector_shape",
+      "return": -3
+    },
+    {
+      "name": "overlapping_networks",
+      "return": -4
+    },
+    {
+      "name": "gallery_out_of_bounds",
+      "return": -2
+    },
+    {
+      "name": "corrupt_payload_crc",
+      "return": -2
+    }
+  ]
+}

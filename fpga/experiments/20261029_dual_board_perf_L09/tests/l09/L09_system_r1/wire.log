@@ -1,0 +1,13 @@
+PASS Pillow exact ROI: 260 images / 9784320 bytes
+no_face_center state 5 id 0 quality 0
+no_face_detector_centered state 5 id 0 quality 0
+quality_insufficient_center state 2 id 0 quality 0
+quality_insufficient_detector_centered state 2 id 0 quality 0
+registered_ai_test_center state 1 id 1 quality 0
+registered_ai_test_detector_centered state 1 id 1 quality 0
+registered_wangyao_center state 2 id 0 quality 0
+registered_wangyao_detector_centered state 1 id 2 quality 0
+registered_zhoujinhao_center state 1 id 3 quality 0
+registered_zhoujinhao_detector_centered state 1 id 3 quality 0
+unknown_center state 2 id 0 quality 0
+unknown_detector_centered state 2 id 0 quality 0

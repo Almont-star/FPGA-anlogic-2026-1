@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261030_dual_board_buzzer_L10B\workflow\postroute.py", line 143, in <module>
+    main()
+  File "C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261030_dual_board_buzzer_L10B\workflow\postroute.py", line 64, in main
+    assert 'L10B_IDENTITY_EXPORTED' in (identity / 'console.log').read_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

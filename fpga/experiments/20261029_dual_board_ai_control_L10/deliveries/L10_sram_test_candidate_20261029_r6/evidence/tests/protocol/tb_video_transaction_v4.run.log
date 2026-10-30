@@ -1,0 +1,2 @@
+PASS tb_video_transaction_v4 ACK+result gating, immutable retry, late result, bounded exhaustion
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_video_transaction_v4.v:67: $finish called at 620620000 (1ps)

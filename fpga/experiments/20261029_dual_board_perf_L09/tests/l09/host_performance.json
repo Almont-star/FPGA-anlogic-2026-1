@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "tests": 71,
+  "failures": 0,
+  "errors": 0,
+  "serial_opened": false,
+  "scope": "OFFLINE_FAKE_SERIAL_SYNTHETIC_RUNS_NOT_BOARD_SAMPLING",
+  "board_performance_qualification": "NOT_RUN",
+  "source_sha256": {
+    "host/performance.py": "5e071ce346d11b4ff6b31b05af777e9c8b1cadb90024f297961972bfa2bb2b7e",
+    "l09/test_host_performance.py": "b7a83cad96847e184648b050215532004231155c68e21cf03e666c5d820f0f07"
+  }
+}

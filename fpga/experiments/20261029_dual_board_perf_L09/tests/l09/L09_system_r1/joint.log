@@ -1,0 +1,4 @@
+RUN generate.log
+RUN compile.log
+RUN run.log
+C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261029_dual_board_perf_L09\tests\l09\L09_system_r1\w\tests\production_joint_L09_fused_r1

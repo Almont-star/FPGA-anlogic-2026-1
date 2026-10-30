@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261029_dual_board_perf_L09\tests\l09\L09_system_r1\w\update\validate_identity.py", line 261, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261029_dual_board_perf_L09\tests\l09\L09_system_r1\w\update\validate_identity.py", line 174, in main
+    dll,build=compile_abi3(a.gcc); ref=mp.Native(dll)
+              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261029_dual_board_perf_L09\tests\l09\L09_system_r1\w\update\validate_identity.py", line 69, in compile_abi3
+    subprocess.run(command, check=True)
+  File "C:\ProgramData\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\ProgramData\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 623] {无效的系统 DLL 重定位}
+系统 DLL %hs 在内存中重定位。应用程序将不能正常运行。
+由于 DLL %hs 占用了为 Windows 系统 DLL 保存的地址范围而产生了错误。应当与提供该 DLL 的供应商联系以得到新的 DLL。

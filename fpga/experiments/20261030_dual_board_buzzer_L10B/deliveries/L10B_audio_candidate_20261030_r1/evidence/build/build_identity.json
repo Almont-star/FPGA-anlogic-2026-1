@@ -1,0 +1,12 @@
+{
+  "Role": "video",
+  "BuildTag": "L10B_audio_r2",
+  "Top": "design_top_wrapper",
+  "Device": "PH1P35MDG324",
+  "Speed": 3,
+  "StartedUtc": "2026-10-30T12:34:30.0627999Z",
+  "ExpectedOriginalIO": 73,
+  "AddedLinkIO": 11,
+  "BoardVerified": false,
+  "OriginalConstraintFiles": 5
+}

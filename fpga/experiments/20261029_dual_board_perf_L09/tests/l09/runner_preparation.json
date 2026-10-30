@@ -1,0 +1,31 @@
+{
+  "status": "PREPARED_NOT_RUN",
+  "passed": false,
+  "created_utc": "2026-10-29T11:47:25.938863+00:00",
+  "tags": {
+    "joint": "L09_fused_r1",
+    "timeout": "L09_timeout_r1",
+    "flash": "L09_fused_r1"
+  },
+  "findings": [],
+  "runner": {
+    "path": "l09/run_regressions.py",
+    "sha256": "31cea997bcf3a1b1c12476dfbf91ac3f05f07b9ccb53fb9ef147a1f033890e9a"
+  },
+  "harness_changes": [
+    "First detector/identity CNN start records actual DDR input CRC32.",
+    "Joint rejects LPF1 fused=false. Driver independently checks against build metadata."
+  ],
+  "execution_order": [
+    "identity 20x97 + 20 validation cases",
+    "wire 260 ROI + 12 full pipeline",
+    "freeze wire report",
+    "joint and timeout in parallel",
+    "SPI four cases after joint"
+  ],
+  "tools": {
+    "C:\\Program Files\\mingw64\\bin\\gcc.exe": true,
+    "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\toolchains\\zig-windows-x86_64-0.13.0\\zig.exe": true,
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261025_dual_board_full_L06\\extracted\\fpga2\\build\\validation_tools\\verilator_5_040\\ucrt64\\bin\\verilator_bin.exe": true
+  }
+}

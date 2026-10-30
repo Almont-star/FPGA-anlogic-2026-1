@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "scope": "ONE_PREIMPLEMENTATION_PHYSICAL_SAMPLE_NOT_ABA_OR_STATISTICAL_QUALIFICATION",
+  "source": "Successful read-only COM14 command 0x0B in the preceding planning turn after user reloaded L08 SRAM",
+  "observation_date_local": "2026-10-29",
+  "port": "COM14",
+  "fixture_and_scene_controlled": false,
+  "sample_count": 1,
+  "frame_id": 7229,
+  "generation": 2,
+  "state": 2,
+  "fused": false,
+  "raw_hex": "4c5046310100000050000000010000003d1c00000200000080f0fa0202000000f8c84f00568aab07136a1f0c78db5b021a407704176602007579020093c6f21a00000000c9a602000000000000000000",
+  "board_bit_hash_attested": false,
+  "physical_ab_a": "NOT_RUN",
+  "video_upd_samples": "NOT_COLLECTED",
+  "physical_speedup_claim": false
+}

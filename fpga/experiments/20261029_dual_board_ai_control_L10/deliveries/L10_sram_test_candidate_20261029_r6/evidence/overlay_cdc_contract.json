@@ -1,0 +1,4070 @@
+{
+  "schema": 1,
+  "role": "video",
+  "module": "cnn_roi_overlay",
+  "instance": "u_cnn_roi_overlay",
+  "rtl": "video/rtl/cnn_roi_overlay.v",
+  "Approved": false,
+  "FullCdcSignoff": false,
+  "review_status": "Behavioral Icarus regression; build agent must independently inspect synthesized/routed register resolution, constraints and clocks. No physical approval is asserted.",
+  "interface_frozen": true,
+  "parameter": {
+    "name": "CONTROLLED",
+    "default": 0,
+    "wrapper_value": 1
+  },
+  "inputs": [
+    {
+      "name": "I_ai_enable",
+      "width": 1
+    },
+    {
+      "name": "I_mode_epoch",
+      "width": 32
+    },
+    {
+      "name": "I_control_state",
+      "width": 3,
+      "values": {
+        "0": "AUTO",
+        "1": "KEY CAPTURE",
+        "2": "KEY QUEUED",
+        "3": "KEY RUNNING"
+      }
+    },
+    {
+      "name": "I_result_manual",
+      "width": 1,
+      "values": {
+        "0": "SRC:AUTO",
+        "1": "SRC:KEY"
+      }
+    }
+  ],
+  "legacy": "CONTROLLED=0 uses effective enable=1, epoch=0, control=0, manual=0 regardless of unconnected inputs; normal[321:286] remains zero. Original normal[285:0] and BCD timing are unchanged.",
+  "reset": "CONTROLLED=1 both mode mailboxes/desired_mode and visible enable/epoch reset to OFF/0; displayed resets to 0. Both domains must be reset together using existing reset strategy.",
+  "mode_epoch_assumptions": [
+    "Every AI enable/disable transition advances epoch in source clock domain, including transitions between SOFs.",
+    "Parent clears state/fresh/valid/stale/identity/warning/geometry/inference/age/performance flags and metadata when the current epoch has no accepted result.",
+    "An epoch is not reused while a conversion or mailbox carrying that epoch can remain outstanding; equality filtering does not order epochs."
+  ],
+  "RequiredStagePairs": [
+    {
+      "From": "u_cnn_roi_overlay/ack_meta",
+      "To": "u_cnn_roi_overlay/ack_sync",
+      "Clock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "normal mailbox consume/discard ACK"
+    },
+    {
+      "From": "u_cnn_roi_overlay/request_meta",
+      "To": "u_cnn_roi_overlay/request_sync",
+      "Clock": "HDMI_PIXEL_CLK",
+      "Width": 1,
+      "Kind": "normal mailbox request"
+    },
+    {
+      "From": "u_cnn_roi_overlay/mode_ack_meta",
+      "To": "u_cnn_roi_overlay/mode_ack_sync",
+      "Clock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "fast mailbox immediate ACK"
+    },
+    {
+      "From": "u_cnn_roi_overlay/mode_request_meta",
+      "To": "u_cnn_roi_overlay/mode_request_sync",
+      "Clock": "HDMI_PIXEL_CLK",
+      "Width": 1,
+      "Kind": "fast mailbox request"
+    }
+  ],
+  "FirstStageCrossings": [
+    {
+      "From": "u_cnn_roi_overlay/ack_toggle",
+      "To": "u_cnn_roi_overlay/ack_meta",
+      "SourceClock": "HDMI_PIXEL_CLK",
+      "DestinationClock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "normal mailbox consume/discard ACK"
+    },
+    {
+      "From": "u_cnn_roi_overlay/request_toggle",
+      "To": "u_cnn_roi_overlay/request_meta",
+      "SourceClock": "sys_clk_50m",
+      "DestinationClock": "HDMI_PIXEL_CLK",
+      "Width": 1,
+      "Kind": "normal mailbox request"
+    },
+    {
+      "From": "u_cnn_roi_overlay/mode_ack_toggle",
+      "To": "u_cnn_roi_overlay/mode_ack_meta",
+      "SourceClock": "HDMI_PIXEL_CLK",
+      "DestinationClock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "fast mailbox immediate ACK"
+    },
+    {
+      "From": "u_cnn_roi_overlay/mode_request_toggle",
+      "To": "u_cnn_roi_overlay/mode_request_meta",
+      "SourceClock": "sys_clk_50m",
+      "DestinationClock": "HDMI_PIXEL_CLK",
+      "Width": 1,
+      "Kind": "fast mailbox request"
+    }
+  ],
+  "RequiredRegisters": [
+    "u_cnn_roi_overlay/ack_meta",
+    "u_cnn_roi_overlay/ack_sync",
+    "u_cnn_roi_overlay/request_meta",
+    "u_cnn_roi_overlay/request_sync",
+    "u_cnn_roi_overlay/mode_ack_meta",
+    "u_cnn_roi_overlay/mode_ack_sync",
+    "u_cnn_roi_overlay/mode_request_meta",
+    "u_cnn_roi_overlay/mode_request_sync"
+  ],
+  "AddedRequiredStagePairs": [
+    {
+      "From": "u_cnn_roi_overlay/mode_ack_meta",
+      "To": "u_cnn_roi_overlay/mode_ack_sync",
+      "Clock": "sys_clk_50m",
+      "Width": 1,
+      "Kind": "fast mailbox immediate ACK"
+    },
+    {
+      "From": "u_cnn_roi_overlay/mode_request_meta",
+      "To": "u_cnn_roi_overlay/mode_request_sync",
+      "Clock": "HDMI_PIXEL_CLK",
+      "Width": 1,
+      "Kind": "fast mailbox request"
+    }
+  ],
+  "AddedRequiredRegisters": [
+    "u_cnn_roi_overlay/mode_ack_meta",
+    "u_cnn_roi_overlay/mode_ack_sync",
+    "u_cnn_roi_overlay/mode_request_meta",
+    "u_cnn_roi_overlay/mode_request_sync"
+  ],
+  "constraint_intent": {
+    "first_stage_only_async_exceptions": true,
+    "meta_to_sync_must_remain_timed": true,
+    "held_bus_datapath_max_delay_ns": 10,
+    "held_bus_requires_exact_nonempty_endpoints": true,
+    "do_not_copy_inherited_Approved": "This contract does not grant policy approval or full CDC/MTBF signoff."
+  },
+  "normal_mailbox": {
+    "width": 322,
+    "legacy_lsb": 0,
+    "legacy_msb": 285,
+    "epoch_slice": "321:290",
+    "control_slice": "289:287",
+    "manual_bit": 286,
+    "from": "u_cnn_roi_overlay/mailbox",
+    "to": "u_cnn_roi_overlay/displayed",
+    "source_clock": "sys_clk_50m",
+    "destination_clock": "HDMI_PIXEL_CLK",
+    "field_layout_msb_first": [
+      {
+        "field": "result_epoch",
+        "lsb": 290,
+        "msb": 321,
+        "width": 32,
+        "wire": "u_cnn_roi_overlay/result_epoch"
+      },
+      {
+        "field": "control_state",
+        "lsb": 287,
+        "msb": 289,
+        "width": 3,
+        "wire": "u_cnn_roi_overlay/control_state"
+      },
+      {
+        "field": "result_manual",
+        "lsb": 286,
+        "msb": 286,
+        "width": 1,
+        "wire": "u_cnn_roi_overlay/result_manual"
+      },
+      {
+        "field": "display_valid",
+        "lsb": 285,
+        "msb": 285,
+        "width": 1,
+        "wire": "u_cnn_roi_overlay/display_valid"
+      },
+      {
+        "field": "stale",
+        "lsb": 284,
+        "msb": 284,
+        "width": 1,
+        "wire": "u_cnn_roi_overlay/stale"
+      },
+      {
+        "field": "fresh",
+        "lsb": 283,
+        "msb": 283,
+        "width": 1,
+        "wire": "u_cnn_roi_overlay/fresh"
+      },
+      {
+        "field": "state",
+        "lsb": 280,
+        "msb": 282,
+        "width": 3,
+        "wire": "u_cnn_roi_overlay/state"
+      },
+      {
+        "field": "identity",
+        "lsb": 278,
+        "msb": 279,
+        "width": 2,
+        "wire": "u_cnn_roi_overlay/identity"
+      },
+      {
+        "field": "warning",
+        "lsb": 277,
+        "msb": 277,
+        "width": 1,
+        "wire": "u_cnn_roi_overlay/warning"
+      },
+      {
+        "field": "bx",
+        "lsb": 266,
+        "msb": 276,
+        "width": 11,
+        "wire": "u_cnn_roi_overlay/bx"
+      },
+      {
+        "field": "by",
+        "lsb": 256,
+        "msb": 265,
+        "width": 10,
+        "wire": "u_cnn_roi_overlay/by"
+      },
+      {
+        "field": "bw",
+        "lsb": 245,
+        "msb": 255,
+        "width": 11,
+        "wire": "u_cnn_roi_overlay/bw"
+      },
+      {
+        "field": "bh",
+        "lsb": 235,
+        "msb": 244,
+        "width": 10,
+        "wire": "u_cnn_roi_overlay/bh"
+      },
+      {
+        "field": "result_frame",
+        "lsb": 203,
+        "msb": 234,
+        "width": 32,
+        "wire": "u_cnn_roi_overlay/result_frame"
+      },
+      {
+        "field": "perf_frame",
+        "lsb": 171,
+        "msb": 202,
+        "width": 32,
+        "wire": "u_cnn_roi_overlay/perf_frame"
+      },
+      {
+        "field": "cap_cycles",
+        "lsb": 139,
+        "msb": 170,
+        "width": 32,
+        "wire": "u_cnn_roi_overlay/cap_cycles"
+      },
+      {
+        "field": "tx_cycles",
+        "lsb": 107,
+        "msb": 138,
+        "width": 32,
+        "wire": "u_cnn_roi_overlay/tx_cycles"
+      },
+      {
+        "field": "wait_cycles",
+        "lsb": 75,
+        "msb": 106,
+        "width": 32,
+        "wire": "u_cnn_roi_overlay/wait_cycles"
+      },
+      {
+        "field": "interval_cycles",
+        "lsb": 43,
+        "msb": 74,
+        "width": 32,
+        "wire": "u_cnn_roi_overlay/interval_cycles"
+      },
+      {
+        "field": "perf_flags",
+        "lsb": 40,
+        "msb": 42,
+        "width": 3,
+        "wire": "u_cnn_roi_overlay/perf_flags"
+      },
+      {
+        "field": "infer_digits",
+        "lsb": 20,
+        "msb": 39,
+        "width": 20,
+        "wire": "u_cnn_roi_overlay/infer_digits"
+      },
+      {
+        "field": "age_digits",
+        "lsb": 0,
+        "msb": 19,
+        "width": 20,
+        "wire": "u_cnn_roi_overlay/age_digits"
+      }
+    ],
+    "bits": [
+      {
+        "bit": 0,
+        "from": "u_cnn_roi_overlay/mailbox[0]",
+        "to": "u_cnn_roi_overlay/displayed[0]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[0]"
+        ]
+      },
+      {
+        "bit": 1,
+        "from": "u_cnn_roi_overlay/mailbox[1]",
+        "to": "u_cnn_roi_overlay/displayed[1]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[1]"
+        ]
+      },
+      {
+        "bit": 2,
+        "from": "u_cnn_roi_overlay/mailbox[2]",
+        "to": "u_cnn_roi_overlay/displayed[2]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[2]"
+        ]
+      },
+      {
+        "bit": 3,
+        "from": "u_cnn_roi_overlay/mailbox[3]",
+        "to": "u_cnn_roi_overlay/displayed[3]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[3]"
+        ]
+      },
+      {
+        "bit": 4,
+        "from": "u_cnn_roi_overlay/mailbox[4]",
+        "to": "u_cnn_roi_overlay/displayed[4]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[4]"
+        ]
+      },
+      {
+        "bit": 5,
+        "from": "u_cnn_roi_overlay/mailbox[5]",
+        "to": "u_cnn_roi_overlay/displayed[5]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[5]"
+        ]
+      },
+      {
+        "bit": 6,
+        "from": "u_cnn_roi_overlay/mailbox[6]",
+        "to": "u_cnn_roi_overlay/displayed[6]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[6]"
+        ]
+      },
+      {
+        "bit": 7,
+        "from": "u_cnn_roi_overlay/mailbox[7]",
+        "to": "u_cnn_roi_overlay/displayed[7]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[7]"
+        ]
+      },
+      {
+        "bit": 8,
+        "from": "u_cnn_roi_overlay/mailbox[8]",
+        "to": "u_cnn_roi_overlay/displayed[8]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[8]"
+        ]
+      },
+      {
+        "bit": 9,
+        "from": "u_cnn_roi_overlay/mailbox[9]",
+        "to": "u_cnn_roi_overlay/displayed[9]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[9]"
+        ]
+      },
+      {
+        "bit": 10,
+        "from": "u_cnn_roi_overlay/mailbox[10]",
+        "to": "u_cnn_roi_overlay/displayed[10]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[10]"
+        ]
+      },
+      {
+        "bit": 11,
+        "from": "u_cnn_roi_overlay/mailbox[11]",
+        "to": "u_cnn_roi_overlay/displayed[11]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[11]"
+        ]
+      },
+      {
+        "bit": 12,
+        "from": "u_cnn_roi_overlay/mailbox[12]",
+        "to": "u_cnn_roi_overlay/displayed[12]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[12]"
+        ]
+      },
+      {
+        "bit": 13,
+        "from": "u_cnn_roi_overlay/mailbox[13]",
+        "to": "u_cnn_roi_overlay/displayed[13]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[13]"
+        ]
+      },
+      {
+        "bit": 14,
+        "from": "u_cnn_roi_overlay/mailbox[14]",
+        "to": "u_cnn_roi_overlay/displayed[14]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[14]"
+        ]
+      },
+      {
+        "bit": 15,
+        "from": "u_cnn_roi_overlay/mailbox[15]",
+        "to": "u_cnn_roi_overlay/displayed[15]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[15]"
+        ]
+      },
+      {
+        "bit": 16,
+        "from": "u_cnn_roi_overlay/mailbox[16]",
+        "to": "u_cnn_roi_overlay/displayed[16]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[16]"
+        ]
+      },
+      {
+        "bit": 17,
+        "from": "u_cnn_roi_overlay/mailbox[17]",
+        "to": "u_cnn_roi_overlay/displayed[17]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[17]"
+        ]
+      },
+      {
+        "bit": 18,
+        "from": "u_cnn_roi_overlay/mailbox[18]",
+        "to": "u_cnn_roi_overlay/displayed[18]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[18]"
+        ]
+      },
+      {
+        "bit": 19,
+        "from": "u_cnn_roi_overlay/mailbox[19]",
+        "to": "u_cnn_roi_overlay/displayed[19]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/age_digits[19]"
+        ]
+      },
+      {
+        "bit": 20,
+        "from": "u_cnn_roi_overlay/mailbox[20]",
+        "to": "u_cnn_roi_overlay/displayed[20]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[0]"
+        ]
+      },
+      {
+        "bit": 21,
+        "from": "u_cnn_roi_overlay/mailbox[21]",
+        "to": "u_cnn_roi_overlay/displayed[21]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[1]"
+        ]
+      },
+      {
+        "bit": 22,
+        "from": "u_cnn_roi_overlay/mailbox[22]",
+        "to": "u_cnn_roi_overlay/displayed[22]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[2]"
+        ]
+      },
+      {
+        "bit": 23,
+        "from": "u_cnn_roi_overlay/mailbox[23]",
+        "to": "u_cnn_roi_overlay/displayed[23]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[3]"
+        ]
+      },
+      {
+        "bit": 24,
+        "from": "u_cnn_roi_overlay/mailbox[24]",
+        "to": "u_cnn_roi_overlay/displayed[24]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[4]"
+        ]
+      },
+      {
+        "bit": 25,
+        "from": "u_cnn_roi_overlay/mailbox[25]",
+        "to": "u_cnn_roi_overlay/displayed[25]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[5]"
+        ]
+      },
+      {
+        "bit": 26,
+        "from": "u_cnn_roi_overlay/mailbox[26]",
+        "to": "u_cnn_roi_overlay/displayed[26]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[6]"
+        ]
+      },
+      {
+        "bit": 27,
+        "from": "u_cnn_roi_overlay/mailbox[27]",
+        "to": "u_cnn_roi_overlay/displayed[27]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[7]"
+        ]
+      },
+      {
+        "bit": 28,
+        "from": "u_cnn_roi_overlay/mailbox[28]",
+        "to": "u_cnn_roi_overlay/displayed[28]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[8]"
+        ]
+      },
+      {
+        "bit": 29,
+        "from": "u_cnn_roi_overlay/mailbox[29]",
+        "to": "u_cnn_roi_overlay/displayed[29]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[9]"
+        ]
+      },
+      {
+        "bit": 30,
+        "from": "u_cnn_roi_overlay/mailbox[30]",
+        "to": "u_cnn_roi_overlay/displayed[30]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[10]"
+        ]
+      },
+      {
+        "bit": 31,
+        "from": "u_cnn_roi_overlay/mailbox[31]",
+        "to": "u_cnn_roi_overlay/displayed[31]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[11]"
+        ]
+      },
+      {
+        "bit": 32,
+        "from": "u_cnn_roi_overlay/mailbox[32]",
+        "to": "u_cnn_roi_overlay/displayed[32]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[12]"
+        ]
+      },
+      {
+        "bit": 33,
+        "from": "u_cnn_roi_overlay/mailbox[33]",
+        "to": "u_cnn_roi_overlay/displayed[33]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[13]"
+        ]
+      },
+      {
+        "bit": 34,
+        "from": "u_cnn_roi_overlay/mailbox[34]",
+        "to": "u_cnn_roi_overlay/displayed[34]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[14]"
+        ]
+      },
+      {
+        "bit": 35,
+        "from": "u_cnn_roi_overlay/mailbox[35]",
+        "to": "u_cnn_roi_overlay/displayed[35]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[15]"
+        ]
+      },
+      {
+        "bit": 36,
+        "from": "u_cnn_roi_overlay/mailbox[36]",
+        "to": "u_cnn_roi_overlay/displayed[36]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[16]"
+        ]
+      },
+      {
+        "bit": 37,
+        "from": "u_cnn_roi_overlay/mailbox[37]",
+        "to": "u_cnn_roi_overlay/displayed[37]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[17]"
+        ]
+      },
+      {
+        "bit": 38,
+        "from": "u_cnn_roi_overlay/mailbox[38]",
+        "to": "u_cnn_roi_overlay/displayed[38]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[18]"
+        ]
+      },
+      {
+        "bit": 39,
+        "from": "u_cnn_roi_overlay/mailbox[39]",
+        "to": "u_cnn_roi_overlay/displayed[39]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/infer_digits[19]"
+        ]
+      },
+      {
+        "bit": 40,
+        "from": "u_cnn_roi_overlay/mailbox[40]",
+        "to": "u_cnn_roi_overlay/displayed[40]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_flags[0]"
+        ]
+      },
+      {
+        "bit": 41,
+        "from": "u_cnn_roi_overlay/mailbox[41]",
+        "to": "u_cnn_roi_overlay/displayed[41]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_flags[1]"
+        ]
+      },
+      {
+        "bit": 42,
+        "from": "u_cnn_roi_overlay/mailbox[42]",
+        "to": "u_cnn_roi_overlay/displayed[42]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_flags[2]"
+        ]
+      },
+      {
+        "bit": 43,
+        "from": "u_cnn_roi_overlay/mailbox[43]",
+        "to": "u_cnn_roi_overlay/displayed[43]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[0]"
+        ]
+      },
+      {
+        "bit": 44,
+        "from": "u_cnn_roi_overlay/mailbox[44]",
+        "to": "u_cnn_roi_overlay/displayed[44]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[1]"
+        ]
+      },
+      {
+        "bit": 45,
+        "from": "u_cnn_roi_overlay/mailbox[45]",
+        "to": "u_cnn_roi_overlay/displayed[45]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[2]"
+        ]
+      },
+      {
+        "bit": 46,
+        "from": "u_cnn_roi_overlay/mailbox[46]",
+        "to": "u_cnn_roi_overlay/displayed[46]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[3]"
+        ]
+      },
+      {
+        "bit": 47,
+        "from": "u_cnn_roi_overlay/mailbox[47]",
+        "to": "u_cnn_roi_overlay/displayed[47]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[4]"
+        ]
+      },
+      {
+        "bit": 48,
+        "from": "u_cnn_roi_overlay/mailbox[48]",
+        "to": "u_cnn_roi_overlay/displayed[48]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[5]"
+        ]
+      },
+      {
+        "bit": 49,
+        "from": "u_cnn_roi_overlay/mailbox[49]",
+        "to": "u_cnn_roi_overlay/displayed[49]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[6]"
+        ]
+      },
+      {
+        "bit": 50,
+        "from": "u_cnn_roi_overlay/mailbox[50]",
+        "to": "u_cnn_roi_overlay/displayed[50]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[7]"
+        ]
+      },
+      {
+        "bit": 51,
+        "from": "u_cnn_roi_overlay/mailbox[51]",
+        "to": "u_cnn_roi_overlay/displayed[51]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[8]"
+        ]
+      },
+      {
+        "bit": 52,
+        "from": "u_cnn_roi_overlay/mailbox[52]",
+        "to": "u_cnn_roi_overlay/displayed[52]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[9]"
+        ]
+      },
+      {
+        "bit": 53,
+        "from": "u_cnn_roi_overlay/mailbox[53]",
+        "to": "u_cnn_roi_overlay/displayed[53]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[10]"
+        ]
+      },
+      {
+        "bit": 54,
+        "from": "u_cnn_roi_overlay/mailbox[54]",
+        "to": "u_cnn_roi_overlay/displayed[54]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[11]"
+        ]
+      },
+      {
+        "bit": 55,
+        "from": "u_cnn_roi_overlay/mailbox[55]",
+        "to": "u_cnn_roi_overlay/displayed[55]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[12]"
+        ]
+      },
+      {
+        "bit": 56,
+        "from": "u_cnn_roi_overlay/mailbox[56]",
+        "to": "u_cnn_roi_overlay/displayed[56]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[13]"
+        ]
+      },
+      {
+        "bit": 57,
+        "from": "u_cnn_roi_overlay/mailbox[57]",
+        "to": "u_cnn_roi_overlay/displayed[57]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[14]"
+        ]
+      },
+      {
+        "bit": 58,
+        "from": "u_cnn_roi_overlay/mailbox[58]",
+        "to": "u_cnn_roi_overlay/displayed[58]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[15]"
+        ]
+      },
+      {
+        "bit": 59,
+        "from": "u_cnn_roi_overlay/mailbox[59]",
+        "to": "u_cnn_roi_overlay/displayed[59]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[16]"
+        ]
+      },
+      {
+        "bit": 60,
+        "from": "u_cnn_roi_overlay/mailbox[60]",
+        "to": "u_cnn_roi_overlay/displayed[60]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[17]"
+        ]
+      },
+      {
+        "bit": 61,
+        "from": "u_cnn_roi_overlay/mailbox[61]",
+        "to": "u_cnn_roi_overlay/displayed[61]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[18]"
+        ]
+      },
+      {
+        "bit": 62,
+        "from": "u_cnn_roi_overlay/mailbox[62]",
+        "to": "u_cnn_roi_overlay/displayed[62]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[19]"
+        ]
+      },
+      {
+        "bit": 63,
+        "from": "u_cnn_roi_overlay/mailbox[63]",
+        "to": "u_cnn_roi_overlay/displayed[63]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[20]"
+        ]
+      },
+      {
+        "bit": 64,
+        "from": "u_cnn_roi_overlay/mailbox[64]",
+        "to": "u_cnn_roi_overlay/displayed[64]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[21]"
+        ]
+      },
+      {
+        "bit": 65,
+        "from": "u_cnn_roi_overlay/mailbox[65]",
+        "to": "u_cnn_roi_overlay/displayed[65]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[22]"
+        ]
+      },
+      {
+        "bit": 66,
+        "from": "u_cnn_roi_overlay/mailbox[66]",
+        "to": "u_cnn_roi_overlay/displayed[66]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[23]"
+        ]
+      },
+      {
+        "bit": 67,
+        "from": "u_cnn_roi_overlay/mailbox[67]",
+        "to": "u_cnn_roi_overlay/displayed[67]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[24]"
+        ]
+      },
+      {
+        "bit": 68,
+        "from": "u_cnn_roi_overlay/mailbox[68]",
+        "to": "u_cnn_roi_overlay/displayed[68]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[25]"
+        ]
+      },
+      {
+        "bit": 69,
+        "from": "u_cnn_roi_overlay/mailbox[69]",
+        "to": "u_cnn_roi_overlay/displayed[69]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[26]"
+        ]
+      },
+      {
+        "bit": 70,
+        "from": "u_cnn_roi_overlay/mailbox[70]",
+        "to": "u_cnn_roi_overlay/displayed[70]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[27]"
+        ]
+      },
+      {
+        "bit": 71,
+        "from": "u_cnn_roi_overlay/mailbox[71]",
+        "to": "u_cnn_roi_overlay/displayed[71]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[28]"
+        ]
+      },
+      {
+        "bit": 72,
+        "from": "u_cnn_roi_overlay/mailbox[72]",
+        "to": "u_cnn_roi_overlay/displayed[72]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[29]"
+        ]
+      },
+      {
+        "bit": 73,
+        "from": "u_cnn_roi_overlay/mailbox[73]",
+        "to": "u_cnn_roi_overlay/displayed[73]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[30]"
+        ]
+      },
+      {
+        "bit": 74,
+        "from": "u_cnn_roi_overlay/mailbox[74]",
+        "to": "u_cnn_roi_overlay/displayed[74]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/interval_cycles[31]"
+        ]
+      },
+      {
+        "bit": 75,
+        "from": "u_cnn_roi_overlay/mailbox[75]",
+        "to": "u_cnn_roi_overlay/displayed[75]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[0]"
+        ]
+      },
+      {
+        "bit": 76,
+        "from": "u_cnn_roi_overlay/mailbox[76]",
+        "to": "u_cnn_roi_overlay/displayed[76]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[1]"
+        ]
+      },
+      {
+        "bit": 77,
+        "from": "u_cnn_roi_overlay/mailbox[77]",
+        "to": "u_cnn_roi_overlay/displayed[77]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[2]"
+        ]
+      },
+      {
+        "bit": 78,
+        "from": "u_cnn_roi_overlay/mailbox[78]",
+        "to": "u_cnn_roi_overlay/displayed[78]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[3]"
+        ]
+      },
+      {
+        "bit": 79,
+        "from": "u_cnn_roi_overlay/mailbox[79]",
+        "to": "u_cnn_roi_overlay/displayed[79]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[4]"
+        ]
+      },
+      {
+        "bit": 80,
+        "from": "u_cnn_roi_overlay/mailbox[80]",
+        "to": "u_cnn_roi_overlay/displayed[80]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[5]"
+        ]
+      },
+      {
+        "bit": 81,
+        "from": "u_cnn_roi_overlay/mailbox[81]",
+        "to": "u_cnn_roi_overlay/displayed[81]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[6]"
+        ]
+      },
+      {
+        "bit": 82,
+        "from": "u_cnn_roi_overlay/mailbox[82]",
+        "to": "u_cnn_roi_overlay/displayed[82]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[7]"
+        ]
+      },
+      {
+        "bit": 83,
+        "from": "u_cnn_roi_overlay/mailbox[83]",
+        "to": "u_cnn_roi_overlay/displayed[83]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[8]"
+        ]
+      },
+      {
+        "bit": 84,
+        "from": "u_cnn_roi_overlay/mailbox[84]",
+        "to": "u_cnn_roi_overlay/displayed[84]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[9]"
+        ]
+      },
+      {
+        "bit": 85,
+        "from": "u_cnn_roi_overlay/mailbox[85]",
+        "to": "u_cnn_roi_overlay/displayed[85]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[10]"
+        ]
+      },
+      {
+        "bit": 86,
+        "from": "u_cnn_roi_overlay/mailbox[86]",
+        "to": "u_cnn_roi_overlay/displayed[86]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[11]"
+        ]
+      },
+      {
+        "bit": 87,
+        "from": "u_cnn_roi_overlay/mailbox[87]",
+        "to": "u_cnn_roi_overlay/displayed[87]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[12]"
+        ]
+      },
+      {
+        "bit": 88,
+        "from": "u_cnn_roi_overlay/mailbox[88]",
+        "to": "u_cnn_roi_overlay/displayed[88]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[13]"
+        ]
+      },
+      {
+        "bit": 89,
+        "from": "u_cnn_roi_overlay/mailbox[89]",
+        "to": "u_cnn_roi_overlay/displayed[89]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[14]"
+        ]
+      },
+      {
+        "bit": 90,
+        "from": "u_cnn_roi_overlay/mailbox[90]",
+        "to": "u_cnn_roi_overlay/displayed[90]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[15]"
+        ]
+      },
+      {
+        "bit": 91,
+        "from": "u_cnn_roi_overlay/mailbox[91]",
+        "to": "u_cnn_roi_overlay/displayed[91]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[16]"
+        ]
+      },
+      {
+        "bit": 92,
+        "from": "u_cnn_roi_overlay/mailbox[92]",
+        "to": "u_cnn_roi_overlay/displayed[92]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[17]"
+        ]
+      },
+      {
+        "bit": 93,
+        "from": "u_cnn_roi_overlay/mailbox[93]",
+        "to": "u_cnn_roi_overlay/displayed[93]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[18]"
+        ]
+      },
+      {
+        "bit": 94,
+        "from": "u_cnn_roi_overlay/mailbox[94]",
+        "to": "u_cnn_roi_overlay/displayed[94]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[19]"
+        ]
+      },
+      {
+        "bit": 95,
+        "from": "u_cnn_roi_overlay/mailbox[95]",
+        "to": "u_cnn_roi_overlay/displayed[95]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[20]"
+        ]
+      },
+      {
+        "bit": 96,
+        "from": "u_cnn_roi_overlay/mailbox[96]",
+        "to": "u_cnn_roi_overlay/displayed[96]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[21]"
+        ]
+      },
+      {
+        "bit": 97,
+        "from": "u_cnn_roi_overlay/mailbox[97]",
+        "to": "u_cnn_roi_overlay/displayed[97]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[22]"
+        ]
+      },
+      {
+        "bit": 98,
+        "from": "u_cnn_roi_overlay/mailbox[98]",
+        "to": "u_cnn_roi_overlay/displayed[98]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[23]"
+        ]
+      },
+      {
+        "bit": 99,
+        "from": "u_cnn_roi_overlay/mailbox[99]",
+        "to": "u_cnn_roi_overlay/displayed[99]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[24]"
+        ]
+      },
+      {
+        "bit": 100,
+        "from": "u_cnn_roi_overlay/mailbox[100]",
+        "to": "u_cnn_roi_overlay/displayed[100]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[25]"
+        ]
+      },
+      {
+        "bit": 101,
+        "from": "u_cnn_roi_overlay/mailbox[101]",
+        "to": "u_cnn_roi_overlay/displayed[101]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[26]"
+        ]
+      },
+      {
+        "bit": 102,
+        "from": "u_cnn_roi_overlay/mailbox[102]",
+        "to": "u_cnn_roi_overlay/displayed[102]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[27]"
+        ]
+      },
+      {
+        "bit": 103,
+        "from": "u_cnn_roi_overlay/mailbox[103]",
+        "to": "u_cnn_roi_overlay/displayed[103]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[28]"
+        ]
+      },
+      {
+        "bit": 104,
+        "from": "u_cnn_roi_overlay/mailbox[104]",
+        "to": "u_cnn_roi_overlay/displayed[104]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[29]"
+        ]
+      },
+      {
+        "bit": 105,
+        "from": "u_cnn_roi_overlay/mailbox[105]",
+        "to": "u_cnn_roi_overlay/displayed[105]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[30]"
+        ]
+      },
+      {
+        "bit": 106,
+        "from": "u_cnn_roi_overlay/mailbox[106]",
+        "to": "u_cnn_roi_overlay/displayed[106]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/wait_cycles[31]"
+        ]
+      },
+      {
+        "bit": 107,
+        "from": "u_cnn_roi_overlay/mailbox[107]",
+        "to": "u_cnn_roi_overlay/displayed[107]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[0]"
+        ]
+      },
+      {
+        "bit": 108,
+        "from": "u_cnn_roi_overlay/mailbox[108]",
+        "to": "u_cnn_roi_overlay/displayed[108]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[1]"
+        ]
+      },
+      {
+        "bit": 109,
+        "from": "u_cnn_roi_overlay/mailbox[109]",
+        "to": "u_cnn_roi_overlay/displayed[109]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[2]"
+        ]
+      },
+      {
+        "bit": 110,
+        "from": "u_cnn_roi_overlay/mailbox[110]",
+        "to": "u_cnn_roi_overlay/displayed[110]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[3]"
+        ]
+      },
+      {
+        "bit": 111,
+        "from": "u_cnn_roi_overlay/mailbox[111]",
+        "to": "u_cnn_roi_overlay/displayed[111]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[4]"
+        ]
+      },
+      {
+        "bit": 112,
+        "from": "u_cnn_roi_overlay/mailbox[112]",
+        "to": "u_cnn_roi_overlay/displayed[112]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[5]"
+        ]
+      },
+      {
+        "bit": 113,
+        "from": "u_cnn_roi_overlay/mailbox[113]",
+        "to": "u_cnn_roi_overlay/displayed[113]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[6]"
+        ]
+      },
+      {
+        "bit": 114,
+        "from": "u_cnn_roi_overlay/mailbox[114]",
+        "to": "u_cnn_roi_overlay/displayed[114]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[7]"
+        ]
+      },
+      {
+        "bit": 115,
+        "from": "u_cnn_roi_overlay/mailbox[115]",
+        "to": "u_cnn_roi_overlay/displayed[115]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[8]"
+        ]
+      },
+      {
+        "bit": 116,
+        "from": "u_cnn_roi_overlay/mailbox[116]",
+        "to": "u_cnn_roi_overlay/displayed[116]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[9]"
+        ]
+      },
+      {
+        "bit": 117,
+        "from": "u_cnn_roi_overlay/mailbox[117]",
+        "to": "u_cnn_roi_overlay/displayed[117]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[10]"
+        ]
+      },
+      {
+        "bit": 118,
+        "from": "u_cnn_roi_overlay/mailbox[118]",
+        "to": "u_cnn_roi_overlay/displayed[118]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[11]"
+        ]
+      },
+      {
+        "bit": 119,
+        "from": "u_cnn_roi_overlay/mailbox[119]",
+        "to": "u_cnn_roi_overlay/displayed[119]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[12]"
+        ]
+      },
+      {
+        "bit": 120,
+        "from": "u_cnn_roi_overlay/mailbox[120]",
+        "to": "u_cnn_roi_overlay/displayed[120]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[13]"
+        ]
+      },
+      {
+        "bit": 121,
+        "from": "u_cnn_roi_overlay/mailbox[121]",
+        "to": "u_cnn_roi_overlay/displayed[121]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[14]"
+        ]
+      },
+      {
+        "bit": 122,
+        "from": "u_cnn_roi_overlay/mailbox[122]",
+        "to": "u_cnn_roi_overlay/displayed[122]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[15]"
+        ]
+      },
+      {
+        "bit": 123,
+        "from": "u_cnn_roi_overlay/mailbox[123]",
+        "to": "u_cnn_roi_overlay/displayed[123]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[16]"
+        ]
+      },
+      {
+        "bit": 124,
+        "from": "u_cnn_roi_overlay/mailbox[124]",
+        "to": "u_cnn_roi_overlay/displayed[124]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[17]"
+        ]
+      },
+      {
+        "bit": 125,
+        "from": "u_cnn_roi_overlay/mailbox[125]",
+        "to": "u_cnn_roi_overlay/displayed[125]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[18]"
+        ]
+      },
+      {
+        "bit": 126,
+        "from": "u_cnn_roi_overlay/mailbox[126]",
+        "to": "u_cnn_roi_overlay/displayed[126]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[19]"
+        ]
+      },
+      {
+        "bit": 127,
+        "from": "u_cnn_roi_overlay/mailbox[127]",
+        "to": "u_cnn_roi_overlay/displayed[127]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[20]"
+        ]
+      },
+      {
+        "bit": 128,
+        "from": "u_cnn_roi_overlay/mailbox[128]",
+        "to": "u_cnn_roi_overlay/displayed[128]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[21]"
+        ]
+      },
+      {
+        "bit": 129,
+        "from": "u_cnn_roi_overlay/mailbox[129]",
+        "to": "u_cnn_roi_overlay/displayed[129]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[22]"
+        ]
+      },
+      {
+        "bit": 130,
+        "from": "u_cnn_roi_overlay/mailbox[130]",
+        "to": "u_cnn_roi_overlay/displayed[130]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[23]"
+        ]
+      },
+      {
+        "bit": 131,
+        "from": "u_cnn_roi_overlay/mailbox[131]",
+        "to": "u_cnn_roi_overlay/displayed[131]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[24]"
+        ]
+      },
+      {
+        "bit": 132,
+        "from": "u_cnn_roi_overlay/mailbox[132]",
+        "to": "u_cnn_roi_overlay/displayed[132]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[25]"
+        ]
+      },
+      {
+        "bit": 133,
+        "from": "u_cnn_roi_overlay/mailbox[133]",
+        "to": "u_cnn_roi_overlay/displayed[133]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[26]"
+        ]
+      },
+      {
+        "bit": 134,
+        "from": "u_cnn_roi_overlay/mailbox[134]",
+        "to": "u_cnn_roi_overlay/displayed[134]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[27]"
+        ]
+      },
+      {
+        "bit": 135,
+        "from": "u_cnn_roi_overlay/mailbox[135]",
+        "to": "u_cnn_roi_overlay/displayed[135]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[28]"
+        ]
+      },
+      {
+        "bit": 136,
+        "from": "u_cnn_roi_overlay/mailbox[136]",
+        "to": "u_cnn_roi_overlay/displayed[136]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[29]"
+        ]
+      },
+      {
+        "bit": 137,
+        "from": "u_cnn_roi_overlay/mailbox[137]",
+        "to": "u_cnn_roi_overlay/displayed[137]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[30]"
+        ]
+      },
+      {
+        "bit": 138,
+        "from": "u_cnn_roi_overlay/mailbox[138]",
+        "to": "u_cnn_roi_overlay/displayed[138]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/tx_cycles[31]"
+        ]
+      },
+      {
+        "bit": 139,
+        "from": "u_cnn_roi_overlay/mailbox[139]",
+        "to": "u_cnn_roi_overlay/displayed[139]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[0]"
+        ]
+      },
+      {
+        "bit": 140,
+        "from": "u_cnn_roi_overlay/mailbox[140]",
+        "to": "u_cnn_roi_overlay/displayed[140]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[1]"
+        ]
+      },
+      {
+        "bit": 141,
+        "from": "u_cnn_roi_overlay/mailbox[141]",
+        "to": "u_cnn_roi_overlay/displayed[141]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[2]"
+        ]
+      },
+      {
+        "bit": 142,
+        "from": "u_cnn_roi_overlay/mailbox[142]",
+        "to": "u_cnn_roi_overlay/displayed[142]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[3]"
+        ]
+      },
+      {
+        "bit": 143,
+        "from": "u_cnn_roi_overlay/mailbox[143]",
+        "to": "u_cnn_roi_overlay/displayed[143]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[4]"
+        ]
+      },
+      {
+        "bit": 144,
+        "from": "u_cnn_roi_overlay/mailbox[144]",
+        "to": "u_cnn_roi_overlay/displayed[144]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[5]"
+        ]
+      },
+      {
+        "bit": 145,
+        "from": "u_cnn_roi_overlay/mailbox[145]",
+        "to": "u_cnn_roi_overlay/displayed[145]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[6]"
+        ]
+      },
+      {
+        "bit": 146,
+        "from": "u_cnn_roi_overlay/mailbox[146]",
+        "to": "u_cnn_roi_overlay/displayed[146]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[7]"
+        ]
+      },
+      {
+        "bit": 147,
+        "from": "u_cnn_roi_overlay/mailbox[147]",
+        "to": "u_cnn_roi_overlay/displayed[147]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[8]"
+        ]
+      },
+      {
+        "bit": 148,
+        "from": "u_cnn_roi_overlay/mailbox[148]",
+        "to": "u_cnn_roi_overlay/displayed[148]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[9]"
+        ]
+      },
+      {
+        "bit": 149,
+        "from": "u_cnn_roi_overlay/mailbox[149]",
+        "to": "u_cnn_roi_overlay/displayed[149]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[10]"
+        ]
+      },
+      {
+        "bit": 150,
+        "from": "u_cnn_roi_overlay/mailbox[150]",
+        "to": "u_cnn_roi_overlay/displayed[150]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[11]"
+        ]
+      },
+      {
+        "bit": 151,
+        "from": "u_cnn_roi_overlay/mailbox[151]",
+        "to": "u_cnn_roi_overlay/displayed[151]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[12]"
+        ]
+      },
+      {
+        "bit": 152,
+        "from": "u_cnn_roi_overlay/mailbox[152]",
+        "to": "u_cnn_roi_overlay/displayed[152]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[13]"
+        ]
+      },
+      {
+        "bit": 153,
+        "from": "u_cnn_roi_overlay/mailbox[153]",
+        "to": "u_cnn_roi_overlay/displayed[153]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[14]"
+        ]
+      },
+      {
+        "bit": 154,
+        "from": "u_cnn_roi_overlay/mailbox[154]",
+        "to": "u_cnn_roi_overlay/displayed[154]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[15]"
+        ]
+      },
+      {
+        "bit": 155,
+        "from": "u_cnn_roi_overlay/mailbox[155]",
+        "to": "u_cnn_roi_overlay/displayed[155]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[16]"
+        ]
+      },
+      {
+        "bit": 156,
+        "from": "u_cnn_roi_overlay/mailbox[156]",
+        "to": "u_cnn_roi_overlay/displayed[156]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[17]"
+        ]
+      },
+      {
+        "bit": 157,
+        "from": "u_cnn_roi_overlay/mailbox[157]",
+        "to": "u_cnn_roi_overlay/displayed[157]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[18]"
+        ]
+      },
+      {
+        "bit": 158,
+        "from": "u_cnn_roi_overlay/mailbox[158]",
+        "to": "u_cnn_roi_overlay/displayed[158]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[19]"
+        ]
+      },
+      {
+        "bit": 159,
+        "from": "u_cnn_roi_overlay/mailbox[159]",
+        "to": "u_cnn_roi_overlay/displayed[159]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[20]"
+        ]
+      },
+      {
+        "bit": 160,
+        "from": "u_cnn_roi_overlay/mailbox[160]",
+        "to": "u_cnn_roi_overlay/displayed[160]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[21]"
+        ]
+      },
+      {
+        "bit": 161,
+        "from": "u_cnn_roi_overlay/mailbox[161]",
+        "to": "u_cnn_roi_overlay/displayed[161]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[22]"
+        ]
+      },
+      {
+        "bit": 162,
+        "from": "u_cnn_roi_overlay/mailbox[162]",
+        "to": "u_cnn_roi_overlay/displayed[162]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[23]"
+        ]
+      },
+      {
+        "bit": 163,
+        "from": "u_cnn_roi_overlay/mailbox[163]",
+        "to": "u_cnn_roi_overlay/displayed[163]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[24]"
+        ]
+      },
+      {
+        "bit": 164,
+        "from": "u_cnn_roi_overlay/mailbox[164]",
+        "to": "u_cnn_roi_overlay/displayed[164]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[25]"
+        ]
+      },
+      {
+        "bit": 165,
+        "from": "u_cnn_roi_overlay/mailbox[165]",
+        "to": "u_cnn_roi_overlay/displayed[165]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[26]"
+        ]
+      },
+      {
+        "bit": 166,
+        "from": "u_cnn_roi_overlay/mailbox[166]",
+        "to": "u_cnn_roi_overlay/displayed[166]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[27]"
+        ]
+      },
+      {
+        "bit": 167,
+        "from": "u_cnn_roi_overlay/mailbox[167]",
+        "to": "u_cnn_roi_overlay/displayed[167]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[28]"
+        ]
+      },
+      {
+        "bit": 168,
+        "from": "u_cnn_roi_overlay/mailbox[168]",
+        "to": "u_cnn_roi_overlay/displayed[168]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[29]"
+        ]
+      },
+      {
+        "bit": 169,
+        "from": "u_cnn_roi_overlay/mailbox[169]",
+        "to": "u_cnn_roi_overlay/displayed[169]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[30]"
+        ]
+      },
+      {
+        "bit": 170,
+        "from": "u_cnn_roi_overlay/mailbox[170]",
+        "to": "u_cnn_roi_overlay/displayed[170]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/cap_cycles[31]"
+        ]
+      },
+      {
+        "bit": 171,
+        "from": "u_cnn_roi_overlay/mailbox[171]",
+        "to": "u_cnn_roi_overlay/displayed[171]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[0]"
+        ]
+      },
+      {
+        "bit": 172,
+        "from": "u_cnn_roi_overlay/mailbox[172]",
+        "to": "u_cnn_roi_overlay/displayed[172]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[1]"
+        ]
+      },
+      {
+        "bit": 173,
+        "from": "u_cnn_roi_overlay/mailbox[173]",
+        "to": "u_cnn_roi_overlay/displayed[173]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[2]"
+        ]
+      },
+      {
+        "bit": 174,
+        "from": "u_cnn_roi_overlay/mailbox[174]",
+        "to": "u_cnn_roi_overlay/displayed[174]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[3]"
+        ]
+      },
+      {
+        "bit": 175,
+        "from": "u_cnn_roi_overlay/mailbox[175]",
+        "to": "u_cnn_roi_overlay/displayed[175]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[4]"
+        ]
+      },
+      {
+        "bit": 176,
+        "from": "u_cnn_roi_overlay/mailbox[176]",
+        "to": "u_cnn_roi_overlay/displayed[176]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[5]"
+        ]
+      },
+      {
+        "bit": 177,
+        "from": "u_cnn_roi_overlay/mailbox[177]",
+        "to": "u_cnn_roi_overlay/displayed[177]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[6]"
+        ]
+      },
+      {
+        "bit": 178,
+        "from": "u_cnn_roi_overlay/mailbox[178]",
+        "to": "u_cnn_roi_overlay/displayed[178]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[7]"
+        ]
+      },
+      {
+        "bit": 179,
+        "from": "u_cnn_roi_overlay/mailbox[179]",
+        "to": "u_cnn_roi_overlay/displayed[179]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[8]"
+        ]
+      },
+      {
+        "bit": 180,
+        "from": "u_cnn_roi_overlay/mailbox[180]",
+        "to": "u_cnn_roi_overlay/displayed[180]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[9]"
+        ]
+      },
+      {
+        "bit": 181,
+        "from": "u_cnn_roi_overlay/mailbox[181]",
+        "to": "u_cnn_roi_overlay/displayed[181]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[10]"
+        ]
+      },
+      {
+        "bit": 182,
+        "from": "u_cnn_roi_overlay/mailbox[182]",
+        "to": "u_cnn_roi_overlay/displayed[182]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[11]"
+        ]
+      },
+      {
+        "bit": 183,
+        "from": "u_cnn_roi_overlay/mailbox[183]",
+        "to": "u_cnn_roi_overlay/displayed[183]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[12]"
+        ]
+      },
+      {
+        "bit": 184,
+        "from": "u_cnn_roi_overlay/mailbox[184]",
+        "to": "u_cnn_roi_overlay/displayed[184]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[13]"
+        ]
+      },
+      {
+        "bit": 185,
+        "from": "u_cnn_roi_overlay/mailbox[185]",
+        "to": "u_cnn_roi_overlay/displayed[185]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[14]"
+        ]
+      },
+      {
+        "bit": 186,
+        "from": "u_cnn_roi_overlay/mailbox[186]",
+        "to": "u_cnn_roi_overlay/displayed[186]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[15]"
+        ]
+      },
+      {
+        "bit": 187,
+        "from": "u_cnn_roi_overlay/mailbox[187]",
+        "to": "u_cnn_roi_overlay/displayed[187]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[16]"
+        ]
+      },
+      {
+        "bit": 188,
+        "from": "u_cnn_roi_overlay/mailbox[188]",
+        "to": "u_cnn_roi_overlay/displayed[188]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[17]"
+        ]
+      },
+      {
+        "bit": 189,
+        "from": "u_cnn_roi_overlay/mailbox[189]",
+        "to": "u_cnn_roi_overlay/displayed[189]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[18]"
+        ]
+      },
+      {
+        "bit": 190,
+        "from": "u_cnn_roi_overlay/mailbox[190]",
+        "to": "u_cnn_roi_overlay/displayed[190]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[19]"
+        ]
+      },
+      {
+        "bit": 191,
+        "from": "u_cnn_roi_overlay/mailbox[191]",
+        "to": "u_cnn_roi_overlay/displayed[191]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[20]"
+        ]
+      },
+      {
+        "bit": 192,
+        "from": "u_cnn_roi_overlay/mailbox[192]",
+        "to": "u_cnn_roi_overlay/displayed[192]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[21]"
+        ]
+      },
+      {
+        "bit": 193,
+        "from": "u_cnn_roi_overlay/mailbox[193]",
+        "to": "u_cnn_roi_overlay/displayed[193]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[22]"
+        ]
+      },
+      {
+        "bit": 194,
+        "from": "u_cnn_roi_overlay/mailbox[194]",
+        "to": "u_cnn_roi_overlay/displayed[194]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[23]"
+        ]
+      },
+      {
+        "bit": 195,
+        "from": "u_cnn_roi_overlay/mailbox[195]",
+        "to": "u_cnn_roi_overlay/displayed[195]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[24]"
+        ]
+      },
+      {
+        "bit": 196,
+        "from": "u_cnn_roi_overlay/mailbox[196]",
+        "to": "u_cnn_roi_overlay/displayed[196]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[25]"
+        ]
+      },
+      {
+        "bit": 197,
+        "from": "u_cnn_roi_overlay/mailbox[197]",
+        "to": "u_cnn_roi_overlay/displayed[197]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[26]"
+        ]
+      },
+      {
+        "bit": 198,
+        "from": "u_cnn_roi_overlay/mailbox[198]",
+        "to": "u_cnn_roi_overlay/displayed[198]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[27]"
+        ]
+      },
+      {
+        "bit": 199,
+        "from": "u_cnn_roi_overlay/mailbox[199]",
+        "to": "u_cnn_roi_overlay/displayed[199]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[28]"
+        ]
+      },
+      {
+        "bit": 200,
+        "from": "u_cnn_roi_overlay/mailbox[200]",
+        "to": "u_cnn_roi_overlay/displayed[200]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[29]"
+        ]
+      },
+      {
+        "bit": 201,
+        "from": "u_cnn_roi_overlay/mailbox[201]",
+        "to": "u_cnn_roi_overlay/displayed[201]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[30]"
+        ]
+      },
+      {
+        "bit": 202,
+        "from": "u_cnn_roi_overlay/mailbox[202]",
+        "to": "u_cnn_roi_overlay/displayed[202]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/perf_frame[31]"
+        ]
+      },
+      {
+        "bit": 203,
+        "from": "u_cnn_roi_overlay/mailbox[203]",
+        "to": "u_cnn_roi_overlay/displayed[203]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[0]"
+        ]
+      },
+      {
+        "bit": 204,
+        "from": "u_cnn_roi_overlay/mailbox[204]",
+        "to": "u_cnn_roi_overlay/displayed[204]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[1]"
+        ]
+      },
+      {
+        "bit": 205,
+        "from": "u_cnn_roi_overlay/mailbox[205]",
+        "to": "u_cnn_roi_overlay/displayed[205]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[2]"
+        ]
+      },
+      {
+        "bit": 206,
+        "from": "u_cnn_roi_overlay/mailbox[206]",
+        "to": "u_cnn_roi_overlay/displayed[206]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[3]"
+        ]
+      },
+      {
+        "bit": 207,
+        "from": "u_cnn_roi_overlay/mailbox[207]",
+        "to": "u_cnn_roi_overlay/displayed[207]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[4]"
+        ]
+      },
+      {
+        "bit": 208,
+        "from": "u_cnn_roi_overlay/mailbox[208]",
+        "to": "u_cnn_roi_overlay/displayed[208]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[5]"
+        ]
+      },
+      {
+        "bit": 209,
+        "from": "u_cnn_roi_overlay/mailbox[209]",
+        "to": "u_cnn_roi_overlay/displayed[209]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[6]"
+        ]
+      },
+      {
+        "bit": 210,
+        "from": "u_cnn_roi_overlay/mailbox[210]",
+        "to": "u_cnn_roi_overlay/displayed[210]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[7]"
+        ]
+      },
+      {
+        "bit": 211,
+        "from": "u_cnn_roi_overlay/mailbox[211]",
+        "to": "u_cnn_roi_overlay/displayed[211]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[8]"
+        ]
+      },
+      {
+        "bit": 212,
+        "from": "u_cnn_roi_overlay/mailbox[212]",
+        "to": "u_cnn_roi_overlay/displayed[212]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[9]"
+        ]
+      },
+      {
+        "bit": 213,
+        "from": "u_cnn_roi_overlay/mailbox[213]",
+        "to": "u_cnn_roi_overlay/displayed[213]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[10]"
+        ]
+      },
+      {
+        "bit": 214,
+        "from": "u_cnn_roi_overlay/mailbox[214]",
+        "to": "u_cnn_roi_overlay/displayed[214]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[11]"
+        ]
+      },
+      {
+        "bit": 215,
+        "from": "u_cnn_roi_overlay/mailbox[215]",
+        "to": "u_cnn_roi_overlay/displayed[215]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[12]"
+        ]
+      },
+      {
+        "bit": 216,
+        "from": "u_cnn_roi_overlay/mailbox[216]",
+        "to": "u_cnn_roi_overlay/displayed[216]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[13]"
+        ]
+      },
+      {
+        "bit": 217,
+        "from": "u_cnn_roi_overlay/mailbox[217]",
+        "to": "u_cnn_roi_overlay/displayed[217]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[14]"
+        ]
+      },
+      {
+        "bit": 218,
+        "from": "u_cnn_roi_overlay/mailbox[218]",
+        "to": "u_cnn_roi_overlay/displayed[218]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[15]"
+        ]
+      },
+      {
+        "bit": 219,
+        "from": "u_cnn_roi_overlay/mailbox[219]",
+        "to": "u_cnn_roi_overlay/displayed[219]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[16]"
+        ]
+      },
+      {
+        "bit": 220,
+        "from": "u_cnn_roi_overlay/mailbox[220]",
+        "to": "u_cnn_roi_overlay/displayed[220]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[17]"
+        ]
+      },
+      {
+        "bit": 221,
+        "from": "u_cnn_roi_overlay/mailbox[221]",
+        "to": "u_cnn_roi_overlay/displayed[221]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[18]"
+        ]
+      },
+      {
+        "bit": 222,
+        "from": "u_cnn_roi_overlay/mailbox[222]",
+        "to": "u_cnn_roi_overlay/displayed[222]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[19]"
+        ]
+      },
+      {
+        "bit": 223,
+        "from": "u_cnn_roi_overlay/mailbox[223]",
+        "to": "u_cnn_roi_overlay/displayed[223]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[20]"
+        ]
+      },
+      {
+        "bit": 224,
+        "from": "u_cnn_roi_overlay/mailbox[224]",
+        "to": "u_cnn_roi_overlay/displayed[224]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[21]"
+        ]
+      },
+      {
+        "bit": 225,
+        "from": "u_cnn_roi_overlay/mailbox[225]",
+        "to": "u_cnn_roi_overlay/displayed[225]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[22]"
+        ]
+      },
+      {
+        "bit": 226,
+        "from": "u_cnn_roi_overlay/mailbox[226]",
+        "to": "u_cnn_roi_overlay/displayed[226]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[23]"
+        ]
+      },
+      {
+        "bit": 227,
+        "from": "u_cnn_roi_overlay/mailbox[227]",
+        "to": "u_cnn_roi_overlay/displayed[227]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[24]"
+        ]
+      },
+      {
+        "bit": 228,
+        "from": "u_cnn_roi_overlay/mailbox[228]",
+        "to": "u_cnn_roi_overlay/displayed[228]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[25]"
+        ]
+      },
+      {
+        "bit": 229,
+        "from": "u_cnn_roi_overlay/mailbox[229]",
+        "to": "u_cnn_roi_overlay/displayed[229]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[26]"
+        ]
+      },
+      {
+        "bit": 230,
+        "from": "u_cnn_roi_overlay/mailbox[230]",
+        "to": "u_cnn_roi_overlay/displayed[230]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[27]"
+        ]
+      },
+      {
+        "bit": 231,
+        "from": "u_cnn_roi_overlay/mailbox[231]",
+        "to": "u_cnn_roi_overlay/displayed[231]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[28]"
+        ]
+      },
+      {
+        "bit": 232,
+        "from": "u_cnn_roi_overlay/mailbox[232]",
+        "to": "u_cnn_roi_overlay/displayed[232]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[29]"
+        ]
+      },
+      {
+        "bit": 233,
+        "from": "u_cnn_roi_overlay/mailbox[233]",
+        "to": "u_cnn_roi_overlay/displayed[233]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[30]"
+        ]
+      },
+      {
+        "bit": 234,
+        "from": "u_cnn_roi_overlay/mailbox[234]",
+        "to": "u_cnn_roi_overlay/displayed[234]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_frame[31]"
+        ]
+      },
+      {
+        "bit": 235,
+        "from": "u_cnn_roi_overlay/mailbox[235]",
+        "to": "u_cnn_roi_overlay/displayed[235]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[0]"
+        ]
+      },
+      {
+        "bit": 236,
+        "from": "u_cnn_roi_overlay/mailbox[236]",
+        "to": "u_cnn_roi_overlay/displayed[236]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[1]"
+        ]
+      },
+      {
+        "bit": 237,
+        "from": "u_cnn_roi_overlay/mailbox[237]",
+        "to": "u_cnn_roi_overlay/displayed[237]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[2]"
+        ]
+      },
+      {
+        "bit": 238,
+        "from": "u_cnn_roi_overlay/mailbox[238]",
+        "to": "u_cnn_roi_overlay/displayed[238]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[3]"
+        ]
+      },
+      {
+        "bit": 239,
+        "from": "u_cnn_roi_overlay/mailbox[239]",
+        "to": "u_cnn_roi_overlay/displayed[239]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[4]"
+        ]
+      },
+      {
+        "bit": 240,
+        "from": "u_cnn_roi_overlay/mailbox[240]",
+        "to": "u_cnn_roi_overlay/displayed[240]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[5]"
+        ]
+      },
+      {
+        "bit": 241,
+        "from": "u_cnn_roi_overlay/mailbox[241]",
+        "to": "u_cnn_roi_overlay/displayed[241]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[6]"
+        ]
+      },
+      {
+        "bit": 242,
+        "from": "u_cnn_roi_overlay/mailbox[242]",
+        "to": "u_cnn_roi_overlay/displayed[242]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[7]"
+        ]
+      },
+      {
+        "bit": 243,
+        "from": "u_cnn_roi_overlay/mailbox[243]",
+        "to": "u_cnn_roi_overlay/displayed[243]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[8]"
+        ]
+      },
+      {
+        "bit": 244,
+        "from": "u_cnn_roi_overlay/mailbox[244]",
+        "to": "u_cnn_roi_overlay/displayed[244]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bh[9]"
+        ]
+      },
+      {
+        "bit": 245,
+        "from": "u_cnn_roi_overlay/mailbox[245]",
+        "to": "u_cnn_roi_overlay/displayed[245]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[0]"
+        ]
+      },
+      {
+        "bit": 246,
+        "from": "u_cnn_roi_overlay/mailbox[246]",
+        "to": "u_cnn_roi_overlay/displayed[246]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[1]"
+        ]
+      },
+      {
+        "bit": 247,
+        "from": "u_cnn_roi_overlay/mailbox[247]",
+        "to": "u_cnn_roi_overlay/displayed[247]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[2]"
+        ]
+      },
+      {
+        "bit": 248,
+        "from": "u_cnn_roi_overlay/mailbox[248]",
+        "to": "u_cnn_roi_overlay/displayed[248]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[3]"
+        ]
+      },
+      {
+        "bit": 249,
+        "from": "u_cnn_roi_overlay/mailbox[249]",
+        "to": "u_cnn_roi_overlay/displayed[249]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[4]"
+        ]
+      },
+      {
+        "bit": 250,
+        "from": "u_cnn_roi_overlay/mailbox[250]",
+        "to": "u_cnn_roi_overlay/displayed[250]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[5]"
+        ]
+      },
+      {
+        "bit": 251,
+        "from": "u_cnn_roi_overlay/mailbox[251]",
+        "to": "u_cnn_roi_overlay/displayed[251]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[6]"
+        ]
+      },
+      {
+        "bit": 252,
+        "from": "u_cnn_roi_overlay/mailbox[252]",
+        "to": "u_cnn_roi_overlay/displayed[252]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[7]"
+        ]
+      },
+      {
+        "bit": 253,
+        "from": "u_cnn_roi_overlay/mailbox[253]",
+        "to": "u_cnn_roi_overlay/displayed[253]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[8]"
+        ]
+      },
+      {
+        "bit": 254,
+        "from": "u_cnn_roi_overlay/mailbox[254]",
+        "to": "u_cnn_roi_overlay/displayed[254]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[9]"
+        ]
+      },
+      {
+        "bit": 255,
+        "from": "u_cnn_roi_overlay/mailbox[255]",
+        "to": "u_cnn_roi_overlay/displayed[255]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bw[10]"
+        ]
+      },
+      {
+        "bit": 256,
+        "from": "u_cnn_roi_overlay/mailbox[256]",
+        "to": "u_cnn_roi_overlay/displayed[256]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[0]"
+        ]
+      },
+      {
+        "bit": 257,
+        "from": "u_cnn_roi_overlay/mailbox[257]",
+        "to": "u_cnn_roi_overlay/displayed[257]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[1]"
+        ]
+      },
+      {
+        "bit": 258,
+        "from": "u_cnn_roi_overlay/mailbox[258]",
+        "to": "u_cnn_roi_overlay/displayed[258]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[2]"
+        ]
+      },
+      {
+        "bit": 259,
+        "from": "u_cnn_roi_overlay/mailbox[259]",
+        "to": "u_cnn_roi_overlay/displayed[259]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[3]"
+        ]
+      },
+      {
+        "bit": 260,
+        "from": "u_cnn_roi_overlay/mailbox[260]",
+        "to": "u_cnn_roi_overlay/displayed[260]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[4]"
+        ]
+      },
+      {
+        "bit": 261,
+        "from": "u_cnn_roi_overlay/mailbox[261]",
+        "to": "u_cnn_roi_overlay/displayed[261]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[5]"
+        ]
+      },
+      {
+        "bit": 262,
+        "from": "u_cnn_roi_overlay/mailbox[262]",
+        "to": "u_cnn_roi_overlay/displayed[262]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[6]"
+        ]
+      },
+      {
+        "bit": 263,
+        "from": "u_cnn_roi_overlay/mailbox[263]",
+        "to": "u_cnn_roi_overlay/displayed[263]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[7]"
+        ]
+      },
+      {
+        "bit": 264,
+        "from": "u_cnn_roi_overlay/mailbox[264]",
+        "to": "u_cnn_roi_overlay/displayed[264]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[8]"
+        ]
+      },
+      {
+        "bit": 265,
+        "from": "u_cnn_roi_overlay/mailbox[265]",
+        "to": "u_cnn_roi_overlay/displayed[265]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/by[9]"
+        ]
+      },
+      {
+        "bit": 266,
+        "from": "u_cnn_roi_overlay/mailbox[266]",
+        "to": "u_cnn_roi_overlay/displayed[266]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[0]"
+        ]
+      },
+      {
+        "bit": 267,
+        "from": "u_cnn_roi_overlay/mailbox[267]",
+        "to": "u_cnn_roi_overlay/displayed[267]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[1]"
+        ]
+      },
+      {
+        "bit": 268,
+        "from": "u_cnn_roi_overlay/mailbox[268]",
+        "to": "u_cnn_roi_overlay/displayed[268]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[2]"
+        ]
+      },
+      {
+        "bit": 269,
+        "from": "u_cnn_roi_overlay/mailbox[269]",
+        "to": "u_cnn_roi_overlay/displayed[269]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[3]"
+        ]
+      },
+      {
+        "bit": 270,
+        "from": "u_cnn_roi_overlay/mailbox[270]",
+        "to": "u_cnn_roi_overlay/displayed[270]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[4]"
+        ]
+      },
+      {
+        "bit": 271,
+        "from": "u_cnn_roi_overlay/mailbox[271]",
+        "to": "u_cnn_roi_overlay/displayed[271]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[5]"
+        ]
+      },
+      {
+        "bit": 272,
+        "from": "u_cnn_roi_overlay/mailbox[272]",
+        "to": "u_cnn_roi_overlay/displayed[272]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[6]"
+        ]
+      },
+      {
+        "bit": 273,
+        "from": "u_cnn_roi_overlay/mailbox[273]",
+        "to": "u_cnn_roi_overlay/displayed[273]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[7]"
+        ]
+      },
+      {
+        "bit": 274,
+        "from": "u_cnn_roi_overlay/mailbox[274]",
+        "to": "u_cnn_roi_overlay/displayed[274]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[8]"
+        ]
+      },
+      {
+        "bit": 275,
+        "from": "u_cnn_roi_overlay/mailbox[275]",
+        "to": "u_cnn_roi_overlay/displayed[275]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[9]"
+        ]
+      },
+      {
+        "bit": 276,
+        "from": "u_cnn_roi_overlay/mailbox[276]",
+        "to": "u_cnn_roi_overlay/displayed[276]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/bx[10]"
+        ]
+      },
+      {
+        "bit": 277,
+        "from": "u_cnn_roi_overlay/mailbox[277]",
+        "to": "u_cnn_roi_overlay/displayed[277]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/warning"
+        ]
+      },
+      {
+        "bit": 278,
+        "from": "u_cnn_roi_overlay/mailbox[278]",
+        "to": "u_cnn_roi_overlay/displayed[278]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/identity[0]"
+        ]
+      },
+      {
+        "bit": 279,
+        "from": "u_cnn_roi_overlay/mailbox[279]",
+        "to": "u_cnn_roi_overlay/displayed[279]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/identity[1]"
+        ]
+      },
+      {
+        "bit": 280,
+        "from": "u_cnn_roi_overlay/mailbox[280]",
+        "to": "u_cnn_roi_overlay/displayed[280]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/state[0]"
+        ]
+      },
+      {
+        "bit": 281,
+        "from": "u_cnn_roi_overlay/mailbox[281]",
+        "to": "u_cnn_roi_overlay/displayed[281]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/state[1]"
+        ]
+      },
+      {
+        "bit": 282,
+        "from": "u_cnn_roi_overlay/mailbox[282]",
+        "to": "u_cnn_roi_overlay/displayed[282]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/state[2]"
+        ]
+      },
+      {
+        "bit": 283,
+        "from": "u_cnn_roi_overlay/mailbox[283]",
+        "to": "u_cnn_roi_overlay/displayed[283]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/fresh"
+        ]
+      },
+      {
+        "bit": 284,
+        "from": "u_cnn_roi_overlay/mailbox[284]",
+        "to": "u_cnn_roi_overlay/displayed[284]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/stale"
+        ]
+      },
+      {
+        "bit": 285,
+        "from": "u_cnn_roi_overlay/mailbox[285]",
+        "to": "u_cnn_roi_overlay/displayed[285]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/display_valid"
+        ]
+      },
+      {
+        "bit": 286,
+        "from": "u_cnn_roi_overlay/mailbox[286]",
+        "to": "u_cnn_roi_overlay/displayed[286]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_manual"
+        ]
+      },
+      {
+        "bit": 287,
+        "from": "u_cnn_roi_overlay/mailbox[287]",
+        "to": "u_cnn_roi_overlay/displayed[287]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/control_state[0]"
+        ]
+      },
+      {
+        "bit": 288,
+        "from": "u_cnn_roi_overlay/mailbox[288]",
+        "to": "u_cnn_roi_overlay/displayed[288]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/control_state[1]"
+        ]
+      },
+      {
+        "bit": 289,
+        "from": "u_cnn_roi_overlay/mailbox[289]",
+        "to": "u_cnn_roi_overlay/displayed[289]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/control_state[2]"
+        ]
+      },
+      {
+        "bit": 290,
+        "from": "u_cnn_roi_overlay/mailbox[290]",
+        "to": "u_cnn_roi_overlay/displayed[290]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[0]"
+        ]
+      },
+      {
+        "bit": 291,
+        "from": "u_cnn_roi_overlay/mailbox[291]",
+        "to": "u_cnn_roi_overlay/displayed[291]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[1]"
+        ]
+      },
+      {
+        "bit": 292,
+        "from": "u_cnn_roi_overlay/mailbox[292]",
+        "to": "u_cnn_roi_overlay/displayed[292]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[2]"
+        ]
+      },
+      {
+        "bit": 293,
+        "from": "u_cnn_roi_overlay/mailbox[293]",
+        "to": "u_cnn_roi_overlay/displayed[293]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[3]"
+        ]
+      },
+      {
+        "bit": 294,
+        "from": "u_cnn_roi_overlay/mailbox[294]",
+        "to": "u_cnn_roi_overlay/displayed[294]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[4]"
+        ]
+      },
+      {
+        "bit": 295,
+        "from": "u_cnn_roi_overlay/mailbox[295]",
+        "to": "u_cnn_roi_overlay/displayed[295]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[5]"
+        ]
+      },
+      {
+        "bit": 296,
+        "from": "u_cnn_roi_overlay/mailbox[296]",
+        "to": "u_cnn_roi_overlay/displayed[296]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[6]"
+        ]
+      },
+      {
+        "bit": 297,
+        "from": "u_cnn_roi_overlay/mailbox[297]",
+        "to": "u_cnn_roi_overlay/displayed[297]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[7]"
+        ]
+      },
+      {
+        "bit": 298,
+        "from": "u_cnn_roi_overlay/mailbox[298]",
+        "to": "u_cnn_roi_overlay/displayed[298]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[8]"
+        ]
+      },
+      {
+        "bit": 299,
+        "from": "u_cnn_roi_overlay/mailbox[299]",
+        "to": "u_cnn_roi_overlay/displayed[299]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[9]"
+        ]
+      },
+      {
+        "bit": 300,
+        "from": "u_cnn_roi_overlay/mailbox[300]",
+        "to": "u_cnn_roi_overlay/displayed[300]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[10]"
+        ]
+      },
+      {
+        "bit": 301,
+        "from": "u_cnn_roi_overlay/mailbox[301]",
+        "to": "u_cnn_roi_overlay/displayed[301]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[11]"
+        ]
+      },
+      {
+        "bit": 302,
+        "from": "u_cnn_roi_overlay/mailbox[302]",
+        "to": "u_cnn_roi_overlay/displayed[302]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[12]"
+        ]
+      },
+      {
+        "bit": 303,
+        "from": "u_cnn_roi_overlay/mailbox[303]",
+        "to": "u_cnn_roi_overlay/displayed[303]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[13]"
+        ]
+      },
+      {
+        "bit": 304,
+        "from": "u_cnn_roi_overlay/mailbox[304]",
+        "to": "u_cnn_roi_overlay/displayed[304]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[14]"
+        ]
+      },
+      {
+        "bit": 305,
+        "from": "u_cnn_roi_overlay/mailbox[305]",
+        "to": "u_cnn_roi_overlay/displayed[305]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[15]"
+        ]
+      },
+      {
+        "bit": 306,
+        "from": "u_cnn_roi_overlay/mailbox[306]",
+        "to": "u_cnn_roi_overlay/displayed[306]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[16]"
+        ]
+      },
+      {
+        "bit": 307,
+        "from": "u_cnn_roi_overlay/mailbox[307]",
+        "to": "u_cnn_roi_overlay/displayed[307]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[17]"
+        ]
+      },
+      {
+        "bit": 308,
+        "from": "u_cnn_roi_overlay/mailbox[308]",
+        "to": "u_cnn_roi_overlay/displayed[308]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[18]"
+        ]
+      },
+      {
+        "bit": 309,
+        "from": "u_cnn_roi_overlay/mailbox[309]",
+        "to": "u_cnn_roi_overlay/displayed[309]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[19]"
+        ]
+      },
+      {
+        "bit": 310,
+        "from": "u_cnn_roi_overlay/mailbox[310]",
+        "to": "u_cnn_roi_overlay/displayed[310]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[20]"
+        ]
+      },
+      {
+        "bit": 311,
+        "from": "u_cnn_roi_overlay/mailbox[311]",
+        "to": "u_cnn_roi_overlay/displayed[311]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[21]"
+        ]
+      },
+      {
+        "bit": 312,
+        "from": "u_cnn_roi_overlay/mailbox[312]",
+        "to": "u_cnn_roi_overlay/displayed[312]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[22]"
+        ]
+      },
+      {
+        "bit": 313,
+        "from": "u_cnn_roi_overlay/mailbox[313]",
+        "to": "u_cnn_roi_overlay/displayed[313]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[23]"
+        ]
+      },
+      {
+        "bit": 314,
+        "from": "u_cnn_roi_overlay/mailbox[314]",
+        "to": "u_cnn_roi_overlay/displayed[314]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[24]"
+        ]
+      },
+      {
+        "bit": 315,
+        "from": "u_cnn_roi_overlay/mailbox[315]",
+        "to": "u_cnn_roi_overlay/displayed[315]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[25]"
+        ]
+      },
+      {
+        "bit": 316,
+        "from": "u_cnn_roi_overlay/mailbox[316]",
+        "to": "u_cnn_roi_overlay/displayed[316]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[26]"
+        ]
+      },
+      {
+        "bit": 317,
+        "from": "u_cnn_roi_overlay/mailbox[317]",
+        "to": "u_cnn_roi_overlay/displayed[317]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[27]"
+        ]
+      },
+      {
+        "bit": 318,
+        "from": "u_cnn_roi_overlay/mailbox[318]",
+        "to": "u_cnn_roi_overlay/displayed[318]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[28]"
+        ]
+      },
+      {
+        "bit": 319,
+        "from": "u_cnn_roi_overlay/mailbox[319]",
+        "to": "u_cnn_roi_overlay/displayed[319]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[29]"
+        ]
+      },
+      {
+        "bit": 320,
+        "from": "u_cnn_roi_overlay/mailbox[320]",
+        "to": "u_cnn_roi_overlay/displayed[320]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[30]"
+        ]
+      },
+      {
+        "bit": 321,
+        "from": "u_cnn_roi_overlay/mailbox[321]",
+        "to": "u_cnn_roi_overlay/displayed[321]",
+        "legal_destination_aliases": [
+          "u_cnn_roi_overlay/result_epoch[31]"
+        ]
+      }
+    ],
+    "ownership": "mailbox changes only when ack_sync == request_toggle, then toggles request; source holds all bits until synchronized ACK. BCD snapshots all metadata, epoch, control and result source at conversion start; after exactly 17 shifts it publishes the entire tuple. Matching normal payload is copied only on SOF. Obsolete epoch payload is ACKed/discarded immediately without SOF. OFF normal data is never displayed. In controlled mode, normal publication additionally waits for mode_ack_sync == mode_request_toggle and the fast source mailbox epoch to match source_payload epoch, so future normal data cannot overtake a preceding fast transfer on slow pixel clocks.",
+    "priority": "On SOF a newly received fast request or a change between desired and visible mode clears displayed and applies mode first. Even a normal payload matching the new epoch waits for a later SOF; an old epoch is never copied."
+  },
+  "fast_mailbox": {
+    "width": 33,
+    "enable_bit": 32,
+    "epoch_slice": "31:0",
+    "from": "u_cnn_roi_overlay/mode_mailbox",
+    "to": "u_cnn_roi_overlay/desired_mode",
+    "source_clock": "sys_clk_50m",
+    "destination_clock": "HDMI_PIXEL_CLK",
+    "bits": [
+      {
+        "bit": 0,
+        "from": "u_cnn_roi_overlay/mode_mailbox[0]",
+        "to": "u_cnn_roi_overlay/desired_mode[0]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[0]",
+        "field": "epoch[0]"
+      },
+      {
+        "bit": 1,
+        "from": "u_cnn_roi_overlay/mode_mailbox[1]",
+        "to": "u_cnn_roi_overlay/desired_mode[1]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[1]",
+        "field": "epoch[1]"
+      },
+      {
+        "bit": 2,
+        "from": "u_cnn_roi_overlay/mode_mailbox[2]",
+        "to": "u_cnn_roi_overlay/desired_mode[2]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[2]",
+        "field": "epoch[2]"
+      },
+      {
+        "bit": 3,
+        "from": "u_cnn_roi_overlay/mode_mailbox[3]",
+        "to": "u_cnn_roi_overlay/desired_mode[3]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[3]",
+        "field": "epoch[3]"
+      },
+      {
+        "bit": 4,
+        "from": "u_cnn_roi_overlay/mode_mailbox[4]",
+        "to": "u_cnn_roi_overlay/desired_mode[4]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[4]",
+        "field": "epoch[4]"
+      },
+      {
+        "bit": 5,
+        "from": "u_cnn_roi_overlay/mode_mailbox[5]",
+        "to": "u_cnn_roi_overlay/desired_mode[5]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[5]",
+        "field": "epoch[5]"
+      },
+      {
+        "bit": 6,
+        "from": "u_cnn_roi_overlay/mode_mailbox[6]",
+        "to": "u_cnn_roi_overlay/desired_mode[6]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[6]",
+        "field": "epoch[6]"
+      },
+      {
+        "bit": 7,
+        "from": "u_cnn_roi_overlay/mode_mailbox[7]",
+        "to": "u_cnn_roi_overlay/desired_mode[7]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[7]",
+        "field": "epoch[7]"
+      },
+      {
+        "bit": 8,
+        "from": "u_cnn_roi_overlay/mode_mailbox[8]",
+        "to": "u_cnn_roi_overlay/desired_mode[8]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[8]",
+        "field": "epoch[8]"
+      },
+      {
+        "bit": 9,
+        "from": "u_cnn_roi_overlay/mode_mailbox[9]",
+        "to": "u_cnn_roi_overlay/desired_mode[9]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[9]",
+        "field": "epoch[9]"
+      },
+      {
+        "bit": 10,
+        "from": "u_cnn_roi_overlay/mode_mailbox[10]",
+        "to": "u_cnn_roi_overlay/desired_mode[10]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[10]",
+        "field": "epoch[10]"
+      },
+      {
+        "bit": 11,
+        "from": "u_cnn_roi_overlay/mode_mailbox[11]",
+        "to": "u_cnn_roi_overlay/desired_mode[11]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[11]",
+        "field": "epoch[11]"
+      },
+      {
+        "bit": 12,
+        "from": "u_cnn_roi_overlay/mode_mailbox[12]",
+        "to": "u_cnn_roi_overlay/desired_mode[12]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[12]",
+        "field": "epoch[12]"
+      },
+      {
+        "bit": 13,
+        "from": "u_cnn_roi_overlay/mode_mailbox[13]",
+        "to": "u_cnn_roi_overlay/desired_mode[13]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[13]",
+        "field": "epoch[13]"
+      },
+      {
+        "bit": 14,
+        "from": "u_cnn_roi_overlay/mode_mailbox[14]",
+        "to": "u_cnn_roi_overlay/desired_mode[14]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[14]",
+        "field": "epoch[14]"
+      },
+      {
+        "bit": 15,
+        "from": "u_cnn_roi_overlay/mode_mailbox[15]",
+        "to": "u_cnn_roi_overlay/desired_mode[15]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[15]",
+        "field": "epoch[15]"
+      },
+      {
+        "bit": 16,
+        "from": "u_cnn_roi_overlay/mode_mailbox[16]",
+        "to": "u_cnn_roi_overlay/desired_mode[16]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[16]",
+        "field": "epoch[16]"
+      },
+      {
+        "bit": 17,
+        "from": "u_cnn_roi_overlay/mode_mailbox[17]",
+        "to": "u_cnn_roi_overlay/desired_mode[17]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[17]",
+        "field": "epoch[17]"
+      },
+      {
+        "bit": 18,
+        "from": "u_cnn_roi_overlay/mode_mailbox[18]",
+        "to": "u_cnn_roi_overlay/desired_mode[18]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[18]",
+        "field": "epoch[18]"
+      },
+      {
+        "bit": 19,
+        "from": "u_cnn_roi_overlay/mode_mailbox[19]",
+        "to": "u_cnn_roi_overlay/desired_mode[19]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[19]",
+        "field": "epoch[19]"
+      },
+      {
+        "bit": 20,
+        "from": "u_cnn_roi_overlay/mode_mailbox[20]",
+        "to": "u_cnn_roi_overlay/desired_mode[20]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[20]",
+        "field": "epoch[20]"
+      },
+      {
+        "bit": 21,
+        "from": "u_cnn_roi_overlay/mode_mailbox[21]",
+        "to": "u_cnn_roi_overlay/desired_mode[21]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[21]",
+        "field": "epoch[21]"
+      },
+      {
+        "bit": 22,
+        "from": "u_cnn_roi_overlay/mode_mailbox[22]",
+        "to": "u_cnn_roi_overlay/desired_mode[22]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[22]",
+        "field": "epoch[22]"
+      },
+      {
+        "bit": 23,
+        "from": "u_cnn_roi_overlay/mode_mailbox[23]",
+        "to": "u_cnn_roi_overlay/desired_mode[23]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[23]",
+        "field": "epoch[23]"
+      },
+      {
+        "bit": 24,
+        "from": "u_cnn_roi_overlay/mode_mailbox[24]",
+        "to": "u_cnn_roi_overlay/desired_mode[24]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[24]",
+        "field": "epoch[24]"
+      },
+      {
+        "bit": 25,
+        "from": "u_cnn_roi_overlay/mode_mailbox[25]",
+        "to": "u_cnn_roi_overlay/desired_mode[25]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[25]",
+        "field": "epoch[25]"
+      },
+      {
+        "bit": 26,
+        "from": "u_cnn_roi_overlay/mode_mailbox[26]",
+        "to": "u_cnn_roi_overlay/desired_mode[26]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[26]",
+        "field": "epoch[26]"
+      },
+      {
+        "bit": 27,
+        "from": "u_cnn_roi_overlay/mode_mailbox[27]",
+        "to": "u_cnn_roi_overlay/desired_mode[27]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[27]",
+        "field": "epoch[27]"
+      },
+      {
+        "bit": 28,
+        "from": "u_cnn_roi_overlay/mode_mailbox[28]",
+        "to": "u_cnn_roi_overlay/desired_mode[28]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[28]",
+        "field": "epoch[28]"
+      },
+      {
+        "bit": 29,
+        "from": "u_cnn_roi_overlay/mode_mailbox[29]",
+        "to": "u_cnn_roi_overlay/desired_mode[29]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[29]",
+        "field": "epoch[29]"
+      },
+      {
+        "bit": 30,
+        "from": "u_cnn_roi_overlay/mode_mailbox[30]",
+        "to": "u_cnn_roi_overlay/desired_mode[30]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[30]",
+        "field": "epoch[30]"
+      },
+      {
+        "bit": 31,
+        "from": "u_cnn_roi_overlay/mode_mailbox[31]",
+        "to": "u_cnn_roi_overlay/desired_mode[31]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_epoch[31]",
+        "field": "epoch[31]"
+      },
+      {
+        "bit": 32,
+        "from": "u_cnn_roi_overlay/mode_mailbox[32]",
+        "to": "u_cnn_roi_overlay/desired_mode[32]",
+        "sof_direct_to": "u_cnn_roi_overlay/display_enable",
+        "field": "enable"
+      }
+    ],
+    "ownership": "mode_mailbox changes only when mode_ack_sync == mode_request_toggle; source holds enable+epoch until synchronized ACK. Pixel receives at mode_request_sync != mode_ack_toggle, saves desired_mode and ACKs on that pixel edge regardless of SOF. desired_mode may change midframe; only display_enable/display_epoch and displayed drive visible pixels, and these change only at SOF.",
+    "direct_sof_capture": "next_mode selects mode_mailbox while a synchronized fast request is pending, otherwise desired_mode. The per-bit sof_direct_to paths above are real destinations when the fast receive edge coincides with SOF; constrain them as well as desired_mode.",
+    "display_staging": {
+      "width": 33,
+      "from": "u_cnn_roi_overlay/desired_mode",
+      "destinations": [
+        {
+          "bit": 0,
+          "from": "u_cnn_roi_overlay/desired_mode[0]",
+          "to": "u_cnn_roi_overlay/display_epoch[0]"
+        },
+        {
+          "bit": 1,
+          "from": "u_cnn_roi_overlay/desired_mode[1]",
+          "to": "u_cnn_roi_overlay/display_epoch[1]"
+        },
+        {
+          "bit": 2,
+          "from": "u_cnn_roi_overlay/desired_mode[2]",
+          "to": "u_cnn_roi_overlay/display_epoch[2]"
+        },
+        {
+          "bit": 3,
+          "from": "u_cnn_roi_overlay/desired_mode[3]",
+          "to": "u_cnn_roi_overlay/display_epoch[3]"
+        },
+        {
+          "bit": 4,
+          "from": "u_cnn_roi_overlay/desired_mode[4]",
+          "to": "u_cnn_roi_overlay/display_epoch[4]"
+        },
+        {
+          "bit": 5,
+          "from": "u_cnn_roi_overlay/desired_mode[5]",
+          "to": "u_cnn_roi_overlay/display_epoch[5]"
+        },
+        {
+          "bit": 6,
+          "from": "u_cnn_roi_overlay/desired_mode[6]",
+          "to": "u_cnn_roi_overlay/display_epoch[6]"
+        },
+        {
+          "bit": 7,
+          "from": "u_cnn_roi_overlay/desired_mode[7]",
+          "to": "u_cnn_roi_overlay/display_epoch[7]"
+        },
+        {
+          "bit": 8,
+          "from": "u_cnn_roi_overlay/desired_mode[8]",
+          "to": "u_cnn_roi_overlay/display_epoch[8]"
+        },
+        {
+          "bit": 9,
+          "from": "u_cnn_roi_overlay/desired_mode[9]",
+          "to": "u_cnn_roi_overlay/display_epoch[9]"
+        },
+        {
+          "bit": 10,
+          "from": "u_cnn_roi_overlay/desired_mode[10]",
+          "to": "u_cnn_roi_overlay/display_epoch[10]"
+        },
+        {
+          "bit": 11,
+          "from": "u_cnn_roi_overlay/desired_mode[11]",
+          "to": "u_cnn_roi_overlay/display_epoch[11]"
+        },
+        {
+          "bit": 12,
+          "from": "u_cnn_roi_overlay/desired_mode[12]",
+          "to": "u_cnn_roi_overlay/display_epoch[12]"
+        },
+        {
+          "bit": 13,
+          "from": "u_cnn_roi_overlay/desired_mode[13]",
+          "to": "u_cnn_roi_overlay/display_epoch[13]"
+        },
+        {
+          "bit": 14,
+          "from": "u_cnn_roi_overlay/desired_mode[14]",
+          "to": "u_cnn_roi_overlay/display_epoch[14]"
+        },
+        {
+          "bit": 15,
+          "from": "u_cnn_roi_overlay/desired_mode[15]",
+          "to": "u_cnn_roi_overlay/display_epoch[15]"
+        },
+        {
+          "bit": 16,
+          "from": "u_cnn_roi_overlay/desired_mode[16]",
+          "to": "u_cnn_roi_overlay/display_epoch[16]"
+        },
+        {
+          "bit": 17,
+          "from": "u_cnn_roi_overlay/desired_mode[17]",
+          "to": "u_cnn_roi_overlay/display_epoch[17]"
+        },
+        {
+          "bit": 18,
+          "from": "u_cnn_roi_overlay/desired_mode[18]",
+          "to": "u_cnn_roi_overlay/display_epoch[18]"
+        },
+        {
+          "bit": 19,
+          "from": "u_cnn_roi_overlay/desired_mode[19]",
+          "to": "u_cnn_roi_overlay/display_epoch[19]"
+        },
+        {
+          "bit": 20,
+          "from": "u_cnn_roi_overlay/desired_mode[20]",
+          "to": "u_cnn_roi_overlay/display_epoch[20]"
+        },
+        {
+          "bit": 21,
+          "from": "u_cnn_roi_overlay/desired_mode[21]",
+          "to": "u_cnn_roi_overlay/display_epoch[21]"
+        },
+        {
+          "bit": 22,
+          "from": "u_cnn_roi_overlay/desired_mode[22]",
+          "to": "u_cnn_roi_overlay/display_epoch[22]"
+        },
+        {
+          "bit": 23,
+          "from": "u_cnn_roi_overlay/desired_mode[23]",
+          "to": "u_cnn_roi_overlay/display_epoch[23]"
+        },
+        {
+          "bit": 24,
+          "from": "u_cnn_roi_overlay/desired_mode[24]",
+          "to": "u_cnn_roi_overlay/display_epoch[24]"
+        },
+        {
+          "bit": 25,
+          "from": "u_cnn_roi_overlay/desired_mode[25]",
+          "to": "u_cnn_roi_overlay/display_epoch[25]"
+        },
+        {
+          "bit": 26,
+          "from": "u_cnn_roi_overlay/desired_mode[26]",
+          "to": "u_cnn_roi_overlay/display_epoch[26]"
+        },
+        {
+          "bit": 27,
+          "from": "u_cnn_roi_overlay/desired_mode[27]",
+          "to": "u_cnn_roi_overlay/display_epoch[27]"
+        },
+        {
+          "bit": 28,
+          "from": "u_cnn_roi_overlay/desired_mode[28]",
+          "to": "u_cnn_roi_overlay/display_epoch[28]"
+        },
+        {
+          "bit": 29,
+          "from": "u_cnn_roi_overlay/desired_mode[29]",
+          "to": "u_cnn_roi_overlay/display_epoch[29]"
+        },
+        {
+          "bit": 30,
+          "from": "u_cnn_roi_overlay/desired_mode[30]",
+          "to": "u_cnn_roi_overlay/display_epoch[30]"
+        },
+        {
+          "bit": 31,
+          "from": "u_cnn_roi_overlay/desired_mode[31]",
+          "to": "u_cnn_roi_overlay/display_epoch[31]"
+        },
+        {
+          "bit": 32,
+          "from": "u_cnn_roi_overlay/desired_mode[32]",
+          "to": "u_cnn_roi_overlay/display_enable"
+        }
+      ],
+      "clock": "HDMI_PIXEL_CLK",
+      "cross_clock": false
+    }
+  },
+  "MailboxSourceRegisters": [
+    "u_cnn_roi_overlay/mailbox[0]",
+    "u_cnn_roi_overlay/mailbox[1]",
+    "u_cnn_roi_overlay/mailbox[2]",
+    "u_cnn_roi_overlay/mailbox[3]",
+    "u_cnn_roi_overlay/mailbox[4]",
+    "u_cnn_roi_overlay/mailbox[5]",
+    "u_cnn_roi_overlay/mailbox[6]",
+    "u_cnn_roi_overlay/mailbox[7]",
+    "u_cnn_roi_overlay/mailbox[8]",
+    "u_cnn_roi_overlay/mailbox[9]",
+    "u_cnn_roi_overlay/mailbox[10]",
+    "u_cnn_roi_overlay/mailbox[11]",
+    "u_cnn_roi_overlay/mailbox[12]",
+    "u_cnn_roi_overlay/mailbox[13]",
+    "u_cnn_roi_overlay/mailbox[14]",
+    "u_cnn_roi_overlay/mailbox[15]",
+    "u_cnn_roi_overlay/mailbox[16]",
+    "u_cnn_roi_overlay/mailbox[17]",
+    "u_cnn_roi_overlay/mailbox[18]",
+    "u_cnn_roi_overlay/mailbox[19]",
+    "u_cnn_roi_overlay/mailbox[20]",
+    "u_cnn_roi_overlay/mailbox[21]",
+    "u_cnn_roi_overlay/mailbox[22]",
+    "u_cnn_roi_overlay/mailbox[23]",
+    "u_cnn_roi_overlay/mailbox[24]",
+    "u_cnn_roi_overlay/mailbox[25]",
+    "u_cnn_roi_overlay/mailbox[26]",
+    "u_cnn_roi_overlay/mailbox[27]",
+    "u_cnn_roi_overlay/mailbox[28]",
+    "u_cnn_roi_overlay/mailbox[29]",
+    "u_cnn_roi_overlay/mailbox[30]",
+    "u_cnn_roi_overlay/mailbox[31]",
+    "u_cnn_roi_overlay/mailbox[32]",
+    "u_cnn_roi_overlay/mailbox[33]",
+    "u_cnn_roi_overlay/mailbox[34]",
+    "u_cnn_roi_overlay/mailbox[35]",
+    "u_cnn_roi_overlay/mailbox[36]",
+    "u_cnn_roi_overlay/mailbox[37]",
+    "u_cnn_roi_overlay/mailbox[38]",
+    "u_cnn_roi_overlay/mailbox[39]",
+    "u_cnn_roi_overlay/mailbox[40]",
+    "u_cnn_roi_overlay/mailbox[41]",
+    "u_cnn_roi_overlay/mailbox[42]",
+    "u_cnn_roi_overlay/mailbox[43]",
+    "u_cnn_roi_overlay/mailbox[44]",
+    "u_cnn_roi_overlay/mailbox[45]",
+    "u_cnn_roi_overlay/mailbox[46]",
+    "u_cnn_roi_overlay/mailbox[47]",
+    "u_cnn_roi_overlay/mailbox[48]",
+    "u_cnn_roi_overlay/mailbox[49]",
+    "u_cnn_roi_overlay/mailbox[50]",
+    "u_cnn_roi_overlay/mailbox[51]",
+    "u_cnn_roi_overlay/mailbox[52]",
+    "u_cnn_roi_overlay/mailbox[53]",
+    "u_cnn_roi_overlay/mailbox[54]",
+    "u_cnn_roi_overlay/mailbox[55]",
+    "u_cnn_roi_overlay/mailbox[56]",
+    "u_cnn_roi_overlay/mailbox[57]",
+    "u_cnn_roi_overlay/mailbox[58]",
+    "u_cnn_roi_overlay/mailbox[59]",
+    "u_cnn_roi_overlay/mailbox[60]",
+    "u_cnn_roi_overlay/mailbox[61]",
+    "u_cnn_roi_overlay/mailbox[62]",
+    "u_cnn_roi_overlay/mailbox[63]",
+    "u_cnn_roi_overlay/mailbox[64]",
+    "u_cnn_roi_overlay/mailbox[65]",
+    "u_cnn_roi_overlay/mailbox[66]",
+    "u_cnn_roi_overlay/mailbox[67]",
+    "u_cnn_roi_overlay/mailbox[68]",
+    "u_cnn_roi_overlay/mailbox[69]",
+    "u_cnn_roi_overlay/mailbox[70]",
+    "u_cnn_roi_overlay/mailbox[71]",
+    "u_cnn_roi_overlay/mailbox[72]",
+    "u_cnn_roi_overlay/mailbox[73]",
+    "u_cnn_roi_overlay/mailbox[74]",
+    "u_cnn_roi_overlay/mailbox[75]",
+    "u_cnn_roi_overlay/mailbox[76]",
+    "u_cnn_roi_overlay/mailbox[77]",
+    "u_cnn_roi_overlay/mailbox[78]",
+    "u_cnn_roi_overlay/mailbox[79]",
+    "u_cnn_roi_overlay/mailbox[80]",
+    "u_cnn_roi_overlay/mailbox[81]",
+    "u_cnn_roi_overlay/mailbox[82]",
+    "u_cnn_roi_overlay/mailbox[83]",
+    "u_cnn_roi_overlay/mailbox[84]",
+    "u_cnn_roi_overlay/mailbox[85]",
+    "u_cnn_roi_overlay/mailbox[86]",
+    "u_cnn_roi_overlay/mailbox[87]",
+    "u_cnn_roi_overlay/mailbox[88]",
+    "u_cnn_roi_overlay/mailbox[89]",
+    "u_cnn_roi_overlay/mailbox[90]",
+    "u_cnn_roi_overlay/mailbox[91]",
+    "u_cnn_roi_overlay/mailbox[92]",
+    "u_cnn_roi_overlay/mailbox[93]",
+    "u_cnn_roi_overlay/mailbox[94]",
+    "u_cnn_roi_overlay/mailbox[95]",
+    "u_cnn_roi_overlay/mailbox[96]",
+    "u_cnn_roi_overlay/mailbox[97]",
+    "u_cnn_roi_overlay/mailbox[98]",
+    "u_cnn_roi_overlay/mailbox[99]",
+    "u_cnn_roi_overlay/mailbox[100]",
+    "u_cnn_roi_overlay/mailbox[101]",
+    "u_cnn_roi_overlay/mailbox[102]",
+    "u_cnn_roi_overlay/mailbox[103]",
+    "u_cnn_roi_overlay/mailbox[104]",
+    "u_cnn_roi_overlay/mailbox[105]",
+    "u_cnn_roi_overlay/mailbox[106]",
+    "u_cnn_roi_overlay/mailbox[107]",
+    "u_cnn_roi_overlay/mailbox[108]",
+    "u_cnn_roi_overlay/mailbox[109]",
+    "u_cnn_roi_overlay/mailbox[110]",
+    "u_cnn_roi_overlay/mailbox[111]",
+    "u_cnn_roi_overlay/mailbox[112]",
+    "u_cnn_roi_overlay/mailbox[113]",
+    "u_cnn_roi_overlay/mailbox[114]",
+    "u_cnn_roi_overlay/mailbox[115]",
+    "u_cnn_roi_overlay/mailbox[116]",
+    "u_cnn_roi_overlay/mailbox[117]",
+    "u_cnn_roi_overlay/mailbox[118]",
+    "u_cnn_roi_overlay/mailbox[119]",
+    "u_cnn_roi_overlay/mailbox[120]",
+    "u_cnn_roi_overlay/mailbox[121]",
+    "u_cnn_roi_overlay/mailbox[122]",
+    "u_cnn_roi_overlay/mailbox[123]",
+    "u_cnn_roi_overlay/mailbox[124]",
+    "u_cnn_roi_overlay/mailbox[125]",
+    "u_cnn_roi_overlay/mailbox[126]",
+    "u_cnn_roi_overlay/mailbox[127]",
+    "u_cnn_roi_overlay/mailbox[128]",
+    "u_cnn_roi_overlay/mailbox[129]",
+    "u_cnn_roi_overlay/mailbox[130]",
+    "u_cnn_roi_overlay/mailbox[131]",
+    "u_cnn_roi_overlay/mailbox[132]",
+    "u_cnn_roi_overlay/mailbox[133]",
+    "u_cnn_roi_overlay/mailbox[134]",
+    "u_cnn_roi_overlay/mailbox[135]",
+    "u_cnn_roi_overlay/mailbox[136]",
+    "u_cnn_roi_overlay/mailbox[137]",
+    "u_cnn_roi_overlay/mailbox[138]",
+    "u_cnn_roi_overlay/mailbox[139]",
+    "u_cnn_roi_overlay/mailbox[140]",
+    "u_cnn_roi_overlay/mailbox[141]",
+    "u_cnn_roi_overlay/mailbox[142]",
+    "u_cnn_roi_overlay/mailbox[143]",
+    "u_cnn_roi_overlay/mailbox[144]",
+    "u_cnn_roi_overlay/mailbox[145]",
+    "u_cnn_roi_overlay/mailbox[146]",
+    "u_cnn_roi_overlay/mailbox[147]",
+    "u_cnn_roi_overlay/mailbox[148]",
+    "u_cnn_roi_overlay/mailbox[149]",
+    "u_cnn_roi_overlay/mailbox[150]",
+    "u_cnn_roi_overlay/mailbox[151]",
+    "u_cnn_roi_overlay/mailbox[152]",
+    "u_cnn_roi_overlay/mailbox[153]",
+    "u_cnn_roi_overlay/mailbox[154]",
+    "u_cnn_roi_overlay/mailbox[155]",
+    "u_cnn_roi_overlay/mailbox[156]",
+    "u_cnn_roi_overlay/mailbox[157]",
+    "u_cnn_roi_overlay/mailbox[158]",
+    "u_cnn_roi_overlay/mailbox[159]",
+    "u_cnn_roi_overlay/mailbox[160]",
+    "u_cnn_roi_overlay/mailbox[161]",
+    "u_cnn_roi_overlay/mailbox[162]",
+    "u_cnn_roi_overlay/mailbox[163]",
+    "u_cnn_roi_overlay/mailbox[164]",
+    "u_cnn_roi_overlay/mailbox[165]",
+    "u_cnn_roi_overlay/mailbox[166]",
+    "u_cnn_roi_overlay/mailbox[167]",
+    "u_cnn_roi_overlay/mailbox[168]",
+    "u_cnn_roi_overlay/mailbox[169]",
+    "u_cnn_roi_overlay/mailbox[170]",
+    "u_cnn_roi_overlay/mailbox[171]",
+    "u_cnn_roi_overlay/mailbox[172]",
+    "u_cnn_roi_overlay/mailbox[173]",
+    "u_cnn_roi_overlay/mailbox[174]",
+    "u_cnn_roi_overlay/mailbox[175]",
+    "u_cnn_roi_overlay/mailbox[176]",
+    "u_cnn_roi_overlay/mailbox[177]",
+    "u_cnn_roi_overlay/mailbox[178]",
+    "u_cnn_roi_overlay/mailbox[179]",
+    "u_cnn_roi_overlay/mailbox[180]",
+    "u_cnn_roi_overlay/mailbox[181]",
+    "u_cnn_roi_overlay/mailbox[182]",
+    "u_cnn_roi_overlay/mailbox[183]",
+    "u_cnn_roi_overlay/mailbox[184]",
+    "u_cnn_roi_overlay/mailbox[185]",
+    "u_cnn_roi_overlay/mailbox[186]",
+    "u_cnn_roi_overlay/mailbox[187]",
+    "u_cnn_roi_overlay/mailbox[188]",
+    "u_cnn_roi_overlay/mailbox[189]",
+    "u_cnn_roi_overlay/mailbox[190]",
+    "u_cnn_roi_overlay/mailbox[191]",
+    "u_cnn_roi_overlay/mailbox[192]",
+    "u_cnn_roi_overlay/mailbox[193]",
+    "u_cnn_roi_overlay/mailbox[194]",
+    "u_cnn_roi_overlay/mailbox[195]",
+    "u_cnn_roi_overlay/mailbox[196]",
+    "u_cnn_roi_overlay/mailbox[197]",
+    "u_cnn_roi_overlay/mailbox[198]",
+    "u_cnn_roi_overlay/mailbox[199]",
+    "u_cnn_roi_overlay/mailbox[200]",
+    "u_cnn_roi_overlay/mailbox[201]",
+    "u_cnn_roi_overlay/mailbox[202]",
+    "u_cnn_roi_overlay/mailbox[203]",
+    "u_cnn_roi_overlay/mailbox[204]",
+    "u_cnn_roi_overlay/mailbox[205]",
+    "u_cnn_roi_overlay/mailbox[206]",
+    "u_cnn_roi_overlay/mailbox[207]",
+    "u_cnn_roi_overlay/mailbox[208]",
+    "u_cnn_roi_overlay/mailbox[209]",
+    "u_cnn_roi_overlay/mailbox[210]",
+    "u_cnn_roi_overlay/mailbox[211]",
+    "u_cnn_roi_overlay/mailbox[212]",
+    "u_cnn_roi_overlay/mailbox[213]",
+    "u_cnn_roi_overlay/mailbox[214]",
+    "u_cnn_roi_overlay/mailbox[215]",
+    "u_cnn_roi_overlay/mailbox[216]",
+    "u_cnn_roi_overlay/mailbox[217]",
+    "u_cnn_roi_overlay/mailbox[218]",
+    "u_cnn_roi_overlay/mailbox[219]",
+    "u_cnn_roi_overlay/mailbox[220]",
+    "u_cnn_roi_overlay/mailbox[221]",
+    "u_cnn_roi_overlay/mailbox[222]",
+    "u_cnn_roi_overlay/mailbox[223]",
+    "u_cnn_roi_overlay/mailbox[224]",
+    "u_cnn_roi_overlay/mailbox[225]",
+    "u_cnn_roi_overlay/mailbox[226]",
+    "u_cnn_roi_overlay/mailbox[227]",
+    "u_cnn_roi_overlay/mailbox[228]",
+    "u_cnn_roi_overlay/mailbox[229]",
+    "u_cnn_roi_overlay/mailbox[230]",
+    "u_cnn_roi_overlay/mailbox[231]",
+    "u_cnn_roi_overlay/mailbox[232]",
+    "u_cnn_roi_overlay/mailbox[233]",
+    "u_cnn_roi_overlay/mailbox[234]",
+    "u_cnn_roi_overlay/mailbox[235]",
+    "u_cnn_roi_overlay/mailbox[236]",
+    "u_cnn_roi_overlay/mailbox[237]",
+    "u_cnn_roi_overlay/mailbox[238]",
+    "u_cnn_roi_overlay/mailbox[239]",
+    "u_cnn_roi_overlay/mailbox[240]",
+    "u_cnn_roi_overlay/mailbox[241]",
+    "u_cnn_roi_overlay/mailbox[242]",
+    "u_cnn_roi_overlay/mailbox[243]",
+    "u_cnn_roi_overlay/mailbox[244]",
+    "u_cnn_roi_overlay/mailbox[245]",
+    "u_cnn_roi_overlay/mailbox[246]",
+    "u_cnn_roi_overlay/mailbox[247]",
+    "u_cnn_roi_overlay/mailbox[248]",
+    "u_cnn_roi_overlay/mailbox[249]",
+    "u_cnn_roi_overlay/mailbox[250]",
+    "u_cnn_roi_overlay/mailbox[251]",
+    "u_cnn_roi_overlay/mailbox[252]",
+    "u_cnn_roi_overlay/mailbox[253]",
+    "u_cnn_roi_overlay/mailbox[254]",
+    "u_cnn_roi_overlay/mailbox[255]",
+    "u_cnn_roi_overlay/mailbox[256]",
+    "u_cnn_roi_overlay/mailbox[257]",
+    "u_cnn_roi_overlay/mailbox[258]",
+    "u_cnn_roi_overlay/mailbox[259]",
+    "u_cnn_roi_overlay/mailbox[260]",
+    "u_cnn_roi_overlay/mailbox[261]",
+    "u_cnn_roi_overlay/mailbox[262]",
+    "u_cnn_roi_overlay/mailbox[263]",
+    "u_cnn_roi_overlay/mailbox[264]",
+    "u_cnn_roi_overlay/mailbox[265]",
+    "u_cnn_roi_overlay/mailbox[266]",
+    "u_cnn_roi_overlay/mailbox[267]",
+    "u_cnn_roi_overlay/mailbox[268]",
+    "u_cnn_roi_overlay/mailbox[269]",
+    "u_cnn_roi_overlay/mailbox[270]",
+    "u_cnn_roi_overlay/mailbox[271]",
+    "u_cnn_roi_overlay/mailbox[272]",
+    "u_cnn_roi_overlay/mailbox[273]",
+    "u_cnn_roi_overlay/mailbox[274]",
+    "u_cnn_roi_overlay/mailbox[275]",
+    "u_cnn_roi_overlay/mailbox[276]",
+    "u_cnn_roi_overlay/mailbox[277]",
+    "u_cnn_roi_overlay/mailbox[278]",
+    "u_cnn_roi_overlay/mailbox[279]",
+    "u_cnn_roi_overlay/mailbox[280]",
+    "u_cnn_roi_overlay/mailbox[281]",
+    "u_cnn_roi_overlay/mailbox[282]",
+    "u_cnn_roi_overlay/mailbox[283]",
+    "u_cnn_roi_overlay/mailbox[284]",
+    "u_cnn_roi_overlay/mailbox[285]",
+    "u_cnn_roi_overlay/mailbox[286]",
+    "u_cnn_roi_overlay/mailbox[287]",
+    "u_cnn_roi_overlay/mailbox[288]",
+    "u_cnn_roi_overlay/mailbox[289]",
+    "u_cnn_roi_overlay/mailbox[290]",
+    "u_cnn_roi_overlay/mailbox[291]",
+    "u_cnn_roi_overlay/mailbox[292]",
+    "u_cnn_roi_overlay/mailbox[293]",
+    "u_cnn_roi_overlay/mailbox[294]",
+    "u_cnn_roi_overlay/mailbox[295]",
+    "u_cnn_roi_overlay/mailbox[296]",
+    "u_cnn_roi_overlay/mailbox[297]",
+    "u_cnn_roi_overlay/mailbox[298]",
+    "u_cnn_roi_overlay/mailbox[299]",
+    "u_cnn_roi_overlay/mailbox[300]",
+    "u_cnn_roi_overlay/mailbox[301]",
+    "u_cnn_roi_overlay/mailbox[302]",
+    "u_cnn_roi_overlay/mailbox[303]",
+    "u_cnn_roi_overlay/mailbox[304]",
+    "u_cnn_roi_overlay/mailbox[305]",
+    "u_cnn_roi_overlay/mailbox[306]",
+    "u_cnn_roi_overlay/mailbox[307]",
+    "u_cnn_roi_overlay/mailbox[308]",
+    "u_cnn_roi_overlay/mailbox[309]",
+    "u_cnn_roi_overlay/mailbox[310]",
+    "u_cnn_roi_overlay/mailbox[311]",
+    "u_cnn_roi_overlay/mailbox[312]",
+    "u_cnn_roi_overlay/mailbox[313]",
+    "u_cnn_roi_overlay/mailbox[314]",
+    "u_cnn_roi_overlay/mailbox[315]",
+    "u_cnn_roi_overlay/mailbox[316]",
+    "u_cnn_roi_overlay/mailbox[317]",
+    "u_cnn_roi_overlay/mailbox[318]",
+    "u_cnn_roi_overlay/mailbox[319]",
+    "u_cnn_roi_overlay/mailbox[320]",
+    "u_cnn_roi_overlay/mailbox[321]",
+    "u_cnn_roi_overlay/mode_mailbox[0]",
+    "u_cnn_roi_overlay/mode_mailbox[1]",
+    "u_cnn_roi_overlay/mode_mailbox[2]",
+    "u_cnn_roi_overlay/mode_mailbox[3]",
+    "u_cnn_roi_overlay/mode_mailbox[4]",
+    "u_cnn_roi_overlay/mode_mailbox[5]",
+    "u_cnn_roi_overlay/mode_mailbox[6]",
+    "u_cnn_roi_overlay/mode_mailbox[7]",
+    "u_cnn_roi_overlay/mode_mailbox[8]",
+    "u_cnn_roi_overlay/mode_mailbox[9]",
+    "u_cnn_roi_overlay/mode_mailbox[10]",
+    "u_cnn_roi_overlay/mode_mailbox[11]",
+    "u_cnn_roi_overlay/mode_mailbox[12]",
+    "u_cnn_roi_overlay/mode_mailbox[13]",
+    "u_cnn_roi_overlay/mode_mailbox[14]",
+    "u_cnn_roi_overlay/mode_mailbox[15]",
+    "u_cnn_roi_overlay/mode_mailbox[16]",
+    "u_cnn_roi_overlay/mode_mailbox[17]",
+    "u_cnn_roi_overlay/mode_mailbox[18]",
+    "u_cnn_roi_overlay/mode_mailbox[19]",
+    "u_cnn_roi_overlay/mode_mailbox[20]",
+    "u_cnn_roi_overlay/mode_mailbox[21]",
+    "u_cnn_roi_overlay/mode_mailbox[22]",
+    "u_cnn_roi_overlay/mode_mailbox[23]",
+    "u_cnn_roi_overlay/mode_mailbox[24]",
+    "u_cnn_roi_overlay/mode_mailbox[25]",
+    "u_cnn_roi_overlay/mode_mailbox[26]",
+    "u_cnn_roi_overlay/mode_mailbox[27]",
+    "u_cnn_roi_overlay/mode_mailbox[28]",
+    "u_cnn_roi_overlay/mode_mailbox[29]",
+    "u_cnn_roi_overlay/mode_mailbox[30]",
+    "u_cnn_roi_overlay/mode_mailbox[31]",
+    "u_cnn_roi_overlay/mode_mailbox[32]"
+  ],
+  "MailboxDestinationRegisters": [
+    "u_cnn_roi_overlay/displayed[0]",
+    "u_cnn_roi_overlay/displayed[1]",
+    "u_cnn_roi_overlay/displayed[2]",
+    "u_cnn_roi_overlay/displayed[3]",
+    "u_cnn_roi_overlay/displayed[4]",
+    "u_cnn_roi_overlay/displayed[5]",
+    "u_cnn_roi_overlay/displayed[6]",
+    "u_cnn_roi_overlay/displayed[7]",
+    "u_cnn_roi_overlay/displayed[8]",
+    "u_cnn_roi_overlay/displayed[9]",
+    "u_cnn_roi_overlay/displayed[10]",
+    "u_cnn_roi_overlay/displayed[11]",
+    "u_cnn_roi_overlay/displayed[12]",
+    "u_cnn_roi_overlay/displayed[13]",
+    "u_cnn_roi_overlay/displayed[14]",
+    "u_cnn_roi_overlay/displayed[15]",
+    "u_cnn_roi_overlay/displayed[16]",
+    "u_cnn_roi_overlay/displayed[17]",
+    "u_cnn_roi_overlay/displayed[18]",
+    "u_cnn_roi_overlay/displayed[19]",
+    "u_cnn_roi_overlay/displayed[20]",
+    "u_cnn_roi_overlay/displayed[21]",
+    "u_cnn_roi_overlay/displayed[22]",
+    "u_cnn_roi_overlay/displayed[23]",
+    "u_cnn_roi_overlay/displayed[24]",
+    "u_cnn_roi_overlay/displayed[25]",
+    "u_cnn_roi_overlay/displayed[26]",
+    "u_cnn_roi_overlay/displayed[27]",
+    "u_cnn_roi_overlay/displayed[28]",
+    "u_cnn_roi_overlay/displayed[29]",
+    "u_cnn_roi_overlay/displayed[30]",
+    "u_cnn_roi_overlay/displayed[31]",
+    "u_cnn_roi_overlay/displayed[32]",
+    "u_cnn_roi_overlay/displayed[33]",
+    "u_cnn_roi_overlay/displayed[34]",
+    "u_cnn_roi_overlay/displayed[35]",
+    "u_cnn_roi_overlay/displayed[36]",
+    "u_cnn_roi_overlay/displayed[37]",
+    "u_cnn_roi_overlay/displayed[38]",
+    "u_cnn_roi_overlay/displayed[39]",
+    "u_cnn_roi_overlay/displayed[40]",
+    "u_cnn_roi_overlay/displayed[41]",
+    "u_cnn_roi_overlay/displayed[42]",
+    "u_cnn_roi_overlay/displayed[43]",
+    "u_cnn_roi_overlay/displayed[44]",
+    "u_cnn_roi_overlay/displayed[45]",
+    "u_cnn_roi_overlay/displayed[46]",
+    "u_cnn_roi_overlay/displayed[47]",
+    "u_cnn_roi_overlay/displayed[48]",
+    "u_cnn_roi_overlay/displayed[49]",
+    "u_cnn_roi_overlay/displayed[50]",
+    "u_cnn_roi_overlay/displayed[51]",
+    "u_cnn_roi_overlay/displayed[52]",
+    "u_cnn_roi_overlay/displayed[53]",
+    "u_cnn_roi_overlay/displayed[54]",
+    "u_cnn_roi_overlay/displayed[55]",
+    "u_cnn_roi_overlay/displayed[56]",
+    "u_cnn_roi_overlay/displayed[57]",
+    "u_cnn_roi_overlay/displayed[58]",
+    "u_cnn_roi_overlay/displayed[59]",
+    "u_cnn_roi_overlay/displayed[60]",
+    "u_cnn_roi_overlay/displayed[61]",
+    "u_cnn_roi_overlay/displayed[62]",
+    "u_cnn_roi_overlay/displayed[63]",
+    "u_cnn_roi_overlay/displayed[64]",
+    "u_cnn_roi_overlay/displayed[65]",
+    "u_cnn_roi_overlay/displayed[66]",
+    "u_cnn_roi_overlay/displayed[67]",
+    "u_cnn_roi_overlay/displayed[68]",
+    "u_cnn_roi_overlay/displayed[69]",
+    "u_cnn_roi_overlay/displayed[70]",
+    "u_cnn_roi_overlay/displayed[71]",
+    "u_cnn_roi_overlay/displayed[72]",
+    "u_cnn_roi_overlay/displayed[73]",
+    "u_cnn_roi_overlay/displayed[74]",
+    "u_cnn_roi_overlay/displayed[75]",
+    "u_cnn_roi_overlay/displayed[76]",
+    "u_cnn_roi_overlay/displayed[77]",
+    "u_cnn_roi_overlay/displayed[78]",
+    "u_cnn_roi_overlay/displayed[79]",
+    "u_cnn_roi_overlay/displayed[80]",
+    "u_cnn_roi_overlay/displayed[81]",
+    "u_cnn_roi_overlay/displayed[82]",
+    "u_cnn_roi_overlay/displayed[83]",
+    "u_cnn_roi_overlay/displayed[84]",
+    "u_cnn_roi_overlay/displayed[85]",
+    "u_cnn_roi_overlay/displayed[86]",
+    "u_cnn_roi_overlay/displayed[87]",
+    "u_cnn_roi_overlay/displayed[88]",
+    "u_cnn_roi_overlay/displayed[89]",
+    "u_cnn_roi_overlay/displayed[90]",
+    "u_cnn_roi_overlay/displayed[91]",
+    "u_cnn_roi_overlay/displayed[92]",
+    "u_cnn_roi_overlay/displayed[93]",
+    "u_cnn_roi_overlay/displayed[94]",
+    "u_cnn_roi_overlay/displayed[95]",
+    "u_cnn_roi_overlay/displayed[96]",
+    "u_cnn_roi_overlay/displayed[97]",
+    "u_cnn_roi_overlay/displayed[98]",
+    "u_cnn_roi_overlay/displayed[99]",
+    "u_cnn_roi_overlay/displayed[100]",
+    "u_cnn_roi_overlay/displayed[101]",
+    "u_cnn_roi_overlay/displayed[102]",
+    "u_cnn_roi_overlay/displayed[103]",
+    "u_cnn_roi_overlay/displayed[104]",
+    "u_cnn_roi_overlay/displayed[105]",
+    "u_cnn_roi_overlay/displayed[106]",
+    "u_cnn_roi_overlay/displayed[107]",
+    "u_cnn_roi_overlay/displayed[108]",
+    "u_cnn_roi_overlay/displayed[109]",
+    "u_cnn_roi_overlay/displayed[110]",
+    "u_cnn_roi_overlay/displayed[111]",
+    "u_cnn_roi_overlay/displayed[112]",
+    "u_cnn_roi_overlay/displayed[113]",
+    "u_cnn_roi_overlay/displayed[114]",
+    "u_cnn_roi_overlay/displayed[115]",
+    "u_cnn_roi_overlay/displayed[116]",
+    "u_cnn_roi_overlay/displayed[117]",
+    "u_cnn_roi_overlay/displayed[118]",
+    "u_cnn_roi_overlay/displayed[119]",
+    "u_cnn_roi_overlay/displayed[120]",
+    "u_cnn_roi_overlay/displayed[121]",
+    "u_cnn_roi_overlay/displayed[122]",
+    "u_cnn_roi_overlay/displayed[123]",
+    "u_cnn_roi_overlay/displayed[124]",
+    "u_cnn_roi_overlay/displayed[125]",
+    "u_cnn_roi_overlay/displayed[126]",
+    "u_cnn_roi_overlay/displayed[127]",
+    "u_cnn_roi_overlay/displayed[128]",
+    "u_cnn_roi_overlay/displayed[129]",
+    "u_cnn_roi_overlay/displayed[130]",
+    "u_cnn_roi_overlay/displayed[131]",
+    "u_cnn_roi_overlay/displayed[132]",
+    "u_cnn_roi_overlay/displayed[133]",
+    "u_cnn_roi_overlay/displayed[134]",
+    "u_cnn_roi_overlay/displayed[135]",
+    "u_cnn_roi_overlay/displayed[136]",
+    "u_cnn_roi_overlay/displayed[137]",
+    "u_cnn_roi_overlay/displayed[138]",
+    "u_cnn_roi_overlay/displayed[139]",
+    "u_cnn_roi_overlay/displayed[140]",
+    "u_cnn_roi_overlay/displayed[141]",
+    "u_cnn_roi_overlay/displayed[142]",
+    "u_cnn_roi_overlay/displayed[143]",
+    "u_cnn_roi_overlay/displayed[144]",
+    "u_cnn_roi_overlay/displayed[145]",
+    "u_cnn_roi_overlay/displayed[146]",
+    "u_cnn_roi_overlay/displayed[147]",
+    "u_cnn_roi_overlay/displayed[148]",
+    "u_cnn_roi_overlay/displayed[149]",
+    "u_cnn_roi_overlay/displayed[150]",
+    "u_cnn_roi_overlay/displayed[151]",
+    "u_cnn_roi_overlay/displayed[152]",
+    "u_cnn_roi_overlay/displayed[153]",
+    "u_cnn_roi_overlay/displayed[154]",
+    "u_cnn_roi_overlay/displayed[155]",
+    "u_cnn_roi_overlay/displayed[156]",
+    "u_cnn_roi_overlay/displayed[157]",
+    "u_cnn_roi_overlay/displayed[158]",
+    "u_cnn_roi_overlay/displayed[159]",
+    "u_cnn_roi_overlay/displayed[160]",
+    "u_cnn_roi_overlay/displayed[161]",
+    "u_cnn_roi_overlay/displayed[162]",
+    "u_cnn_roi_overlay/displayed[163]",
+    "u_cnn_roi_overlay/displayed[164]",
+    "u_cnn_roi_overlay/displayed[165]",
+    "u_cnn_roi_overlay/displayed[166]",
+    "u_cnn_roi_overlay/displayed[167]",
+    "u_cnn_roi_overlay/displayed[168]",
+    "u_cnn_roi_overlay/displayed[169]",
+    "u_cnn_roi_overlay/displayed[170]",
+    "u_cnn_roi_overlay/displayed[171]",
+    "u_cnn_roi_overlay/displayed[172]",
+    "u_cnn_roi_overlay/displayed[173]",
+    "u_cnn_roi_overlay/displayed[174]",
+    "u_cnn_roi_overlay/displayed[175]",
+    "u_cnn_roi_overlay/displayed[176]",
+    "u_cnn_roi_overlay/displayed[177]",
+    "u_cnn_roi_overlay/displayed[178]",
+    "u_cnn_roi_overlay/displayed[179]",
+    "u_cnn_roi_overlay/displayed[180]",
+    "u_cnn_roi_overlay/displayed[181]",
+    "u_cnn_roi_overlay/displayed[182]",
+    "u_cnn_roi_overlay/displayed[183]",
+    "u_cnn_roi_overlay/displayed[184]",
+    "u_cnn_roi_overlay/displayed[185]",
+    "u_cnn_roi_overlay/displayed[186]",
+    "u_cnn_roi_overlay/displayed[187]",
+    "u_cnn_roi_overlay/displayed[188]",
+    "u_cnn_roi_overlay/displayed[189]",
+    "u_cnn_roi_overlay/displayed[190]",
+    "u_cnn_roi_overlay/displayed[191]",
+    "u_cnn_roi_overlay/displayed[192]",
+    "u_cnn_roi_overlay/displayed[193]",
+    "u_cnn_roi_overlay/displayed[194]",
+    "u_cnn_roi_overlay/displayed[195]",
+    "u_cnn_roi_overlay/displayed[196]",
+    "u_cnn_roi_overlay/displayed[197]",
+    "u_cnn_roi_overlay/displayed[198]",
+    "u_cnn_roi_overlay/displayed[199]",
+    "u_cnn_roi_overlay/displayed[200]",
+    "u_cnn_roi_overlay/displayed[201]",
+    "u_cnn_roi_overlay/displayed[202]",
+    "u_cnn_roi_overlay/displayed[203]",
+    "u_cnn_roi_overlay/displayed[204]",
+    "u_cnn_roi_overlay/displayed[205]",
+    "u_cnn_roi_overlay/displayed[206]",
+    "u_cnn_roi_overlay/displayed[207]",
+    "u_cnn_roi_overlay/displayed[208]",
+    "u_cnn_roi_overlay/displayed[209]",
+    "u_cnn_roi_overlay/displayed[210]",
+    "u_cnn_roi_overlay/displayed[211]",
+    "u_cnn_roi_overlay/displayed[212]",
+    "u_cnn_roi_overlay/displayed[213]",
+    "u_cnn_roi_overlay/displayed[214]",
+    "u_cnn_roi_overlay/displayed[215]",
+    "u_cnn_roi_overlay/displayed[216]",
+    "u_cnn_roi_overlay/displayed[217]",
+    "u_cnn_roi_overlay/displayed[218]",
+    "u_cnn_roi_overlay/displayed[219]",
+    "u_cnn_roi_overlay/displayed[220]",
+    "u_cnn_roi_overlay/displayed[221]",
+    "u_cnn_roi_overlay/displayed[222]",
+    "u_cnn_roi_overlay/displayed[223]",
+    "u_cnn_roi_overlay/displayed[224]",
+    "u_cnn_roi_overlay/displayed[225]",
+    "u_cnn_roi_overlay/displayed[226]",
+    "u_cnn_roi_overlay/displayed[227]",
+    "u_cnn_roi_overlay/displayed[228]",
+    "u_cnn_roi_overlay/displayed[229]",
+    "u_cnn_roi_overlay/displayed[230]",
+    "u_cnn_roi_overlay/displayed[231]",
+    "u_cnn_roi_overlay/displayed[232]",
+    "u_cnn_roi_overlay/displayed[233]",
+    "u_cnn_roi_overlay/displayed[234]",
+    "u_cnn_roi_overlay/displayed[235]",
+    "u_cnn_roi_overlay/displayed[236]",
+    "u_cnn_roi_overlay/displayed[237]",
+    "u_cnn_roi_overlay/displayed[238]",
+    "u_cnn_roi_overlay/displayed[239]",
+    "u_cnn_roi_overlay/displayed[240]",
+    "u_cnn_roi_overlay/displayed[241]",
+    "u_cnn_roi_overlay/displayed[242]",
+    "u_cnn_roi_overlay/displayed[243]",
+    "u_cnn_roi_overlay/displayed[244]",
+    "u_cnn_roi_overlay/displayed[245]",
+    "u_cnn_roi_overlay/displayed[246]",
+    "u_cnn_roi_overlay/displayed[247]",
+    "u_cnn_roi_overlay/displayed[248]",
+    "u_cnn_roi_overlay/displayed[249]",
+    "u_cnn_roi_overlay/displayed[250]",
+    "u_cnn_roi_overlay/displayed[251]",
+    "u_cnn_roi_overlay/displayed[252]",
+    "u_cnn_roi_overlay/displayed[253]",
+    "u_cnn_roi_overlay/displayed[254]",
+    "u_cnn_roi_overlay/displayed[255]",
+    "u_cnn_roi_overlay/displayed[256]",
+    "u_cnn_roi_overlay/displayed[257]",
+    "u_cnn_roi_overlay/displayed[258]",
+    "u_cnn_roi_overlay/displayed[259]",
+    "u_cnn_roi_overlay/displayed[260]",
+    "u_cnn_roi_overlay/displayed[261]",
+    "u_cnn_roi_overlay/displayed[262]",
+    "u_cnn_roi_overlay/displayed[263]",
+    "u_cnn_roi_overlay/displayed[264]",
+    "u_cnn_roi_overlay/displayed[265]",
+    "u_cnn_roi_overlay/displayed[266]",
+    "u_cnn_roi_overlay/displayed[267]",
+    "u_cnn_roi_overlay/displayed[268]",
+    "u_cnn_roi_overlay/displayed[269]",
+    "u_cnn_roi_overlay/displayed[270]",
+    "u_cnn_roi_overlay/displayed[271]",
+    "u_cnn_roi_overlay/displayed[272]",
+    "u_cnn_roi_overlay/displayed[273]",
+    "u_cnn_roi_overlay/displayed[274]",
+    "u_cnn_roi_overlay/displayed[275]",
+    "u_cnn_roi_overlay/displayed[276]",
+    "u_cnn_roi_overlay/displayed[277]",
+    "u_cnn_roi_overlay/displayed[278]",
+    "u_cnn_roi_overlay/displayed[279]",
+    "u_cnn_roi_overlay/displayed[280]",
+    "u_cnn_roi_overlay/displayed[281]",
+    "u_cnn_roi_overlay/displayed[282]",
+    "u_cnn_roi_overlay/displayed[283]",
+    "u_cnn_roi_overlay/displayed[284]",
+    "u_cnn_roi_overlay/displayed[285]",
+    "u_cnn_roi_overlay/displayed[286]",
+    "u_cnn_roi_overlay/displayed[287]",
+    "u_cnn_roi_overlay/displayed[288]",
+    "u_cnn_roi_overlay/displayed[289]",
+    "u_cnn_roi_overlay/displayed[290]",
+    "u_cnn_roi_overlay/displayed[291]",
+    "u_cnn_roi_overlay/displayed[292]",
+    "u_cnn_roi_overlay/displayed[293]",
+    "u_cnn_roi_overlay/displayed[294]",
+    "u_cnn_roi_overlay/displayed[295]",
+    "u_cnn_roi_overlay/displayed[296]",
+    "u_cnn_roi_overlay/displayed[297]",
+    "u_cnn_roi_overlay/displayed[298]",
+    "u_cnn_roi_overlay/displayed[299]",
+    "u_cnn_roi_overlay/displayed[300]",
+    "u_cnn_roi_overlay/displayed[301]",
+    "u_cnn_roi_overlay/displayed[302]",
+    "u_cnn_roi_overlay/displayed[303]",
+    "u_cnn_roi_overlay/displayed[304]",
+    "u_cnn_roi_overlay/displayed[305]",
+    "u_cnn_roi_overlay/displayed[306]",
+    "u_cnn_roi_overlay/displayed[307]",
+    "u_cnn_roi_overlay/displayed[308]",
+    "u_cnn_roi_overlay/displayed[309]",
+    "u_cnn_roi_overlay/displayed[310]",
+    "u_cnn_roi_overlay/displayed[311]",
+    "u_cnn_roi_overlay/displayed[312]",
+    "u_cnn_roi_overlay/displayed[313]",
+    "u_cnn_roi_overlay/displayed[314]",
+    "u_cnn_roi_overlay/displayed[315]",
+    "u_cnn_roi_overlay/displayed[316]",
+    "u_cnn_roi_overlay/displayed[317]",
+    "u_cnn_roi_overlay/displayed[318]",
+    "u_cnn_roi_overlay/displayed[319]",
+    "u_cnn_roi_overlay/displayed[320]",
+    "u_cnn_roi_overlay/displayed[321]",
+    "u_cnn_roi_overlay/desired_mode[0]",
+    "u_cnn_roi_overlay/desired_mode[1]",
+    "u_cnn_roi_overlay/desired_mode[2]",
+    "u_cnn_roi_overlay/desired_mode[3]",
+    "u_cnn_roi_overlay/desired_mode[4]",
+    "u_cnn_roi_overlay/desired_mode[5]",
+    "u_cnn_roi_overlay/desired_mode[6]",
+    "u_cnn_roi_overlay/desired_mode[7]",
+    "u_cnn_roi_overlay/desired_mode[8]",
+    "u_cnn_roi_overlay/desired_mode[9]",
+    "u_cnn_roi_overlay/desired_mode[10]",
+    "u_cnn_roi_overlay/desired_mode[11]",
+    "u_cnn_roi_overlay/desired_mode[12]",
+    "u_cnn_roi_overlay/desired_mode[13]",
+    "u_cnn_roi_overlay/desired_mode[14]",
+    "u_cnn_roi_overlay/desired_mode[15]",
+    "u_cnn_roi_overlay/desired_mode[16]",
+    "u_cnn_roi_overlay/desired_mode[17]",
+    "u_cnn_roi_overlay/desired_mode[18]",
+    "u_cnn_roi_overlay/desired_mode[19]",
+    "u_cnn_roi_overlay/desired_mode[20]",
+    "u_cnn_roi_overlay/desired_mode[21]",
+    "u_cnn_roi_overlay/desired_mode[22]",
+    "u_cnn_roi_overlay/desired_mode[23]",
+    "u_cnn_roi_overlay/desired_mode[24]",
+    "u_cnn_roi_overlay/desired_mode[25]",
+    "u_cnn_roi_overlay/desired_mode[26]",
+    "u_cnn_roi_overlay/desired_mode[27]",
+    "u_cnn_roi_overlay/desired_mode[28]",
+    "u_cnn_roi_overlay/desired_mode[29]",
+    "u_cnn_roi_overlay/desired_mode[30]",
+    "u_cnn_roi_overlay/desired_mode[31]",
+    "u_cnn_roi_overlay/desired_mode[32]",
+    "u_cnn_roi_overlay/display_epoch[0]",
+    "u_cnn_roi_overlay/display_epoch[1]",
+    "u_cnn_roi_overlay/display_epoch[2]",
+    "u_cnn_roi_overlay/display_epoch[3]",
+    "u_cnn_roi_overlay/display_epoch[4]",
+    "u_cnn_roi_overlay/display_epoch[5]",
+    "u_cnn_roi_overlay/display_epoch[6]",
+    "u_cnn_roi_overlay/display_epoch[7]",
+    "u_cnn_roi_overlay/display_epoch[8]",
+    "u_cnn_roi_overlay/display_epoch[9]",
+    "u_cnn_roi_overlay/display_epoch[10]",
+    "u_cnn_roi_overlay/display_epoch[11]",
+    "u_cnn_roi_overlay/display_epoch[12]",
+    "u_cnn_roi_overlay/display_epoch[13]",
+    "u_cnn_roi_overlay/display_epoch[14]",
+    "u_cnn_roi_overlay/display_epoch[15]",
+    "u_cnn_roi_overlay/display_epoch[16]",
+    "u_cnn_roi_overlay/display_epoch[17]",
+    "u_cnn_roi_overlay/display_epoch[18]",
+    "u_cnn_roi_overlay/display_epoch[19]",
+    "u_cnn_roi_overlay/display_epoch[20]",
+    "u_cnn_roi_overlay/display_epoch[21]",
+    "u_cnn_roi_overlay/display_epoch[22]",
+    "u_cnn_roi_overlay/display_epoch[23]",
+    "u_cnn_roi_overlay/display_epoch[24]",
+    "u_cnn_roi_overlay/display_epoch[25]",
+    "u_cnn_roi_overlay/display_epoch[26]",
+    "u_cnn_roi_overlay/display_epoch[27]",
+    "u_cnn_roi_overlay/display_epoch[28]",
+    "u_cnn_roi_overlay/display_epoch[29]",
+    "u_cnn_roi_overlay/display_epoch[30]",
+    "u_cnn_roi_overlay/display_epoch[31]",
+    "u_cnn_roi_overlay/display_enable"
+  ],
+  "alias_rules": "Only the exact displayed bit to its continuous-assignment wire alias listed in normal_mailbox.bits is logically legal; braces around a single exact get_regs name are only serialization. Every endpoint must still resolve to exactly one actual register. source_payload/published_fields/conversion_fields/BCD working registers are not substitute held-mailbox sources. No wildcard or arbitrary observed netlist alias is approved.",
+  "display_contract": "All bbox/status/numeric/perf/control/source layers are gated by frame-latched display_enable. OFF is one-register video passthrough. ON begins AI WAIT; source label is shown only when fresh/display_valid/stale identifies a result. control state cannot relabel an older AUTO/KEY result.",
+  "bench": "video/tests/tb_video_overlay_L10.v",
+  "unchanged_retention": "Existing result receiver retains fresh 2s / LAST up to 10s semantics; overlay receives these flags without adding timers."
+}

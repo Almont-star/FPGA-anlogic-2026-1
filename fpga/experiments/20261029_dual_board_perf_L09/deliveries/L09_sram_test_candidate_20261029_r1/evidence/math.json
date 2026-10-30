@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "passed": true,
+  "scope": "EXACT_INTEGER_IDENTITIES_NOT_COMPILED_C_OR_BOARD_PROOF",
+  "reference_formula": "a=v*254-32385; a<0 ? -((-a+127)/255) : (a+127)/255",
+  "candidate_identity": "v-127-(v>>7), only for 0<=v<=255",
+  "baseline_root": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08",
+  "source_sha256": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\l09\\test_math.py": "8be5766155735c54b9805b3c63766a25f5cc52e238f2e5b274515f7be1047d38"
+  },
+  "baseline_source_sha256": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware\\l08_preprocess.c": "56a166ba38b5530bd95e29be970bf3b9d8e3f9fd8788d5a4ff039a58e043583b",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware\\l06_image.c": "2078df923f370380c3f6afdfed372a007359f6676e74beb5ec3a1219fa9f9a85",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ux_perf_L08\\extracted\\fpga2\\firmware\\pipeline.c": "0f8bea88d9567c4a6e7175ffb252fa57a432bd0fc3efc79c613d9cd2f6e86efb"
+  },
+  "candidate_source_sha256": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\extracted\\fpga2\\firmware\\l08_preprocess.c": "03318a10f6a4e143ff01f9be81b5672f70cc4af75760a19d5f92ded63e21ac5c",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\extracted\\fpga2\\firmware\\l06_image.c": "2078df923f370380c3f6afdfed372a007359f6676e74beb5ec3a1219fa9f9a85",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_perf_L09\\extracted\\fpga2\\firmware\\pipeline.c": "0eb26f1e28b97d71a2433de43c6846b7bda990d3db230ee7527432fd648dc323"
+  },
+  "checks": [
+    {
+      "name": "quantize_all_uint8",
+      "cases": 256,
+      "signed_output_sha256": "8fcd074d689951afdb8c6f47a85a74c655239ead52a6b37f5a0701597dfeb339"
+    },
+    {
+      "name": "rounded_2x2_all_sums",
+      "cases": 1021,
+      "sum_range": [
+        0,
+        1020
+      ],
+      "average_range": [
+        0,
+        255
+      ]
+    },
+    {
+      "name": "coordinate_recurrence_384",
+      "cases": 384,
+      "purpose": "Prospective identity; final L09 retains original coordinates",
+      "raw_initial": -75,
+      "raw_increments": [
+        107,
+        106,
+        107
+      ],
+      "first_four": [
+        0,
+        32,
+        138,
+        245
+      ],
+      "last_four": [
+        40458,
+        40565,
+        40672,
+        40704
+      ]
+    },
+    {
+      "name": "coordinate_recurrence_216",
+      "cases": 216,
+      "purpose": "Prospective identity; final L09 retains original coordinates",
+      "raw_initial": -75,
+      "raw_increments": [
+        107,
+        106,
+        107
+      ],
+      "first_four": [
+        0,
+        32,
+        138,
+        245
+      ],
+      "last_four": [
+        22538,
+        22645,
+        22752,
+        22784
+      ]
+    },
+    {
+      "name": "padding_partition",
+      "cases": 192,
+      "padding_rows": [
+        [
+          0,
+          42
+        ],
+        [
+          150,
+          192
+        ]
+      ],
+      "active_rows_half_open": [
+        42,
+        150
+      ],
+      "padding_int8": -127,
+      "padding_bytes": 48384,
+      "active_bytes": 62208
+    }
+  ],
+  "exhaustive_quantize_cases": 256,
+  "exhaustive_sum_cases": 1021,
+  "coordinate_cases": 600,
+  "padding_row_cases": 192
+}

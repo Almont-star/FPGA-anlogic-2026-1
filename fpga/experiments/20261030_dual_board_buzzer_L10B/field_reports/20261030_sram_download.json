@@ -1,0 +1,21 @@
+{
+  "recorded_time_AsiaShanghai": "2026-10-30T21:06:24.004023+08:00",
+  "board": "VIDEO (user-confirmed USB/JTAG connection; retained for this fix)",
+  "file": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261030_dual_board_buzzer_L10B\\deliveries\\L10B_audio_candidate_20261030_r1\\bits\\VIDEO_L10B_2kHz.bit",
+  "sha256": "963f1b98cdc1b15c090a62d52f4a5435632d5a6ef14cb06b3a948df459ca9ef8",
+  "mode": "PROGRAM_SRAM / jtag",
+  "download_status": "PASS",
+  "duration_seconds": 8.865238,
+  "GUI_observed": "PROGRAM_SRAM success! / 100%",
+  "audio_tone_hz": 2000,
+  "audio_duty_percent": 50,
+  "envelope_seconds": 5,
+  "SW1_K1_before_audio_fix": "USER_CONFIRMED_PASS",
+  "audio_physical_acceptance": "PENDING_USER_LISTENING",
+  "ten_minute_run": "NOT_RUN",
+  "AI_rebuilt_or_downloaded": false,
+  "model_rewritten": false,
+  "flash_written": false,
+  "log": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261030_dual_board_buzzer_L10B\\field_reports\\20261030_sram_download.log",
+  "log_sha256": "7fd37a2d998c050d0ee82ae2ba3a2432397c08b7d5f5f6da2d3d1cb09444869f"
+}

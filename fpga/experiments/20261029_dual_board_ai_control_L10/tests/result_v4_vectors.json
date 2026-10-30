@@ -1,0 +1,192 @@
+{
+  "no_face": {
+    "result": {
+      "state": 0,
+      "identity": 0,
+      "warning": 0,
+      "frame_id": 305419896,
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "detection": 0,
+      "score": 0,
+      "margin": 0,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a4042800000001785634120000000000000000000000000000000029090000efcdab8901009f1c"
+  },
+  "quality": {
+    "result": {
+      "state": 3,
+      "identity": 0,
+      "warning": 0,
+      "frame_id": 305419896,
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "detection": 0,
+      "score": 0,
+      "margin": 0,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a4042803000001785634120000000000000000000000000000000029090000efcdab8901002b52"
+  },
+  "model_error": {
+    "result": {
+      "state": 4,
+      "identity": 0,
+      "warning": 0,
+      "frame_id": 305419896,
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "detection": 0,
+      "score": 0,
+      "margin": 0,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a4042804000001785634120000000000000000000000000000000029090000efcdab890100cfca"
+  },
+  "link_error": {
+    "result": {
+      "state": 5,
+      "identity": 0,
+      "warning": 0,
+      "frame_id": 305419896,
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "detection": 0,
+      "score": 0,
+      "margin": 0,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a4042805000001785634120000000000000000000000000000000029090000efcdab89010053ef"
+  },
+  "inference_error": {
+    "result": {
+      "state": 6,
+      "identity": 0,
+      "warning": 0,
+      "frame_id": 305419896,
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "detection": 0,
+      "score": 0,
+      "margin": 0,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a4042806000001785634120000000000000000000000000000000029090000efcdab890100e7a1"
+  },
+  "ai_test": {
+    "result": {
+      "state": 1,
+      "identity": 1,
+      "warning": 0,
+      "frame_id": 305419896,
+      "x": 320,
+      "y": 80,
+      "width": 384,
+      "height": 512,
+      "detection": 29491,
+      "score": 24576,
+      "margin": 4096,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a4042801010001785634124001500080010002337300600010000029090000efcdab8901001980"
+  },
+  "wangyao": {
+    "result": {
+      "state": 1,
+      "identity": 2,
+      "warning": 1,
+      "frame_id": 305419896,
+      "x": 320,
+      "y": 80,
+      "width": 384,
+      "height": 512,
+      "detection": 29491,
+      "score": 24576,
+      "margin": 4096,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a4042801020101785634124001500080010002337300600010000029090000efcdab890100c683"
+  },
+  "zhoujinhao": {
+    "result": {
+      "state": 1,
+      "identity": 3,
+      "warning": 1,
+      "frame_id": 305419896,
+      "x": 320,
+      "y": 80,
+      "width": 384,
+      "height": 512,
+      "detection": 29491,
+      "score": 24576,
+      "margin": 4096,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a4042801030101785634124001500080010002337300600010000029090000efcdab8901004b5f"
+  },
+  "high_margin": {
+    "result": {
+      "state": 1,
+      "identity": 1,
+      "warning": 0,
+      "frame_id": 305419896,
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "detection": 32767,
+      "score": 32767,
+      "margin": 65534,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a404280101000178563412000000000005d002ff7fff7ffeff000029090000efcdab89010075c2"
+  },
+  "unknown": {
+    "result": {
+      "state": 2,
+      "identity": 0,
+      "warning": 1,
+      "frame_id": 305419896,
+      "x": 1272,
+      "y": 712,
+      "width": 8,
+      "height": 8,
+      "detection": 28000,
+      "score": -1234,
+      "margin": 10,
+      "inference_ms": 2345,
+      "pixel_crc": 2309737967,
+      "generation": 1
+    },
+    "hex": "d3a404280200010178563412f804c80208000800606d2efb0a00000029090000efcdab8901003aa1"
+  }
+}

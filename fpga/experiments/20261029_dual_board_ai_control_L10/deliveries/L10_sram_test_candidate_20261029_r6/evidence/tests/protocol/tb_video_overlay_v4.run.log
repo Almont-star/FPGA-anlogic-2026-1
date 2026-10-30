@@ -1,0 +1,2 @@
+PASS tb_video_overlay_v4 full names, colors, CDC frame boundary, expiry, BCD
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_video_overlay_v4.v:46: $finish called at 26530000 (1ps)

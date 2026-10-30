@@ -1,0 +1,2 @@
+PASS tb_ai_session_L10 unknown-only fixed/reload timer, mode/epoch/old/history/fault/reset
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_ai_control_L10/video/tests/tb_ai_session_L10.v:63: $finish called at 646000 (1ps)

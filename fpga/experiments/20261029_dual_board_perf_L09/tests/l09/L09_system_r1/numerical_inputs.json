@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "source_sha256": {
+    "tests/l09/L09_system_r1/w/tests/ai_model_wire.json": "105616bb0b7907334db4815b8d9954c4834b9e9f59d81200b8ab30d7813de05b",
+    "tests/ai_model_wire.json": "105616bb0b7907334db4815b8d9954c4834b9e9f59d81200b8ab30d7813de05b",
+    "tests/l09/L09_system_r1/w/update/evidence/identity_validation.json": "7bd585470d441f8ac8ee08abaf41f23bb76c81ab9993679280c53f807f60cc6c",
+    "tests/l09/L09_system_r1/preprocess_inputs.json": "7c7cf72309e07bd4e0dc9b7e314d575059c5d5babb6cb1e88f5e361d178efa14"
+  },
+  "started_utc": "2026-10-29T11:49:51.424260+00:00",
+  "finished_utc": "2026-10-29T11:49:52.752505+00:00",
+  "crc_wall_seconds": 1.3280000000013388,
+  "selected_native_fused": true,
+  "non_timing_words_equal_L08": true
+}

@@ -1,0 +1,36 @@
+{
+  "status": "reused_source_verified",
+  "command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "-B",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\integration\\run_apps.py",
+    "--tag",
+    "L10_r5"
+  ],
+  "count": 27,
+  "source_verified": true,
+  "source_command": [
+    "C:\\Users\\35087\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.EXE",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\integration\\video_source\\fpga\\sim\\run_iverilog.ps1",
+    "-IcarusBin",
+    "C:/iverilog/bin",
+    "-TDHome",
+    "C:/Users/35087/Desktop/FPGA-local-tools",
+    "-BuildDirectory",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261029_dual_board_ai_control_L10\\video\\integration\\results\\apps_L10_r5"
+  ],
+  "source_started_utc": "2026-10-29T23:28:26.228022+00:00",
+  "source_finished_utc": "2026-10-30T00:47:17.852923+00:00",
+  "summary": {
+    "path": "video/integration/results/apps_L10_r5/summary.json",
+    "sha256": "afe1ee874be0b7be71e5b2daaac9f43934312f56976d57707a0885d347a45df0"
+  },
+  "runner_log": {
+    "path": "video/integration/results/apps_L10_r5/runner.log",
+    "sha256": "3fbeda703dd62ee9a6e2eb266556e212defcfa63b4669673043de73fe7de1b85"
+  }
+}

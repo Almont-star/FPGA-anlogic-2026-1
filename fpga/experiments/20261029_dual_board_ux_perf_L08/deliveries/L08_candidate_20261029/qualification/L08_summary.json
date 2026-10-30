@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "candidate": "L08",
+  "generated_utc": "2026-10-29T09:46:58.240994+00:00",
+  "qualified_for_test_bit_delivery": true,
+  "checks": {
+    "L07_immutable_and_allowed_scope": true,
+    "firmware_reference_stack": true,
+    "preprocess_and_full_pipeline_exact": true,
+    "roi_wire_regression": true,
+    "identity_20x97_and_negative_tests": true,
+    "real_GPIO_CPU_CNN_joint": true,
+    "real_CNN_deadline": true,
+    "SPI_flash_boot_no_writes": true,
+    "host_profile_decoder": true,
+    "routed_resources_and_warning_review": true,
+    "AI_own_build_STA_sources": true,
+    "video_own_build_STA_CDC": true,
+    "video_current_regressions_sources": true,
+    "fused_disabled_fail_closed": true,
+    "rollback_three_original_bits_present": true
+  },
+  "details": {
+    "baseline_changed_files": [
+      "extracted/fpga2/firmware/main.c",
+      "extracted/fpga2/firmware/pipeline.c",
+      "ai_model/audit_stack.py",
+      "ai_model/build_firmware.py",
+      "ai_model/build_native.py",
+      "ai_model/native_build.json",
+      "video/validation_summary.json",
+      "video/integration/build_frozen_video.ps1",
+      "video/integration/video_image.sdc",
+      "video/rtl/cnn_result_rx.v",
+      "video/rtl/cnn_roi_overlay.v",
+      "video/rtl/image_frame_tx.v",
+      "video/scripts/audit_candidate.py",
+      "video/scripts/run_video_protocol.py",
+      "video/scripts/video_cdc_policy.json",
+      "video/tests/tb_video_overlay_v4.v",
+      "video/tests/tb_video_result_v4.v",
+      "video/tests/tb_video_transaction_v4.v",
+      "video/integration/video_source/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v",
+      "tests/ai_model_wire.json",
+      "tests/hardware/l06_production_joint.cpp"
+    ],
+    "resources": {
+      "AI": {
+        "IO": {
+          "used": 70,
+          "available": 160,
+          "percent": 43.75
+        },
+        "lut6": {
+          "used": 16550,
+          "available": 21216,
+          "percent": 78.01
+        },
+        "slice": {
+          "used": 17522,
+          "available": 21216,
+          "percent": 82.59
+        },
+        "eram": {
+          "used": 78,
+          "available": 108,
+          "percent": 72.22
+        },
+        "dsp": {
+          "used": 25,
+          "available": 40,
+          "percent": 62.5
+        },
+        "pll": {
+          "used": 3,
+          "available": 6,
+          "percent": 50.0
+        },
+        "gclk": {
+          "used": 4,
+          "available": 32,
+          "percent": 12.5
+        }
+      },
+      "VIDEO": {
+        "IO": {
+          "used": 80,
+          "available": 160,
+          "percent": 50.0
+        },
+        "lut6": {
+          "used": 17762,
+          "available": 21216,
+          "percent": 83.72
+        },
+        "slice": {
+          "used": 18901,
+          "available": 21216,
+          "percent": 89.09
+        },
+        "eram": {
+          "used": 61,
+          "available": 108,
+          "percent": 56.48
+        },
+        "dsp": {
+          "used": 8,
+          "available": 40,
+          "percent": 20.0
+        },
+        "pll": {
+          "used": 3,
+          "available": 6,
+          "percent": 50.0
+        },
+        "gclk": {
+          "used": 9,
+          "available": 32,
+          "percent": 28.12
+        }
+      }
+    },
+    "ai_timing": {
+      "setup_ns": 0.104,
+      "hold_ns": 0.02,
+      "coverage_percent": 98.57,
+      "TNS_ns": 0,
+      "violation_endpoints": 0,
+      "corners": [
+        "Slow",
+        "Fast"
+      ],
+      "CDC": "explicit first and second stages present; see audit reports"
+    },
+    "video_timing": {
+      "SWNS_ns": 0.104,
+      "STNS_ns": 0.0,
+      "HWNS_ns": 0.021,
+      "HTNS_ns": 0.0,
+      "sta_coverage_percent": 96.44
+    }
+  },
+  "model_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "selected_compute_path": "reference",
+  "fused_optimization": "NOT_QUALIFIED_RV32_LINK_STACK_OVERLAP",
+  "board_verified": false,
+  "actual_programming": "NOT_PERFORMED",
+  "model_flash_written": false,
+  "physical_benchmark_30_samples": "NOT_RUN",
+  "cold_start_measurement": "NOT_RUN",
+  "physical_10min_acceptance": "NOT_RUN",
+  "full_physical_CDC_MTBF_signoff": false,
+  "limitations": [
+    "Behavioral DDR/SPI are not physical controller or board proof.",
+    "STA coverage is below 100%; inherited asynchronous groups retained.",
+    "Exact synchronizer and mailbox object audits are not MTBF proof.",
+    "One simulated timing record is not a physical median/P95 or a speedup."
+  ],
+  "rollback_bits": {
+    "AI_L07.bit": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\deliveries\\L07_full_candidate_20261028_r2\\bits\\AI_L07.bit",
+      "sha256": "18a637eba2f71e79515344462d60450073b4c33c3a6251ac6a69f0babf96d4f9",
+      "bytes": 1789539
+    },
+    "VIDEO_L07.bit": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\deliveries\\L07_full_candidate_20261028_r2\\bits\\VIDEO_L07.bit",
+      "sha256": "07856a18b5c6265df5d0223b080ad4708b21769d4e0f96e9097e550b65428dc4",
+      "bytes": 1789539
+    },
+    "VIDEO_L07_compress.bit": {
+      "path": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261028_dual_board_model_L07\\deliveries\\L07_full_candidate_20261028_r2\\bits\\VIDEO_L07_compress.bit",
+      "sha256": "015d4f1a55c390289d08fbd77b688a4a1fc12d75431a392f6a3e48a4488b3ff6",
+      "bytes": 1451121
+    }
+  },
+  "evidence_sha256": {
+    "BASELINE_L07.json": "48c69f619f2ec390d550008cc5956ced7138b64f07a1ad1f751dd8686d171d7b",
+    "ai_model/build/build.json": "36b16bc0156e55099e6c04e4d024e8aa9f542e6fbee1fa8071a4aab761653ffc",
+    "ai_model/build/stack_audit.json": "83d5c16b797375bfd36f866b30694dccb18aaf9bf20c0da5844f7d258c6ebd9a",
+    "tests/l08/numerical.json": "4ee7d84b06d27fe6df4549e9b9ffbcea65ff5072f29c963bf3becdf3ee7b9825",
+    "tests/ai_model_wire.json": "0fa2eff90bcd2774d0e478a62322882770608211bf91554c16d18f6b39ac7876",
+    "update/evidence/identity_validation.json": "6054d6cf9b7caed1b8b3be894db141a2095273dcf04db971ab7c0fae135d745e",
+    "tests/production_joint_L08_reference_r2/summary.json": "7da86993d775f33bc1995a90ec9526c299d43001c542dae62dc85a7712a68837",
+    "tests/production_joint_L08_timeout_r1/summary.json": "1b95c2e8594337389875a97a1bc4eac6f08ed0b1250b4c070288345ab9944f0c",
+    "tests/flash_boot_L08_reference_r2/summary.json": "63237ad89bd8b7850ce76457561db0d233d1e396e9900a83cdee0d752e5cf5ea",
+    "tests/l08/host_performance.json": "8c5427804d5d121f177fd9cd82ce56a0c658faea6c05b3f89423bfa45475fa89",
+    "tests/l08/rtl_reference_profile.json": "f5ca93ca75bf67fa161d349df62278f95784e7d14f95f4f2af6da5e40a6852da",
+    "tests/l08/build_review.json": "f395703d9b1703c26637bcac9e0817c0e337163b82794986e34b36e38013e991",
+    "builds/ai_L08_ai_r1/sta_signoff.json": "7ff9ef784f612f26ce1e3e91353511d2fc415a1d3bd4c8f6822d5acc61c9d2a0",
+    "builds/ai_L08_ai_r1/input_manifest.json": "db6e10fbdcdd53f98f9f51b77b19c203ef4166bea9da975e8b81c5c2e1589119",
+    "video/builds/video_L08_video_r3/candidate_audit.json": "306ceab5ad66bb71e32d00a814bac72a65cc3e1cddede748e3cdb75ce0740049",
+    "video/validation_summary.json": "bde3874f66f60fec15c592167c4878c304d29b8a474387e64cad58e39b524ae4",
+    "video/builds/video_L08_video_r3/source_manifest.json": "06ad3dc0a897098896c8bc0d7f896173b6192a9f745db01d73875a17634c8ad9",
+    "video/builds/video_L08_video_r3/source_after.json": "145adba9872b8ee8efc3c01bd53073087f36cf8df8e2e3b6b3725be6e691765c",
+    "video/tests/results/protocol_v4/summary.json": "b52a6c947cc5cdf75e4a515d9d0293144e8da1e0ff31502708f905527f7e54a8",
+    "video/integration/results/apps_L08_r3/summary.json": "0d7ba1ea767ef5ed8ef0b467040089667474db41bf8cfcab4568c5983149a1b8",
+    "video/tests/results/summary.json": "bc30f296d6583f4002b5b71b7c79fa81226c072483850d6061a623470fa7f4e8",
+    "video/tests/results/source_provenance.json": "416e64c448184398acf68200b3f0f42e917ad92cbfb049a179e57a1ad1f0d385",
+    "tests/l08/fused_target_build.json": "1302e63413233fafe891326efc3ac45c2e598da688844c65ba938f3f58cee521"
+  },
+  "auditor_sha256": "327ea5cf459708077a3b0d0a4b0a026d4b6517119a727639c169db8be875d90b"
+}

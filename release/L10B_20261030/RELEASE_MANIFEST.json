@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "date": "2026-10-30",
+  "status": "OFFLINE_QUALIFIED_SRAM_DOWNLOADED_USER_AUDIO_CONFIRMED",
+  "full_board_acceptance_completed": false,
+  "model_changed": false,
+  "files": {
+    "bits/AI_L09.bit": {
+      "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+      "bytes": 1789539
+    },
+    "bits/VIDEO_L10B_2kHz.bit": {
+      "sha256": "963f1b98cdc1b15c090a62d52f4a5435632d5a6ef14cb06b3a948df459ca9ef8",
+      "bytes": 1789539
+    },
+    "bits/VIDEO_L10B_2kHz_compress.bit": {
+      "sha256": "335c3654e3ce58972731d6a98c6c6ac3f13ad6fde54c3e86c7f7ddf1f199f23b",
+      "bytes": 1524593
+    },
+    "BOARD_PROGRESS_20261030.json": {
+      "sha256": "394cf03a67d3264ae60bb964169ab08b0e35e06e6a1638f51787e897d4ecbd11",
+      "bytes": 1221
+    },
+    "board_records/20261030_audio_acceptance.json": {
+      "sha256": "0f68c84e0bfa0517ff9b8aefe676577d8f3a19de2e9081f72f972fed37899c8a",
+      "bytes": 696
+    },
+    "board_records/20261030_sram_download.json": {
+      "sha256": "2cc2182fa8dbe1b3e04e513dd00bedb0514cb4536b92efdb609b4c4228f527a3",
+      "bytes": 1128
+    },
+    "board_records/20261030_sram_download.log": {
+      "sha256": "7fd37a2d998c050d0ee82ae2ba3a2432397c08b7d5f5f6da2d3d1cb09444869f",
+      "bytes": 675
+    },
+    "board_records/20261030_status.md": {
+      "sha256": "363aea549f996f1ff6b222f9f47374acbea89edf4546f34fd86f87f805426ff8",
+      "bytes": 2148
+    },
+    "MODEL_REFERENCE.json": {
+      "sha256": "d23f1d7974022d8f4745788d9204affbd2dcf7743cca813f60ea6e09a404700f",
+      "bytes": 244
+    },
+    "qualification/L10B_summary.json": {
+      "sha256": "5a55829653f466d0720c5525725e584c44b3c75e1a15c30234b83d2472506b6b",
+      "bytes": 330558
+    },
+    "README.md": {
+      "sha256": "6764175fd6bd8e4c775049a49c886d4efa5eccbae1f9c3275a1d64af9598613b",
+      "bytes": 3689
+    },
+    "rollback/L10/VIDEO_L10.bit": {
+      "sha256": "d8cc8888cb0d182011dd5a1149960cda3c0310aee42309c8829cfed927c24ec6",
+      "bytes": 1789539
+    },
+    "rollback/L10/VIDEO_L10_compress.bit": {
+      "sha256": "fa6fb59be819d33e5f6191de31985e2b635b61e59e51f010c3be772d471b40f9",
+      "bytes": 1528113
+    }
+  }
+}

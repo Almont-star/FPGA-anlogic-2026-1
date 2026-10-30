@@ -1,0 +1,2 @@
+PASS tb_ai_system_L10 dualbank real GPIO v2/v4, immutable retry/latest, unknown-only, epoch/fault drain/off/reset
+C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261030_dual_board_buzzer_L10B/video/tests/tb_ai_system_L10.v:218: $finish called at 828390000 (1ps)

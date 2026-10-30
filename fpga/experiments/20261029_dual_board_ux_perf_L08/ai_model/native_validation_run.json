@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "scope": "OFFLINE_CPU_INTEGER_REFERENCE_ONLY",
+  "model_sha256": "e2e1be01a7056a294208a6545564533a2ca1a38273502a3d6c4092da7af6bb9e",
+  "native_dll_sha256": "b897eda5af426aca00891538ac331feb7cde806f2b93bebd0fe38c39892864aa",
+  "firmware_source_hashes": {
+    "extracted\\fpga2\\firmware\\accel.c": "4338da0d533875188cd67488e3ea9e50bb41c8ac2eb4a9856c6f53b9e57b20b1",
+    "extracted\\fpga2\\firmware\\accel.h": "83501fc58a13d84b66b21ac962182a444af8dc4fa56ecfb44228c8ebbec9a350",
+    "extracted\\fpga2\\firmware\\bface.h": "72d6d26ef1675f921666de7a7f367b2a1db2300d9b99469434774233b3cbd8f4",
+    "extracted\\fpga2\\firmware\\kernels.c": "a0b5cf98bcfabf59d85e8b47fa86da6300b6917bd9311cea88dc7090207ea495",
+    "extracted\\fpga2\\firmware\\kernel_selftest.h": "ca9f18c80720f399beccd5d7b08b00124246f40cb9a6a8b1e28e1108268ba2b8",
+    "extracted\\fpga2\\firmware\\l06_flash.c": "e1f75cb3c3b999d4c0c461792dd40b7be61b44fcc25b5e35c2f58856f080bfe0",
+    "extracted\\fpga2\\firmware\\l06_flash.h": "7bfaba05e00bddacc6cf6486cffc197b9f056707024b763935ced504557987de",
+    "extracted\\fpga2\\firmware\\l06_flash_layout.h": "133ebbee9a6dff74b351cd4f8902f66de3914ce11d57618ac2ae750fcd5bc79a",
+    "extracted\\fpga2\\firmware\\l06_image.c": "4fb458a89a6ffe00da549c80ed3b411fa7281ada6221b4e620acc9403970a1c0",
+    "extracted\\fpga2\\firmware\\l06_result.c": "fa7e2e2b19b6e511a9dbb86816f8b5567bf531a8e629838ee653823795c0b943",
+    "extracted\\fpga2\\firmware\\l06_result.h": "b918c8c88b26819001036b024488c2801a58a4c8f0c5f97189e7c39661b2453c",
+    "extracted\\fpga2\\firmware\\link.ld": "18b99d6d9c2805d7c6e55f297d3fad82d0433c25c4a0825e66beffa386a60295",
+    "extracted\\fpga2\\firmware\\link_r16.ld": "0e851fe17f98b2e63878b2c4d81e9ea7f694ad978f74f2d7b4234c1fff68fdbb",
+    "extracted\\fpga2\\firmware\\main.c": "d4570877d3f914f23b1ad13ab55829399c43f9c1f86612b81604492f5c01f216",
+    "extracted\\fpga2\\firmware\\pipeline.c": "32b93ddde3b0e47e73949df6952e760eb99673f15d8c711b84b795eac0122294",
+    "extracted\\fpga2\\firmware\\pipeline_fixed.c": "25d5b384f2aea1a988424f0187de7bb4fad68ea72b3dbcc61089747b02915e44",
+    "extracted\\fpga2\\firmware\\runtime.c": "305ed1a1a0e90a27923c966e90dce16e400e50393b7b49e1f88aa405b660afe0",
+    "extracted\\fpga2\\firmware\\sigmoid_lut.h": "03cb1e53c05bfbd272f5ea39b3113c2586ff4f2cca88e14495e9295d25b25d75",
+    "extracted\\fpga2\\firmware\\start.S": "71f76e420d8c2276f69dc08510847fa3066d56876484382bcd730a01bac78d5a",
+    "extracted\\fpga2\\firmware\\string.h": "054dd160dd9fd4f41da70d8ee92aae33d40ba350722a920cb1a30b5019eea5ce"
+  },
+  "tests": [
+    {
+      "script": "ai_model/prepare_l06.py",
+      "script_sha256": "77046e98ce000548d3878f6d33c1e1b2a51342573e19624787a2585e2c06a05e",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 5.422,
+      "log": "ai_model\\validation_logs\\prepare_l06.log"
+    },
+    {
+      "script": "tests/ai_model_geometry.py",
+      "script_sha256": "910df8545e94897a073ef7a2bf9cbb8d74519c6f83941563e9aaaed011562ab8",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 1.89,
+      "log": "ai_model\\validation_logs\\ai_model_geometry.log"
+    },
+    {
+      "script": "tests/ai_model_wire.py",
+      "script_sha256": "60fe9a11b452a6303d75b6ffc446098b8ef09104807f37a580bc6241038274de",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 5.891,
+      "log": "ai_model\\validation_logs\\ai_model_wire.log"
+    },
+    {
+      "script": "tests/ai_model_layers.py",
+      "script_sha256": "cff8afed22950d6c23ea02cf168ca02811968fcaf3ea8049925170a64921d528",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 22.172,
+      "log": "ai_model\\validation_logs\\ai_model_layers.log"
+    },
+    {
+      "script": "tests/ai_model_postprocess.py",
+      "script_sha256": "250e0f4f6fc9ed3715e7ffa88722ce400b1007adda9c2d237899fd99f42d1263",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 11.828,
+      "log": "ai_model\\validation_logs\\ai_model_postprocess.log"
+    },
+    {
+      "script": "tests/ai_model_contract.py",
+      "script_sha256": "9a5a0e8d20c01c839e1ca0958561686170d02c9b5b5abdb0295866eaf17acfad",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 0.297,
+      "log": "ai_model\\validation_logs\\ai_model_contract.log"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "tests": 7,
+  "failures": 0,
+  "errors": 0,
+  "serial_opened": false,
+  "source_sha256": {
+    "l08\\test_performance.py": "af4696b2888981b743e589b616b9546e8494e517eafadfdb536c5db3fd00b169",
+    "host\\performance.py": "fab0b4d2b47f7b9bb4d5354823258cadf42519347454f62870660f0c8e742105",
+    "host\\model_flash.py": "79803baa0cddadfe8b26e3c6c51c7b0353db7b256c3db16144e103aac97313f2"
+  }
+}
