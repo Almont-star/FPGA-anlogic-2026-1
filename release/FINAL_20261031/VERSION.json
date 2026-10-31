@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-31",
+  "timezone": "Asia/Shanghai",
+  "tag": "dual-board-final-20261031",
+  "type": "FINAL_SOURCE_CHECKPOINT",
+  "AI": "L11",
+  "VIDEO": "L10B",
+  "model_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "model_changed": false,
+  "full_board_acceptance_completed": false,
+  "NO_FACE_AI_ABA_passed": true,
+  "video_UPD_measured": false
+}

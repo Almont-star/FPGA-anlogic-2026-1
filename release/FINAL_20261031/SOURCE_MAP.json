@@ -1,0 +1,21 @@
+{
+  "AI": {
+    "experiment": "fpga/experiments/20261031_dual_board_perf_L11",
+    "bit_sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+    "firmware": "extracted/fpga2/firmware",
+    "RTL_and_constraints": "extracted/fpga2/fpga",
+    "build": [
+      "ai_model/build_firmware.py",
+      "ai_model/audit_stack.py",
+      "scripts/build_ai.py"
+    ]
+  },
+  "VIDEO": {
+    "experiment": "fpga/experiments/20261030_dual_board_buzzer_L10B",
+    "bit_sha256": "963f1b98cdc1b15c090a62d52f4a5435632d5a6ef14cb06b3a948df459ca9ef8",
+    "video_source": "video/integration/video_source",
+    "AI_mode_and_snapshot": "video/rtl",
+    "workflow": "workflow",
+    "reused_without_rebuild_in_L11": true
+  }
+}

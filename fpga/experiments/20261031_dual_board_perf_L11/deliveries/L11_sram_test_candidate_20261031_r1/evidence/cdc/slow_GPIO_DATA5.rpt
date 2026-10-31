@@ -1,0 +1,151 @@
+Created by          : Tang Dynasty v6.2.178840
+                    : Copyright (c) 2012-2025 Anlogic Inc.
+Generated           : Sat Oct 31 13:58:48 2026
+
+Top Model           : design_top_wrapper
+Device              : PH1P35MDG324
+Speed               : 3
+STA coverage        : 98.57%
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     sys_clk_50m -> sys_clk_50m
+Type           :     Self
+From Clock     :     sys_clk_50m
+To Clock       :     sys_clk_50m
+Min Period     :     1.000ns
+Fmax           :     1000.000MHz
+
+Statistics:
+Max            : SWNS     19.183ns, STNS      0.000ns,         0 Viol Endpoints,         1 Total Endpoints,         1 Paths Analyzed
+Min            : HWNS      0.468ns, HTNS      0.000ns,         0 Viol Endpoints,         1 Total Endpoints,         1 Paths Analyzed
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 19.183ns
+Begin Point         : link/byte_rx/data_meta_reg[5]_syn_2.clk (rising edge triggered by clock sys_clk_50m  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : link/byte_rx/qualifier_reg[2]_syn_8.imb (rising edge triggered by clock sys_clk_50m  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow_m40c
+Budget              : 20.000ns { sys_clk_50m rising@20.000ns - sys_clk_50m rising@0.000ns }
+Data Path Delay     : 0.692ns (cell 0.204ns (29%), net 0.488ns (71%))
+Clock Skew          : 0.011ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.050ns (sdc uncertainty: 0.000ns, default uncertainty: 0.050ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_2.ipad
+HDIO                x033y078            0.810          0.810          pin: I_sys_clk_syn_2.sg09_di
+HDIO                x033y078            0.684          1.494          pin: I_sys_clk_syn_2.di
+net (fo=2)                              0.580          2.074          net: I_sys_clk_dup_1,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z19         0.016          2.090          pin: I_sys_clk_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.371          2.461          net: I_sys_clk_syn_3,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1.clkin
+SCLK                x023y019z0          0.079          2.540          pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1.clkout
+net (fo=2247)                           0.632          3.172          net: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1_sclk_outnet,  NOFILE(0)
+                                                                      pin: link/byte_rx/data_meta_reg[5]_syn_2.clk
+launch edge                             0.000    r     3.172               
+--------------------------------------------------------------------  ---------------
+clk2q               x022y001z3          0.126    f     3.298          pin: link/byte_rx/data_meta_reg[5]_syn_2.oqa
+net (fo=1)                              0.488          3.786          net: link/byte_rx/data_meta[5],  ../inputs/fpga/rtl/l06_gpio_byte_rx.v(16)
+                                                                      pin: link/byte_rx/qualifier_reg[2]_syn_8.imb
+reg                 x022y001z6          0.078    r     3.864          net: link/byte_rx/data_sync[5],  ../inputs/fpga/rtl/l06_gpio_byte_rx.v(16)
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.864               
+
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_2.ipad
+HDIO                x033y078            0.745          0.745          pin: I_sys_clk_syn_2.sg09_di
+HDIO                x033y078            0.629          1.374          pin: I_sys_clk_syn_2.di
+net (fo=2)                              0.498          1.872          net: I_sys_clk_dup_1,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z19         0.014          1.886          pin: I_sys_clk_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.318          2.204          net: I_sys_clk_syn_3,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1.clkin
+SCLK                x023y019z0          0.068          2.272          pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1.clkout
+net (fo=2247)                           0.550          2.822          net: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1_sclk_outnet,  NOFILE(0)
+                                                                      pin: link/byte_rx/qualifier_reg[2]_syn_8.clk
+capture edge                           20.000    r    22.822               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.064         22.758               
+clock uncertainty                      -0.050         22.708               
+clock pessimism                         0.339         23.047               
+--------------------------------------------------------------------  ---------------
+Required                                              23.047               
+--------------------------------------------------------------------  ---------------
+Slack                                                 19.183               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 0.468ns
+Begin Point         : link/byte_rx/data_meta_reg[5]_syn_2.clk (rising edge triggered by clock sys_clk_50m  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : link/byte_rx/qualifier_reg[2]_syn_8.imb (rising edge triggered by clock sys_clk_50m  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : hold
+Process             : slow_125c
+Budget              : 0.000ns { sys_clk_50m rising@0.000ns - sys_clk_50m rising@0.000ns }
+Data Path Delay     : 0.567ns (cell 0.160ns (28%), net 0.407ns (72%))
+Clock Skew          : 0.011ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.050ns (sdc uncertainty: 0.000ns, default uncertainty: 0.050ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_2.ipad
+HDIO                x033y078            0.791          0.791          pin: I_sys_clk_syn_2.sg09_di
+HDIO                x033y078            0.521          1.312          pin: I_sys_clk_syn_2.di
+net (fo=2)                              0.443          1.755          net: I_sys_clk_dup_1,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z19         0.012          1.767          pin: I_sys_clk_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.283          2.050          net: I_sys_clk_syn_3,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1.clkin
+SCLK                x023y019z0          0.062          2.112          pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1.clkout
+net (fo=2247)                           0.455          2.567          net: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1_sclk_outnet,  NOFILE(0)
+                                                                      pin: link/byte_rx/data_meta_reg[5]_syn_2.clk
+launch edge                             0.000    r     2.567               
+--------------------------------------------------------------------  ---------------
+clk2q               x022y001z3          0.103    f     2.670          pin: link/byte_rx/data_meta_reg[5]_syn_2.oqa
+net (fo=1)                              0.407          3.077          net: link/byte_rx/data_meta[5],  ../inputs/fpga/rtl/l06_gpio_byte_rx.v(16)
+                                                                      pin: link/byte_rx/qualifier_reg[2]_syn_8.imb
+reg                 x022y001z6          0.057    r     3.134          net: link/byte_rx/data_sync[5],  ../inputs/fpga/rtl/l06_gpio_byte_rx.v(16)
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.134               
+
+source latency                          0.000          0.000               
+port                C4                  0.000          0.000          pin: I_sys_clk
+hierarchy                               0.000          0.000          pin: I_sys_clk_syn_2.ipad
+HDIO                x033y078            0.860          0.860          pin: I_sys_clk_syn_2.sg09_di
+HDIO                x033y078            0.567          1.427          pin: I_sys_clk_syn_2.di
+net (fo=2)                              0.517          1.944          net: I_sys_clk_dup_1,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst.clkin[0]
+GCLK                x023y039z19         0.014          1.958          pin: I_sys_clk_dup_1_created_gclkinst.clkout
+net (fo=4)                              0.331          2.289          net: I_sys_clk_syn_3,  ../inputs/fpga/xt_vision/user_source/hdl_source/design_top_wrapper.v(5)
+                                                                      pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1.clkin
+SCLK                x023y019z0          0.072          2.361          pin: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1.clkout
+net (fo=2247)                           0.522          2.883          net: I_sys_clk_dup_1_created_gclkinst_auto_created_sclk_s_0_l_bk1_sclk_outnet,  NOFILE(0)
+                                                                      pin: link/byte_rx/qualifier_reg[2]_syn_8.clk
+capture edge                            0.000    r     2.883               
+--------------------------------------------------------------------  ---------------
+hold                                    0.038          2.921               
+clock uncertainty                       0.050          2.971               
+clock pessimism                        -0.305          2.666               
+--------------------------------------------------------------------  ---------------
+Required                                               2.666               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.468               
+
+
+
+
+
+

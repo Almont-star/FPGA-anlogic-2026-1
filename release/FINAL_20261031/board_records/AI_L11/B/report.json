@@ -1,0 +1,213 @@
+{
+  "phase": "B",
+  "kind": "L11",
+  "started_at": "2026-10-31T20:36:44.297734+08:00",
+  "scene": "user-confirmed currently unoccupied",
+  "camera_position_lighting_fixed_requested": true,
+  "scene_video_recorded": false,
+  "bit_sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+  "download_receipt_sha256": "b3a0ee81836a6c4325a8ce844f9b61b1b81f8f015dff7681a559e2537d21d80b",
+  "port": "COM14",
+  "baud": 921600,
+  "flash_written": false,
+  "reset_command_sent": false,
+  "physical_end_to_end_qualified": false,
+  "video_UPD_measured": false,
+  "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+  "video_reprogrammed": false,
+  "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+  "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000",
+  "model_ready_size_header_crc_match": true,
+  "complete": true,
+  "ended_at": "2026-10-31T20:39:50.058641+08:00",
+  "elapsed_seconds": 185.76499999999942,
+  "roles": {
+    "warmup": 5,
+    "sample": 30
+  },
+  "errors": [],
+  "summary": {
+    "samples": 30,
+    "fault_samples": 0,
+    "states": {
+      "0": 30
+    },
+    "fused": true,
+    "p95_method": "linear interpolation at (n-1)*0.95",
+    "timings_ms": {
+      "read_crc": {
+        "median": 104.60997,
+        "p95": 104.614535
+      },
+      "det_preprocess": {
+        "median": 1136.54644,
+        "p95": 1136.550497
+      },
+      "det_network": {
+        "median": 4071.66013,
+        "p95": 4071.703622
+      },
+      "post_crop_quality": {
+        "median": 14.83202,
+        "p95": 14.832251
+      },
+      "id_network": {
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "embedding": {
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "match": {
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "ai_total": {
+        "median": 5327.71894,
+        "p95": 5327.7661
+      },
+      "return_transport": {
+        "median": 3.47538,
+        "p95": 3.47538
+      }
+    }
+  },
+  "network_summary": {
+    "samples": 30,
+    "LPF1": {
+      "samples": 30,
+      "fault_samples": 0,
+      "states": {
+        "0": 30
+      },
+      "fused": true,
+      "p95_method": "linear interpolation at (n-1)*0.95",
+      "timings_ms": {
+        "read_crc": {
+          "median": 104.60997,
+          "p95": 104.614535
+        },
+        "det_preprocess": {
+          "median": 1136.54644,
+          "p95": 1136.550497
+        },
+        "det_network": {
+          "median": 4071.66013,
+          "p95": 4071.703622
+        },
+        "post_crop_quality": {
+          "median": 14.83202,
+          "p95": 14.832251
+        },
+        "id_network": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "embedding": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "match": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "ai_total": {
+          "median": 5327.71894,
+          "p95": 5327.7661
+        },
+        "return_transport": {
+          "median": 3.47538,
+          "p95": 3.47538
+        }
+      }
+    },
+    "networks": {
+      "detector": {
+        "input_prepare_cycles": {
+          "median": 137.0,
+          "p95": 137.0
+        },
+        "cache_before_cycles": {
+          "median": 2149.0,
+          "p95": 2149.0
+        },
+        "descriptor_submit_cycles": {
+          "median": 55255.5,
+          "p95": 55283.0
+        },
+        "completion_wait_cycles": {
+          "median": 203509413.0,
+          "p95": 203511613.2
+        },
+        "cache_after_cycles": {
+          "median": 903.0,
+          "p95": 903.0
+        },
+        "engine_cycles": {
+          "median": 203505401.0,
+          "p95": 203507740.25
+        },
+        "useful_macs": {
+          "median": 653045760.0,
+          "p95": 653045760.0
+        },
+        "read_lines": {
+          "median": 4923801.0,
+          "p95": 4923801.0
+        },
+        "write_lines": {
+          "median": 1161756.0,
+          "p95": 1161756.0
+        },
+        "completed_ops": {
+          "median": 81.0,
+          "p95": 81.0
+        }
+      },
+      "identity": {
+        "input_prepare_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "cache_before_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "descriptor_submit_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "completion_wait_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "cache_after_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "engine_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "useful_macs": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "read_lines": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "write_lines": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "completed_ops": {
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    }
+  },
+  "raw_sha256": "48aae7521beeef7a54d2a08b516bf56a5c8a28f593441c0176d08604c5eb21ea"
+}

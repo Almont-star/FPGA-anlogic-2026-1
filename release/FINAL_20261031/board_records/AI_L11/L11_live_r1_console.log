@@ -1,0 +1,310 @@
+1/30 frame=312901 state=0
+2/30 frame=313221 state=0
+3/30 frame=313541 state=0
+4/30 frame=313861 state=0
+5/30 frame=314181 state=0
+6/30 frame=314501 state=0
+7/30 frame=314821 state=0
+8/30 frame=315141 state=0
+9/30 frame=315461 state=0
+10/30 frame=315781 state=0
+11/30 frame=316101 state=0
+12/30 frame=316421 state=0
+13/30 frame=316741 state=0
+14/30 frame=317061 state=0
+15/30 frame=317381 state=0
+16/30 frame=317701 state=0
+17/30 frame=318021 state=0
+18/30 frame=318341 state=0
+19/30 frame=318661 state=0
+20/30 frame=318981 state=0
+21/30 frame=319301 state=0
+22/30 frame=319621 state=0
+23/30 frame=319941 state=0
+24/30 frame=320261 state=0
+25/30 frame=320581 state=0
+26/30 frame=320901 state=0
+27/30 frame=321221 state=0
+28/30 frame=321541 state=0
+29/30 frame=321861 state=0
+30/30 frame=322181 state=0
+{
+  "overall": {
+    "samples": 30,
+    "LPF1": {
+      "samples": 30,
+      "fault_samples": 0,
+      "states": {
+        "0": 30
+      },
+      "fused": true,
+      "p95_method": "linear interpolation at (n-1)*0.95",
+      "timings_ms": {
+        "read_crc": {
+          "median": 104.5762,
+          "p95": 104.576935
+        },
+        "det_preprocess": {
+          "median": 1136.50957,
+          "p95": 1136.51432
+        },
+        "det_network": {
+          "median": 4066.6089300000003,
+          "p95": 4066.6296
+        },
+        "post_crop_quality": {
+          "median": 14.831710000000001,
+          "p95": 14.831813
+        },
+        "id_network": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "embedding": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "match": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "ai_total": {
+          "median": 5322.59533,
+          "p95": 5322.614117
+        },
+        "return_transport": {
+          "median": 3.47538,
+          "p95": 3.47538
+        }
+      }
+    },
+    "networks": {
+      "detector": {
+        "input_prepare_cycles": {
+          "median": 136.0,
+          "p95": 137.0
+        },
+        "cache_before_cycles": {
+          "median": 2149.0,
+          "p95": 2149.0
+        },
+        "descriptor_submit_cycles": {
+          "median": 55149.0,
+          "p95": 55168.0
+        },
+        "completion_wait_cycles": {
+          "median": 203256988.5,
+          "p95": 203257986.0
+        },
+        "cache_after_cycles": {
+          "median": 903.0,
+          "p95": 903.0
+        },
+        "engine_cycles": {
+          "median": 203252943.5,
+          "p95": 203254075.1
+        },
+        "useful_macs": {
+          "median": 653045760.0,
+          "p95": 653045760.0
+        },
+        "read_lines": {
+          "median": 4923801.0,
+          "p95": 4923801.0
+        },
+        "write_lines": {
+          "median": 1161756.0,
+          "p95": 1161756.0
+        },
+        "completed_ops": {
+          "median": 81.0,
+          "p95": 81.0
+        }
+      },
+      "identity": {
+        "input_prepare_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "cache_before_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "descriptor_submit_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "completion_wait_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "cache_after_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "engine_cycles": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "useful_macs": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "read_lines": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "write_lines": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "completed_ops": {
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    }
+  },
+  "per_state": {
+    "0": {
+      "samples": 30,
+      "LPF1": {
+        "samples": 30,
+        "fault_samples": 0,
+        "states": {
+          "0": 30
+        },
+        "fused": true,
+        "p95_method": "linear interpolation at (n-1)*0.95",
+        "timings_ms": {
+          "read_crc": {
+            "median": 104.5762,
+            "p95": 104.576935
+          },
+          "det_preprocess": {
+            "median": 1136.50957,
+            "p95": 1136.51432
+          },
+          "det_network": {
+            "median": 4066.6089300000003,
+            "p95": 4066.6296
+          },
+          "post_crop_quality": {
+            "median": 14.831710000000001,
+            "p95": 14.831813
+          },
+          "id_network": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "embedding": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "match": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "ai_total": {
+            "median": 5322.59533,
+            "p95": 5322.614117
+          },
+          "return_transport": {
+            "median": 3.47538,
+            "p95": 3.47538
+          }
+        }
+      },
+      "networks": {
+        "detector": {
+          "input_prepare_cycles": {
+            "median": 136.0,
+            "p95": 137.0
+          },
+          "cache_before_cycles": {
+            "median": 2149.0,
+            "p95": 2149.0
+          },
+          "descriptor_submit_cycles": {
+            "median": 55149.0,
+            "p95": 55168.0
+          },
+          "completion_wait_cycles": {
+            "median": 203256988.5,
+            "p95": 203257986.0
+          },
+          "cache_after_cycles": {
+            "median": 903.0,
+            "p95": 903.0
+          },
+          "engine_cycles": {
+            "median": 203252943.5,
+            "p95": 203254075.1
+          },
+          "useful_macs": {
+            "median": 653045760.0,
+            "p95": 653045760.0
+          },
+          "read_lines": {
+            "median": 4923801.0,
+            "p95": 4923801.0
+          },
+          "write_lines": {
+            "median": 1161756.0,
+            "p95": 1161756.0
+          },
+          "completed_ops": {
+            "median": 81.0,
+            "p95": 81.0
+          }
+        },
+        "identity": {
+          "input_prepare_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cache_before_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "descriptor_submit_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "completion_wait_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cache_after_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "engine_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "useful_macs": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "read_lines": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "write_lines": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "completed_ops": {
+            "median": 0.0,
+            "p95": 0.0
+          }
+        }
+      }
+    }
+  },
+  "warmup": 5,
+  "same_scene_ABA_qualified": false,
+  "video_UPD_measured": false,
+  "engine_cycles_include_memory_wait": true
+}

@@ -1,0 +1,23 @@
+>>
+RUN-1002 : start command "download -bit ..\..\..\..\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261031_dual_board_perf_L11\deliveries\L11_sram_test_candidate_20261031_r1\bits\AI_L11.bit -mode jtag -spd 7 -cable 0"
+PRG-2014 : Chip validation success: PH1P35MDG324
+RUN-1003 : finish command "download -bit ..\..\..\..\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261031_dual_board_perf_L11\deliveries\L11_sram_test_candidate_20261031_r1\bits\AI_L11.bit -mode jtag -spd 7 -cable 0" in  8.945712s wall, 1.328125s user + 1.453125s system = 2.781250s CPU (31.1%)
+
+RUN-1004 : used memory is 140 MB, reserved memory is 70 MB, peak memory is 207 MB
+GUI-1001 : Downloading succeeded!
+RUN-1002 : start command "download -bit ..\..\..\..\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261031_dual_board_perf_L11\deliveries\L11_sram_test_candidate_20261031_r1\bits\AI_L11.bit -mode jtag -spd 7 -cable 0"
+PRG-8000 ERROR: transfer failed
+PRG-8000 ERROR: Connect server failed.
+PRG-8000 ERROR: Connect server failed.
+PRG-8000 ERROR: Connect server failed.
+PRG-8000 ERROR: Connect server failed.
+PRG-8000 ERROR: Connect server failed.
+PRG-8000 ERROR: Connect server failed.
+PRG-8000 ERROR: Connect server failed.
+PRG-8000 ERROR: Connect server failed.
+PRG-8000 ERROR: Connect server failed.
+PRG-9525 ERROR: Chip validation failed! Please check the connection or type of chip!
+RUN-1003 : finish command "download -bit ..\..\..\..\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261031_dual_board_perf_L11\deliveries\L11_sram_test_candidate_20261031_r1\bits\AI_L11.bit -mode jtag -spd 7 -cable 0" in  35.326335s wall, 0.546875s user + 0.468750s system = 1.015625s CPU (2.9%)
+
+RUN-1004 : used memory is 139 MB, reserved memory is 71 MB, peak memory is 207 MB
+GUI-8001 ERROR: Downloading failed!

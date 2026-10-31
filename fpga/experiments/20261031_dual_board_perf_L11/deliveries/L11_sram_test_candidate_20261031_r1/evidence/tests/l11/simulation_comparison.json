@@ -1,0 +1,98 @@
+{
+  "scope": "ONE_IDENTICAL_INPUT_BEHAVIORAL_DDR_RV32_SIMULATION_NOT_BOARD_SPEED",
+  "samples_per_variant": 1,
+  "frame_sha256": "5920f8a0141c63dcc28aef2312bcda319479ad714d617e6e549183b0a3938d91",
+  "model_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "old_L09": {
+    "version": 1,
+    "frame_id": 305419896,
+    "generation": 1,
+    "state": 1,
+    "complete": true,
+    "fault": false,
+    "fused": true,
+    "clock_hz": 50000000,
+    "cycles": {
+      "read_crc": 5140970,
+      "det_preprocess": 98303119,
+      "det_network": 129321894,
+      "post_crop_quality": 33488684,
+      "id_network": 47687446,
+      "embedding": 156325,
+      "match": 159595,
+      "ai_total": 314261519,
+      "return_transport": 173769
+    },
+    "raw_hex": "4c504631010000005000000005000000785634120100000080f0fa0201000000ea714e008ffcdb05a64bb5072cfffe0116a7d702a56202006b6f02000f40bb1200000000c9a602000000000000000000"
+  },
+  "new_L11": {
+    "version": 1,
+    "frame_id": 305419896,
+    "generation": 1,
+    "state": 1,
+    "complete": true,
+    "fault": false,
+    "fused": true,
+    "clock_hz": 50000000,
+    "cycles": {
+      "read_crc": 5140970,
+      "det_preprocess": 56656163,
+      "det_network": 129266140,
+      "post_crop_quality": 25566226,
+      "id_network": 47622111,
+      "embedding": 156318,
+      "match": 159595,
+      "ai_total": 264571006,
+      "return_transport": 173769
+    },
+    "raw_hex": "4c504631010000005000000005000000785634120100000080f0fa0201000000ea714e0023816003dc71b407121c8601dfa7d6029e6202006b6f02007e08c50f00000000c9a602000000000000000000"
+  },
+  "stages_ms": {
+    "read_crc": {
+      "L09": 102.8194,
+      "L11": 102.8194,
+      "saved": 0.0
+    },
+    "det_preprocess": {
+      "L09": 1966.06238,
+      "L11": 1133.12326,
+      "saved": 832.93912
+    },
+    "det_network": {
+      "L09": 2586.43788,
+      "L11": 2585.3228,
+      "saved": 1.11508
+    },
+    "post_crop_quality": {
+      "L09": 669.77368,
+      "L11": 511.32452,
+      "saved": 158.44916
+    },
+    "id_network": {
+      "L09": 953.74892,
+      "L11": 952.44222,
+      "saved": 1.3067
+    },
+    "embedding": {
+      "L09": 3.1265,
+      "L11": 3.12636,
+      "saved": 0.00014
+    },
+    "match": {
+      "L09": 3.1919,
+      "L11": 3.1919,
+      "saved": 0.0
+    },
+    "ai_total": {
+      "L09": 6285.23038,
+      "L11": 5291.42012,
+      "saved": 993.81026
+    },
+    "return_transport": {
+      "L09": 3.47538,
+      "L11": 3.47538,
+      "saved": 0.0
+    }
+  },
+  "physical_speedup_qualified": false
+}

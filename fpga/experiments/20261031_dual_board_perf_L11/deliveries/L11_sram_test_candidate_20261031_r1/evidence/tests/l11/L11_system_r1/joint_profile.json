@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "raw_hex": "4c504631010000005000000005000000785634120100000080f0fa0201000000ea714e0023816003dc71b407121c8601dfa7d6029e6202006b6f02007e08c50f00000000c9a602000000000000000000",
+  "words": [
+    826691660,
+    1,
+    80,
+    5,
+    305419896,
+    1,
+    50000000,
+    1,
+    5140970,
+    56656163,
+    129266140,
+    25566226,
+    47622111,
+    156318,
+    159595,
+    264571006,
+    0,
+    173769,
+    0,
+    0
+  ],
+  "fused": true,
+  "firmware_sha256": "78af0c2f46c4f78eceddc0749f91f1765006289adb5fe2cf615f0eebc7b0228c",
+  "rv32_input_crc32": {
+    "detector": 1134705585,
+    "identity": 1676361185
+  },
+  "expected_inputs": {
+    "name": "registered_ai_test_center",
+    "wire_crc32": 1908257443,
+    "detector_input_crc32": 1134705585,
+    "detector_input_sha256": "c489fc97be7353f5d52df0d511591a1c7f88ccfe21e1dc198bf9a519b5c63144",
+    "identity_input_crc32": 1676361185
+  },
+  "raw_profile": {
+    "path": "tests/l11/L11_system_r1/w/tests/production_joint_L11_rows_r1/result.json.profile.bin",
+    "sha256": "6435f61fce1c264c6e64470e7c48eb6934f46f796ecee48c744e803fa0a8db8e"
+  },
+  "network_extension": {
+    "extension_version": 1,
+    "profile": {
+      "version": 1,
+      "frame_id": 305419896,
+      "generation": 1,
+      "state": 1,
+      "complete": true,
+      "fault": false,
+      "fused": true,
+      "clock_hz": 50000000,
+      "cycles": {
+        "read_crc": 5140970,
+        "det_preprocess": 56656163,
+        "det_network": 129266140,
+        "post_crop_quality": 25566226,
+        "id_network": 47622111,
+        "embedding": 156318,
+        "match": 159595,
+        "ai_total": 264571006,
+        "return_transport": 173769
+      },
+      "raw_hex": "4c504631010000005000000005000000785634120100000080f0fa0201000000ea714e0023816003dc71b407121c8601dfa7d6029e6202006b6f02007e08c50f00000000c9a602000000000000000000"
+    },
+    "networks": {
+      "detector": {
+        "input_prepare_cycles": 97,
+        "cache_before_cycles": 1429,
+        "descriptor_submit_cycles": 47342,
+        "completion_wait_cycles": 129201306,
+        "cache_after_cycles": 903,
+        "engine_cycles": 129197620,
+        "useful_macs": 653045760,
+        "read_lines": 4923801,
+        "write_lines": 1161756,
+        "completed_ops": 81
+      },
+      "identity": {
+        "input_prepare_cycles": 97,
+        "cache_before_cycles": 1933,
+        "descriptor_submit_cycles": 56692,
+        "completion_wait_cycles": 47544572,
+        "cache_after_cycles": 903,
+        "engine_cycles": 47539379,
+        "useful_macs": 233810432,
+        "read_lines": 1816932,
+        "write_lines": 420656,
+        "completed_ops": 97
+      }
+    },
+    "raw_hex": "4c504631010000005000000005000000785634120100000080f0fa0201000000ea714e0023816003dc71b407121c8601dfa7d6029e6202006b6f02007e08c50f00000000c9a6020000000000000000006100000095050000eeb800009a74b307870300003466b30700b0ec2699214b001cba110051000000610000008d07000074dd0000fc78d50287030000b364d50200aaef0d64b91b00306b06006100000001000000"
+  },
+  "network_raw": {
+    "path": "tests/l11/L11_system_r1/w/tests/production_joint_L11_rows_r1/result.json.network.bin",
+    "sha256": "f6f0d177c482dccf7a46bb5035b34d44790e9d76c0a29970d6a865a936c0eee4"
+  }
+}

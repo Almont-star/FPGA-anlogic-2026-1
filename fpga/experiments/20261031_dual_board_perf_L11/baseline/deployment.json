@@ -1,0 +1,7 @@
+{
+  "AI_L09_bit_sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+  "VIDEO_L10B_bit_sha256": "963f1b98cdc1b15c090a62d52f4a5435632d5a6ef14cb06b3a948df459ca9ef8",
+  "model_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "observed_full_AI_median_ms": 8345.12212,
+  "observation": "../20261031_board_perf_observation/live_r1/report.json"
+}

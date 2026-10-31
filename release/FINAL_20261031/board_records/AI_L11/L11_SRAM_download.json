@@ -1,0 +1,17 @@
+{
+  "recorded_at_AsiaShanghai": "2026-10-31T14:10:54.069723+08:00",
+  "board": "AI",
+  "binding": "User confirmed USB on AI; valid AI maintenance reply before programming and new 0x0C reply afterward",
+  "mode": "PROGRAM_SRAM / jtag",
+  "GUI_speed_MHz": 5,
+  "bit": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\deliveries\\L11_sram_test_candidate_20261031_r1\\bits\\AI_L11.bit",
+  "sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+  "download_status": "PASS",
+  "duration_seconds": 8.945712,
+  "video_reprogrammed": false,
+  "model_Flash_written": false,
+  "configuration_Flash_written": false,
+  "full_functional_board_acceptance": "NOT_RUN",
+  "formal_ABA": "NOT_RUN",
+  "log_sha256": "e9f543919430dd5fd0bcf332d6dbf282e712c6a31ad511a7217a53081d8be864"
+}

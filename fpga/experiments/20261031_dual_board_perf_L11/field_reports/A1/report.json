@@ -1,0 +1,32 @@
+{
+  "phase": "A1",
+  "kind": "L09",
+  "started_at": "2026-10-31T20:23:30.876808+08:00",
+  "scene": "user-confirmed currently unoccupied",
+  "camera_position_lighting_fixed_requested": true,
+  "scene_video_recorded": false,
+  "bit_sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+  "download_receipt_sha256": "5b2e0913c8db72fa850bd5b55b82bb3aea9b0182de25e0b7f6a30b6dc99cb67f",
+  "port": "COM14",
+  "baud": 921600,
+  "flash_written": false,
+  "reset_command_sent": false,
+  "physical_end_to_end_qualified": false,
+  "video_UPD_measured": false,
+  "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+  "video_reprogrammed": false,
+  "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+  "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0261000000",
+  "model_ready_size_header_crc_match": true,
+  "complete": false,
+  "ended_at": "2026-10-31T20:23:39.329306+08:00",
+  "elapsed_seconds": 8.453000000001339,
+  "roles": {},
+  "errors": [
+    {
+      "type": "AssertionError",
+      "message": "Unexpected path/fault/state in empty scene"
+    }
+  ],
+  "raw_sha256": "ada1e568bc0bb930b8e91bbf3a8f0852c2960fca05b32e2d0e776eebd2cdcf65"
+}

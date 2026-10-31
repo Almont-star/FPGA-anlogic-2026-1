@@ -1,0 +1,85 @@
+"""Program one hash-bound AI candidate through the vendor's SRAM/JTAG command."""
+from pathlib import Path
+from datetime import datetime, timezone, timedelta
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+import sys
+import time
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKAGE = ROOT / 'deliveries/L11_sram_test_candidate_20261031_r1'
+BITS = {
+    'L09': (PACKAGE / 'rollback/AI_L09.bit', 'd12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728'),
+    'L11': (PACKAGE / 'bits/AI_L11.bit', '001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a'),
+}
+TOOL = Path('C:/Users/35087/Desktop/FPGA-local-tools/bin/bw_commands_prompt.exe')
+
+
+def now():
+    return datetime.now(timezone(timedelta(hours=8))).isoformat()
+
+
+def main():
+    sys.stdout.reconfigure(encoding='utf-8', errors='backslashreplace')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--phase', required=True)
+    parser.add_argument('--kind', choices=BITS, required=True)
+    args = parser.parse_args()
+    if not re.fullmatch(r'[A-Za-z0-9_]+', args.phase):
+        parser.error('Phase must be a plain file label')
+    bit, expected = BITS[args.kind]
+    assert hashlib.sha256(bit.read_bytes()).hexdigest() == expected
+    out = ROOT / 'field_reports'
+    script = out / (args.phase + '_download.tcl')
+    log = out / (args.phase + '_download.log')
+    receipt = out / (args.phase + '_download.json')
+    assert not any(path.exists() for path in (script, log, receipt)), 'Preserve prior attempts'
+    command = f'download -bit {{{bit.as_posix()}}} -mode jtag -spd 7 -cable 0'
+    script.write_text('set rc [catch {' + command + '} result]\n'
+                      'puts "SRAM_RESULT_RC=$rc RESULT=$result"\n'
+                      'if {$rc != 0} {exit 1}\n'
+                      'puts "SRAM_COMMAND_RETURNED"\nexit\n', encoding='utf-8')
+    record = {'started_at': now(), 'phase': args.phase, 'software': args.kind,
+              'board': 'AI', 'target_basis': 'User reconfirmed USB/JTAG on AI after interruption',
+              'video_version': 'NOT_VERIFIED_AFTER_POWER_EVENT', 'video_reprogrammed': False,
+              'bit': str(bit), 'sha256': expected, 'mode': 'PROGRAM_SRAM / jtag',
+              'speed_enum': 7, 'GUI_equivalent_speed_MHz': 5,
+              'model_Flash_write_command_sent': False, 'configuration_Flash_write_command_sent': False,
+              'tool': str(TOOL), 'script_sha256': hashlib.sha256(script.read_bytes()).hexdigest(),
+              'download_status': 'FAIL'}
+    start = time.monotonic()
+    try:
+        # The vendor feeds this argument through Tcl; a relative name avoids
+        # interpreting Windows backslashes as Tcl escape sequences.
+        completed = subprocess.run([str(TOOL), script.name], cwd=out,
+                                   input=b'', stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                   timeout=100, check=False)
+        body = completed.stdout.decode('utf-8', errors='replace')
+        log.write_bytes(completed.stdout)
+        record['exit_code'] = completed.returncode
+        passed = (completed.returncode == 0 and 'Chip validation success: PH1P35MDG324' in body
+                  and 'SRAM_RESULT_RC=0' in body and 'SRAM_COMMAND_RETURNED' in body
+                  and re.search(r'RUN-1003\s*:\s*finish command "download ', body) is not None
+                  and re.search(r'\b(?:ERROR|failed|failure)\b', body, re.I) is None)
+        if passed:
+            record['download_status'] = 'PASS'
+        print(body, flush=True)
+    except Exception as exc:
+        record['error'] = {'type': type(exc).__name__, 'message': str(exc)}
+        if isinstance(exc, subprocess.TimeoutExpired):
+            log.write_bytes(exc.stdout or b'')
+    finally:
+        record['ended_at'] = now()
+        record['wall_seconds'] = time.monotonic() - start
+        if log.exists():
+            record['log_sha256'] = hashlib.sha256(log.read_bytes()).hexdigest()
+        receipt.write_text(json.dumps(record, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps(record, indent=2), flush=True)
+    return 0 if record['download_status'] == 'PASS' else 1
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

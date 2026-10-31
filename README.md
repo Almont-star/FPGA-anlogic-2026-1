@@ -1,3 +1,18 @@
+# 星瞳双板视觉系统：最终源码版
+
+2026-10-31 固定配对：**AI L11 + 视频 L10B**。两板代码、约束、构建与验证工具、bit、原始性能记录已统一归档；模型内容不变。
+
+- [最终版下载、操作、两板源码入口与验收范围](release/FINAL_20261031/README.md)
+- [配对 bit、相同模型及主机工具 ZIP](release/FINAL_20261031_runtime.zip)
+- [AI L11 源码](fpga/experiments/20261031_dual_board_perf_L11/README_L11.md)
+- [视频 L10B 源码](fpga/experiments/20261030_dual_board_buzzer_L10B/README.md)
+- [无人场景 A/B/A 原始性能报告](release/FINAL_20261031/board_records/AI_L11/L11_performance.md)
+
+固定标签 `dual-board-final-20261031` 可下载两板完整公开源码快照。无人 AI 处理约 6.16 → 5.33 秒，耗时减少约 13.5%；有人脸完整识别与视频更新间隔未实测，完整实板验收尚未完成。最终版指源码冻结范围，详细证据和省略项见发布说明。升级先用 PROGRAM_SRAM，不重写模型 Flash。
+
+<details>
+<summary>历史 L07–L10B 版本记录（当前入口以以上最终版为准）</summary>
+
 # 星瞳实时视觉系统：L10B 当前工程进度
 
 2026-10-30 已将 L08–L10B 的源码、配对 bit、哈希、验证与实板反馈同步。用户确认视频板 SW1 切换、K1 优先抓拍正常，UNKNOWN 蜂鸣“能听到，响度正常”。当前只临时下载 SRAM，模型内容未变。
@@ -114,3 +129,5 @@ Icarus/Questa各5/5；三版完成综合、布局布线及bitgen，C8 setup+1.05
 ## 接下来
 
 建议先把已验证RAW core最小迁入最新全功能工程，保留K1/风格/OSD/检测逻辑，旁路旧HDMI提亮曲线，避免双重增强；再回归/TD/板测。随后针对偏色、噪点和高光调整曲线与降噪，暂不追加锐化。当前只保存成功回退点与建议，未执行迁移或main合并。
+
+</details>

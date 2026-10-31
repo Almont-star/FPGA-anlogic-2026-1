@@ -1,0 +1,93 @@
+{
+  "REQ": {
+    "source": "bridge/req_sync1",
+    "target": "bridge/req_sync2",
+    "source_Q": "bridge/req_sync2_reg_syn_6.oqb",
+    "target_Q": "bridge/req_sync2_reg_syn_6.oqa",
+    "target_D": "bridge/req_sync2_reg_syn_6.imf"
+  },
+  "ACK": {
+    "source": "bridge/ack_sync1",
+    "target": "bridge/ack_sync2",
+    "source_Q": "bridge/ack_sync2_reg_syn_6.oqb",
+    "target_Q": "bridge/ack_sync2_reg_syn_6.oqa",
+    "target_D": "bridge/ack_sync2_reg_syn_6.imf"
+  },
+  "HOST_UART": {
+    "source": "soc/uart/rx1",
+    "target": "soc/uart/rx2",
+    "source_Q": "soc/uart/rx1_reg_syn_3.oqa",
+    "target_Q": "soc/uart/rx1_reg_syn_3.oqb",
+    "target_D": "soc/uart/rx1_reg_syn_3.imb"
+  },
+  "CALIB": {
+    "source": "calib_pipe[0]",
+    "target": "calib_pipe[1]",
+    "source_Q": "calib_pipe_reg[0]_syn_2.oqa",
+    "target_Q": "calib_pipe_reg[1]_syn_2.oqa",
+    "target_D": "calib_pipe_reg[1]_syn_2.ima"
+  },
+  "GPIO_REQ": {
+    "source": "link/byte_rx/req_meta",
+    "target": "link/byte_rx/req_sync",
+    "source_Q": "soc/cache/live_reg[160]_syn_5.oqb",
+    "target_Q": "soc/cache/live_reg[161]_syn_5.oqb",
+    "target_D": "soc/cache/live_reg[161]_syn_5.imb"
+  },
+  "GPIO_DATA0": {
+    "source": "link/byte_rx/data_meta[0]",
+    "target": "link/byte_rx/data_sync[0]",
+    "source_Q": "link/frame_rx/block_index_reg[9]_syn_2.oqb",
+    "target_Q": "link/frame_rx/block_index_reg[2]_syn_2.oqb",
+    "target_D": "link/frame_rx/block_index_reg[2]_syn_2.imb"
+  },
+  "GPIO_DATA1": {
+    "source": "link/byte_rx/data_meta[1]",
+    "target": "link/byte_rx/data_sync[1]",
+    "source_Q": "link/byte_rx/data_meta_reg[1]_syn_2.oqb",
+    "target_Q": "link/byte_rx/data_sync_reg[1]_syn_2.oqb",
+    "target_D": "link/byte_rx/data_sync_reg[1]_syn_2.imb"
+  },
+  "GPIO_DATA2": {
+    "source": "link/byte_rx/data_meta[2]",
+    "target": "link/byte_rx/data_sync[2]",
+    "source_Q": "link/byte_rx/O_data_reg[2]_syn_2.oqb",
+    "target_Q": "link/byte_rx/data_sync_reg[2]_syn_2.oqb",
+    "target_D": "link/byte_rx/data_sync_reg[2]_syn_2.imb"
+  },
+  "GPIO_DATA3": {
+    "source": "link/byte_rx/data_meta[3]",
+    "target": "link/byte_rx/data_sync[3]",
+    "source_Q": "link/byte_rx/data_meta_reg[3]_syn_2.oqa",
+    "target_Q": "link/byte_rx/data_sync_reg[3]_syn_2.oqa",
+    "target_D": "link/byte_rx/data_sync_reg[3]_syn_2.ima"
+  },
+  "GPIO_DATA4": {
+    "source": "link/byte_rx/data_meta[4]",
+    "target": "link/byte_rx/data_sync[4]",
+    "source_Q": "link/byte_rx/data_meta_reg[4]_syn_2.oqa",
+    "target_Q": "link/byte_rx/data_sync_reg[4]_syn_2.oqa",
+    "target_D": "link/byte_rx/data_sync_reg[4]_syn_2.ima"
+  },
+  "GPIO_DATA5": {
+    "source": "link/byte_rx/data_meta[5]",
+    "target": "link/byte_rx/data_sync[5]",
+    "source_Q": "link/byte_rx/data_meta_reg[5]_syn_2.oqa",
+    "target_Q": "link/byte_rx/qualifier_reg[2]_syn_8.oqb",
+    "target_D": "link/byte_rx/qualifier_reg[2]_syn_8.imb"
+  },
+  "GPIO_DATA6": {
+    "source": "link/byte_rx/data_meta[6]",
+    "target": "link/byte_rx/data_sync[6]",
+    "source_Q": "link/byte_rx/data_meta_reg[6]_syn_2.oqb",
+    "target_Q": "link/byte_rx/O_data_reg[1]_syn_2.oqb",
+    "target_D": "link/byte_rx/O_data_reg[1]_syn_2.imb"
+  },
+  "GPIO_DATA7": {
+    "source": "link/byte_rx/data_meta[7]",
+    "target": "link/byte_rx/data_sync[7]",
+    "source_Q": "link/byte_rx/qualifier_reg[3]_syn_5.oqb",
+    "target_Q": "link/byte_rx/qualifier_reg[4]_syn_5.oqb",
+    "target_D": "link/byte_rx/qualifier_reg[4]_syn_5.imb"
+  }
+}

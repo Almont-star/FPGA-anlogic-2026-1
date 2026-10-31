@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-10-31T12:36:34.033Z",
+  "started_at": "2026-10-31T12:33:29.771Z",
+  "board": "AI",
+  "mode": "PROGRAM_SRAM / jtag",
+  "GUI_speed_MHz": 5,
+  "bit": "C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261031_dual_board_perf_L11/deliveries/L11_sram_test_candidate_20261031_r1/bits/AI_L11.bit",
+  "sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+  "download_status": "PASS",
+  "duration_seconds": 8.441134,
+  "console_new_success_count": 1,
+  "agent_Run_click_count": 1,
+  "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+  "video_reprogrammed": false,
+  "model_Flash_written": false,
+  "configuration_Flash_written": false
+}

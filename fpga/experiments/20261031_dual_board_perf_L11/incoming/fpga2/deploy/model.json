@@ -1,0 +1,35 @@
+{
+  "abi": 3,
+  "preprocess_profile": 1,
+  "roi_fraction": 0.75,
+  "identity_ids": {
+    "ai_test": 1,
+    "wangyao": 2,
+    "zhoujinhao": 3
+  },
+  "warning_identities": [
+    "wangyao",
+    "zhoujinhao"
+  ],
+  "tau_q15": 19660,
+  "delta_q15": 1638,
+  "bundle_crc32": 351126865,
+  "model_bytes": 1117232,
+  "template_count": 12,
+  "identity_weights_changed": true,
+  "detector_included": false,
+  "cnn_operators": 97,
+  "cnn_macs": 233810432,
+  "arena_bytes": 840448,
+  "source_training_directory": "/mnt/mydrive/users/wangyao/fpga/experiments/fixed_roi_pool_qat_v1/20261028_004607_1ecb7f",
+  "status": "RECORDED_BOARD_NUMERICAL_PARITY_PASSED_WITH_KNOWN_STRANGER_FALSE_ACCEPTS",
+  "input_layout": "112x112 RGB uint8 HWC; fixed central ROI .75; no detector/alignment at inference",
+  "quantization": "Signed INT8 weights/activations; unchanged ties-away rounding and INT32/INT64 math; frozen Q24 activation scales",
+  "gallery_status": "Original disjoint enrollment photos; same 12 sources and policy; Q15 regenerated using exact new integer weights",
+  "limitations": [
+    "Few personal sessions; validation known subset is tiny.",
+    "Existing data have previously been explored; test is not a new untouched real-camera collection.",
+    "Teacher alignment is offline training supervision only; deployment has no detector/alignment."
+  ],
+  "acceptance_summary": "Known photo identities 46/46; unknown false accepts and warnings 2/104 (one stranger identity). Not an independent live-camera accuracy guarantee."
+}

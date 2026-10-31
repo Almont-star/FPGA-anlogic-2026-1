@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "flash_capacity": 16777216,
+  "partition_base": 8388608,
+  "partition_span": 8388608,
+  "model_offset": 256,
+  "erase_bytes": 65536,
+  "page_bytes": 256,
+  "header_bytes": 64,
+  "header_magic": 1179465292,
+  "model_abi": 5,
+  "model_generation": 1,
+  "jedec_allowlist": [
+    2144792,
+    2145048,
+    13123608,
+    13131800
+  ]
+}

@@ -1,0 +1,16 @@
+QUERY=get_gui_param -params
+RUN-1002 : start command "get_gui_param -params"
+GUI-1001 : gui_param: bram_editor_busy create_pd editor_float_tool pll_cascading phy_path popup_load_db sim_release_dir download_debug auto_load_db
+RUN-1003 : finish command "get_gui_param -params" in  0.001059s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 24 MB, reserved memory is 10 MB, peak memory is 24 MB
+RC=0 RESULT=
+QUERY=list_cable --help
+USR-8011 ERROR: list_cable: invalid option --help.
+RC=1 RESULT=
+QUERY=connect_cable --help
+USR-8011 ERROR: connect_cable: invalid option --help.
+RC=1 RESULT=
+QUERY=download --help
+USR-8011 ERROR: download: invalid option --help.
+RC=1 RESULT=

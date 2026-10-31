@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "scope": "OFFLINE_FINAL_HARDWARE_EVIDENCE_REVIEW_NOT_BOARD_ACCEPTANCE",
+  "metrics": {
+    "setup_ns": 0.104,
+    "hold_ns": 0.02,
+    "coverage_percent": 98.57,
+    "setup_tns_ns": 0.0,
+    "hold_tns_ns": 0.0
+  },
+  "endpoint_statistics_checked": 50,
+  "baseline_constraints_preserved": true,
+  "cdc_pairs_checked": 13,
+  "pins": {
+    "I_sys_clk": "C4",
+    "I_rst_n": "R10",
+    "I_uart_rx": "J1",
+    "O_uart_tx": "H1",
+    "I_link_req": "R3",
+    "O_link_ack": "R2",
+    "O_link_return": "R1",
+    "O_flash_csn": "D14",
+    "I_flash_d1": "D16",
+    "O_flash_d2": "C16",
+    "O_flash_d3": "A13",
+    "O_flash_d0": "E13",
+    "O_flash_clk": "N6",
+    "I_link_data[0]": "V2",
+    "I_link_data[1]": "V1",
+    "I_link_data[2]": "U2",
+    "I_link_data[3]": "U1",
+    "I_link_data[4]": "T4",
+    "I_link_data[5]": "T3",
+    "I_link_data[6]": "T2",
+    "I_link_data[7]": "R5"
+  },
+  "warnings": {
+    "baseline_synthesis": {
+      "HDL-5373": 3,
+      "HDL-5007": 51,
+      "HDL-5314": 20,
+      "HDL-5317": 7,
+      "HDL-5323": 2,
+      "HDL-5369": 1,
+      "HDL-5001": 2,
+      "SYN-5065": 1,
+      "SYN-5013": 435,
+      "SYN-5025": 3,
+      "SYN-5011": 52
+    },
+    "current_synthesis": {
+      "HDL-5007": 51,
+      "HDL-5314": 20,
+      "HDL-5317": 7,
+      "HDL-5323": 2,
+      "HDL-5369": 1,
+      "HDL-5001": 3,
+      "SYN-5065": 1,
+      "SYN-5013": 435,
+      "SYN-5025": 3,
+      "SYN-5011": 52
+    },
+    "added": "HDL-5001 anonymous internal synthesis names +1; no new undriven category/count. Existing PicoRV32 directives and vendor DDR warnings unchanged.",
+    "physical": [
+      "PHY-5016 WARNING: PLL clkc is driving an IO without location.",
+      "PHY-5088 WARNING: Clock_Analyzer: 2 clock-net(s) because they drive other clock net, may cause clock skew. Run \"analyze_clock -detail\" for more infomation."
+    ],
+    "flash_input_delay": "12ns max/1ns min at 50MHz is conservative per-cycle analysis for a 5MHz enabled receiver. N25Q128 table32 provides 7ns max/1ns min; 5ns extra is a design budget, not a measured board skew. Abnormal-input-delay diagnostic is reviewed, not silently suppressed. Physical JEDEC/loading/readback remains pending."
+  },
+  "timeout_scope": "Real 1.4B CPU cycles with first hardware CNN operation DDR responses stalled, actual production main returns state6 and disables model/RX. Accelerator checks 28s; complete-main >30s/64-bit boundary covered separately by 13 native state tests. No general asynchronous watchdog or permanent CPU DDR-bus-deadlock recovery claimed.",
+  "limitations": [
+    "Behavioral DDR omits physical DDR controller/init/timing.",
+    "Flash model is not actual installed JEDEC/capacity or PCB measurement.",
+    "Single registered real-CNN fixture overlaps template enrollment, no accuracy claim.",
+    "Questa hardware peripheral bench passes; entire production CNN is Verilator. Paired VIDEO second-simulator status is recorded in its separate validation report."
+  ]
+}

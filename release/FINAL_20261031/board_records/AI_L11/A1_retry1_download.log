@@ -1,0 +1,17 @@
+RUN-1002 : start command "download -bit C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261031_dual_board_perf_L11/deliveries/L11_sram_test_candidate_20261031_r1/rollback/AI_L09.bit -mode jtag -spd 7 -cable 0"
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+PRG-9525 ERROR: Chip validation failed! Please check the connection or type of chip!
+RUN-1003 : finish command "download -bit C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261031_dual_board_perf_L11/deliveries/L11_sram_test_candidate_20261031_r1/rollback/AI_L09.bit -mode jtag -spd 7 -cable 0" in  10.105611s wall, 0.000000s user + 0.015625s system = 0.015625s CPU (0.2%)
+
+RUN-1004 : used memory is 26 MB, reserved memory is 10 MB, peak memory is 26 MB
+SRAM_RESULT_RC=1 RESULT=

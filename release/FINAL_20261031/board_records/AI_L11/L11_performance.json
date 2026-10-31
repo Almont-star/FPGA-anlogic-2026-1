@@ -1,0 +1,1186 @@
+{
+  "updated_utc": "2026-10-31T12:56:32.147040+00:00",
+  "scope": "AI internal timing, NO FACE only",
+  "physical_end_to_end_qualified": false,
+  "video_UPD_measured": false,
+  "full_identity_board_comparison_completed": false,
+  "ten_minute_functional_acceptance_completed": false,
+  "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+  "scene_pixel_identical": false,
+  "model_changed": false,
+  "model_Flash_write_command_sent": false,
+  "configuration_Flash_write_command_sent": false,
+  "hardware_RTL_clocks_pins_changed": false,
+  "phases": {
+    "before": {
+      "phase": "A1_r2",
+      "kind": "L09",
+      "started_at": "2026-10-31T20:28:38.572338+08:00",
+      "scene": "user-confirmed currently unoccupied",
+      "camera_position_lighting_fixed_requested": true,
+      "scene_video_recorded": false,
+      "bit_sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+      "download_receipt_sha256": "5b2e0913c8db72fa850bd5b55b82bb3aea9b0182de25e0b7f6a30b6dc99cb67f",
+      "port": "COM14",
+      "baud": 921600,
+      "flash_written": false,
+      "reset_command_sent": false,
+      "physical_end_to_end_qualified": false,
+      "video_UPD_measured": false,
+      "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+      "video_reprogrammed": false,
+      "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+      "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000",
+      "model_ready_size_header_crc_match": true,
+      "complete": true,
+      "ended_at": "2026-10-31T20:32:10.004285+08:00",
+      "elapsed_seconds": 211.43800000000192,
+      "roles": {
+        "warmup": 5,
+        "sample": 30
+      },
+      "errors": [],
+      "summary": {
+        "samples": 30,
+        "fault_samples": 0,
+        "states": {
+          "0": 30
+        },
+        "fused": true,
+        "p95_method": "linear interpolation at (n-1)*0.95",
+        "timings_ms": {
+          "read_crc": {
+            "median": 104.57594,
+            "p95": 104.576919
+          },
+          "det_preprocess": {
+            "median": 1969.70201,
+            "p95": 1969.705673
+          },
+          "det_network": {
+            "median": 4067.70792,
+            "p95": 4067.7312
+          },
+          "post_crop_quality": {
+            "median": 14.83184,
+            "p95": 14.831961999999999
+          },
+          "id_network": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "embedding": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "match": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "ai_total": {
+            "median": 6156.8886299999995,
+            "p95": 6156.910452
+          },
+          "return_transport": {
+            "median": 3.47538,
+            "p95": 3.47538
+          }
+        }
+      },
+      "raw_sha256": "df08688b7d0b9c8cfd86af657269776a62c828e7ce04cb06fb0460e45c71c17b"
+    },
+    "candidate": {
+      "phase": "B",
+      "kind": "L11",
+      "started_at": "2026-10-31T20:36:44.297734+08:00",
+      "scene": "user-confirmed currently unoccupied",
+      "camera_position_lighting_fixed_requested": true,
+      "scene_video_recorded": false,
+      "bit_sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+      "download_receipt_sha256": "b3a0ee81836a6c4325a8ce844f9b61b1b81f8f015dff7681a559e2537d21d80b",
+      "port": "COM14",
+      "baud": 921600,
+      "flash_written": false,
+      "reset_command_sent": false,
+      "physical_end_to_end_qualified": false,
+      "video_UPD_measured": false,
+      "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+      "video_reprogrammed": false,
+      "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+      "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000",
+      "model_ready_size_header_crc_match": true,
+      "complete": true,
+      "ended_at": "2026-10-31T20:39:50.058641+08:00",
+      "elapsed_seconds": 185.76499999999942,
+      "roles": {
+        "warmup": 5,
+        "sample": 30
+      },
+      "errors": [],
+      "summary": {
+        "samples": 30,
+        "fault_samples": 0,
+        "states": {
+          "0": 30
+        },
+        "fused": true,
+        "p95_method": "linear interpolation at (n-1)*0.95",
+        "timings_ms": {
+          "read_crc": {
+            "median": 104.60997,
+            "p95": 104.614535
+          },
+          "det_preprocess": {
+            "median": 1136.54644,
+            "p95": 1136.550497
+          },
+          "det_network": {
+            "median": 4071.66013,
+            "p95": 4071.703622
+          },
+          "post_crop_quality": {
+            "median": 14.83202,
+            "p95": 14.832251
+          },
+          "id_network": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "embedding": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "match": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "ai_total": {
+            "median": 5327.71894,
+            "p95": 5327.7661
+          },
+          "return_transport": {
+            "median": 3.47538,
+            "p95": 3.47538
+          }
+        }
+      },
+      "network_summary": {
+        "samples": 30,
+        "LPF1": {
+          "samples": 30,
+          "fault_samples": 0,
+          "states": {
+            "0": 30
+          },
+          "fused": true,
+          "p95_method": "linear interpolation at (n-1)*0.95",
+          "timings_ms": {
+            "read_crc": {
+              "median": 104.60997,
+              "p95": 104.614535
+            },
+            "det_preprocess": {
+              "median": 1136.54644,
+              "p95": 1136.550497
+            },
+            "det_network": {
+              "median": 4071.66013,
+              "p95": 4071.703622
+            },
+            "post_crop_quality": {
+              "median": 14.83202,
+              "p95": 14.832251
+            },
+            "id_network": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "embedding": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "match": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "ai_total": {
+              "median": 5327.71894,
+              "p95": 5327.7661
+            },
+            "return_transport": {
+              "median": 3.47538,
+              "p95": 3.47538
+            }
+          }
+        },
+        "networks": {
+          "detector": {
+            "input_prepare_cycles": {
+              "median": 137.0,
+              "p95": 137.0
+            },
+            "cache_before_cycles": {
+              "median": 2149.0,
+              "p95": 2149.0
+            },
+            "descriptor_submit_cycles": {
+              "median": 55255.5,
+              "p95": 55283.0
+            },
+            "completion_wait_cycles": {
+              "median": 203509413.0,
+              "p95": 203511613.2
+            },
+            "cache_after_cycles": {
+              "median": 903.0,
+              "p95": 903.0
+            },
+            "engine_cycles": {
+              "median": 203505401.0,
+              "p95": 203507740.25
+            },
+            "useful_macs": {
+              "median": 653045760.0,
+              "p95": 653045760.0
+            },
+            "read_lines": {
+              "median": 4923801.0,
+              "p95": 4923801.0
+            },
+            "write_lines": {
+              "median": 1161756.0,
+              "p95": 1161756.0
+            },
+            "completed_ops": {
+              "median": 81.0,
+              "p95": 81.0
+            }
+          },
+          "identity": {
+            "input_prepare_cycles": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "cache_before_cycles": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "descriptor_submit_cycles": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "completion_wait_cycles": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "cache_after_cycles": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "engine_cycles": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "useful_macs": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "read_lines": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "write_lines": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "completed_ops": {
+              "median": 0.0,
+              "p95": 0.0
+            }
+          }
+        }
+      },
+      "raw_sha256": "48aae7521beeef7a54d2a08b516bf56a5c8a28f593441c0176d08604c5eb21ea"
+    },
+    "after": {
+      "phase": "A2",
+      "kind": "L09",
+      "started_at": "2026-10-31T20:45:33.468421+08:00",
+      "scene": "user-confirmed currently unoccupied",
+      "camera_position_lighting_fixed_requested": true,
+      "scene_video_recorded": false,
+      "bit_sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+      "download_receipt_sha256": "711aad50ef3e614f14d649b7e7d17c6f09c74457deabe6ce9ba00ab2a2b9695e",
+      "port": "COM14",
+      "baud": 921600,
+      "flash_written": false,
+      "reset_command_sent": false,
+      "physical_end_to_end_qualified": false,
+      "video_UPD_measured": false,
+      "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+      "video_reprogrammed": false,
+      "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+      "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000",
+      "model_ready_size_header_crc_match": true,
+      "complete": true,
+      "ended_at": "2026-10-31T20:49:08.818734+08:00",
+      "elapsed_seconds": 215.34399999999732,
+      "roles": {
+        "warmup": 5,
+        "sample": 30
+      },
+      "errors": [],
+      "summary": {
+        "samples": 30,
+        "fault_samples": 0,
+        "states": {
+          "0": 30
+        },
+        "fused": true,
+        "p95_method": "linear interpolation at (n-1)*0.95",
+        "timings_ms": {
+          "read_crc": {
+            "median": 104.60974,
+            "p95": 104.612549
+          },
+          "det_preprocess": {
+            "median": 1969.72901,
+            "p95": 1969.731604
+          },
+          "det_network": {
+            "median": 4072.68379,
+            "p95": 4072.734824
+          },
+          "post_crop_quality": {
+            "median": 14.83196,
+            "p95": 14.832233
+          },
+          "id_network": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "embedding": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "match": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "ai_total": {
+            "median": 6161.9253,
+            "p95": 6161.975487
+          },
+          "return_transport": {
+            "median": 3.47538,
+            "p95": 3.47538
+          }
+        }
+      },
+      "raw_sha256": "1e1d4232cd5f0ef683037a24ff2aab35b8fcd9d9d8db8f066e9c07a0c881f4e8"
+    }
+  },
+  "gates": {
+    "det_preprocess": {
+      "baseline_variation_ms": 0.027,
+      "gain_vs_before_after_ms": [
+        833.15557,
+        833.18257
+      ],
+      "reduction_vs_before_after_percent": [
+        42.29855916124084,
+        42.29935010197164
+      ],
+      "median_pass": true,
+      "p95_limit_ms": 1969.731604,
+      "p95_pass": true,
+      "pass": true
+    },
+    "ai_total": {
+      "baseline_variation_ms": 5.03667,
+      "gain_vs_before_after_ms": [
+        829.16969,
+        834.20636
+      ],
+      "reduction_vs_before_after_percent": [
+        13.467349173083873,
+        13.538079729723435
+      ],
+      "median_pass": true,
+      "p95_limit_ms": 6161.975487,
+      "p95_pass": true,
+      "pass": true
+    }
+  },
+  "NO_FACE_AI_timing_gate_passed": true,
+  "model_sha256": "c7f2d040a82e786cc7fbf402ec4783670cb39ac601a34f53d52213fd96694e66",
+  "pre_interruption_exploratory_L11": {
+    "raw_sha256": "ad2175aca9f757f489c4b41c9f7092cef138972903238be7f98e95ea2a58dd29",
+    "roles": {
+      "warmup": 5,
+      "sample": 30
+    },
+    "summary": {
+      "samples": 30,
+      "LPF1": {
+        "samples": 30,
+        "fault_samples": 0,
+        "states": {
+          "0": 30
+        },
+        "fused": true,
+        "p95_method": "linear interpolation at (n-1)*0.95",
+        "timings_ms": {
+          "read_crc": {
+            "median": 104.5762,
+            "p95": 104.576935
+          },
+          "det_preprocess": {
+            "median": 1136.50957,
+            "p95": 1136.51432
+          },
+          "det_network": {
+            "median": 4066.6089300000003,
+            "p95": 4066.6296
+          },
+          "post_crop_quality": {
+            "median": 14.831710000000001,
+            "p95": 14.831813
+          },
+          "id_network": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "embedding": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "match": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "ai_total": {
+            "median": 5322.59533,
+            "p95": 5322.614117
+          },
+          "return_transport": {
+            "median": 3.47538,
+            "p95": 3.47538
+          }
+        }
+      },
+      "networks": {
+        "detector": {
+          "input_prepare_cycles": {
+            "median": 136.0,
+            "p95": 137.0
+          },
+          "cache_before_cycles": {
+            "median": 2149.0,
+            "p95": 2149.0
+          },
+          "descriptor_submit_cycles": {
+            "median": 55149.0,
+            "p95": 55168.0
+          },
+          "completion_wait_cycles": {
+            "median": 203256988.5,
+            "p95": 203257986.0
+          },
+          "cache_after_cycles": {
+            "median": 903.0,
+            "p95": 903.0
+          },
+          "engine_cycles": {
+            "median": 203252943.5,
+            "p95": 203254075.1
+          },
+          "useful_macs": {
+            "median": 653045760.0,
+            "p95": 653045760.0
+          },
+          "read_lines": {
+            "median": 4923801.0,
+            "p95": 4923801.0
+          },
+          "write_lines": {
+            "median": 1161756.0,
+            "p95": 1161756.0
+          },
+          "completed_ops": {
+            "median": 81.0,
+            "p95": 81.0
+          }
+        },
+        "identity": {
+          "input_prepare_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cache_before_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "descriptor_submit_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "completion_wait_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cache_after_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "engine_cycles": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "useful_macs": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "read_lines": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "write_lines": {
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "completed_ops": {
+            "median": 0.0,
+            "p95": 0.0
+          }
+        }
+      }
+    },
+    "same_session_ABA_qualified": false
+  },
+  "attempts": {
+    "downloads": {
+      "A1_download.json": {
+        "started_at": "2026-10-31T20:14:57.178994+08:00",
+        "phase": "A1",
+        "software": "L09",
+        "board": "AI",
+        "target_basis": "User reconfirmed USB/JTAG on AI after interruption",
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "bit": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\deliveries\\L11_sram_test_candidate_20261031_r1\\rollback\\AI_L09.bit",
+        "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+        "mode": "PROGRAM_SRAM / jtag",
+        "speed_enum": 7,
+        "GUI_equivalent_speed_MHz": 5,
+        "model_Flash_write_command_sent": false,
+        "configuration_Flash_write_command_sent": false,
+        "tool": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\bin\\bw_commands_prompt.exe",
+        "script_sha256": "ebd5e7b27cd3c5729acd9d947833b11001618b358df301ac3be4e1671aad4e66",
+        "download_status": "FAIL",
+        "exit_code": 0,
+        "error": {
+          "type": "UnicodeEncodeError",
+          "message": "'gbk' codec can't encode character '\\x82' in position 71: illegal multibyte sequence"
+        },
+        "ended_at": "2026-10-31T20:14:57.346001+08:00",
+        "wall_seconds": 0.1559999999954016,
+        "log_sha256": "9f8cf25920c560d522b440db8555dd33b29049ab9ccfd7c93490f462a72a765b"
+      },
+      "A1_GUI_download.json": {
+        "recorded_at": "2026-10-31T12:23:27.495Z",
+        "started_at": "2026-10-31T12:21:19.584Z",
+        "board": "AI",
+        "mode": "PROGRAM_SRAM / jtag",
+        "GUI_speed_MHz": 5,
+        "bit": "C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_perf_L09/deliveries/L09_sram_test_candidate_20261029_r1/bits/AI_L09.bit",
+        "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+        "download_status": "PASS",
+        "duration_seconds": 10.003768,
+        "console_success_count": 2,
+        "agent_Run_click_count": 1,
+        "additional_request_origin": "NOT_ESTABLISHED; sampling begins after final completion",
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "model_Flash_written": false,
+        "configuration_Flash_written": false
+      },
+      "A1_retry1_download.json": {
+        "started_at": "2026-10-31T20:15:57.851790+08:00",
+        "phase": "A1_retry1",
+        "software": "L09",
+        "board": "AI",
+        "target_basis": "User reconfirmed USB/JTAG on AI after interruption",
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "bit": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\deliveries\\L11_sram_test_candidate_20261031_r1\\rollback\\AI_L09.bit",
+        "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+        "mode": "PROGRAM_SRAM / jtag",
+        "speed_enum": 7,
+        "GUI_equivalent_speed_MHz": 5,
+        "model_Flash_write_command_sent": false,
+        "configuration_Flash_write_command_sent": false,
+        "tool": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\bin\\bw_commands_prompt.exe",
+        "script_sha256": "ebd5e7b27cd3c5729acd9d947833b11001618b358df301ac3be4e1671aad4e66",
+        "download_status": "FAIL",
+        "exit_code": 1,
+        "ended_at": "2026-10-31T20:16:08.237198+08:00",
+        "wall_seconds": 10.375,
+        "log_sha256": "36b94f4ca62fc612575277cacb34906977a678a29e1244fd29fb8858758cb81a"
+      },
+      "A2_GUI_download.json": {
+        "recorded_at": "2026-10-31T12:45:26.879Z",
+        "started_at": "2026-10-31T12:43:41.450Z",
+        "board": "AI",
+        "mode": "PROGRAM_SRAM / jtag",
+        "GUI_speed_MHz": 5,
+        "bit": "C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261029_dual_board_perf_L09/deliveries/L09_sram_test_candidate_20261029_r1/bits/AI_L09.bit",
+        "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+        "download_status": "PASS",
+        "duration_seconds": 11.018721,
+        "console_new_success_count": 1,
+        "agent_Run_click_count": 1,
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "model_Flash_written": false,
+        "configuration_Flash_written": false
+      },
+      "B_GUI_download.json": {
+        "recorded_at": "2026-10-31T12:36:34.033Z",
+        "started_at": "2026-10-31T12:33:29.771Z",
+        "board": "AI",
+        "mode": "PROGRAM_SRAM / jtag",
+        "GUI_speed_MHz": 5,
+        "bit": "C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261031_dual_board_perf_L11/deliveries/L11_sram_test_candidate_20261031_r1/bits/AI_L11.bit",
+        "sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+        "download_status": "PASS",
+        "duration_seconds": 8.441134,
+        "console_new_success_count": 1,
+        "agent_Run_click_count": 1,
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "model_Flash_written": false,
+        "configuration_Flash_written": false
+      },
+      "L11_SRAM_download.json": {
+        "recorded_at_AsiaShanghai": "2026-10-31T14:10:54.069723+08:00",
+        "board": "AI",
+        "binding": "User confirmed USB on AI; valid AI maintenance reply before programming and new 0x0C reply afterward",
+        "mode": "PROGRAM_SRAM / jtag",
+        "GUI_speed_MHz": 5,
+        "bit": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\deliveries\\L11_sram_test_candidate_20261031_r1\\bits\\AI_L11.bit",
+        "sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+        "download_status": "PASS",
+        "duration_seconds": 8.945712,
+        "video_reprogrammed": false,
+        "model_Flash_written": false,
+        "configuration_Flash_written": false,
+        "full_functional_board_acceptance": "NOT_RUN",
+        "formal_ABA": "NOT_RUN",
+        "log_sha256": "e9f543919430dd5fd0bcf332d6dbf282e712c6a31ad511a7217a53081d8be864"
+      },
+      "Restore_GUI_download.json": {
+        "recorded_at": "2026-10-31T12:53:59.575Z",
+        "started_at": "2026-10-31T12:52:17.515Z",
+        "board": "AI",
+        "mode": "PROGRAM_SRAM / jtag",
+        "GUI_speed_MHz": 5,
+        "bit": "C:/Users/35087/Desktop/FPGA-anlogic-2026-1/fpga/experiments/20261031_dual_board_perf_L11/deliveries/L11_sram_test_candidate_20261031_r1/bits/AI_L11.bit",
+        "sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+        "download_status": "PASS",
+        "duration_seconds": 9.652653,
+        "console_new_success_count": 1,
+        "agent_Run_click_count": 1,
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "model_Flash_written": false,
+        "configuration_Flash_written": false
+      }
+    },
+    "collections": {
+      "A1": {
+        "phase": "A1",
+        "kind": "L09",
+        "started_at": "2026-10-31T20:23:30.876808+08:00",
+        "scene": "user-confirmed currently unoccupied",
+        "camera_position_lighting_fixed_requested": true,
+        "scene_video_recorded": false,
+        "bit_sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+        "download_receipt_sha256": "5b2e0913c8db72fa850bd5b55b82bb3aea9b0182de25e0b7f6a30b6dc99cb67f",
+        "port": "COM14",
+        "baud": 921600,
+        "flash_written": false,
+        "reset_command_sent": false,
+        "physical_end_to_end_qualified": false,
+        "video_UPD_measured": false,
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+        "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0261000000",
+        "model_ready_size_header_crc_match": true,
+        "complete": false,
+        "ended_at": "2026-10-31T20:23:39.329306+08:00",
+        "elapsed_seconds": 8.453000000001339,
+        "roles": {},
+        "errors": [
+          {
+            "type": "AssertionError",
+            "message": "Unexpected path/fault/state in empty scene"
+          }
+        ],
+        "raw_sha256": "ada1e568bc0bb930b8e91bbf3a8f0852c2960fca05b32e2d0e776eebd2cdcf65"
+      },
+      "A1_r2": {
+        "phase": "A1_r2",
+        "kind": "L09",
+        "started_at": "2026-10-31T20:28:38.572338+08:00",
+        "scene": "user-confirmed currently unoccupied",
+        "camera_position_lighting_fixed_requested": true,
+        "scene_video_recorded": false,
+        "bit_sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+        "download_receipt_sha256": "5b2e0913c8db72fa850bd5b55b82bb3aea9b0182de25e0b7f6a30b6dc99cb67f",
+        "port": "COM14",
+        "baud": 921600,
+        "flash_written": false,
+        "reset_command_sent": false,
+        "physical_end_to_end_qualified": false,
+        "video_UPD_measured": false,
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+        "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000",
+        "model_ready_size_header_crc_match": true,
+        "complete": true,
+        "ended_at": "2026-10-31T20:32:10.004285+08:00",
+        "elapsed_seconds": 211.43800000000192,
+        "roles": {
+          "warmup": 5,
+          "sample": 30
+        },
+        "errors": [],
+        "summary": {
+          "samples": 30,
+          "fault_samples": 0,
+          "states": {
+            "0": 30
+          },
+          "fused": true,
+          "p95_method": "linear interpolation at (n-1)*0.95",
+          "timings_ms": {
+            "read_crc": {
+              "median": 104.57594,
+              "p95": 104.576919
+            },
+            "det_preprocess": {
+              "median": 1969.70201,
+              "p95": 1969.705673
+            },
+            "det_network": {
+              "median": 4067.70792,
+              "p95": 4067.7312
+            },
+            "post_crop_quality": {
+              "median": 14.83184,
+              "p95": 14.831961999999999
+            },
+            "id_network": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "embedding": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "match": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "ai_total": {
+              "median": 6156.8886299999995,
+              "p95": 6156.910452
+            },
+            "return_transport": {
+              "median": 3.47538,
+              "p95": 3.47538
+            }
+          }
+        },
+        "raw_sha256": "df08688b7d0b9c8cfd86af657269776a62c828e7ce04cb06fb0460e45c71c17b"
+      },
+      "A2": {
+        "phase": "A2",
+        "kind": "L09",
+        "started_at": "2026-10-31T20:45:33.468421+08:00",
+        "scene": "user-confirmed currently unoccupied",
+        "camera_position_lighting_fixed_requested": true,
+        "scene_video_recorded": false,
+        "bit_sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+        "download_receipt_sha256": "711aad50ef3e614f14d649b7e7d17c6f09c74457deabe6ce9ba00ab2a2b9695e",
+        "port": "COM14",
+        "baud": 921600,
+        "flash_written": false,
+        "reset_command_sent": false,
+        "physical_end_to_end_qualified": false,
+        "video_UPD_measured": false,
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+        "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000",
+        "model_ready_size_header_crc_match": true,
+        "complete": true,
+        "ended_at": "2026-10-31T20:49:08.818734+08:00",
+        "elapsed_seconds": 215.34399999999732,
+        "roles": {
+          "warmup": 5,
+          "sample": 30
+        },
+        "errors": [],
+        "summary": {
+          "samples": 30,
+          "fault_samples": 0,
+          "states": {
+            "0": 30
+          },
+          "fused": true,
+          "p95_method": "linear interpolation at (n-1)*0.95",
+          "timings_ms": {
+            "read_crc": {
+              "median": 104.60974,
+              "p95": 104.612549
+            },
+            "det_preprocess": {
+              "median": 1969.72901,
+              "p95": 1969.731604
+            },
+            "det_network": {
+              "median": 4072.68379,
+              "p95": 4072.734824
+            },
+            "post_crop_quality": {
+              "median": 14.83196,
+              "p95": 14.832233
+            },
+            "id_network": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "embedding": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "match": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "ai_total": {
+              "median": 6161.9253,
+              "p95": 6161.975487
+            },
+            "return_transport": {
+              "median": 3.47538,
+              "p95": 3.47538
+            }
+          }
+        },
+        "raw_sha256": "1e1d4232cd5f0ef683037a24ff2aab35b8fcd9d9d8db8f066e9c07a0c881f4e8"
+      },
+      "B": {
+        "phase": "B",
+        "kind": "L11",
+        "started_at": "2026-10-31T20:36:44.297734+08:00",
+        "scene": "user-confirmed currently unoccupied",
+        "camera_position_lighting_fixed_requested": true,
+        "scene_video_recorded": false,
+        "bit_sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+        "download_receipt_sha256": "b3a0ee81836a6c4325a8ce844f9b61b1b81f8f015dff7681a559e2537d21d80b",
+        "port": "COM14",
+        "baud": 921600,
+        "flash_written": false,
+        "reset_command_sent": false,
+        "physical_end_to_end_qualified": false,
+        "video_UPD_measured": false,
+        "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+        "video_reprogrammed": false,
+        "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+        "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000",
+        "model_ready_size_header_crc_match": true,
+        "complete": true,
+        "ended_at": "2026-10-31T20:39:50.058641+08:00",
+        "elapsed_seconds": 185.76499999999942,
+        "roles": {
+          "warmup": 5,
+          "sample": 30
+        },
+        "errors": [],
+        "summary": {
+          "samples": 30,
+          "fault_samples": 0,
+          "states": {
+            "0": 30
+          },
+          "fused": true,
+          "p95_method": "linear interpolation at (n-1)*0.95",
+          "timings_ms": {
+            "read_crc": {
+              "median": 104.60997,
+              "p95": 104.614535
+            },
+            "det_preprocess": {
+              "median": 1136.54644,
+              "p95": 1136.550497
+            },
+            "det_network": {
+              "median": 4071.66013,
+              "p95": 4071.703622
+            },
+            "post_crop_quality": {
+              "median": 14.83202,
+              "p95": 14.832251
+            },
+            "id_network": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "embedding": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "match": {
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "ai_total": {
+              "median": 5327.71894,
+              "p95": 5327.7661
+            },
+            "return_transport": {
+              "median": 3.47538,
+              "p95": 3.47538
+            }
+          }
+        },
+        "network_summary": {
+          "samples": 30,
+          "LPF1": {
+            "samples": 30,
+            "fault_samples": 0,
+            "states": {
+              "0": 30
+            },
+            "fused": true,
+            "p95_method": "linear interpolation at (n-1)*0.95",
+            "timings_ms": {
+              "read_crc": {
+                "median": 104.60997,
+                "p95": 104.614535
+              },
+              "det_preprocess": {
+                "median": 1136.54644,
+                "p95": 1136.550497
+              },
+              "det_network": {
+                "median": 4071.66013,
+                "p95": 4071.703622
+              },
+              "post_crop_quality": {
+                "median": 14.83202,
+                "p95": 14.832251
+              },
+              "id_network": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "embedding": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "match": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "ai_total": {
+                "median": 5327.71894,
+                "p95": 5327.7661
+              },
+              "return_transport": {
+                "median": 3.47538,
+                "p95": 3.47538
+              }
+            }
+          },
+          "networks": {
+            "detector": {
+              "input_prepare_cycles": {
+                "median": 137.0,
+                "p95": 137.0
+              },
+              "cache_before_cycles": {
+                "median": 2149.0,
+                "p95": 2149.0
+              },
+              "descriptor_submit_cycles": {
+                "median": 55255.5,
+                "p95": 55283.0
+              },
+              "completion_wait_cycles": {
+                "median": 203509413.0,
+                "p95": 203511613.2
+              },
+              "cache_after_cycles": {
+                "median": 903.0,
+                "p95": 903.0
+              },
+              "engine_cycles": {
+                "median": 203505401.0,
+                "p95": 203507740.25
+              },
+              "useful_macs": {
+                "median": 653045760.0,
+                "p95": 653045760.0
+              },
+              "read_lines": {
+                "median": 4923801.0,
+                "p95": 4923801.0
+              },
+              "write_lines": {
+                "median": 1161756.0,
+                "p95": 1161756.0
+              },
+              "completed_ops": {
+                "median": 81.0,
+                "p95": 81.0
+              }
+            },
+            "identity": {
+              "input_prepare_cycles": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "cache_before_cycles": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "descriptor_submit_cycles": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "completion_wait_cycles": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "cache_after_cycles": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "engine_cycles": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "useful_macs": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "read_lines": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "write_lines": {
+                "median": 0.0,
+                "p95": 0.0
+              },
+              "completed_ops": {
+                "median": 0.0,
+                "p95": 0.0
+              }
+            }
+          }
+        },
+        "raw_sha256": "48aae7521beeef7a54d2a08b516bf56a5c8a28f593441c0176d08604c5eb21ea"
+      }
+    }
+  },
+  "offline_passed": true,
+  "sealed_package_unchanged": true,
+  "sealed_files_verified": 90,
+  "sealed_manifest_sha256": "d1863169f74963c22d5a86b7545db8f049ceb7ae5ee74c711dd9a806e55c82c9",
+  "restored_L11_verified": true,
+  "post_comparison_restore": {
+    "started_at": "2026-10-31T20:54:11.245861+08:00",
+    "port": "COM14",
+    "baud": 921600,
+    "download_receipt_sha256": "7bedf7f2c0de17def1cb4b1e684ca55ba794f2b3fd631477769d4b7e9b700991",
+    "bit_sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+    "script_sha256": "23cfef6293b7b3ec35d77e9893a41c9d9713aa394bfea3b46be3c68243fb299f",
+    "status": "PASS",
+    "queries": [
+      {
+        "command": "0x01",
+        "received_at": "2026-10-31T20:54:15.875052+08:00",
+        "raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000"
+      },
+      {
+        "command": "0x0C",
+        "received_at": "2026-10-31T20:54:15.907225+08:00",
+        "raw_hex": "4c50463101000000500000000500000027c402000000000080f0fa02110000001bc94f00df1563035a941e0cd3500b00000000000000000000000000c3d1dc0f00000000c9a602000000000000000000880000006508000062d7000064751d0c870300003c661d0c00b0ec2699214b001cba1100510000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+      }
+    ],
+    "model_Flash_written": false,
+    "configuration_Flash_written": false,
+    "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+    "video_reprogrammed": false,
+    "model_ready_size_header_crc_match": true,
+    "record": {
+      "extension_version": 1,
+      "profile": {
+        "version": 1,
+        "frame_id": 181287,
+        "generation": 17,
+        "state": 0,
+        "complete": true,
+        "fault": false,
+        "fused": true,
+        "clock_hz": 50000000,
+        "cycles": {
+          "read_crc": 5228827,
+          "det_preprocess": 56825311,
+          "det_network": 203330650,
+          "post_crop_quality": 741587,
+          "id_network": 0,
+          "embedding": 0,
+          "match": 0,
+          "ai_total": 266129859,
+          "return_transport": 173769
+        },
+        "raw_hex": "4c50463101000000500000000500000027c402000000000080f0fa02110000001bc94f00df1563035a941e0cd3500b00000000000000000000000000c3d1dc0f00000000c9a602000000000000000000"
+      },
+      "networks": {
+        "detector": {
+          "input_prepare_cycles": 136,
+          "cache_before_cycles": 2149,
+          "descriptor_submit_cycles": 55138,
+          "completion_wait_cycles": 203257188,
+          "cache_after_cycles": 903,
+          "engine_cycles": 203253308,
+          "useful_macs": 653045760,
+          "read_lines": 4923801,
+          "write_lines": 1161756,
+          "completed_ops": 81
+        },
+        "identity": {
+          "input_prepare_cycles": 0,
+          "cache_before_cycles": 0,
+          "descriptor_submit_cycles": 0,
+          "completion_wait_cycles": 0,
+          "cache_after_cycles": 0,
+          "engine_cycles": 0,
+          "useful_macs": 0,
+          "read_lines": 0,
+          "write_lines": 0,
+          "completed_ops": 0
+        }
+      },
+      "raw_hex": "4c50463101000000500000000500000027c402000000000080f0fa02110000001bc94f00df1563035a941e0cd3500b00000000000000000000000000c3d1dc0f00000000c9a602000000000000000000880000006508000062d7000064751d0c870300003c661d0c00b0ec2699214b001cba1100510000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    },
+    "ended_at": "2026-10-31T20:54:16.032418+08:00"
+  }
+}

@@ -1,0 +1,1 @@
+{"phase": "A1", "complete": false, "samples": 0, "errors": [{"type": "AssertionError", "message": "Unexpected path/fault/state in empty scene"}]}

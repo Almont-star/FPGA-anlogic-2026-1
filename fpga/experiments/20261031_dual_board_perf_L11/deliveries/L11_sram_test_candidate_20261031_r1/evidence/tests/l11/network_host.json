@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "tests": 5,
+  "failures": 0,
+  "errors": 0,
+  "serial_opened": false,
+  "source_sha256": {
+    "l11\\test_network_profile.py": "eb421a0210cf1e1d400d41714c907ce64a308dbc22b091d637df743bb9d96fdb",
+    "host\\network_performance.py": "efa02e2ad012b7807a153f65da51015e8d512648ca19989b1a01a5c53768bf84",
+    "host\\performance.py": "5e071ce346d11b4ff6b31b05af777e9c8b1cadb90024f297961972bfa2bb2b7e",
+    "host\\model_flash.py": "79803baa0cddadfe8b26e3c6c51c7b0353db7b256c3db16144e103aac97313f2"
+  },
+  "candidate_dll_sha256": "87007d1f40e539816c4551503576fdc2e4469b942c5d73665e8b9fb1439b9d8d"
+}

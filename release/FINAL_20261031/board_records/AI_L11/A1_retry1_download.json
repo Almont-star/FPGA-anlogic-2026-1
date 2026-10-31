@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-10-31T20:15:57.851790+08:00",
+  "phase": "A1_retry1",
+  "software": "L09",
+  "board": "AI",
+  "target_basis": "User reconfirmed USB/JTAG on AI after interruption",
+  "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+  "video_reprogrammed": false,
+  "bit": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\deliveries\\L11_sram_test_candidate_20261031_r1\\rollback\\AI_L09.bit",
+  "sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+  "mode": "PROGRAM_SRAM / jtag",
+  "speed_enum": 7,
+  "GUI_equivalent_speed_MHz": 5,
+  "model_Flash_write_command_sent": false,
+  "configuration_Flash_write_command_sent": false,
+  "tool": "C:\\Users\\35087\\Desktop\\FPGA-local-tools\\bin\\bw_commands_prompt.exe",
+  "script_sha256": "ebd5e7b27cd3c5729acd9d947833b11001618b358df301ac3be4e1671aad4e66",
+  "download_status": "FAIL",
+  "exit_code": 1,
+  "ended_at": "2026-10-31T20:16:08.237198+08:00",
+  "wall_seconds": 10.375,
+  "log_sha256": "36b94f4ca62fc612575277cacb34906977a678a29e1244fd29fb8858758cb81a"
+}

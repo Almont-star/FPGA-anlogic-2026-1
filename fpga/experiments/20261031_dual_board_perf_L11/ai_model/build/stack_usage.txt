@@ -1,0 +1,3 @@
+Conservative linked RV32 ELF audit: 6960 / 8192 bytes
+Path: main -> bf_run_verified -> run_input -> l08_detector_input -> horizontal_row
+See stack_audit.json for function frames, calls and assumptions.

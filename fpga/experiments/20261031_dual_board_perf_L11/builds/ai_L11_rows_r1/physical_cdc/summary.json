@@ -1,0 +1,465 @@
+{
+  "passed": true,
+  "pairs": 13,
+  "corners": [
+    "slow",
+    "fast"
+  ],
+  "checked_setup_hold_paths": 52,
+  "worst_slack_ns": 0.077,
+  "implementation_unchanged": true,
+  "full_physical_CDC_MTBF_signoff": false,
+  "records": [
+    {
+      "pair": "REQ",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 6.98,
+      "source_Q": "bridge/req_sync2_reg_syn_6.oqb",
+      "target_D": "bridge/req_sync2_reg_syn_6.imf"
+    },
+    {
+      "pair": "REQ",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.308,
+      "source_Q": "bridge/req_sync2_reg_syn_6.oqb",
+      "target_D": "bridge/req_sync2_reg_syn_6.imf"
+    },
+    {
+      "pair": "REQ",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 7.192,
+      "source_Q": "bridge/req_sync2_reg_syn_6.oqb",
+      "target_D": "bridge/req_sync2_reg_syn_6.imf"
+    },
+    {
+      "pair": "REQ",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.142,
+      "source_Q": "bridge/req_sync2_reg_syn_6.oqb",
+      "target_D": "bridge/req_sync2_reg_syn_6.imf"
+    },
+    {
+      "pair": "ACK",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.388,
+      "source_Q": "bridge/ack_sync2_reg_syn_6.oqb",
+      "target_D": "bridge/ack_sync2_reg_syn_6.imf"
+    },
+    {
+      "pair": "ACK",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.386,
+      "source_Q": "bridge/ack_sync2_reg_syn_6.oqb",
+      "target_D": "bridge/ack_sync2_reg_syn_6.imf"
+    },
+    {
+      "pair": "ACK",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.639,
+      "source_Q": "bridge/ack_sync2_reg_syn_6.oqb",
+      "target_D": "bridge/ack_sync2_reg_syn_6.imf"
+    },
+    {
+      "pair": "ACK",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.171,
+      "source_Q": "bridge/ack_sync2_reg_syn_6.oqb",
+      "target_D": "bridge/ack_sync2_reg_syn_6.imf"
+    },
+    {
+      "pair": "HOST_UART",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.243,
+      "source_Q": "soc/uart/rx1_reg_syn_3.oqa",
+      "target_D": "soc/uart/rx1_reg_syn_3.imb"
+    },
+    {
+      "pair": "HOST_UART",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.519,
+      "source_Q": "soc/uart/rx1_reg_syn_3.oqa",
+      "target_D": "soc/uart/rx1_reg_syn_3.imb"
+    },
+    {
+      "pair": "HOST_UART",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.532,
+      "source_Q": "soc/uart/rx1_reg_syn_3.oqa",
+      "target_D": "soc/uart/rx1_reg_syn_3.imb"
+    },
+    {
+      "pair": "HOST_UART",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.233,
+      "source_Q": "soc/uart/rx1_reg_syn_3.oqa",
+      "target_D": "soc/uart/rx1_reg_syn_3.imb"
+    },
+    {
+      "pair": "CALIB",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.472,
+      "source_Q": "calib_pipe_reg[0]_syn_2.oqa",
+      "target_D": "calib_pipe_reg[1]_syn_2.ima"
+    },
+    {
+      "pair": "CALIB",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.235,
+      "source_Q": "calib_pipe_reg[0]_syn_2.oqa",
+      "target_D": "calib_pipe_reg[1]_syn_2.ima"
+    },
+    {
+      "pair": "CALIB",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.651,
+      "source_Q": "calib_pipe_reg[0]_syn_2.oqa",
+      "target_D": "calib_pipe_reg[1]_syn_2.ima"
+    },
+    {
+      "pair": "CALIB",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.086,
+      "source_Q": "calib_pipe_reg[0]_syn_2.oqa",
+      "target_D": "calib_pipe_reg[1]_syn_2.ima"
+    },
+    {
+      "pair": "GPIO_REQ",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.166,
+      "source_Q": "soc/cache/live_reg[160]_syn_5.oqb",
+      "target_D": "soc/cache/live_reg[161]_syn_5.imb"
+    },
+    {
+      "pair": "GPIO_REQ",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.505,
+      "source_Q": "soc/cache/live_reg[160]_syn_5.oqb",
+      "target_D": "soc/cache/live_reg[161]_syn_5.imb"
+    },
+    {
+      "pair": "GPIO_REQ",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.463,
+      "source_Q": "soc/cache/live_reg[160]_syn_5.oqb",
+      "target_D": "soc/cache/live_reg[161]_syn_5.imb"
+    },
+    {
+      "pair": "GPIO_REQ",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.189,
+      "source_Q": "soc/cache/live_reg[160]_syn_5.oqb",
+      "target_D": "soc/cache/live_reg[161]_syn_5.imb"
+    },
+    {
+      "pair": "GPIO_DATA0",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.099,
+      "source_Q": "link/frame_rx/block_index_reg[9]_syn_2.oqb",
+      "target_D": "link/frame_rx/block_index_reg[2]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA0",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.528,
+      "source_Q": "link/frame_rx/block_index_reg[9]_syn_2.oqb",
+      "target_D": "link/frame_rx/block_index_reg[2]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA0",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.465,
+      "source_Q": "link/frame_rx/block_index_reg[9]_syn_2.oqb",
+      "target_D": "link/frame_rx/block_index_reg[2]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA0",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.189,
+      "source_Q": "link/frame_rx/block_index_reg[9]_syn_2.oqb",
+      "target_D": "link/frame_rx/block_index_reg[2]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA1",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.477,
+      "source_Q": "link/byte_rx/data_meta_reg[1]_syn_2.oqb",
+      "target_D": "link/byte_rx/data_sync_reg[1]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA1",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.229,
+      "source_Q": "link/byte_rx/data_meta_reg[1]_syn_2.oqb",
+      "target_D": "link/byte_rx/data_sync_reg[1]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA1",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.655,
+      "source_Q": "link/byte_rx/data_meta_reg[1]_syn_2.oqb",
+      "target_D": "link/byte_rx/data_sync_reg[1]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA1",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.084,
+      "source_Q": "link/byte_rx/data_meta_reg[1]_syn_2.oqb",
+      "target_D": "link/byte_rx/data_sync_reg[1]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA2",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.477,
+      "source_Q": "link/byte_rx/O_data_reg[2]_syn_2.oqb",
+      "target_D": "link/byte_rx/data_sync_reg[2]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA2",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.229,
+      "source_Q": "link/byte_rx/O_data_reg[2]_syn_2.oqb",
+      "target_D": "link/byte_rx/data_sync_reg[2]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA2",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.655,
+      "source_Q": "link/byte_rx/O_data_reg[2]_syn_2.oqb",
+      "target_D": "link/byte_rx/data_sync_reg[2]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA2",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.084,
+      "source_Q": "link/byte_rx/O_data_reg[2]_syn_2.oqb",
+      "target_D": "link/byte_rx/data_sync_reg[2]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA3",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.461,
+      "source_Q": "link/byte_rx/data_meta_reg[3]_syn_2.oqa",
+      "target_D": "link/byte_rx/data_sync_reg[3]_syn_2.ima"
+    },
+    {
+      "pair": "GPIO_DATA3",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.224,
+      "source_Q": "link/byte_rx/data_meta_reg[3]_syn_2.oqa",
+      "target_D": "link/byte_rx/data_sync_reg[3]_syn_2.ima"
+    },
+    {
+      "pair": "GPIO_DATA3",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.643,
+      "source_Q": "link/byte_rx/data_meta_reg[3]_syn_2.oqa",
+      "target_D": "link/byte_rx/data_sync_reg[3]_syn_2.ima"
+    },
+    {
+      "pair": "GPIO_DATA3",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.077,
+      "source_Q": "link/byte_rx/data_meta_reg[3]_syn_2.oqa",
+      "target_D": "link/byte_rx/data_sync_reg[3]_syn_2.ima"
+    },
+    {
+      "pair": "GPIO_DATA4",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.367,
+      "source_Q": "link/byte_rx/data_meta_reg[4]_syn_2.oqa",
+      "target_D": "link/byte_rx/data_sync_reg[4]_syn_2.ima"
+    },
+    {
+      "pair": "GPIO_DATA4",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.2,
+      "source_Q": "link/byte_rx/data_meta_reg[4]_syn_2.oqa",
+      "target_D": "link/byte_rx/data_sync_reg[4]_syn_2.ima"
+    },
+    {
+      "pair": "GPIO_DATA4",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.579,
+      "source_Q": "link/byte_rx/data_meta_reg[4]_syn_2.oqa",
+      "target_D": "link/byte_rx/data_sync_reg[4]_syn_2.ima"
+    },
+    {
+      "pair": "GPIO_DATA4",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.078,
+      "source_Q": "link/byte_rx/data_meta_reg[4]_syn_2.oqa",
+      "target_D": "link/byte_rx/data_sync_reg[4]_syn_2.ima"
+    },
+    {
+      "pair": "GPIO_DATA5",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.183,
+      "source_Q": "link/byte_rx/data_meta_reg[5]_syn_2.oqa",
+      "target_D": "link/byte_rx/qualifier_reg[2]_syn_8.imb"
+    },
+    {
+      "pair": "GPIO_DATA5",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.468,
+      "source_Q": "link/byte_rx/data_meta_reg[5]_syn_2.oqa",
+      "target_D": "link/byte_rx/qualifier_reg[2]_syn_8.imb"
+    },
+    {
+      "pair": "GPIO_DATA5",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.491,
+      "source_Q": "link/byte_rx/data_meta_reg[5]_syn_2.oqa",
+      "target_D": "link/byte_rx/qualifier_reg[2]_syn_8.imb"
+    },
+    {
+      "pair": "GPIO_DATA5",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.166,
+      "source_Q": "link/byte_rx/data_meta_reg[5]_syn_2.oqa",
+      "target_D": "link/byte_rx/qualifier_reg[2]_syn_8.imb"
+    },
+    {
+      "pair": "GPIO_DATA6",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 18.756,
+      "source_Q": "link/byte_rx/data_meta_reg[6]_syn_2.oqb",
+      "target_D": "link/byte_rx/O_data_reg[1]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA6",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.529,
+      "source_Q": "link/byte_rx/data_meta_reg[6]_syn_2.oqb",
+      "target_D": "link/byte_rx/O_data_reg[1]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA6",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.19,
+      "source_Q": "link/byte_rx/data_meta_reg[6]_syn_2.oqb",
+      "target_D": "link/byte_rx/O_data_reg[1]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA6",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.155,
+      "source_Q": "link/byte_rx/data_meta_reg[6]_syn_2.oqb",
+      "target_D": "link/byte_rx/O_data_reg[1]_syn_2.imb"
+    },
+    {
+      "pair": "GPIO_DATA7",
+      "corner": "slow",
+      "type": "setup",
+      "slack_ns": 19.298,
+      "source_Q": "link/byte_rx/qualifier_reg[3]_syn_5.oqb",
+      "target_D": "link/byte_rx/qualifier_reg[4]_syn_5.imb"
+    },
+    {
+      "pair": "GPIO_DATA7",
+      "corner": "slow",
+      "type": "hold",
+      "slack_ns": 0.367,
+      "source_Q": "link/byte_rx/qualifier_reg[3]_syn_5.oqb",
+      "target_D": "link/byte_rx/qualifier_reg[4]_syn_5.imb"
+    },
+    {
+      "pair": "GPIO_DATA7",
+      "corner": "fast",
+      "type": "setup",
+      "slack_ns": 19.533,
+      "source_Q": "link/byte_rx/qualifier_reg[3]_syn_5.oqb",
+      "target_D": "link/byte_rx/qualifier_reg[4]_syn_5.imb"
+    },
+    {
+      "pair": "GPIO_DATA7",
+      "corner": "fast",
+      "type": "hold",
+      "slack_ns": 0.148,
+      "source_Q": "link/byte_rx/qualifier_reg[3]_syn_5.oqb",
+      "target_D": "link/byte_rx/qualifier_reg[4]_syn_5.imb"
+    }
+  ],
+  "evidence_sha256": {
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_REQ.rpt": "ef9f0df96071a729589a2febec660e6da784af0433b7e5b33646bf614c8f9184",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_REQ.rpt": "ecbeb94d9ab707347f83a639ac5d48cfd9d01ac013ba083eddf325de62cd2dd0",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_ACK.rpt": "a3d37d4856a4e6f3c0554f71133f1be78be27af0346e80c8d945e39f4c28b6e9",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_ACK.rpt": "4a11134d7f78d2a881749dbacc429c901848209ac9a080aee14fbbe8db542486",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_HOST_UART.rpt": "daab466a4490d103382904eecdabcc829d04eed1393f053fd2ce9e3860846595",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_HOST_UART.rpt": "813a599bbe2d89fd4a309167ec10160aac2b3b1970549ead5f171418905e4040",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_CALIB.rpt": "24185f95d0bc9d6cc13dacf4f0218a6da24726b107ab2af3deb59c49c82a92d8",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_CALIB.rpt": "32abd66bb3866a3e5cf4703ed437e7aa8d0a67e05036008f360511217b604e9a",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_GPIO_REQ.rpt": "e500e424f5faf5d9875ba2bfa5e44d918709d0a4e64b433fb5e6fa0855b6336f",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_GPIO_REQ.rpt": "31e1f6c2eaabf7d641dc37fed9437bf1387f32facf86e5e94b0b0c1ba7279b8e",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_GPIO_DATA0.rpt": "070d4ca3f965e44bbec660d257f812dbccdae0b535ae12a4dd50b43ac53bdf4b",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_GPIO_DATA0.rpt": "c88085543031124e192e84d9a06fac510edfd9baae38e1772f8c147e507115fc",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_GPIO_DATA1.rpt": "7359c0e463172ca16d589598624845f943c976591adc84474d574966139474da",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_GPIO_DATA1.rpt": "b001510ed96da8782d6aeeb6cc9dea86e89b483f7d056133b3d3dd525867a1a0",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_GPIO_DATA2.rpt": "b22e017971252b9534a03ef227fab90017a8056056575dc1c9e92ecd2476b5ec",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_GPIO_DATA2.rpt": "33a69b73e6bcc7ddd013eebe3d5e3f6c5a02206cac2bbc43b9ef80fe16070d5d",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_GPIO_DATA3.rpt": "f692fa708b5ffbdad9453b9e0db6dbdbfaff6ce6c15b8340ef2a7de8379468c7",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_GPIO_DATA3.rpt": "ad5b083f7387c490db8c08759759883443f0d079f0b0ecd44c714a6218035bcc",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_GPIO_DATA4.rpt": "391a61b2984ef2a0f4ee77705af98a1ef124ae0b0ba35202592bbb4a1edebd65",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_GPIO_DATA4.rpt": "deac2496b7f288a96ede2d6cc3af6c7d5bb06f4d1e97e2e9341ad338adea3de3",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_GPIO_DATA5.rpt": "e490ad8f5abf496172f79d872ee2ebbcd90998815e51812ebf8706e9ee09e745",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_GPIO_DATA5.rpt": "034bd550bf3fed1a4f8e9149351b13ed2bc87483b16567d59615ce1d7f75cd61",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_GPIO_DATA6.rpt": "f8dca7b09c4aacb2b5880bb4bc5695791eb2cd5d8cc644b42b452c26ee682099",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_GPIO_DATA6.rpt": "3ffdb8cf62782027a329164932103d63b876ff1285f45ad671d877cec7f13c69",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\slow_GPIO_DATA7.rpt": "726e6400a4adf447cf14c06c3d9c160cbd158712fc2a55352f907c88608d667f",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\fast_GPIO_DATA7.rpt": "df4d39189f912cc16bdac6c9e8445e4a8bbb6cf795134e6dad7125e58a38d1d4",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\routed_identity.v": "ce8fe9eca8f6cbbba9370d6fd2c79c5d5e7f8d90b430e60e6ed1e30b80e6f15f",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\pairs.json": "c7a9ec9567da4569464292a3ee977fa65ccd92d137e89bfdbe44de70d506ee00",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\paths.tcl": "40b0740aafa003e0c5e1eea41f9c7a96de868189d0dd708c9281e344bd9be6d5",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\paths_console.log": "13af56e1f7506341e700ad7fcfd4b9c97811bb63d655fd0b2a211bf93a66b0b8",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\effective.sdc": "e75745b2e8ec79ee3c1733ead0631a45f080d15d4e555de659ab201d03dd95e3",
+    "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\physical_cdc\\clocks.rpt": "94b935677e18acb0dd6cdf2bcd561a25912dbe545861b498e6976af87815eb37"
+  },
+  "scope": "13 selected first-to-second synchronizer pairs, exact routed Q and configured capture slot; original constraints retained"
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<clock_summary>
+		<groups size="1">
+				<clock_group name="sys_clk_50m" size="7" endpoints="9051" clocks="9051" nonclocks="0"/>
+		</groups>
+</clock_summary>

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261031_dual_board_perf_L11\host\network_performance.py", line 124, in <module>
+    main()
+  File "C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261031_dual_board_perf_L11\host\network_performance.py", line 79, in main
+    result = decode(client.transact(0x0C, timeout=45))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261031_dual_board_perf_L11\host\model_flash.py", line 87, in transact
+    return self._transact_once(cmd, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261031_dual_board_perf_L11\host\model_flash.py", line 125, in _transact_once
+    if error: raise RuntimeError(f'Board rejected command {cmd:02x}: {body.hex()}')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Board rejected command 0c: 0a000000

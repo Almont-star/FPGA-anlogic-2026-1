@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "scope": "full GPIO image/locked MMIO/SPI + actual RV32 MMIO test; not whole CNN inference",
+  "tests": [
+    {
+      "name": "tb_l06_hardware",
+      "passed": true,
+      "seconds": 10.093999999999824
+    },
+    {
+      "name": "tb_l06_cpu",
+      "passed": true,
+      "seconds": 0.5780000000002019
+    }
+  ],
+  "sources_sha256": {
+    "extracted\\fpga2\\fpga\\rtl\\l06_link.v": "c2f56775dd8affba7ddb2cd6c80c66788f3b002decc52c9e77ce37bafdb9fbb3",
+    "extracted\\fpga2\\fpga\\rtl\\l06_gpio_byte_rx.v": "657b26c41f9b638b2f791e0488ec5a0c7206f0ef2cc795b2e4e8bc2fcb03660c",
+    "extracted\\fpga2\\fpga\\rtl\\image_frame_rx.v": "1e5a47e2d72e1f15821f76945879b498b1edf30620c21954331ce87e72e5a214",
+    "extracted\\fpga2\\fpga\\rtl\\bf_uart.v": "e9698d0fbfd04200e71f4e38f1d975eb7c796a753be16258d0cb741cec615a18",
+    "extracted\\fpga2\\fpga\\rtl\\l06_spi.v": "ccf9ee00cfce58a7ab93d35b6cb2f1f8a465f4ddeeba0b51d980d6adc7d8747f",
+    "extracted\\fpga2\\fpga\\rtl\\bface_soc.v": "224fe1fb12ad2946e90b2946f844bd46a46364bfafb4f1b4056eff9996dbd6fd",
+    "extracted\\fpga2\\fpga\\rtl\\bf_cache.v": "8ceb60ad0b0104dd156ba98b74c86047fa368942a15c989ddf0bfedcbaf3b927",
+    "extracted\\fpga2\\fpga\\rtl\\bf_line_arbiter.v": "f841251ee68b547a8634237b14bca49ad0d1b72df19fe6e3c80d774514d5a583",
+    "extracted\\fpga2\\fpga\\rtl\\bf_cnn_accel.v": "1857b0969c11f7bc56f993f3b4cdd2d21fc92eb460e9ef683efd9d077be5b375",
+    "extracted\\fpga2\\fpga\\rtl\\bf_requant_pipe.v": "35d96971b3a011cbb5d7646e1850e88ee6917e114f436f6a37419affe4c36ccb",
+    "extracted\\fpga2\\fpga\\rtl\\bf_accel_mem.v": "83c283c3f389ad644cd116330ea410b3e97428efd4c0ed63e2a0c9e2b344cd86",
+    "extracted\\fpga2\\third_party\\picorv32\\picorv32.v": "353ab4f3cb731b507893300f8633b96bfc4d2e274adb868e7d27d74442cfa8b3"
+  }
+}

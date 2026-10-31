@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "candidate": "L11_rows_r1",
+  "updated_utc": "2026-10-31T06:03:28.616538+00:00",
+  "offline_passed": true,
+  "checks": {
+    "L09_sources_untouched": true,
+    "RTL_constraints_and_pins_unchanged": true,
+    "model_unchanged": true,
+    "linker_assertion_unchanged": true,
+    "firmware_memory_and_stack": true,
+    "firmware_source_binding": true,
+    "native_build.json": true,
+    "native_fused_build.json": true,
+    "numerical": true,
+    "quality_boundaries": true,
+    "host_contract": true,
+    "fresh_system_regressions": true,
+    "fresh_physical_build": true,
+    "exact_selected_CDC_paths": true
+  },
+  "evidence_sha256": {
+    "SOURCE_BASELINE.json": "d68c6aad6f77c524d44676c8ea3798d2b6e487e8cc8d139950d86d5d387bff21",
+    "ai_model/build/build.json": "efdba6d87965c2c57549249c556df97704e4f0eabf5fd563c37a9dbea9dfe35e",
+    "ai_model/build/stack_audit.json": "ff28b33aeae1559f2734ab8cff98b01d1317331ae6dabca3e8fd605e18d868ef",
+    "ai_model/native_build.json": "80307a2f487118db4eb9ba78683b1a9516ae05b583758ac6b36c42414e3b8b12",
+    "ai_model/native_fused_build.json": "40952d4d66824dc8325c231bd8793ef7ba16bef9c5e7acbeb467b84e2c5e8e96",
+    "tests/l09/numerical.json": "3f8e08ff27f071407326925a0f3f43d111d3c0fc126ebb0d76f63f810904a5cb",
+    "tests/l09/math.json": "d6f0b96268555b8aded8279750ca497300b7ffe111bc53495ec6c92074fbfe82",
+    "tests/l11/quality.json": "e39ea8030eb27924b1917e91f89e5443d3c290b46471d5fd48413b885f476bc5",
+    "tests/l11/network_host.json": "d95d94e4dbaf69d4fdeefeceaa0f76fbdbdda319673eda44d510a13a3892ec65",
+    "tests/l11/system_regressions.json": "25cdae3d2dc5cafb278f1f5a2dc05c30b9bd3030eb37ce616ba4ecac1d9fb826",
+    "builds/ai_L11_rows_r1/input_manifest.json": "a845f8c91188d63d2d4b9237815863fa882e9d6cd99c0f7f49f5d7161b57d27c",
+    "builds/ai_L11_rows_r1/sta_signoff.json": "152ecd40b39960890fd472c767ee922aedbc4f33fd2f4419e40bac0160a17698",
+    "tests/l11/build_review.json": "6ecceb2b7ef6ce475aa3ff8e3907050e527ebc117c469623be481500d1ad9b13",
+    "builds/ai_L11_rows_r1/physical_cdc/summary.json": "b1542e6f97d369620f96728d714708d627ce49ab59dc9ad02c4fd5c6a7cc3085",
+    "extracted/fpga2/firmware/accel.c": "08fc7dd70f3f839bd9ab9a44aa947d394fa49764784767b89360217bb444976e",
+    "extracted/fpga2/firmware/accel.h": "83501fc58a13d84b66b21ac962182a444af8dc4fa56ecfb44228c8ebbec9a350",
+    "extracted/fpga2/firmware/bface.h": "36a02bfa6dc747a95eb29e566dcbf9ebf8b1c4c6295c7264dfce7a995dec4b6d",
+    "extracted/fpga2/firmware/kernels.c": "664d32729d8bedce5ff19544b5d7d36f8ef720eb1cfc0f584704b4a9a94c3099",
+    "extracted/fpga2/firmware/kernel_selftest.h": "ca9f18c80720f399beccd5d7b08b00124246f40cb9a6a8b1e28e1108268ba2b8",
+    "extracted/fpga2/firmware/l06_flash.c": "4c9d0ef5cbf764b074e3beb29272d27b7b23874de84943fb4dba2346c14f78f2",
+    "extracted/fpga2/firmware/l06_flash.h": "7bfaba05e00bddacc6cf6486cffc197b9f056707024b763935ced504557987de",
+    "extracted/fpga2/firmware/l06_flash_layout.h": "12f0f6e67f15711b521145fd2067d6719db4c424113a59c84d597443050b3298",
+    "extracted/fpga2/firmware/l06_image.c": "2078df923f370380c3f6afdfed372a007359f6676e74beb5ec3a1219fa9f9a85",
+    "extracted/fpga2/firmware/l06_result.c": "fa7e2e2b19b6e511a9dbb86816f8b5567bf531a8e629838ee653823795c0b943",
+    "extracted/fpga2/firmware/l06_result.h": "b918c8c88b26819001036b024488c2801a58a4c8f0c5f97189e7c39661b2453c",
+    "extracted/fpga2/firmware/l08_preprocess.c": "3f46d7668c1f147efef9adf1c80134ab8a6756bd12009b4befb1847ce298d867",
+    "extracted/fpga2/firmware/l08_profile.c": "723ae79586b2df84489279ac9a1ad744e5de9bf6fc544ff225c8fa79ab70ce3b",
+    "extracted/fpga2/firmware/l08_profile.h": "5d9a3cc9086dce74f0b887f6c875eef46e4129c8fa102feb9b50c01a42e0c202",
+    "extracted/fpga2/firmware/l11_profile.h": "38eb6e73b3f6e18510c21c6545ae7dcec5bcffc21ec0fd1c91a0e335ff7642e8",
+    "extracted/fpga2/firmware/link.ld": "18b99d6d9c2805d7c6e55f297d3fad82d0433c25c4a0825e66beffa386a60295",
+    "extracted/fpga2/firmware/link_r16.ld": "0e851fe17f98b2e63878b2c4d81e9ea7f694ad978f74f2d7b4234c1fff68fdbb",
+    "extracted/fpga2/firmware/main.c": "c0397613379f364769aac5ed09477745134fdfa5a32a3c8c9fef000b03b33602",
+    "extracted/fpga2/firmware/pipeline.c": "a96a2be3e4600e22067c6a2bfcf83101e5ebcdc8a5ac7b2208a9c09acce32879",
+    "extracted/fpga2/firmware/pipeline_fixed.c": "25d5b384f2aea1a988424f0187de7bb4fad68ea72b3dbcc61089747b02915e44",
+    "extracted/fpga2/firmware/runtime.c": "305ed1a1a0e90a27923c966e90dce16e400e50393b7b49e1f88aa405b660afe0",
+    "extracted/fpga2/firmware/sigmoid_lut.h": "03cb1e53c05bfbd272f5ea39b3113c2586ff4f2cca88e14495e9295d25b25d75",
+    "extracted/fpga2/firmware/start.S": "71f76e420d8c2276f69dc08510847fa3066d56876484382bcd730a01bac78d5a",
+    "extracted/fpga2/firmware/string.h": "054dd160dd9fd4f41da70d8ee92aae33d40ba350722a920cb1a30b5019eea5ce",
+    "l11/build_report.py": "a1645b1cb3ab2948bfe8beb48eb149188c3bedd7ac36d147c2238f7fa70ed886",
+    "l11/package.py": "9d08addb9dde557b6638877ccaa0051c349d34b6e07f5488346eecbd9c4ed047",
+    "l11/physical_cdc.py": "e1c9247af4bec325e71fa8ee086e26c58f2cf725eafa1c9fefb4700472e6bdde",
+    "l11/qualify.py": "93d4ec24a7ac906a8ba1be871bc774f4a3bfbc868dc20b752db9e9a886f54b63",
+    "l11/run_regressions.py": "953c04e3e44e0437c72a72d0fcba59a83abf34ecb6146ee187dfb9265bfa9ad1",
+    "l11/test_network_profile.py": "eb421a0210cf1e1d400d41714c907ce64a308dbc22b091d637df743bb9d96fdb",
+    "l11/test_quality.py": "009ea0a86d2594715d75a68dd5781855ae8164b1b199cac86d5df716531062b0",
+    "host/model_flash.py": "79803baa0cddadfe8b26e3c6c51c7b0353db7b256c3db16144e103aac97313f2",
+    "host/network_performance.py": "efa02e2ad012b7807a153f65da51015e8d512648ca19989b1a01a5c53768bf84",
+    "host/performance.py": "5e071ce346d11b4ff6b31b05af777e9c8b1cadb90024f297961972bfa2bb2b7e",
+    "host/result_protocol.py": "bdc6aa2a40449c7d4493dbbfdcbb3923bbab0e6115987ffbf65e829df732e04e"
+  },
+  "firmware_sha256": "78af0c2f46c4f78eceddc0749f91f1765006289adb5fe2cf615f0eebc7b0228c",
+  "bit_sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+  "stack_bound_bytes": 6960,
+  "firmware_headroom_bytes": 12,
+  "timing": {
+    "passed": true,
+    "setup_ns": 0.104,
+    "hold_ns": 0.02,
+    "coverage_percent": 98.57,
+    "TNS_ns": 0,
+    "violation_endpoints": 0,
+    "corners": [
+      "Slow",
+      "Fast"
+    ],
+    "CDC": "explicit first and second stages present; see audit reports",
+    "board_accepted": false,
+    "bit_sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+    "bit": "C:\\Users\\35087\\Desktop\\FPGA-anlogic-2026-1\\fpga\\experiments\\20261031_dual_board_perf_L11\\builds\\ai_L11_rows_r1\\phy_1\\camera_to_dsi_display.bit"
+  },
+  "resources": {
+    "IO": {
+      "used": 70,
+      "available": 160,
+      "percent": 43.75
+    },
+    "lut6": {
+      "used": 16550,
+      "available": 21216,
+      "percent": 78.01
+    },
+    "slice": {
+      "used": 17522,
+      "available": 21216,
+      "percent": 82.59
+    },
+    "eram": {
+      "used": 78,
+      "available": 108,
+      "percent": 72.22
+    },
+    "dsp": {
+      "used": 25,
+      "available": 40,
+      "percent": 62.5
+    },
+    "pll": {
+      "used": 3,
+      "available": 6,
+      "percent": 50.0
+    },
+    "gclk": {
+      "used": 4,
+      "available": 32,
+      "percent": 12.5
+    }
+  },
+  "hardware_programmed": false,
+  "model_flash_written": false,
+  "accuracy_qualified": false,
+  "physical_speedup_qualified": false,
+  "video_UPD_measured": false,
+  "full_physical_CDC_MTBF_signoff": false,
+  "limitations": [
+    "Vendor warnings, timing coverage gaps and IO constraints remain as separately recorded.",
+    "Selected synchronizer Q/capture paths checked; not all CDC/MTBF or DDR hardware proof.",
+    "Single-input behavioral DDR timing is not board performance.",
+    "Physical download, fixed-scene A/B/A, UPD and long-run acceptance recorded separately."
+  ]
+}

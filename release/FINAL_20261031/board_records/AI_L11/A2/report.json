@@ -1,0 +1,77 @@
+{
+  "phase": "A2",
+  "kind": "L09",
+  "started_at": "2026-10-31T20:45:33.468421+08:00",
+  "scene": "user-confirmed currently unoccupied",
+  "camera_position_lighting_fixed_requested": true,
+  "scene_video_recorded": false,
+  "bit_sha256": "d12c00ca866a50ad7218829870973848f3109370790f863fb09772a8eb97f728",
+  "download_receipt_sha256": "711aad50ef3e614f14d649b7e7d17c6f09c74457deabe6ce9ba00ab2a2b9695e",
+  "port": "COM14",
+  "baud": 921600,
+  "flash_written": false,
+  "reset_command_sent": false,
+  "physical_end_to_end_qualified": false,
+  "video_UPD_measured": false,
+  "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+  "video_reprogrammed": false,
+  "script_sha256": "43396ce9432a51f2be7fb072ecd4d2eb70a8e346ed022f7335dcb41a62b68b17",
+  "status_raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000",
+  "model_ready_size_header_crc_match": true,
+  "complete": true,
+  "ended_at": "2026-10-31T20:49:08.818734+08:00",
+  "elapsed_seconds": 215.34399999999732,
+  "roles": {
+    "warmup": 5,
+    "sample": 30
+  },
+  "errors": [],
+  "summary": {
+    "samples": 30,
+    "fault_samples": 0,
+    "states": {
+      "0": 30
+    },
+    "fused": true,
+    "p95_method": "linear interpolation at (n-1)*0.95",
+    "timings_ms": {
+      "read_crc": {
+        "median": 104.60974,
+        "p95": 104.612549
+      },
+      "det_preprocess": {
+        "median": 1969.72901,
+        "p95": 1969.731604
+      },
+      "det_network": {
+        "median": 4072.68379,
+        "p95": 4072.734824
+      },
+      "post_crop_quality": {
+        "median": 14.83196,
+        "p95": 14.832233
+      },
+      "id_network": {
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "embedding": {
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "match": {
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "ai_total": {
+        "median": 6161.9253,
+        "p95": 6161.975487
+      },
+      "return_transport": {
+        "median": 3.47538,
+        "p95": 3.47538
+      }
+    }
+  },
+  "raw_sha256": "1e1d4232cd5f0ef683037a24ff2aab35b8fcd9d9d8db8f066e9c07a0c881f4e8"
+}

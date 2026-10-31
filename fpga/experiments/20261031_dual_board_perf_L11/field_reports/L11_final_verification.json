@@ -1,0 +1,79 @@
+{
+  "started_at": "2026-10-31T20:54:11.245861+08:00",
+  "port": "COM14",
+  "baud": 921600,
+  "download_receipt_sha256": "7bedf7f2c0de17def1cb4b1e684ca55ba794f2b3fd631477769d4b7e9b700991",
+  "bit_sha256": "001c36aed86336521984f7165b616a1e2d17864fe6779e73ab554fc6c41e173a",
+  "script_sha256": "23cfef6293b7b3ec35d77e9893a41c9d9713aa394bfea3b46be3c68243fb299f",
+  "status": "PASS",
+  "queries": [
+    {
+      "command": "0x01",
+      "received_at": "2026-10-31T20:54:15.875052+08:00",
+      "raw_hex": "05000000010000000100000000000000e0fb1b00081e065a80f0fa0251000000"
+    },
+    {
+      "command": "0x0C",
+      "received_at": "2026-10-31T20:54:15.907225+08:00",
+      "raw_hex": "4c50463101000000500000000500000027c402000000000080f0fa02110000001bc94f00df1563035a941e0cd3500b00000000000000000000000000c3d1dc0f00000000c9a602000000000000000000880000006508000062d7000064751d0c870300003c661d0c00b0ec2699214b001cba1100510000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+    }
+  ],
+  "model_Flash_written": false,
+  "configuration_Flash_written": false,
+  "video_version": "NOT_VERIFIED_AFTER_POWER_EVENT",
+  "video_reprogrammed": false,
+  "model_ready_size_header_crc_match": true,
+  "record": {
+    "extension_version": 1,
+    "profile": {
+      "version": 1,
+      "frame_id": 181287,
+      "generation": 17,
+      "state": 0,
+      "complete": true,
+      "fault": false,
+      "fused": true,
+      "clock_hz": 50000000,
+      "cycles": {
+        "read_crc": 5228827,
+        "det_preprocess": 56825311,
+        "det_network": 203330650,
+        "post_crop_quality": 741587,
+        "id_network": 0,
+        "embedding": 0,
+        "match": 0,
+        "ai_total": 266129859,
+        "return_transport": 173769
+      },
+      "raw_hex": "4c50463101000000500000000500000027c402000000000080f0fa02110000001bc94f00df1563035a941e0cd3500b00000000000000000000000000c3d1dc0f00000000c9a602000000000000000000"
+    },
+    "networks": {
+      "detector": {
+        "input_prepare_cycles": 136,
+        "cache_before_cycles": 2149,
+        "descriptor_submit_cycles": 55138,
+        "completion_wait_cycles": 203257188,
+        "cache_after_cycles": 903,
+        "engine_cycles": 203253308,
+        "useful_macs": 653045760,
+        "read_lines": 4923801,
+        "write_lines": 1161756,
+        "completed_ops": 81
+      },
+      "identity": {
+        "input_prepare_cycles": 0,
+        "cache_before_cycles": 0,
+        "descriptor_submit_cycles": 0,
+        "completion_wait_cycles": 0,
+        "cache_after_cycles": 0,
+        "engine_cycles": 0,
+        "useful_macs": 0,
+        "read_lines": 0,
+        "write_lines": 0,
+        "completed_ops": 0
+      }
+    },
+    "raw_hex": "4c50463101000000500000000500000027c402000000000080f0fa02110000001bc94f00df1563035a941e0cd3500b00000000000000000000000000c3d1dc0f00000000c9a602000000000000000000880000006508000062d7000064751d0c870300003c661d0c00b0ec2699214b001cba1100510000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+  },
+  "ended_at": "2026-10-31T20:54:16.032418+08:00"
+}

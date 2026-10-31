@@ -1,0 +1,4 @@
+ld.lld: error: Firmware overlaps reserved 8KiB stack
+ld.lld: error: BSS_END_AT_LEAST_24576
+ld.lld: error: Firmware overlaps reserved 8KiB stack
+ld.lld: error: BSS_END_AT_LEAST_24576

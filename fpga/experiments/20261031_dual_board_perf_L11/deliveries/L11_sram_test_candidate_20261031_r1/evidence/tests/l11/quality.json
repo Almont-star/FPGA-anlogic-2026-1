@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "images": 143,
+  "comparisons": 12582,
+  "reference_dll_sha256": "4b72c9662c328d16a40cbceb6bb4f0b75b960b926bc62510d66fde2976424873",
+  "candidate_dll_sha256": "87007d1f40e539816c4551503576fdc2e4469b942c5d73665e8b9fb1439b9d8d",
+  "source_sha256": "009ea0a86d2594715d75a68dd5781855ae8164b1b199cac86d5df716531062b0",
+  "limits": {
+    "max_abs_laplacian": 1020,
+    "sum_abs_bound": 12794880,
+    "max_Q15_product": 411029248
+  },
+  "board_access": false
+}

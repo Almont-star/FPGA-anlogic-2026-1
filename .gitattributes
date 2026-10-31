@@ -51,3 +51,16 @@
 /md/L10B_progress_20261030.md text eol=lf
 /PUBLICATION_L10B_20261030.json text eol=lf
 /release/L10B_20261030_runtime.zip.sha256.txt text eol=lf
+
+# Preserve final source, frozen evidence and paired artifact bytes.
+/fpga/experiments/20261031_dual_board_perf_L11/** -text
+/release/FINAL_20261031/** -text
+/release/FINAL_20261031_runtime.zip -text
+
+# Preserve final publication manifest and tool hashes across checkouts.
+/FINAL_VERSION.json -text
+/PUBLICATION_FINAL_20261031.json -text
+/tools/prepare_L11_final_publication.py -text
+/tools/verify_L11_final_publication.py -text
+/.gitattributes text eol=lf
+/release/FINAL_20261031_runtime.zip.sha256.txt -text

@@ -1,0 +1,8 @@
+{
+  "tag": "dual-board-final-20261031",
+  "release": "release/FINAL_20261031",
+  "source_map": "release/FINAL_20261031/SOURCE_MAP.json",
+  "AI": "20261031_dual_board_perf_L11",
+  "VIDEO": "20261030_dual_board_buzzer_L10B",
+  "full_board_acceptance_completed": false
+}

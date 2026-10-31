@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "frame_id": 15437,
+  "generation": 40,
+  "state": 0,
+  "complete": true,
+  "fault": false,
+  "fused": true,
+  "clock_hz": 50000000,
+  "cycles": {
+    "read_crc": 5228806,
+    "det_preprocess": 98485090,
+    "det_network": 203384097,
+    "post_crop_quality": 741593,
+    "id_network": 0,
+    "embedding": 0,
+    "match": 0,
+    "ai_total": 307843078,
+    "return_transport": 173769
+  },
+  "raw_hex": "4c5046310100000050000000050000004d3c00000000000080f0fa022800000006c94f0062c3de0521651f0cd9500b000000000000000000000000000650591200000000c9a602000000000000000000"
+}

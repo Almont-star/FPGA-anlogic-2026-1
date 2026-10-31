@@ -1,0 +1,26 @@
+PASS detector 50/312
+PASS detector 100/312
+PASS detector 150/312
+PASS detector 200/312
+PASS detector 250/312
+PASS detector 300/312
+PASS detector 312/312
+PASS wire pipeline wire_no_face_center
+PASS wire pipeline wire_no_face_detector_centered
+PASS wire pipeline wire_quality_insufficient_center
+PASS wire pipeline wire_quality_insufficient_detector_centered
+PASS wire pipeline wire_registered_ai_test_center
+PASS wire pipeline wire_registered_ai_test_detector_centered
+PASS wire pipeline wire_registered_wangyao_center
+PASS wire pipeline wire_registered_wangyao_detector_centered
+PASS wire pipeline wire_registered_zhoujinhao_center
+PASS wire pipeline wire_registered_zhoujinhao_detector_centered
+PASS wire pipeline wire_unknown_center
+PASS wire pipeline wire_unknown_detector_centered
+PASS diagnostic384 no_face
+PASS diagnostic384 quality_insufficient
+PASS diagnostic384 registered_ai_test
+PASS diagnostic384 registered_wangyao
+PASS diagnostic384 registered_zhoujinhao
+PASS diagnostic384 unknown
+PASS C:\Users\35087\Desktop\FPGA-anlogic-2026-1\fpga\experiments\20261031_dual_board_perf_L11\tests\l09\numerical.json

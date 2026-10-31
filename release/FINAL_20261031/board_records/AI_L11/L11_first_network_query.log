@@ -1,0 +1,52 @@
+{
+  "extension_version": 1,
+  "profile": {
+    "version": 1,
+    "frame_id": 308421,
+    "generation": 7,
+    "state": 0,
+    "complete": true,
+    "fault": false,
+    "fused": true,
+    "clock_hz": 50000000,
+    "cycles": {
+      "read_crc": 5228778,
+      "det_preprocess": 56825466,
+      "det_network": 203331582,
+      "post_crop_quality": 741601,
+      "id_network": 0,
+      "embedding": 0,
+      "match": 0,
+      "ai_total": 266130912,
+      "return_transport": 173769
+    },
+    "raw_hex": "4c504631010000005000000005000000c5b404000000000080f0fa0207000000eac84f007a166303fe971e0ce1500b00000000000000000000000000e0d5dc0f00000000c9a602000000000000000000"
+  },
+  "networks": {
+    "detector": {
+      "input_prepare_cycles": 137,
+      "cache_before_cycles": 2149,
+      "descriptor_submit_cycles": 55155,
+      "completion_wait_cycles": 203258100,
+      "cache_after_cycles": 903,
+      "engine_cycles": 203254119,
+      "useful_macs": 653045760,
+      "read_lines": 4923801,
+      "write_lines": 1161756,
+      "completed_ops": 81
+    },
+    "identity": {
+      "input_prepare_cycles": 0,
+      "cache_before_cycles": 0,
+      "descriptor_submit_cycles": 0,
+      "completion_wait_cycles": 0,
+      "cache_after_cycles": 0,
+      "engine_cycles": 0,
+      "useful_macs": 0,
+      "read_lines": 0,
+      "write_lines": 0,
+      "completed_ops": 0
+    }
+  },
+  "raw_hex": "4c504631010000005000000005000000c5b404000000000080f0fa0207000000eac84f007a166303fe971e0ce1500b00000000000000000000000000e0d5dc0f00000000c9a602000000000000000000890000006508000073d70000f4781d0c8703000067691d0c00b0ec2699214b001cba1100510000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000"
+}
